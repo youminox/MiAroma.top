@@ -1,0 +1,257 @@
+{
+  "id": 167,
+  "slug": "hotel-collection-my-way-oil",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "aceites-y-fragancias",
+  "title": "Hotel Collection My Way Oil: Análisis del Aroma 1 Hotel Miami",
+  "metaDescription": "Probamos el famoso aceite My Way de Hotel Collection (sándalo, cuero toscano, cardamomo y cedro): rendimiento en nebulizadores sin agua.",
+  "primaryKeyword": "hotel collection my way oil",
+  "secondaryKeywords": [
+    "hotel collection opiniones",
+    "aroma 1 hotel miami casa",
+    "aceite lujo nebulizador"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir hotel collection my way oil en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Hotel Collection My Way",
+    "Hotel Collection Dream On",
+    "Aroma360 24K Magic"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aceite de fragancia anhidro para nebulizador en frío Venturi",
+    "coverage": "40 - 150 m²",
+    "estimatedMonthlyCost": "18 - 35 €/$ según formato y ciclo",
+    "petSafety": "Fragancia concentrada tipo perfumería; usar ciclos cortos y ventilados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1344,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hotel Collection My Way es un aceite de fragancia amaderado-especiado inspirado en el aroma del 1 Hotel Miami Beach (sándalo, cuero toscano, cardamomo, cedro y vetiver). Está formulado para nebulizadores en frío sin agua (efecto Venturi), donde una botella de 50 ml dura entre 4 y 6 semanas cubriendo 40 a 150 m². No debe usarse en difusores ultrasónicos de agua.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Hotel Collection My Way frente a fragancias de hotel rivales",
+    "headers": [
+      "Modelo / Fragancia",
+      "Inspiración",
+      "Notas principales",
+      "Autonomía 50 ml",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Hotel Collection My Way",
+        "1 Hotel Miami Beach",
+        "Cardamomo, cuero toscano, sándalo, cedro, vetiver",
+        "4 - 6 semanas (40 - 150 m²)",
+        "Salones modernos, despachos y boutiques"
+      ],
+      [
+        "Hotel Collection Dream On",
+        "Westin Hotels",
+        "Té blanco, aloe vera, madera de cedro y vainilla",
+        "4 - 6 semanas (40 - 130 m²)",
+        "Dormitorios, baños y estancias luminosas"
+      ],
+      [
+        "Aroma360 24K Magic",
+        "W Hotels",
+        "Lemongrass, bergamota, laurel y sándalo cremoso",
+        "3 - 5 semanas (50 - 180 m²)",
+        "Recibidores, cocinas abiertas y locales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hotel Collection My Way",
+      "badge": "Best Seller Amaderado",
+      "bestFor": "Salones amplios y despachos que buscan la firma olfativa del 1 Hotel Miami Beach",
+      "technology": "Aceite de perfumería anhidro para nebulización en frío",
+      "coverageArea": "40 - 150 m²",
+      "priceRange": "40 - 65 €/$ (50 ml)",
+      "keySpecs": [
+        "Formatos 50 ml, 100 ml y 500 ml",
+        "Fórmula IFRA sin parabenos ni ftalatos",
+        "Viscosidad calibrada para boquillas Venturi"
+      ],
+      "pros": [
+        "Fidelidad muy alta al acorde sándalo-cuero estilo Santal 33",
+        "Dispersión seca uniforme sin humedecer muebles",
+        "Excelente persistencia en el aire durante horas"
+      ],
+      "cons": [
+        "Precio elevado por mililitro en formato pequeño",
+        "Inutilizable en difusores ultrasónicos con depósito de agua",
+        "Satura habitaciones pequeñas si supera el 35 % de ciclo"
+      ],
+      "analysis": "Hotel Collection My Way lidera las ventas de aromas hoteleros porque logra equilibrar la sequedad del cuero toscano y el cardamomo con la cremosidad del sándalo y el vetiver, sin el dulzor empalagoso de las velas convencionales. Atomizado mediante un nebulizador Venturi en partículas secas de 1 a 3 micras, la salida especiada llena el salón en cinco minutos y deja un fondo amaderado elegante durante horas. Trabajando en ciclos cortos (20 segundos encendido por 100 en pausa), una botella de 50 ml rinde más de un mes.",
+      "queryES": "hotel collection my way aceite difusor",
+      "queryUS": "hotel collection my way fragrance oil"
+    },
+    {
+      "name": "Hotel Collection Dream On",
+      "badge": "Alternativa Spa Luminosa",
+      "bestFor": "Quienes prefieren un aroma limpio a té blanco sin notas de cuero",
+      "technology": "Aceite anhidro para nebulización en frío",
+      "coverageArea": "40 - 130 m²",
+      "priceRange": "40 - 65 €/$ (50 ml)",
+      "keySpecs": [
+        "Inspiración Westin White Tea",
+        "Té blanco, aloe vera y cedro suave",
+        "Viscosidad ligera con bajo residuo"
+      ],
+      "pros": [
+        "Perfil universal muy bien tolerado en dormitorios",
+        "Menor acumulación de resina en la boquilla Venturi"
+      ],
+      "cons": [
+        "Menor carácter de perfumería de autor que My Way",
+        "Volatilidad algo mayor en techos altos"
+      ],
+      "analysis": "Dream On es la cara luminosa de la misma marca. Frente al carácter seco y nocturno de My Way, Dream On recrea un ambiente de resort limpio basado en té blanco, aloe y cedro suave. En pruebas de nebulización diaria resulta más fácil de tolerar en dormitorios y ensucia menos el inyector de aire.",
+      "queryES": "hotel collection dream on aceite",
+      "queryUS": "hotel collection dream on fragrance oil"
+    },
+    {
+      "name": "Aroma360 24K Magic",
+      "badge": "Rival Cítrico Intenso",
+      "bestFor": "Espacios diáfanos, cocinas abiertas y comercios con tránsito constante",
+      "technology": "Aceite concentrado para difusión HVAC y Venturi",
+      "coverageArea": "50 - 180 m²",
+      "priceRange": "45 - 70 €/$ (50 ml)",
+      "keySpecs": [
+        "Inspiración W Hotels",
+        "Lemongrass, bergamota, laurel y sándalo",
+        "Alta concentración grado comercial"
+      ],
+      "pros": [
+        "Corta mejor olores previos de cocina o calle",
+        "Compatible con roscas estándar Studio Pro y VanGogh"
+      ],
+      "cons": [
+        "Coste ligeramente superior por botella",
+        "El lemongrass domina en estancias frías"
+      ],
+      "analysis": "De la matriz profesional de Hotel Collection, Aroma360 24K Magic ofrece un perfil más vibrante y fresco. Su salida de hierba limón y bergamota limpia olfativamente la estancia antes de asentarse sobre sándalo suave, rindiendo mejor que My Way en espacios abiertos con cocina integrada.",
+      "queryES": "aroma360 24k magic aceite difusor",
+      "queryUS": "aroma360 24k magic fragrance oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "piramide-olfativa-my-way-que-huele-realmente",
+      "heading": "Pirámide olfativa de My Way: a qué huele minuto a minuto",
+      "level": 2,
+      "paragraphs": [
+        "Quienes visitan el 1 Hotel Miami Beach recuerdan ese acorde seco, amaderado y ligeramente especiado alejado de los ambientadores frutales comunes. My Way reproduce esa firma en tres fases claras.",
+        "Abre con limón y cardamomo verde; pasa rápido a un corazón de cuero toscano, sándalo, cedro y flor de canela; y termina en un secado limpio de vetiver, iris y ámbar seco."
+      ],
+      "bullets": [
+        "Salida: cardamomo y toque cítrico seco.",
+        "Corazón: cuero toscano, sándalo y cedro de Virginia.",
+        "Fondo: vetiver terroso, iris y ámbar cálido."
+      ],
+      "callout": {
+        "label": "Similitud con Santal 33",
+        "text": "Comparte el esqueleto sándalo-cardamomo-cuero de Santal 33, pero suaviza la nota verde avinagrada del papiro para hacerlo más llevadero durante horas en casa."
+      }
+    },
+    {
+      "id": "rendimiento-nebulizador-frio-vs-ultrasonico",
+      "heading": "Rendimiento en nebulizadores en frío frente a difusores ultrasónicos",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar My Way es verterlo en un difusor ultrasónico con agua. Como contiene vehículos anhidros y moléculas pesadas de sándalo y resinas, el aceite flota, apenas aromatiza y engrasa el disco piezoeléctrico de 2.4 MHz.",
+        "Su rendimiento óptimo se logra únicamente en nebulizadores sin agua por efecto Venturi, que rompen el aceite puro en microgotas secas de 1 a 3 micras capaces de flotar en el aire sin humedecer superficies."
+      ],
+      "bullets": [
+        "Nebulizador Venturi (Studio Pro, VanGogh, Aromaplan): 40 a 150 m² reales en seco.",
+        "Difusor ultrasónico con agua: incompatible; obstruye la membrana vibratoria."
+      ]
+    },
+    {
+      "id": "consumo-real-por-hora-y-gasto-mensual",
+      "heading": "Consumo real en ml/h, formatos disponibles y coste mensual",
+      "level": 2,
+      "paragraphs": [
+        "Un nebulizador doméstico consume entre 0,3 y 0,7 ml por hora de bomba continua. Al programar ciclos intermitentes al 15 % - 20 % durante 8 horas diarias (por ejemplo, 20 segundos encendido y 100 en pausa), el consumo baja a unos 0,7 - 1,1 ml al día.",
+        "Con ese ritmo, una botella de 50 ml dura entre 45 y 65 días, dejando el coste mensual en unos 20 a 30 €/$ en el formato pequeño."
+      ],
+      "bullets": [
+        "Botella 50 ml: ideal para probar el perfil en salones de 35-60 m².",
+        "Botella 100 ml: reduce el coste por mililitro en torno al 20 % - 25 %.",
+        "Botella 500 ml: orientada a locales comerciales o equipos conectados al HVAC."
+      ]
+    },
+    {
+      "id": "mantenimiento-boquilla-y-roscas-compatibles",
+      "heading": "Compatibilidad de roscas y limpieza de la boquilla Venturi",
+      "level": 2,
+      "paragraphs": [
+        "Las fragancias amaderadas con notas de cuero y ámbar tienen mayor viscosidad que los aceites cítricos. Si el nebulizador pasa días parado, puede acumular residuo espeso en la aguja del inyector.",
+        "Las botellas de 50 y 100 ml encajan en los equipos Studio Pro o Wireless Pro y se trasvasan sin problema al depósito de cualquier nebulizador de terceros."
+      ],
+      "bullets": [
+        "Purga el cabezal cada 30-45 días nebulizando alcohol isopropílico al 99 % durante 10 minutos.",
+        "Limpia el tubo de succión antes de alternar con aromas frescos como Dream On."
+      ],
+      "callout": {
+        "label": "Tip Anti-Atascos",
+        "text": "Si el motor suena pero no sale bruma con My Way, sumerge la cabeza difusora 15 minutos en alcohol isopropílico tibio para disolver los restos de sándalo."
+      }
+    },
+    {
+      "id": "seguridad-ifra-hogares-mascotas-y-sensibilidades",
+      "heading": "Seguridad IFRA, calidad del aire y convivencia con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque My Way se formula sin parabenos, ftalatos ni propelentes bajo estándares IFRA, es un aceite de perfumería ambiental concentrado, no un aceite esencial ecológico terapéutico.",
+        "Úsalo en sesiones intermitentes en estancias ventiladas. En hogares con gatos, aves o personas con asma sensible, mantén puertas abiertas y ciclos bajos por debajo del 15 %."
+      ],
+      "bullets": [
+        "Mantén el difusor a más de 60 cm de pantallas, barnices delicados o cortinas.",
+        "No apliques el líquido sobre la piel ni lo ingieras."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir formato de My Way y ajustar tus m²",
+    "paragraphs": [
+      "Empieza por el frasco de 50 ml si nunca has probado notas de cuero y sándalo en casa, ya que su perfil seco tiene mucha personalidad. Si ya conoces el aroma del 1 Hotel, el formato de 100 ml mejora claramente el precio por mililitro.",
+      "Para salones de 40 a 60 m², fija tu nebulizador al 15 % - 25 % de intensidad; reservarás el 35 % o más solo para espacios diáfanos superiores a 80 m²."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner Hotel Collection My Way en un difusor de agua?",
+      "answer": "No es recomendable. Es un aceite anhidro pensado para nebulizadores en frío sin agua; en cubetas ultrasónicas flota sin disolverse, apenas huele y ensucia el disco cerámico."
+    },
+    {
+      "question": "¿Huele igual que Santal 33 de Le Labo?",
+      "answer": "Comparte la misma estructura de sándalo, cardamomo, cuero e iris que hizo famoso al 1 Hotel Miami Beach, pero suaviza la nota verde picante para resultar más confortable en interiores."
+    },
+    {
+      "question": "¿Cuánto dura un frasco de 50 ml de My Way?",
+      "answer": "Programando el nebulizador 8 horas diarias al 15 % - 25 % de ciclo en un salón medio, consume alrededor de 1 ml al día y dura entre 45 y 60 días."
+    },
+    {
+      "question": "¿Funciona en nebulizadores de otras marcas?",
+      "answer": "Sí. Puedes usar My Way en equipos Aromaplan, Aroma360, VanGogh o cualquier nebulizador Venturi sin agua trasvasándolo a su botella interna."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "aromaterapia-para-estres-y-ansiedad-en-casa",
+    "air-wick-essential-mist"
+  ]
+}

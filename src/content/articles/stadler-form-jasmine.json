@@ -1,0 +1,242 @@
+{
+  "id": 173,
+  "slug": "stadler-form-jasmine",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Stadler Form Jasmine: Diseño Minimalista y Ciclo 24 Horas",
+  "metaDescription": "Análisis completo del clásico Stadler Form Jasmine: cuerpo engomado mate, ciclo 10 min ON / 20 min OFF y comparativa con Stadler Form Mia.",
+  "primaryKeyword": "stadler form jasmine",
+  "secondaryKeywords": [
+    "stadler form jasmine opiniones",
+    "difusor minimalista suizo",
+    "stadler form 24 horas"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir stadler form jasmine en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Stadler Form Jasmine",
+    "Stadler Form Mia",
+    "Vitruvi Stone"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusor ultrasónico 2.4 MHz con ciclo intermitente 10/20 min",
+    "coverage": "15 - 30 m² (uso realista en dormitorio y despacho)",
+    "estimatedMonthlyCost": "4 - 8 €/$ en aceites esenciales + agua",
+    "petSafety": "Seguro con aceites aptos y ventilación; 10/20 min evita saturar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1504,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stadler Form Jasmine es un difusor ultrasónico suizo minimalista de 100 ml con carcasa engomada mate diseñado para pasar desapercibido en dormitorios, escritorios y estanterías de 15 a 30 m². Su punto diferencial es el modo por intervalos (10 minutos activo y 20 de pausa), que estira una sola carga de agua hasta 24 horas reales con solo 7,2 W de consumo, bajo nivel sonoro (~26 dB) y luces discretas orientadas hacia abajo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Stadler Form Jasmine frente a Stadler Form Mia y Vitruvi Stone",
+    "headers": [
+      "Modelo",
+      "Capacidad / Material",
+      "Autonomía Real",
+      "Cobertura / Ruido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Stadler Form Jasmine",
+        "100 ml / Polipropileno con tacto engomado mate",
+        "~7-8 h continuo / hasta 24 h en ciclo 10/20",
+        "15 - 30 m² / ~26 dB",
+        "Dormitorios y jornadas completas de oficina"
+      ],
+      [
+        "Stadler Form Mia",
+        "100 ml / Polímero mate más compacto",
+        "~10 h continuo (sin modo intervalo)",
+        "12 - 25 m² / ~26 dB",
+        "Mesillas pequeñas y presupuesto más ajustado"
+      ],
+      [
+        "Vitruvi Stone",
+        "90 ml / Cubierta exterior de porcelana mate",
+        "~4 h continuo / ~8 h intermitente",
+        "15 - 35 m² / ~28 dB",
+        "Salones de diseño que buscan pieza cerámica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stadler Form Jasmine",
+      "badge": "Ganador Minimalismo y Autonomía 24h",
+      "bestFor": "Dormitorios, despachos y mesillas de 15-30 m² sin luces llamativas",
+      "technology": "Difusor ultrasónico de niebla fría por transductor de 2.4 MHz",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Depósito de 100 ml",
+        "Modo intervalo 10 min ON / 20 min OFF",
+        "Consumo eléctrico de 7,2 W",
+        "Acabado engomado mate en varios colores"
+      ],
+      "pros": [
+        "Autonomía real de hasta 24 horas con un vaso de apenas 100 ml",
+        "Cero luces LED de arcoíris: solo pequeños testigos inferiores apagables",
+        "Diseño cilíndrico compacto (13 cm de diámetro) muy estable sobre muebles"
+      ],
+      "cons": [
+        "El recubrimiento soft-touch requiere cuidado frente a gotas de aceite puro",
+        "Cobertura justa para salones diáfanos mayores de 35 m²"
+      ],
+      "analysis": "El Stadler Form Jasmine demuestra que un depósito de 100 ml bien gestionado rinde más que tanques de medio litro encendidos sin descanso. Diseñado por Fabian Zimmerli en Suiza, prescinde de jarrón plástico con LEDs de colores cambiantes y adopta un cilindro sobrio de 130 x 90 mm recubierto con pintura engomada suave al tacto en varios tonos mate. Su mayor virtud práctica es el botón de intervalo: alterna 10 minutos de niebla fría ultrasónica a 2.4 MHz con 20 minutos en reposo, alcanzando hasta 24 horas seguidas con un solo llenado. Eso evita la fatiga olfativa y reduce el consumo de aceite esencial puro o bruma hidrosoluble, manteniendo un zumbido discreto cercano a los 26 dB, consumo eléctrico mínimo de 7,2 W y apagado automático seguro al vaciarse.",
+      "queryES": "stadler form jasmine difusor aromas",
+      "queryUS": "stadler form jasmine aroma diffuser"
+    },
+    {
+      "name": "Stadler Form Mia",
+      "badge": "Alternativa Compacta Más Económica",
+      "bestFor": "Mesillas de noche estrechas y uso nocturno directo hasta 10 horas",
+      "technology": "Difusor ultrasónico sencillo con apagado automático",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "30 - 42 €/$",
+      "keySpecs": [
+        "Depósito de 100 ml",
+        "Autonomía continua de ~10 horas",
+        "Tamaño ultracompacto (10 cm de diámetro)",
+        "Cero luces superiores molestas"
+      ],
+      "pros": [
+        "Más barato y pequeño que el Jasmine",
+        "Reflejo LED proyectado solo hacia el mueble, ideal para dormir a oscuras",
+        "Muy sencillo: un botón de encendido y listo"
+      ],
+      "cons": [
+        "Carece de modo intermitente 10/20 min",
+        "Pluma de niebla algo más baja que en difusores de 300-500 ml"
+      ],
+      "analysis": "Si te atrae la estética suiza de Stadler Form pero buscas gastar menos o tienes poquísimo espacio en la mesilla de noche, el Stadler Form Mia es el hermano menor natural del Jasmine. Comparte la misma capacidad de depósito de 100 ml, apagado automático de seguridad y el mismo espíritu minimalista sin luces estridentes, proyectando apenas un punto discreto de luz sobre la superficie inferior. Al tener una salida algo más contenida y silenciosa que el Jasmine, alcanza alrededor de 10 horas continuas por carga, aunque renuncia al modo de intervalo 10/20 minutos y ofrece un cuerpo algo más estrecho de 10 cm de diámetro. Para habitaciones individuales de hasta 20 m² o escritorios de teletrabajo cumple con solvencia por unos 15 €/$ menos.",
+      "queryES": "stadler form mia difusor aromas",
+      "queryUS": "stadler form mia aroma diffuser"
+    },
+    {
+      "name": "Vitruvi Stone",
+      "badge": "Alternativa Cerámica de Diseño",
+      "bestFor": "Estanterías de salón donde prima el acabado artesanal en porcelana mate",
+      "technology": "Difusor ultrasónico con cubierta exterior cerámica",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Cubierta artesanal de porcelana mate",
+        "Depósito interno de 90 ml sin BPA",
+        "Temporizador 4 h continuo / 8 h intermitente",
+        "LED blanco cálido opcional muy tenue"
+      ],
+      "pros": [
+        "Aspecto decorativo escultórico muy superior al plástico engomado",
+        "La cerámica no se degrada ni pierde color si cae una gota de aceite",
+        "Chorro de niebla limpio y bien dirigido"
+      ],
+      "cons": [
+        "Cuesta prácticamente el doble que el Stadler Form Jasmine",
+        "Autonomía máxima de 8 horas frente a las 24 h del modo intervalo de Jasmine"
+      ],
+      "analysis": "El Vitruvi Stone es el rival estético de gama alta al que miran quienes buscan un difusor que parezca un objeto decorativo de cerámica artesanal y no un electrodoméstico. Su cubierta exterior de porcelana mate resiste sin desgaste ni manchas cualquier salpicadura accidental de cítricos puros o resinas, algo donde el acabado engomado soft-touch del Jasmine exige limpiar rápido cualquier gota. Sin embargo, el depósito interno libre de BPA de 90 ml del Vitruvi ofrece solo 4 horas en continuo u 8 horas en modo intermitente (30 segundos encendido y 30 apagado) por prácticamente el doble de precio, por lo que en autonomía práctica de 24 horas y relación funcionalidad-precio el Stadler Form Jasmine sigue siendo una compra más racional.",
+      "queryES": "vitruvi stone difusor ceramica",
+      "queryUS": "vitruvi stone essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-suizo-y-acabado-engomado-mate",
+      "heading": "Diseño suizo de Fabian Zimmerli: acabados, botones ocultos y luz nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Con 130 mm de diámetro, 90 mm de altura y 400 g en vacío, su cuerpo recubierto con acabado engomado mate encaja como pieza decorativa en estanterías y mesillas.",
+        "Prescinde de tiras LED multicolor superiores: solo dos pequeños testigos en la base indican modo continuo o intervalo."
+      ],
+      "callout": {
+        "label": "Cuidado con el Acabado Soft-Touch",
+        "text": "Si se derraman gotas de aceite esencial puro (especialmente limón, naranja o eucalipto) sobre la carcasa engomada exterior del Jasmine, límpialas al instante con un paño húmedo; los terpenos concentran disolventes naturales capaces de ablandar recubrimientos engomados con los años."
+      }
+    },
+    {
+      "id": "ciclo-24-horas-y-cobertura-real-en-m2",
+      "heading": "Cómo funciona el ciclo 10 min ON / 20 min OFF y cuánta superficie cubre en realidad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ficha comercial anuncia hasta 50 m², un depósito de 100 ml a 7,2 W rinde de forma realista entre 15 y 30 m² sin condensar humedad.",
+        "En modo continuo el transductor de 2.4 MHz consume los 100 ml en 7-8 horas; con el ciclo 10 min ON / 20 min OFF alcanza 24 horas seguidas."
+      ],
+      "bullets": [
+        "Modo continuo (~7-8 h): recomendado para perfumar rápido una sala antes de recibir visitas.",
+        "Modo intervalo 10/20 min (~24 h): ideal para mantener aroma perceptible todo el día evitando la fatiga olfativa."
+      ]
+    },
+    {
+      "id": "nivel-de-ruido-db-y-uso-en-dormitorio",
+      "heading": "Nivel de ruido en decibelios y rendimiento nocturno junto a la cama",
+      "level": 2,
+      "paragraphs": [
+        "Con un nivel sonoro en torno a 26 dB a medio metro, resulta prácticamente inaudible de día y discreto por la noche.",
+        "En modo intervalo notarás un leve clic al reactivarse cada 20 minutos; quienes tienen sueño ligero prefieren situarlo a 1,5 metros de la almohada."
+      ]
+    },
+    {
+      "id": "mantenimiento-agua-y-consumo-mensual",
+      "heading": "Mantenimiento semanal del transductor, tipo de agua y consumo mensual",
+      "level": 2,
+      "paragraphs": [
+        "En zonas de agua dura usa agua filtrada o destilada para evitar cal en el disco piezoeléctrico. Vacía siempre por el lado contrario a la salida de aire cada cinco o siete usos."
+      ],
+      "bullets": [
+        "Gasto eléctrico de 7,2 W: menos de 0,25 €/$ al mes.",
+        "Consumo de aceite: 3-5 gotas por carga; un bote de 10 ml rinde 40-65 rellenados."
+      ]
+    },
+    {
+      "id": "jasmine-vs-mia-vs-asakuki-500ml",
+      "heading": "Stadler Form Jasmine frente a Mia y frente a difusores de 500 ml tipo Asakuki",
+      "level": 2,
+      "paragraphs": [
+        "Un tanque genérico de 500 ml tipo Asakuki ofrece mayor pluma para salones de 35-50 m², pero abulta más y deja agua estancada si no lo vacías cada dos días.",
+        "El Jasmine prioriza silencio, materiales sólidos y renovación higiénica diaria en cuartos y despachos de 15 a 30 m²."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el Stadler Form Jasmine para dormitorios o despachos de 15 a 30 m² si buscas diseño sobrio sin luces estridentes y autonomía de 24 horas en ciclo 10/20 min.",
+      "El Stadler Form Mia encaja en presupuestos ajustados para 8-10 horas seguidas, y el Vitruvi Stone es la alternativa cerámica premium para salones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente lleno el depósito de 100 ml del Stadler Form Jasmine?",
+      "answer": "En funcionamiento continuo dura entre 7 y 8 horas antes de activarse el apagado automático por falta de agua. Si seleccionas el botón de intervalo (10 minutos activo y 20 minutos en pausa), esa misma carga de 100 ml llega hasta las 24 horas reales."
+    },
+    {
+      "question": "¿Se puede usar el Stadler Form Jasmine con brumas hidrosolubles o solo con aceites esenciales puros?",
+      "answer": "Admite ambos formatos líquidos aptos para difusores ultrasónicos: tanto aceites esenciales 100 % puros (de 3 a 5 gotas por depósito) como esencias hidrosolubles formuladas para agua. Nunca uses aceites de fragancia densos para velas ni aceites portadores grasos."
+    },
+    {
+      "question": "¿Qué pasa si dejo el acabado engomado mucho tiempo al sol o se mancha de aceite?",
+      "answer": "Con el paso de varios años, el contacto prolongado con sol directo o salpicaduras repetidas de aceites cítricos sin limpiar puede volver ligeramente pegajoso el recubrimiento soft-touch. Seca cualquier gota exterior al rellenarlo y colócalo lejos de ventanas con insolación intensa."
+    },
+    {
+      "question": "¿El Stadler Form Jasmine sirve como humidificador para aliviar la sequedad ambiental?",
+      "answer": "No cumple la función de un humidificador terapéutico. Al liberar apenas 100 ml repartidos entre 7 y 24 horas, su aporte de humedad relativa a una habitación es mínimo; su propósito exclusivo es dispersar aroma en microgotas frías."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "stadler-form-lucy",
+    "air-wick-essential-mist"
+  ]
+}

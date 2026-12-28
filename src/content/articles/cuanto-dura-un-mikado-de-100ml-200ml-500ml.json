@@ -1,0 +1,233 @@
+{
+  "id": 100,
+  "slug": "cuanto-dura-un-mikado-de-100ml-200ml-500ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "Cuánto Dura un Mikado de 50 ml, 100 ml, 200 ml y 500 ml Realmente",
+  "metaDescription": "Tasas de evaporación diarias según temperatura, calefacción, corrientes de aire y fórmula con o sin alcohol.",
+  "primaryKeyword": "cuanto dura un mikado 100ml 200ml",
+  "secondaryKeywords": [
+    "duracion mikado 200ml",
+    "por que se evapora rapido mikado",
+    "cuanto dura mikado rituals"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuanto dura un mikado 100ml 200ml\" en español.",
+  "amazonBrandsModels": [
+    "Cristalinas Cerezo en Flor",
+    "Rituals The Ritual of Sakura"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación pasiva por capilaridad (varillas de ratán o fibra)",
+    "coverage": "8 - 35 m² según capacidad y número de varillas",
+    "estimatedMonthlyCost": "4 - 12 €/$ en recambios según fórmula con o sin alcohol",
+    "petSafety": "Seguro en estantes altos; evitar vuelcos e ingestión del líquido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1103,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En condiciones domésticas templadas (20-22 °C sin corrientes), un mikado de 50 ml dura entre 3 y 5 semanas; uno de 100 ml alcanza de 6 a 10 semanas; el formato de 200 ml rinde entre 12 y 18 semanas; y los frascos de 500 ml superan los 6 a 9 meses. Las fórmulas sin alcohol (con base de glicol o vegetal) se evaporan hasta un 40 % más lento que los mikados tradicionales con alto porcentaje de etanol.",
+  "comparisonTable": {
+    "caption": "Duración real de un mikado según volumen, base química y ambiente",
+    "headers": [
+      "Capacidad",
+      "CON alcohol (20-22 °C)",
+      "0 % alcohol (20-22 °C)",
+      "Con calor o corriente",
+      "Estancia ideal"
+    ],
+    "rows": [
+      [
+        "50 ml (mini)",
+        "2 - 3 semanas (~2,2 ml/día)",
+        "4 - 5 semanas (~1,4 ml/día)",
+        "10 - 15 días",
+        "Aseo o vestidor (5-10 m²)"
+      ],
+      [
+        "100 ml (estándar)",
+        "4 - 7 semanas (~2,1 ml/día)",
+        "8 - 11 semanas (~1,3 ml/día)",
+        "3 - 4 semanas",
+        "Baño o cuarto (10-18 m²)"
+      ],
+      [
+        "200 - 250 ml",
+        "10 - 14 semanas (~2,2 ml/día)",
+        "16 - 22 semanas (~1,4 ml/día)",
+        "6 - 9 semanas",
+        "Salón o recibidor (18-30 m²)"
+      ],
+      [
+        "500 ml (grande)",
+        "5 - 7 meses (~2,4 ml/día)",
+        "8 - 10 meses (~1,5 ml/día)",
+        "3 - 4,5 meses",
+        "Salones amplios (30-45 m²)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cristalinas Cerezo en Flor",
+      "badge": "Máxima Duración Sin Alcohol",
+      "bestFor": "Baños y dormitorios de 10-20 m² buscando longevidad y ahorro",
+      "technology": "Difusor de varillas de fibra con base 0 % alcohol",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "7 - 12 €/$ (90-180 ml)",
+      "keySpecs": [
+        "Fórmula 0 % alcohol lenta",
+        "Varillas de fibra sintética",
+        "Aroma a flor de cerezo",
+        "Envase reciclable"
+      ],
+      "pros": [
+        "Evaporación lenta (~1,3 ml/día) superior a 10 semanas",
+        "Cero golpe alcohólico inicial",
+        "Muy económico en recambios"
+      ],
+      "cons": [
+        "Proyección suave en salones mayores de 25 m²",
+        "Voltear demasiado acelera el consumo"
+      ],
+      "analysis": "Cristalinas Cerezo en Flor aprovecha las bases 0 % alcohol de éteres de glicol de baja presión de vapor. Al suprimir el etanol volátil, la tasa de consumo cae a 1,2-1,4 ml diarios en condiciones normales, evitando que el frasco se agote en tres semanas durante el verano. Sus varillas de fibra mantienen un flujo constante sin taponarse.",
+      "queryES": "Cristalinas mikado cerezo en flor sin alcohol",
+      "queryUS": "Cristalinas reed diffuser alcohol free cherry blossom"
+    },
+    {
+      "name": "Rituals The Ritual of Sakura",
+      "badge": "Referencia en Proyección y Estética",
+      "bestFor": "Salones y recibidores de 20-35 m² con aroma intenso",
+      "technology": "Mikado de 250 ml en vidrio con varillas incluidas",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "29 - 35 €/$ (250 ml)",
+      "keySpecs": [
+        "Envase de 250 ml",
+        "Leche de arroz y flor de cerezo",
+        "Duración oficial de ~3 meses",
+        "Recambios de 250 y 500 ml"
+      ],
+      "pros": [
+        "Proyección olfativa muy superior",
+        "Aroma envolvente sin volteos diarios",
+        "Disponible en recambio ecológico"
+      ],
+      "cons": [
+        "Base volátil sensible a radiadores",
+        "Precio alto si se ponen todas las varitas"
+      ],
+      "analysis": "Rituals The Ritual of Sakura en 250 ml cumple sus 12 semanas estimadas en estancias a 21 °C colocando 5 o 6 varillas sin volteos continuos. Si se insertan todas en un recibidor con corrientes frecuentes, la evaporación supera los 3 ml diarios y puede agotarse en unas 8 semanas.",
+      "queryES": "Rituals The Ritual of Sakura mikado 250 ml",
+      "queryUS": "Rituals The Ritual of Sakura fragrance sticks 250ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-evaporacion-por-capilaridad",
+      "heading": "Por qué se evapora el líquido de un mikado: capilaridad y tasa diaria",
+      "level": 2,
+      "paragraphs": [
+        "Un mikado funciona por ascenso capilar pasivo: el líquido sube por los microconductos internos de cada varilla y se evapora desde la punta al contacto con el aire.",
+        "De media, un difusor consume entre 1,2 y 2,5 ml diarios con 5 a 7 varillas. Por eso 100 ml a 2 ml/día duran unos 50 días (7 semanas) y 200 ml superan los tres meses."
+      ],
+      "bullets": [
+        "Con etanol: evaporación rápida (~2,0-2,8 ml/día) y salida muy potente.",
+        "Sin alcohol (base DPM/glicol): evaporación lenta (~1,1-1,6 ml/día) y estable."
+      ]
+    },
+    {
+      "id": "cuatro-factores-que-aceleran-consumo",
+      "heading": "Los 4 factores que hacen que un mikado dure la mitad de lo esperado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un mikado de 200 ml se vacía en cuatro o cinco semanas, intervienen variables ambientales que disparan la presión de vapor.",
+        "Cada +5 °C por encima de 20 °C acelera la evaporación entre un 25 % y un 35 %. Ubicar el frasco sobre radiadores, ventanas soleadas o bajo el aire acondicionado recorta la vida útil hasta un 45 %."
+      ],
+      "bullets": [
+        "Corrientes de aire en pasillos y puertas abiertas.",
+        "Calefacción seca en invierno que reseca las puntas.",
+        "Exceso de varillas para cuartos pequeños.",
+        "Cuellos de botella anchos que pierden líquido directo."
+      ]
+    },
+    {
+      "id": "ratan-natural-vs-fibra-sintetica",
+      "heading": "Varillas de ratán natural frente a fibra sintética: cuál gasta menos",
+      "level": 2,
+      "paragraphs": [
+        "El ratán natural posee canales orgánicos irregulares que se obstruyen con polvo o fragancias densas tras 6-8 semanas, obligando a girarlas con frecuencia.",
+        "Las varillas de fibra sintética tienen microcanales calibrados que succionan bases sin alcohol de forma uniforme hasta el final sin exigir volteos constantes."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Girar todas las varillas a la vez duplica la evaporación superficial. Hazlo solo una vez por semana o gira únicamente 2 varillas para estirar el frasco."
+      }
+    },
+    {
+      "id": "como-estirar-duracion-mikado-sin-perder-aroma",
+      "heading": "Trucos reales para alargar la duración de tu mikado de 100 o 200 ml",
+      "level": 2,
+      "paragraphs": [
+        "Empieza con 3 o 4 varillas en baños y dormitorios de 8-14 m² en lugar de insertar el manojo entero: ganarás 3 o 4 semanas extra sin perder frescura.",
+        "Si rellenas frascos desde un recambio de 500 ml, estrena siempre varillas nuevas; las usadas acumulan polvo y resina oxidada que frenan el ascenso."
+      ],
+      "bullets": [
+        "Elige frascos de cuello estrecho para frenar la fuga directa.",
+        "Colócalo a 1-1,4 m de altura lejos del sol y focos térmicos."
+      ]
+    },
+    {
+      "id": "cuando-conviene-500ml-frente-a-dos-de-200ml",
+      "heading": "Cuándo conviene comprar un mikado de 500 ml frente a 100-200 ml",
+      "level": 2,
+      "paragraphs": [
+        "El formato de 500 ml ahorra entre un 30 % y un 45 % por mililitro, pero solo compensa en salones de 30-45 m² o como botella de recarga cerrada.",
+        "Abierto en un baño pequeño tarda hasta 9 meses en agotarse, tiempo suficiente para que las notas cítricas se oxiden y el último tercio huela plano."
+      ],
+      "bullets": [
+        "50-100 ml: aseos y rotación estacional de fragancias.",
+        "200-250 ml: equilibrio óptimo para salones (3-4 meses).",
+        "500 ml: espacios amplios o recarga hermética en armario."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir tamaño y fórmula",
+    "paragraphs": [
+      "Calcula unos 10 ml por cada metro cuadrado para un ciclo trimestral, prioriza bases 0 % alcohol en climas cálidos y aprovecha botellas de recarga con varillas nuevas para bajar el costo mensual a menos de 5 €/$."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mikado deja de oler cuando todavía queda líquido en el fondo?",
+      "answer": "Las varillas se taponan con polvo y los últimos mililitros suelen ser disolvente sin esencia, o sufres fatiga olfativa. Cambia las varillas o alterna dos aromas cada mes."
+    },
+    {
+      "question": "¿Cuánto dura un mikado de Rituals de 250 ml en condiciones reales?",
+      "answer": "A 20 °C con 6 varillas giradas una vez por semana dura entre 10 y 14 semanas (~3 meses). Junto a radiadores o corrientes baja a 7-8 semanas."
+    },
+    {
+      "question": "¿Conviene rellenar un mikado de 100 ml con agua o alcohol para que dure más?",
+      "answer": "No: el agua no se mezcla y bloquea la capilaridad de la madera, y el alcohol puro dispara la evaporación y aporta olor medicinal."
+    },
+    {
+      "question": "¿Cuántas varillas debo poner en un frasco de 100 ml?",
+      "answer": "Empieza con 3 o 4 varillas en cuartos de 10-15 m². Si tras 48 horas deseas más intensidad, añade una o dos más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "rituals-the-ritual-of-ayurveda-mikado",
+    "air-wick-essential-mist"
+  ]
+}

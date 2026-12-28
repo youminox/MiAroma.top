@@ -1,0 +1,220 @@
+{
+  "id": 258,
+  "slug": "consumo-electrico-real-difusores-ambientadores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Cuánto Consume un Difusor de Aromas o Ambientador Eléctrico en Luz",
+  "metaDescription": "Cálculo real en vatios (W) y kilovatios-hora al mes comparando enchufables (2–4 W), ultrasónicos (12 W), nebulizadores (5 W) y candle warmers (50 W).",
+  "primaryKeyword": "cuanto consume un difusor de aromas electricidad",
+  "secondaryKeywords": [
+    "gasto luz difusor ultrasonico",
+    "vatios ambientador enchufe",
+    "consumo lampara velas 50w"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuanto consume un difusor de aromas electricidad\" en español.",
+  "amazonBrandsModels": [
+    "Asakuki 500ml Premium",
+    "Ambi Pur 3Volution"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Comparativa energética: térmica (2-50 W), piezoeléctrica (12 W) y Venturi (5 W)",
+    "coverage": "10 - 150 m² según tecnología",
+    "estimatedMonthlyCost": "0,25 - 2,20 €/$ en electricidad al mes (a 0,15 €/kWh)",
+    "petSafety": "Los sistemas fríos (ultrasónico y aire frío) eliminan riesgo térmico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1223,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un difusor doméstico consume muy poca electricidad: un enchufable gasta 2 a 4 W (menos de 0,45 €/$ al mes 24 h), un nebulizador en frío 4 a 6 W y un ultrasónico de 500 ml unos 12 W (0,32 €/$ al mes usándolo 6 h/día). Solo las lámparas candle warmer halógenas de 35-50 W superan 1,35 €/$ mensuales con 6 horas diarias.",
+  "comparisonTable": {
+    "caption": "Consumo eléctrico real en vatios (W), kWh mensuales y gasto en factura (referencia 0,15 €/kWh o 0,16 $/kWh)",
+    "headers": [
+      "Tipo de equipo",
+      "Potencia real (W)",
+      "Uso diario típico",
+      "Consumo mensual (kWh)",
+      "Costo luz aproximado/mes"
+    ],
+    "rows": [
+      [
+        "Enchufable líquido (ej. Ambi Pur 3Volution)",
+        "2 - 4 W (media 3 W)",
+        "24 horas (continuo)",
+        "2,16 kWh",
+        "0,32 - 0,35 €/$"
+      ],
+      [
+        "Nebulizador aire frío sin agua",
+        "4 - 6 W (en pausa < 0,5 W)",
+        "8 horas (ciclo intermitente)",
+        "0,60 - 0,90 kWh",
+        "0,09 - 0,15 €/$"
+      ],
+      [
+        "Ultrasónico 500 ml (ej. Asakuki)",
+        "10 - 14 W (media 12 W)",
+        "6 horas al día",
+        "2,16 kWh",
+        "0,32 - 0,35 €/$"
+      ],
+      [
+        "Candle warmer (bombilla halógena GU10)",
+        "35 - 50 W (al 100 %)",
+        "6 horas al día",
+        "6,30 - 9,00 kWh",
+        "0,95 - 1,45 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Equilibrio Eléctrico y Cero Recambios",
+      "bestFor": "Salones y dormitorios de 20-40 m² que buscan bajo gasto en luz y en fragancia",
+      "technology": "Ultrasónico 2,4 MHz con adaptador de 24 V y ~12 W",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "22 - 32 €/$",
+      "keySpecs": [
+        "Consumo nominal de ~12 W en uso",
+        "Temporizador 60 / 120 / 180 min",
+        "Apagado automático al quedarse sin agua",
+        "Depósito de 500 ml sin BPA"
+      ],
+      "pros": [
+        "Menos de 0,40 €/$ al mes en electricidad con sesiones diarias de 6 horas",
+        "Al cortarse automáticamente al acabar el agua evita gasto innecesario",
+        "Permite apagar la tira LED para ahorrar vatios residuales"
+      ],
+      "cons": [
+        "Su fuente externa consume ~0,3 W en espera si queda enchufada sin uso",
+        "No tiene programación horaria semanal integrada sin enchufe inteligente"
+      ],
+      "analysis": "En el uso doméstico diario, el Asakuki 500 ml confirma que los difusores ultrasónicos apenas mueven el contador. Su oscilador de 2,4 MHz y el ventilador consumen unos 12 W, menos que una bombilla LED mediana. Apagar sus luces LED y usar el temporizador de 180 minutos reduce el gasto eléctrico y alarga la vida del disco cerámico.",
+      "queryES": "asakuki difusor 500ml premium",
+      "queryUS": "asakuki 500ml essential oil diffuser"
+    },
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Mínima Potencia Continua 24h",
+      "bestFor": "Pasillos, recibidores y salones de 15-35 m² con toma de corriente permanente",
+      "technology": "Resistencia térmica PTC autorregulada de 2 a 4 W",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "6 - 10 €/$ (aparato + 1 recambio)",
+      "keySpecs": [
+        "Potencia típica de 2,5 - 3,5 W",
+        "Alternancia automática cada 45 minutos",
+        "Sin adaptadores externos ni bombas",
+        "Regulador de intensidad en 3 pasos"
+      ],
+      "pros": [
+        "Gasto eléctrico casi imperceptible incluso funcionando 24 horas al día",
+        "Cero piezas móviles: no hay ventilador ni bomba neumática",
+        "Sin consumo fantasma adicional cuando se retira de la toma"
+      ],
+      "cons": [
+        "El coste real no está en la luz, sino en reponer los recambios líquidos cada 30-60 días",
+        "Calienta suavemente la mecha, por lo que no sirve para aceites terapéuticos puros"
+      ],
+      "analysis": "Muchos temen dejar enchufado un Ambi Pur 3Volution todo el mes, pero su resistencia cerámica PTC solo consume entre 2 y 4 vatios para entibiar una mecha cada 45 minutos. Conectado las 720 horas del mes gasta en torno a 2,1 kWh (menos de 0,40 €/$). El coste real procede de reponer los recambios líquidos.",
+      "queryES": "ambi pur 3volution difusor electrico recambio",
+      "queryUS": "febreze plug in 3volution starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "potencia-real-enchufable-ultrasonico-nebulizador-candle",
+      "heading": "Tabla de potencia real: de los 2 W de un enchufable a los 50 W de un candle warmer",
+      "level": 2,
+      "paragraphs": [
+        "El consumo depende de si el equipo genera calor intenso, vibración o bombeo. Los enchufables usan resistencias PTC de 2 a 4 W por debajo de 70 °C para evaporar por mecha.",
+        "Los nebulizadores Venturi usan una minibomba de 4 a 6 W a ráfagas (ej. 20 s ON / 60 s OFF), bajando su media por debajo de 2 W. En cambio, las lámparas candle warmer usan bombillas halógenas GU10 de 35 a 50 W para fundir cera."
+      ],
+      "bullets": [
+        "Enchufable térmico (2–4 W): mínimo consumo instantáneo aunque sume 24 horas diarias.",
+        "Nebulizador en frío (4–6 W): máxima eficiencia con ciclos intermitentes.",
+        "Ultrasónico 500 ml (10–14 W): equivale a una bombilla LED mediana en uso.",
+        "Candle warmer (35–50 W): cuadruplica el gasto de un ultrasónico."
+      ]
+    },
+    {
+      "id": "formula-calcular-gasto-factura-luz",
+      "heading": "Cómo calcular el gasto exacto en tu factura de luz (España y Latam)",
+      "level": 2,
+      "paragraphs": [
+        "Aplica esta fórmula con los vatios (W) de la etiqueta: kWh al mes = (Vatios × Horas diarias × 30) / 1.000.",
+        "Un ultrasónico de 12 W usado 6 horas al día consume (12 × 6 × 30) / 1.000 = 2,16 kWh al mes (~0,32-0,35 €/$ a 0,15 €/kWh o 0,16 $/kWh). Un candle warmer de 50 W en las mismas 6 horas suma 9 kWh (~1,35-1,45 €/$ al mes)."
+      ],
+      "callout": {
+        "label": "Regla Mental Rápida",
+        "text": "Cada 10 vatios encendidos 8 horas al día durante un mes representan unos 2,4 kWh, menos de 0,40 €/$ al mes. Lo que encarece la aromatización no es la electricidad, sino el precio de los recambios."
+      }
+    },
+    {
+      "id": "consumo-standby-y-pilas-aa",
+      "heading": "Consumo fantasma en standby y coste oculto frente a modelos a pilas",
+      "level": 2,
+      "paragraphs": [
+        "Los transformadores externos de ultrasónicos y nebulizadores consumen entre 0,2 y 0,6 W en reposo (~0,3 kWh/mes) si quedan enchufados sin uso.",
+        "Aun así, la red eléctrica es mucho más barata que usar pilas alcalinas: cambiar 3 pilas AA cada dos meses cuesta 1,50-3,00 €/$, varias veces más que la luz de un equipo enchufado todo el trimestre."
+      ]
+    },
+    {
+      "id": "eficiencia-olfativa-por-vatio-invertido",
+      "heading": "Eficiencia olfativa por vatio: por qué más vatios no significa mejor aroma",
+      "level": 2,
+      "paragraphs": [
+        "Más vatios no implica mayor perfume. Un candle warmer de 50 W invierte casi toda su energía en calentar y alumbrar para derretir cera; usar su regulador dimmer al 70 % baja el gasto a ~32 W y alarga la vida de la vela.",
+        "Por el contrario, un nebulizador en frío de apenas 4-5 W dispersa micropartículas puras por efecto Venturi y cubre hasta 100 m², logrando la mayor eficiencia olfativa por vatio."
+      ]
+    },
+    {
+      "id": "trucos-reducir-consumo-luz-y-fragancia",
+      "heading": "Cómo optimizar consumo eléctrico y gasto en recambios al mismo tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Como la electricidad supone menos del 5 % del gasto frente al 95 % de recambios y aceites, el mayor ahorro llega evitando horas vacías sin gente en casa.",
+        "Programa temporizadores de 120-180 minutos en el ultrasónico, usa un enchufe Wi-Fi en ambientadores de pared y aléjalos de ventanas abiertas o rejillas de retorno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para reducir gasto eléctrico y recambios",
+    "paragraphs": [
+      "Desenchufa el transformador si sales varios días, baja el dimmer del candle warmer al fundir la superficie y usa ciclos intermitentes en nebulizadores para ahorrar electricidad y evitar fatiga olfativa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta dejar un difusor ultrasónico encendido toda la noche (8 horas)?",
+      "answer": "Un modelo estándar de 12 W funcionando 8 horas consume 0,096 kWh por noche, lo que supone apenas 0,015 €/$ por sesión o unos 0,43 €/$ al mes si lo utilizas todas las noches."
+    },
+    {
+      "question": "¿Consume menos un ambientador de enchufe o un difusor ultrasónico?",
+      "answer": "Por hora de funcionamiento gasta menos el enchufable (2-4 W frente a 10-14 W), pero como el enchufable suele permanecer conectado 24 horas y el ultrasónico se usa por sesiones de 4 a 6 horas, su gasto eléctrico mensual termina siendo casi idéntico (alrededor de 2,1 kWh)."
+    },
+    {
+      "question": "¿Se nota en el recibo una lámpara calentadora de velas (candle warmer) de 50 W?",
+      "answer": "Es el único equipo aromático con consumo apreciable: 6 horas diarias equivalen a unos 9 kWh al mes (entre 1,35 y 1,80 €/$ según tarifa), aunque sigue siendo menos de lo que gasta un ordenador portátil de oficina o un televisor."
+    },
+    {
+      "question": "¿Sirve usar pilas recargables NiMH en difusores sin cables para ahorrar dinero?",
+      "answer": "Sí, pero verifica la compatibilidad en el manual: las pilas recargables NiMH entregan 1,2 V nominales frente a los 1,5 V de las alcalinas, por lo que algunos difusores a pilas reducen ligeramente la frecuencia de atomización o avisan antes de batería baja."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "tendencia-quiet-luxury-aromas-lujo-silencioso-hogar",
+    "air-wick-essential-mist"
+  ]
+}

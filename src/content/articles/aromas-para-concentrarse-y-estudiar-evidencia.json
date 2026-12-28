@@ -1,0 +1,233 @@
+{
+  "id": 272,
+  "slug": "aromas-para-concentrarse-y-estudiar-evidencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromacología del Estudio: Qué Olores Mejoran Memoria y Atención",
+  "metaDescription": "Qué dice la evidencia sobre el 1,8-cineol del romero, la menta piperita y el limón en sesiones de estudio y cómo dosificarlos sin fatiga.",
+  "primaryKeyword": "aromas para estudiar y concentrarse",
+  "secondaryKeywords": [
+    "aromaterapia concentracion estudio",
+    "romero memoria difusor",
+    "aroma escritorio oposiciones"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromas para estudiar y concentrarse\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Romero Cineol",
+    "Stadler Form Mia"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusor ultrasónico compacto o piedra porosa pasiva",
+    "coverage": "8 - 18 m² (zona de escritorio)",
+    "estimatedMonthlyCost": "3 - 6 €/$ en AEQT quimiotipados",
+    "petSafety": "Precaución media: 1,8-cineol y mentol requieren dosis bajas y ventilación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1128,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los aromas con mayor respaldo para favorecer la memoria de trabajo y la atención son el romero quimiotipo 1,8-cineol (Rosmarinus officinalis ct. cineol), la menta piperita rica en mentol y el limón por su d-limoneno. Sus moléculas estimulan el sistema límbico y el nervio trigémino sin sedación, pero deben difundirse en bloques de 15 a 20 minutos para evitar la fatiga olfativa.",
+  "comparisonTable": {
+    "caption": "Moléculas aromáticas con evidencia cognitiva y dosificación en estudio",
+    "headers": [
+      "Aceite Esencial (AEQT)",
+      "Molécula Clave",
+      "Efecto Cognitivo",
+      "Dosis (100 ml)",
+      "Precaución"
+    ],
+    "rows": [
+      [
+        "Romero ct. 1,8-cineol",
+        "1,8-cineol y alfa-pineno",
+        "Memoria prospectiva y agilidad mental",
+        "2 - 3 gotas",
+        "No usar con menores de 6 años o gatos"
+      ],
+      [
+        "Menta piperita",
+        "Mentol y mentona",
+        "Estado de alerta y menor fatiga",
+        "1 - 2 gotas",
+        "Irritante en exceso; no en lactantes"
+      ],
+      [
+        "Limón (cáscara)",
+        "d-Limoneno",
+        "Claridad mental y menor tasa de error",
+        "3 - 4 gotas",
+        "Limpiar depósito tras el uso"
+      ],
+      [
+        "Albahaca exótica",
+        "Metilchavicol",
+        "Apoyo puntual ante fatiga mental",
+        "1 gota",
+        "Solo periodos cortos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Romero Cineol",
+      "badge": "Estándar Quimiotipado AEQT",
+      "bestFor": "Sesiones de estudio, oposiciones y lectura analítica",
+      "technology": "Aceite esencial 100 % puro Rosmarinus officinalis qt cineol",
+      "coverageArea": "10 - 25 m² en difusor",
+      "priceRange": "7 - 11 €/$ (10 ml)",
+      "keySpecs": [
+        "Frasco vidrio ámbar 10 ml",
+        "Quimiotipo 1,8-cineol certificado",
+        "Control cromatográfico por lote",
+        "Rendimiento ~200 gotas"
+      ],
+      "pros": [
+        "Asegura el contenido en 1,8-cineol frente al romero alcanfor",
+        "Armoniza bien con limón o menta en proporción 2:1",
+        "Un frasco dura de dos a tres meses de estudio diario"
+      ],
+      "cons": [
+        "Perfil herbal intenso si superas tres gotas en salas pequeñas",
+        "Contraindicado en habitaciones cerradas con bebés"
+      ],
+      "analysis": "No todos los aceites de romero actúan igual sobre la atención. Mientras el romero alcanfor se orienta a uso muscular, el Pranarôm Romero Cineol concentra entre un 40 % y un 55 % de 1,8-cineol verificado por cromatografía. En inhalación ambiental suave, este compuesto se asocia con mayor velocidad de recuerdo y precisión en tareas de memoria prospectiva. Su envase de 10 ml rinde unas 200 gotas.",
+      "queryES": "Pranarom romero cineol aceite esencial",
+      "queryUS": "Pranarom rosemary cineole essential oil"
+    },
+    {
+      "name": "Stadler Form Mia",
+      "badge": "Difusor Discreto de Escritorio",
+      "bestFor": "Mesas de estudio de 8 a 18 m² sin distracciones lumínicas",
+      "technology": "Difusor ultrasónico compacto de 100 ml",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "35 - 45 €/$",
+      "keySpecs": [
+        "Depósito de 100 ml",
+        "Consumo de 7,2 W",
+        "Ruido menor a 26 dB",
+        "Hasta 10 h continuas"
+      ],
+      "pros": [
+        "Huella diminuta de 10 cm ideal junto a apuntes",
+        "Sin luces RGB cambiantes frente al monitor",
+        "Apagado automático al agotarse el agua"
+      ],
+      "cons": [
+        "Sin temporizador intermitente integrado",
+        "Cobertura justa en salones mayores de 25 m²"
+      ],
+      "analysis": "En un escritorio de estudio, los difusores con luces LED cambiantes distraen la vista y humedecen papeles cercanos. El Stadler Form Mia ocupa lo mismo que una taza, trabaja por debajo de 26 dB y oculta un suave LED hacia la base. Sus 100 ml dispersan una bruma vertical fina con dos gotas de AEQT sin saturar la mesa.",
+      "queryES": "Stadler Form Mia difusor",
+      "queryUS": "Stadler Form Mia essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-neurobiologico-1-8-cineol-y-mentol",
+      "heading": "Cómo actúan el 1,8-cineol y el mentol sobre atención y memoria",
+      "level": 2,
+      "paragraphs": [
+        "La aromacología actúa mediante la conexión directa del bulbo olfativo con la amígdala y el hipocampo —centros de memoria— y por la activación del nervio trigémino en la mucosa nasal.",
+        "Estudios psicofisiológicos muestran que el 1,8-cineol del romero se asocia con mejoras en velocidad y precisión en tareas de memoria prospectiva y cálculo, vinculadas a la modulación colinérgica. Por su parte, el mentol de la menta piperita activa receptores de frío TRPM8, elevando la sensación de alerta sin nerviosismo."
+      ],
+      "bullets": [
+        "Romero ct. 1,8-cineol: ideal para memorizar temarios y lectura técnica.",
+        "Menta piperita: útil en bajones de media tarde para recuperar foco.",
+        "Limón: aporta frescor limpio sin sobreestimular."
+      ],
+      "callout": {
+        "label": "Dato Quimiotipo",
+        "text": "Verifica la etiqueta exacta: Rosmarinus officinalis qt. cineol. Los quimiotipos alcanfor o verbenona tienen otra composición química."
+      }
+    },
+    {
+      "id": "mezclas-y-protocolo-pomodoro-olfativo",
+      "heading": "Protocolo Pomodoro olfativo para evitar la habituación nasal",
+      "level": 2,
+      "paragraphs": [
+        "Dejar el difusor cuatro horas seguidas es ineficaz: los receptores olfativos se adaptan tras 15 a 25 minutos de exposición continua, dejas de percibir el aroma y aumenta el riesgo de fatiga o pesadez frontal.",
+        "Sincroniza la difusión con tus bloques de trabajo: enciende el aparato solo durante los primeros 15 o 20 minutos de cada hora de estudio y deja descansar el olfato en las pausas."
+      ],
+      "bullets": [
+        "Fórmula Mañana (100 ml): 2 gotas de romero cineol + 2 gotas de limón.",
+        "Fórmula Tarde (100 ml): 2 gotas de limón + 1 gota de menta piperita.",
+        "Distancia: ubica el difusor a 80-120 cm de la cara."
+      ]
+    },
+    {
+      "id": "anclaje-contextual-memoria-dependiente-estado",
+      "heading": "Anclaje olfativo entre el estudio diario y el repaso",
+      "level": 2,
+      "paragraphs": [
+        "La memoria dependiente del contexto facilita recuperar datos cuando coinciden las pistas sensoriales entre el aprendizaje y el examen. Si reservas la mezcla de romero y limón exclusivamente para tus horas de estudio real, el cerebro asocia ese olor con el estado de concentración profunda.",
+        "En días de examen presencial, llevar una gota en un pañuelo dentro del bolsillo antes de entrar ayuda a reactivar esa pista contextual sin incomodar a terceros."
+      ],
+      "bullets": [
+        "No uses el aroma de estudio en el dormitorio ni durante el ocio."
+      ]
+    },
+    {
+      "id": "errores-tecnicos-con-equipos-electronicos",
+      "heading": "Cómo proteger portátiles y apuntes de la bruma ultrasónica",
+      "level": 2,
+      "paragraphs": [
+        "Los difusores ultrasónicos emiten entre 15 y 35 ml/h de microgotas de agua. Colocarlos junto a las rejillas de un ordenador portátil o sobre folios abarquilla el papel y atrae humedad hacia la electrónica.",
+        "Sitúa el equipo en una estantería lateral, emplea agua destilada para evitar polvo mineral en pantallas o gafas, o usa una piedra cerámica porosa si estudias con poco espacio."
+      ],
+      "bullets": [
+        "Alternativa seca: piedra difusora con 2 gotas de AEQT junto al teclado."
+      ]
+    },
+    {
+      "id": "seguridad-en-casa-embarazo-ninos-y-mascotas",
+      "heading": "Contraindicaciones del romero y la menta en hogares compartidos",
+      "level": 2,
+      "paragraphs": [
+        "La menta piperita puede causar broncoespasmo reflejo en lactantes y niños pequeños, mientras el romero cineol y los cítricos concentrados deben evitarse en habitaciones cerradas con gatos por su baja actividad hepática de glucuronil transferasa.",
+        "Ventila diez minutos al terminar de estudiar y evita notas con 1,8-cineol o mentol en las dos horas previas a dormir."
+      ],
+      "bullets": [
+        "Personas con asma o migraña: empezar con 1 gota de limón diluido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para montar tu rutina aromática de estudio",
+    "paragraphs": [
+      "Elige un difusor compacto de 100 a 150 ml sin luces RGB como el Stadler Form Mia o una piedra cerámica pasiva, y destina el presupuesto a dos frascos de aceites esenciales quimiotipados (AEQT) de romero cineol y limón en lugar de esencias sintéticas que fatigan sin aportar compuestos bioactivos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor olor para estudiar oposiciones y memorizar?",
+      "answer": "La dupla más práctica es romero quimiotipo 1,8-cineol con limón (2 gotas de cada uno en 100 ml de agua). El romero apoya la agilidad de recuerdo y el limón suaviza el matiz herbal."
+    },
+    {
+      "question": "¿Cuánto tiempo debo poner el difusor mientras estudio?",
+      "answer": "Entre 15 y 20 minutos al inicio de cada bloque de estudio de una hora. Superar 40 minutos seguidos satura los receptores olfativos sin beneficio adicional."
+    },
+    {
+      "question": "¿Sirven los ambientadores sintéticos de limón o pino para concentrarse?",
+      "answer": "No producen el mismo efecto porque imitan el olor mediante ésteres y solventes artificiales sin aportar 1,8-cineol, alfa-pineno ni mentol naturales."
+    },
+    {
+      "question": "¿Puedo usar menta piperita si estudio de noche?",
+      "answer": "Conviene evitarla en la última hora antes de acostarte por su efecto estimulante sobre el trigémino; en sesiones tardías opta por 1 o 2 gotas suaves de limón."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "errores-comunes-al-comprar-difusor-de-aromas",
+    "air-wick-essential-mist"
+  ]
+}

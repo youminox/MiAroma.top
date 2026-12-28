@@ -1,0 +1,247 @@
+{
+  "id": 18,
+  "slug": "scentiment-difusor-aire-frio-sin-agua",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nebulizadores-profesionales",
+  "title": "Scentiment Difusor de Aire Frío: Análisis Estilo Hotel en Casa",
+  "metaDescription": "Probamos el sistema sin agua Scentiment (Air / Mini2): control por app, cobertura real de 100–200 m², consumo mensual de aceite y alternativas.",
+  "primaryKeyword": "scentiment difusor aire frio sin agua",
+  "secondaryKeywords": [
+    "scentiment opiniones",
+    "difusor scentiment amazon",
+    "difusor olor hotel casa"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir scentiment difusor aire frio sin agua en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "JCloud HVAC Commercial",
+    "AromaPlan DAP-101"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización profesional en frío sin agua (micropartículas secas)",
+    "coverage": "100 - 200 m²",
+    "estimatedMonthlyCost": "22 - 45 €/$ en fragancias o aceites sin diluir",
+    "petSafety": "Precaución alta: requiere programación moderada y ventilación"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1638,
+  "requiresImage": true,
+  "image": "/images/articles/scentiment-difusor-aire-frio-sin-agua.webp",
+  "imageAlt": "Difusor cilíndrico metálico Scentiment de aire frío sin agua emitiendo bruma seca imperceptible en un salón amplio estilo hotel",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El difusor Scentiment Air (junto a su variante compacta Mini2) utiliza tecnología de atomización en aire frío sin agua para transformar aceites aromáticos puros en nanopartículas secas inferiores a 5 micras, imitando el sistema olfativo de hoteles de lujo. Cubre espacios abiertos de entre 100 y 200 m², incorpora temporizador programable por aplicación móvil y evita la humedad ambiental. Es una opción potente para lofts, oficinas y comercios, aunque exige presupuesto continuo en esencias aptas para nebulización.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Scentiment Air frente a JCloud HVAC y AromaPlan DAP-101",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Scentiment Air",
+        "Aire frío sin agua (botella directa + App)",
+        "100 - 200 m²",
+        "Depósito 120-200 ml; ciclos en segundos ON/OFF",
+        "Salones amplios, lofts y estética hotel boutique"
+      ],
+      [
+        "JCloud HVAC Commercial",
+        "Nebulización aire frío con acople HVAC / pared",
+        "150 - 300 m²",
+        "Botella 300 ml; programación diaria por App",
+        "Locales comerciales y climatización central"
+      ],
+      [
+        "AromaPlan DAP-101",
+        "Aire frío compacto sin agua (Bluetooth / App)",
+        "80 - 150 m²",
+        "Depósito 120 ml; ajuste porcentual por tramos",
+        "Hogares medianos y despachos independientes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air",
+      "badge": "Ganador en Estética Hotelera y Facilidad",
+      "bestFor": "Salones diáfanos de 100-200 m², recepciones y hogares estilo hotel",
+      "technology": "Aire Frío",
+      "coverageArea": "100 - 200 m²",
+      "priceRange": "140 - 220 €/$",
+      "keySpecs": [
+        "Torre metálica sin agua",
+        "Control Wi-Fi / Bluetooth App",
+        "Cobertura hasta 200 m²",
+        "Botellas intercambiables sin trasvase"
+      ],
+      "pros": [
+        "Proyección homogénea en plantas abiertas sin dejar humedad ni condensación",
+        "Programación fina por días, franjas horarias e intensidad en segundos",
+        "Acabado cilíndrico minimalista fácil de integrar en salones y oficinas"
+      ],
+      "cons": [
+        "Precio del equipo y de los frascos oficiales superior a alternativas genéricas",
+        "Zumbido neumático audible en estancias silenciosas durante la ráfaga activa"
+      ],
+      "analysis": "Scentiment Air traslada a hogares y boutiques la aromatización tipo lobby de hotel sin obras en conductos de climatización. A diferencia de los equipos ultrasónicos convencionales, que limitan su alcance a 30 o 40 m² y diluyen la esencia en agua, su bomba interna presurizada atomiza aceite puro en microgotas secas capaces de mantenerse suspendidas en el aire durante horas. Su torre cilíndrica metálica aloja un frasco roscado interno (entre 120 y 200 ml según versión) y se gestiona desde el móvil definiendo horarios laborales, fines de semana y proporción entre segundos de pulverización y pausa. Para viviendas abiertas de 100 a 200 m², ofrece una presencia aromática limpia e inmediata, aunque conviene ajustar ciclos bajos al inicio.",
+      "queryES": "scentiment difusor aire frio sin agua",
+      "queryUS": "scentiment air cold air diffuser"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Mejor Potencia Bruta y Conductos",
+      "bestFor": "Locales de hasta 300 m², tiendas y casas con aire acondicionado central",
+      "technology": "Aire Frío",
+      "coverageArea": "150 - 300 m²",
+      "priceRange": "110 - 160 €/$",
+      "keySpecs": [
+        "Botella interna de 300 ml",
+        "Compatible con manguera HVAC",
+        "Ventilador de impulsión integrado",
+        "App Bluetooth programable"
+      ],
+      "pros": [
+        "Mayor autonomía entre recargas gracias al depósito de 300 ml",
+        "Incluye kit de tubo para inyectar aroma en conductos de climatización",
+        "Relación potencia-precio superior en grandes superficies"
+      ],
+      "cons": [
+        "Estética industrial cuadrada pensada para montaje mural o escondida",
+        "Aplicación móvil más espartana que la de Scentiment"
+      ],
+      "analysis": "JCloud HVAC Commercial es el contrincante técnico directo cuando priorizas cobertura máxima y flexibilidad de instalación frente al diseño decorativo. Mientras Scentiment Air está concebido para lucirse sobre una consola o en el suelo del salón, este equipo rectangular incorpora anclaje de pared y un racor con tubo flexible para conectarse al retorno o impulsión del aire acondicionado centralizado. Con un depósito de 300 ml y un ventilador auxiliar que eleva la nube seca, supera fácilmente los 200 m² en oficinas, clínicas o gimnasios boutique. Además, su precio suele ser inferior al de Scentiment dejando margen para comprar aceites al por mayor, aunque su ruido de 38-44 dB exige ubicarlo en zonas de paso.",
+      "queryES": "jcloud difusor aire frio hvac comercial",
+      "queryUS": "jcloud commercial hvac scent air machine"
+    },
+    {
+      "name": "AromaPlan DAP-101",
+      "badge": "Alternativa Equilibrada en Precio",
+      "bestFor": "Viviendas de 80-150 m² que buscan aroma de hotel a menor inversión",
+      "technology": "Aire Frío",
+      "coverageArea": "80 - 150 m²",
+      "priceRange": "95 - 140 €/$",
+      "keySpecs": [
+        "Depósito de 120 ml estándar",
+        "Control por App y botones táctiles",
+        "Montaje libre o en pared",
+        "Sin agua ni calor"
+      ],
+      "pros": [
+        "Ahorro notable en la compra inicial respecto a Scentiment Air",
+        "Acepta recambios universales con rosca estándar de 28 mm",
+        "Panel físico práctico si no deseas depender siempre del móvil"
+      ],
+      "cons": [
+        "Menor alcance efectivo en techos superiores a 3,5 metros",
+        "Acabado plástico menos lujoso al tacto que el aluminio cepillado"
+      ],
+      "analysis": "AromaPlan DAP-101 ofrece una puerta de entrada muy racional al segmento de difusores de aire frío sin agua para pisos grandes o despachos de hasta 150 m². Emplea el mismo principio neumático de microatomización en seco y admite botellas estándar donde solo tienes que enroscar la esencia sin trasvases engorrosos. Su principal baza frente a Scentiment es doble: cuesta bastante menos en Amazon y mantiene botones físicos en la carcasa por si prefieres ajustar el nivel sin abrir la aplicación Bluetooth. Aunque su acabado es más funcional que lujoso y rinde mejor por debajo de los 130 m², resulta muy fiable para probar la aromatización hotelera sin una inversión inicial alta.",
+      "queryES": "aromaplan difusor aire frio sin agua",
+      "queryUS": "aromaplan cold air waterless diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-aire-frio-scentiment",
+      "heading": "Tecnología de aire frío sin agua en Scentiment: física de microgotas",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor Scentiment Air prescinde por completo de discos piezoeléctricos a 2,4 MHz y agua destilada. En su lugar, una bomba de aire presurizado impulsa un flujo a alta velocidad por un cabezal de doble fluido basado en el efecto Venturi.",
+        "Al atravesar la boquilla interna, la esencia pura se fractura en aerosol seco de entre 1 y 5 micras. Estas partículas carecen del peso del vapor húmedo, permanecen en suspensión durante horas y viajan con las corrientes térmicas naturales de la estancia sin mojar muebles ni suelos."
+      ],
+      "bullets": [
+        "Cero dilución acuosa: la fragancia se percibe íntegra, nítida y con fiel persistencia de notas base.",
+        "Sin proliferación de moho o cal: al no existir depósito de agua estancada, se eliminan los residuos minerales."
+      ],
+      "callout": {
+        "label": "Diferencia con el Ultrasonido",
+        "text": "Un ultrasónico proyecta gotas gruesas mezcladas con agua que caen cerca del equipo en minutos; la nebulización en aire frío dispersa partículas secas capaces de llenar 150 m² desde un único punto."
+      }
+    },
+    {
+      "id": "diferencias-scentiment-mini2-vs-air",
+      "heading": "Scentiment Air vs Scentiment Mini2: qué versión elegir según tus m²",
+      "level": 2,
+      "paragraphs": [
+        "En la gama conviven el Scentiment Mini2 (compacto de sobremesa para 40-75 m²) y el Scentiment Air (torre cilíndrica para 100-200 m² abiertos).",
+        "En pisos menores de 70 m² el Air puede saturar salvo con pausas largas; en salones diáfanos o recepciones comerciales su mayor impulsor marca la diferencia."
+      ]
+    },
+    {
+      "id": "programacion-app-ciclos-consumo",
+      "heading": "Control por aplicación, ciclos en segundos y consumo mensual en ml/h",
+      "level": 2,
+      "paragraphs": [
+        "La clave para no arruinarse ni saturar el olfato con un nebulizador profesional reside en programar bien sus ciclos. Desde la aplicación móvil configuras tramos horarios (por ejemplo, de 08:30 a 21:00) y defines cuántos segundos trabaja la bomba frente a cuántos descansa.",
+        "Con una pauta equilibrada de 10 segundos de emisión y 110 segundos de pausa en nivel medio, el consumo ronda entre 0,4 y 0,7 ml por hora de programa activo. Eso equivale a unos 140-220 ml al mes en uso doméstico diario, lo que representa un gasto estimado de 22 a 45 €/$ mensuales según compres frascos de marca o aceites aromáticos al por mayor."
+      ],
+      "bullets": [
+        "Modo oficina o comercio: programa encendido 20 minutos antes de abrir y apagado automático al cierre.",
+        "Modo hogar: evita la difusión nocturna para descansar el olfato y ahorrar hasta un 40 % de fragancia."
+      ]
+    },
+    {
+      "id": "ruido-db-ubicacion-y-aceites-compatibles",
+      "heading": "Nivel de ruido real en dB y qué aceites usar sin obstruir la boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Todo sistema neumático emite un zumbido mecánico durante los segundos de bombeo: entre 36 y 43 dB a un metro en ráfaga activa, y 0 dB en las pausas.",
+        "Usa únicamente aceites formulados para nebulización en frío o aceites esenciales puros fluidos; jamás añadas agua ni aceites vegetales portadores que atascan el microinyector."
+      ]
+    },
+    {
+      "id": "mantenimiento-limpieza-y-seguridad-ifra",
+      "heading": "Limpieza de la boquilla con alcohol y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Cada dos meses purga el circuito colocando 15 ml de alcohol isopropílico o de 96° en un bote auxiliar y ejecutando el equipo 5 minutos con ventana abierta.",
+        "Con gatos extrema la precaución: carecen de glucuronil transferasa para procesar muchos terpenos y fenoles. Programa ciclos suaves acordes a normativa IFRA y mantén ventilación cruzada."
+      ],
+      "callout": {
+        "label": "Mantenimiento Preventivo",
+        "text": "Si dejas el difusor apagado durante varias semanas de vacaciones, haz una purga rápida de 2 minutos con alcohol antes de guardarlo para impedir que el aceite residual se oxide en la junta."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Antes de comprar un sistema tipo hotel como Scentiment Air, calcula los metros reales comunicados entre estancias y el gasto mensual en consumibles. Si buscas cubrir entre 100 y 200 m² sin cables por toda la casa y con presencia estética elegante en el salón, el Scentiment Air destaca por acabado y facilidad de programación.",
+      "Si prefieres inyectar la fragancia directamente en un sistema de aire acondicionado centralizado con menor coste por mililitro, el JCloud HVAC ofrece mejor capacidad de depósito (300 ml); si tu presupuesto inicial es más ajustado y cubres menos de 130 m², el AromaPlan DAP-101 cumple con solvencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El difusor Scentiment funciona con cualquier aceite esencial o solo con sus frascos?",
+      "answer": "Funciona con aceites de fragancia formulados para nebulizadores en frío y con aceites esenciales puros de viscosidad media o baja. No debes utilizar aceites hidrosolubles, fragancias diluidas en agua ni aceites vegetales portadores, ya que obstruyen el microinyector interno y reducen la vida útil de la bomba."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados cubre realmente el Scentiment Air?",
+      "answer": "En espacios diáfanos con buena circulación de aire alcanza entre 100 y 200 m² reales. Si la vivienda está muy compartimentada con puertas cerradas, la dispersión pasiva se concentrará en la zona principal donde esté ubicado y llegará atenuada a los dormitorios alejados."
+    },
+    {
+      "question": "¿Cuánto ruido hace el difusor Scentiment durante su funcionamiento?",
+      "answer": "Emite un leve zumbido neumático situado entre 36 y 43 dB únicamente durante los segundos que dura cada ráfaga programada, quedando en silencio total durante las pausas. Resulta discreto en salones, recibidores o tiendas, aunque no es recomendable junto a la cabecera de la cama."
+    },
+    {
+      "question": "¿Cuánto dura una botella de fragancia en un difusor de aire frío Scentiment?",
+      "answer": "Depende por completo del ciclo programado en la aplicación. Con un patrón doméstico moderado (10 segundos de difusión cada 2 minutos durante 10 horas al día), un frasco estándar de 120 a 200 ml suele rendir entre 4 y 7 semanas completas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "como-funciona-nebulizador-efecto-venturi-aire-frio",
+    "air-wick-essential-mist"
+  ]
+}

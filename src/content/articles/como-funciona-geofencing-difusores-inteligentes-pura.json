@@ -1,0 +1,230 @@
+{
+  "id": 98,
+  "slug": "como-funciona-geofencing-difusores-inteligentes-pura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ambientadores-electricos",
+  "title": "Geofencing en Difusores Inteligentes: Cómo Ahorra Fragancia al Salir",
+  "metaDescription": "Cómo detectan tu ubicación los difusores smart para apagarse cuando no hay nadie en casa y encenderse minutos antes de tu llegada.",
+  "primaryKeyword": "como funciona geofencing difusor inteligente",
+  "secondaryKeywords": [
+    "difusor se enciende al llegar a casa",
+    "ahorro viales pura",
+    "domotica aromatizacion"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como funciona geofencing difusor inteligente\" en español.",
+  "amazonBrandsModels": [
+    "Pura 4 Smart",
+    "Pura Plus"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión térmica inteligente con Wi-Fi, Bluetooth y geovallado GPS",
+    "coverage": "25 - 90 m² según modelo (Pura 4 vs Pura Plus)",
+    "estimatedMonthlyCost": "7 - 11 €/$ en viales activando geofencing (vs 15-18 €/$ sin él)",
+    "petSafety": "Configurable por intensidad desde app; evita sobreexposición cuando sales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El geofencing (geovallado) de un difusor inteligente como Pura crea un perímetro virtual de 150 a 1.000 metros alrededor de tu vivienda mediante la ubicación en segundo plano de tu teléfono. Cuando todos los dispositivos vinculados cruzan hacia afuera ese radio, la nube envía una orden por Wi-Fi para pausar el calentador y ahorrar entre un 35 % y un 55 % de fragancia; al acercarte de regreso, reanuda la difusión minutos antes de que abras la puerta.",
+  "comparisonTable": {
+    "caption": "Impacto del geofencing y la automatización en el consumo mensual de viales inteligentes",
+    "headers": [
+      "Modo de operación",
+      "Horas activas / día",
+      "Duración vial (10 ml)",
+      "Ahorro de fragancia",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Encendido manual continuo",
+        "24 h/día",
+        "12 - 16 días",
+        "0 % (desperdicio alto)",
+        "No recomendado por fatiga olfativa"
+      ],
+      [
+        "Solo horarios fijos (18:00-23:00)",
+        "5 h/día",
+        "30 - 38 días",
+        "~35 % frente a continuo",
+        "Rutinas laborales rígidas"
+      ],
+      [
+        "Geofencing + horarios (Modo Away)",
+        "3 - 5 h variables",
+        "42 - 55 días",
+        "40 - 55 % real",
+        "Horarios variables, viajes y familias"
+      ],
+      [
+        "HomeKit / Alexa con presencia",
+        "Bajo demanda",
+        "45 - 60 días",
+        "Hasta 60 %",
+        "Hogares con sensores físicos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura 4 Smart",
+      "badge": "Referencia en Geofencing y RFID",
+      "bestFor": "Dormitorios y salones medianos de 25-45 m² con Wi-Fi 2.4 GHz",
+      "technology": "Evaporación térmica adaptativa con doble cámara inteligente y RFID",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Doble ranura con lector RFID",
+        "Geofencing multiusuario iOS/Android",
+        "Tecnología Puralast adaptativa",
+        "Luz nocturna LED regulable"
+      ],
+      "pros": [
+        "Identifica cada vial y ajusta la temperatura automáticamente",
+        "Pausa la difusión al instante cuando todos salen de casa",
+        "Alterna dos aromas para evitar fatiga olfativa"
+      ],
+      "cons": [
+        "Dependencia de viales propietarios Pura",
+        "Solo compatible con Wi-Fi de 2.4 GHz"
+      ],
+      "analysis": "El Pura 4 Smart combina sensores térmicos internos con la tecnología Puralast para regular la evaporación según la temperatura ambiente. Al vincular los teléfonos del hogar en la app, detiene las resistencias en cuanto la vivienda queda vacía y reactiva una ráfaga de bienvenida cuando cruzas el radio de entrada.",
+      "queryES": "Pura 4 difusor inteligente WiFi",
+      "queryUS": "Pura 4 smart fragrance diffuser"
+    },
+    {
+      "name": "Pura Plus",
+      "badge": "Mayor Potencia para Espacios Abiertos",
+      "bestFor": "Salones diáfanos y estancias de techo alto entre 45 y 90 m²",
+      "technology": "Difusor inteligente Wi-Fi con ventilador interno silencioso",
+      "coverageArea": "45 - 90 m²",
+      "priceRange": "75 - 95 €/$",
+      "keySpecs": [
+        "Turbina de flujo asistido",
+        "Control táctil + app geofencing",
+        "Doble vial inteligente intercambiable",
+        "Cable de alimentación para mueble"
+      ],
+      "pros": [
+        "Cubre el doble de superficie que un enchufe de pared",
+        "La difusión forzada perfuma el salón en 10-15 min al volver",
+        "Mismo ecosistema de geovallado que Pura 4"
+      ],
+      "cons": [
+        "Ocupa espacio sobre mesa o consola",
+        "Mayor consumo en nivel alto sin geofencing"
+      ],
+      "analysis": "El Pura Plus lleva el geovallado a estancias grandes donde un calentador pasivo de pared no alcanza. Su ventilador interno de bajo ruido dispersa la fragancia por salas de 70 m² en apenas 10 o 15 minutos desde que tu móvil entra en el perímetro de regreso, manteniendo el consumo en cero durante la jornada laboral.",
+      "queryES": "Pura Plus difusor inteligente gran formato",
+      "queryUS": "Pura Plus smart home diffuser large spaces"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-tecnica-del-geovallado-en-domotica",
+      "heading": "Cómo detecta tu ubicación un difusor inteligente paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El difusor no incorpora chip GPS; la detección depende de la app del móvil mediante APIs regionales del sistema (CoreLocation en iOS y GeofencingClient en Android). Estas interfaces combinan antenas celulares, redes Wi-Fi cercanas y acelerómetros sin mantener el GPS activo todo el día.",
+        "Al fijar tu domicilio defines un perímetro de 150 a 1.000 metros. Al salir, el teléfono envía un aviso silencioso a la nube del fabricante, que ordena por Wi-Fi al difusor entrar en reposo en cuestión de segundos."
+      ],
+      "bullets": [
+        "Exit Trigger: corta el calentamiento al abandonar el radio definido.",
+        "Enter Trigger: reactiva el aroma minutos antes de cruzar la puerta."
+      ]
+    },
+    {
+      "id": "modo-away-vs-horarios-fijos-ahorro-real",
+      "heading": "Geofencing frente a horarios fijos: cuánto alarga la vida de cada vial",
+      "level": 2,
+      "paragraphs": [
+        "Un horario fijo de 18:00 a 22:00 desperdicia fragancia si cenas fuera o viajas el fin de semana. Por el contrario, encenderlo manualmente al llegar obliga a esperar 25 minutos para notar el olor.",
+        "Activar el modo Away por geovallado reduce las horas efectivas de consumo entre un 40 % y un 55 %. Viales de 10 ml que duran 20-25 días en uso estándar se alargan hasta 42-55 días reales, recortando el gasto mensual de unos 16 €/$ a menos de 9 €/$."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si vuelves en coche, fija un radio mínimo de 300 a 500 metros: así el calentador tendrá 5 a 10 minutos de margen para dispersar las primeras notas antes de entrar."
+      }
+    },
+    {
+      "id": "hogares-compartidos-y-reglas-multiusuario",
+      "heading": "Qué ocurre cuando viven varias personas o tienes mascotas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Las apps como Pura admiten múltiples usuarios vinculados al mismo equipo. El modo Away solo apaga el difusor cuando el último teléfono registrado sale de la geovalla, y lo enciende en cuanto regresa el primero.",
+        "Con perros o gatos, el geofencing evita dejar el ambiente saturado mientras no estás en casa, permitiendo programar intensidades suaves (nivel 1 o 2) solo en presencia humana."
+      ],
+      "bullets": [
+        "Regla multiusuario: apagado únicamente cuando 'Todos están fuera'.",
+        "Control remoto: puedes reactivar un ciclo puntual si queda una visita."
+      ]
+    },
+    {
+      "id": "errores-comunes-bateria-y-permisos-ubicacion",
+      "heading": "Por qué falla a veces el geofencing y cómo estabilizarlo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el difusor no se apaga al salir, casi siempre se debe a restricciones energéticas del teléfono. iOS y Android cierran apps en segundo plano si el permiso queda en 'Solo al usar la app'.",
+        "En ciudades densas con edificios altos, el rebote de señal puede provocar saltos de 100 metros. Subir el radio a 400-500 metros evita encendidos y apagados falsos dentro de casa."
+      ],
+      "bullets": [
+        "Selecciona permiso de ubicación 'Siempre' y 'Ubicación precisa'.",
+        "En Android, desactiva la optimización de batería para la app del difusor."
+      ]
+    },
+    {
+      "id": "alternativas-con-domotica-enchufes-y-sensores",
+      "heading": "Alternativa DIY: geofencing para cualquier difusor con enchufe inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Puedes replicar el geovallado en un ambientador eléctrico básico usando un enchufe inteligente compatible con Apple Home, Google Home o Alexa mediante rutinas de llegada y salida.",
+        "Ten presente que los difusores ultrasónicos con pulsador electrónico táctil (como muchos modelos Asakuki) quedan en espera al volver la corriente y exigen pulsación manual. Esta alternativa solo arranca sola en equipos con interruptor mecánico físico."
+      ],
+      "bullets": [
+        "Apto para enchufe smart: calentadores de pared y difusores con interruptor físico.",
+        "No apto: modelos con botón táctil capacitivo o temporizador digital."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Recomendaciones para sacar partido al control por ubicación",
+    "paragraphs": [
+      "Combina el geofencing con un apagado nocturno fijo (por ejemplo, de 23:30 a 07:00) para no gastar fragancia mientras duermes aunque tu móvil siga en casa. Ajusta el radio entre 300 y 500 metros y revisa el consumo estimado en la app tras diez días de uso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El geofencing del difusor inteligente consume mucha batería del móvil?",
+      "answer": "No. Se apoya en el monitoreo pasivo de celdas y redes Wi-Fi del sistema operativo en lugar de usar GPS continuo, consumiendo menos del 1 % o 2 % diario."
+    },
+    {
+      "question": "¿Funciona el geofencing si el móvil se queda sin datos o en modo avión?",
+      "answer": "No en ese instante. Necesita datos móviles o Wi-Fi para notificar a la nube el cruce del perímetro; actualizará el estado en cuanto recupere conexión."
+    },
+    {
+      "question": "¿Puedo usar geofencing con un difusor ultrasónico normal?",
+      "answer": "Solo si tiene interruptor mecánico que arranque al recibir corriente desde un enchufe inteligente Wi-Fi. Si lleva botón táctil electrónico, permanecerá apagado."
+    },
+    {
+      "question": "¿Qué radio es mejor configurar para llegar a casa con buen olor?",
+      "answer": "Entre 300 y 500 metros si vas andando o por ciudad, y entre 800 y 1.000 metros si llegas por autopista para dar unos minutos extra al calentador."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "air-wick-freshmatic-max",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

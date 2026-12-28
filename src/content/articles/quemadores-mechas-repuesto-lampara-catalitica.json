@@ -1,0 +1,280 @@
+{
+  "id": 169,
+  "slug": "quemadores-mechas-repuesto-lampara-catalitica",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Quemadores y Mechas de Repuesto para Lámpara Catalítica: Guía",
+  "metaDescription": "Cómo saber qué mecha compatible necesita tu lámpara Maison Berger o Ashleigh & Burwood (Small vs Large) y cuándo sustituirla.",
+  "primaryKeyword": "quemador mecha repuesto lampara catalitica",
+  "secondaryKeywords": [
+    "piedra repuesto lampe berger",
+    "mecha catalitica compatible",
+    "cambiar quemador maison berger"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir quemador mecha repuesto lampara catalitica en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Maison Berger Quemador Air Pur 3C",
+    "Ashleigh & Burwood Mecha Large",
+    "Ashleigh & Burwood Mecha Small"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Piedra cerámica porosa con catalizador de platino y cordón de algodón",
+    "coverage": "15 - 45 m²",
+    "estimatedMonthlyCost": "1 - 2 €/$ (vida útil de 200 usos o 12 meses)",
+    "petSafety": "Apagar tras 20-30 min con tapón ciego; evitar contacto con piedra caliente (~500 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1351,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para acertar con el quemador de repuesto mide el diámetro del cuello de tu lámpara (estándar/Large ~13 mm frente a Small ~10 mm) y la altura del frasco. El Maison Berger Air Pur 3C es la referencia original para cuellos estándar, mientras en Ashleigh & Burwood es clave distinguir entre Mecha Large y Mecha Small.",
+  "comparisonTable": {
+    "caption": "Comparativa de quemadores y mechas catalíticas de repuesto en Amazon",
+    "headers": [
+      "Repuesto",
+      "Cuello",
+      "Cordón",
+      "Vida útil",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "Maison Berger Quemador Air Pur 3C",
+        "Estándar (~13 mm)",
+        "18 cm (o corta)",
+        "200 usos / 1 año",
+        "Lámparas Maison Berger y cuellos estándar"
+      ],
+      [
+        "Ashleigh & Burwood Mecha Large",
+        "Large (~13 mm)",
+        "16,5 cm aprox.",
+        "180 - 200 usos",
+        "Lámparas Ashleigh & Burwood Large y altas"
+      ],
+      [
+        "Ashleigh & Burwood Mecha Small",
+        "Small (~10 mm)",
+        "11 cm aprox.",
+        "150 - 200 usos",
+        "Lámparas Small / Mini de boca estrecha"
+      ],
+      [
+        "Boles d'olor Mecha Catalítica Universal",
+        "Estándar (~13 mm)",
+        "15 cm aprox.",
+        "150 - 180 usos",
+        "Lámparas Boles d'olor y genéricas estándar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Quemador Air Pur 3C",
+      "badge": "Referencia Original",
+      "bestFor": "Lámparas Lampe Berger / Maison Berger que buscan máxima estabilidad catalítica",
+      "technology": "Piedra cerámica con platino de doble zona térmica Air Pur 3C",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "15 - 20 €/$",
+      "keySpecs": [
+        "Sistema patentado Air Pur 3C",
+        "Cordón de 18 cm (disponible versión corta)",
+        "Vida útil de 200 encendidos"
+      ],
+      "pros": [
+        "Estabiliza la catálisis más rápido tras 2 min de llama",
+        "Resiste ligeras corrientes de aire sin apagarse",
+        "Alta eficiencia destruyendo olores de cocina y tabaco"
+      ],
+      "cons": [
+        "Precio superior al de recambios genéricos",
+        "Sensible a líquidos no certificados"
+      ],
+      "analysis": "El quemador Maison Berger Air Pur 3C es la referencia técnica del sector. Su arquitectura separa una corona externa a ~500 °C —que oxida moléculas malolientes y bacterias— de un núcleo interno a ~200 °C encargado de difundir el perfume sin quemarlo. En uso real arranca con fiabilidad tras dos minutos de llama abierta y aguanta todo el ciclo de 20-30 minutos sin cortes. Comprueba antes si tu botella necesita el cordón estándar de 18 cm o la versión corta.",
+      "queryES": "maison berger quemador mecha repuesto air pur 3c",
+      "queryUS": "maison berger air pur 3c replacement burner wick"
+    },
+    {
+      "name": "Ashleigh & Burwood Mecha Large",
+      "badge": "Mejor Para Frascos Grandes",
+      "bestFor": "Lámparas Ashleigh & Burwood Large y modelos altos de 300-500 ml",
+      "technology": "Piedra cerámica catalítica Large con cordón largo",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "12 - 17 €/$",
+      "keySpecs": [
+        "Anillo estándar ~13 mm",
+        "Cordón de algodón ~16,5 cm",
+        "Hasta 200 encendidos"
+      ],
+      "pros": [
+        "Gran caudal capilar para botellas profundas",
+        "Compatible con muchos frascos europeos de 13 mm",
+        "Buen precio frente al recambio francés"
+      ],
+      "cons": [
+        "No entra en modelos Small de boca estrecha",
+        "Piedra algo abombada para tapones muy bajos"
+      ],
+      "analysis": "La mecha Large de Ashleigh & Burwood es el recambio oficial para sus lámparas de mosaico grandes y encaja en la mayoría de cuellos estándar de 13 mm. Su piedra porosa ofrece buena superficie de contacto para encender en 2 minutos y proyectar fragancias con solvencia en salones de 25 a 40 m². Si la usas en otra marca, verifica que tu tapón apagador cierre sin presionar la piedra.",
+      "queryES": "ashleigh burwood mecha repuesto large",
+      "queryUS": "ashleigh burwood replacement wick large"
+    },
+    {
+      "name": "Ashleigh & Burwood Mecha Small",
+      "badge": "Para Lámparas Mini",
+      "bestFor": "Lámparas catalíticas pequeñas de baño, despacho o cuello estrecho",
+      "technology": "Piedra catalítica compacta Small con cordón corto (~11 cm)",
+      "coverageArea": "10 - 22 m²",
+      "priceRange": "10 - 15 €/$",
+      "keySpecs": [
+        "Cuello estrecho ~10 mm",
+        "Cordón corto de ~11 cm",
+        "Hasta 150-200 usos"
+      ],
+      "pros": [
+        "Encaja exactamente en bocas compactas donde el formato Large no entra",
+        "Modera el consumo de alcohol en habitaciones pequeñas"
+      ],
+      "cons": [
+        "Insuficiente para salones de más de 30 m²",
+        "Más sensible a corrientes de aire"
+      ],
+      "analysis": "El fallo más común al pedir repuestos para una lámpara pequeña es dar por hecho que todas las mechas miden igual. En los modelos Small de Ashleigh & Burwood y frascos mini de 120-200 ml, un quemador estándar no cabe en el cuello metálico. La mecha Small reduce la corona a unos 10 mm y acorta el cordón a 11 cm para no formar pliegues en el fondo, perfumando baños y dormitorios sin derroche.",
+      "queryES": "ashleigh burwood mecha repuesto small",
+      "queryUS": "ashleigh burwood replacement wick small"
+    },
+    {
+      "name": "Boles d'olor Mecha Catalítica Universal",
+      "badge": "Accesible en España",
+      "bestFor": "Lámparas Boles d'olor y modelos genéricos de boca estándar de 13 mm",
+      "technology": "Quemador cerámico estándar con cordón de algodón",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "11 - 15 €/$",
+      "keySpecs": [
+        "Cuello europeo estándar (~13 mm)",
+        "Cordón equilibrado de ~15 cm",
+        "150 - 180 encendidos"
+      ],
+      "pros": [
+        "Fácil de conseguir en España a precio contenido",
+        "Longitud versátil para botellas de 250 a 400 ml"
+      ],
+      "cons": [
+        "Se satura antes si se usan perfumes muy dulces sin limpiar con Neutre"
+      ],
+      "analysis": "Para usuarios de lámparas Boles d'olor o frascos decorativos genéricos de boca estándar en España, esta mecha ofrece reemplazo inmediato sin complicaciones. Su cordón de 15 cm llega bien al fondo de botellas medianas y rinde con estabilidad si realizas un ciclo con líquido Neutre cada cinco rellenos para despejar el platino.",
+      "queryES": "boles dolor mecha piedra catalitica repuesto",
+      "queryUS": "catalytic lamp replacement wick universal standard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-quemador-catalitico-y-por-que-se-gasta",
+      "heading": "Cómo funciona la piedra catalítica de platino y por qué se agota",
+      "level": 2,
+      "paragraphs": [
+        "La lámpara catalítica no quema el perfume: oxida alcohol isopropílico sin llama gracias a una piedra cerámica recubierta de platino. Tras 2 minutos de llama previa y soplar, la piedra mantiene la reacción catalítica emitiendo calor y aroma.",
+        "Con el paso de los meses, residuos aromáticos pesados y partículas del aire obstruyen los microporos cerámicos hasta impedir el contacto entre alcohol y oxígeno."
+      ],
+      "bullets": [
+        "Vida útil media: 200 encendidos o unos 12 meses.",
+        "Señal de desgaste: piedra negra vitrificada que se apaga a los 5-8 minutos de soplar."
+      ]
+    },
+    {
+      "id": "como-medir-tu-lampara-antes-de-comprar-small-vs-large",
+      "heading": "Small vs Large: cómo medir tu lámpara antes de pedir el repuesto",
+      "level": 2,
+      "paragraphs": [
+        "Saca tu quemador viejo en frío y mide dos puntos con una regla: el diámetro del collarín metálico (~13 mm en estándar/Large frente a ~10 mm en Small/Mini) y la profundidad de la botella.",
+        "Un cordón demasiado corto dejará un tercio de líquido sin aprovechar; uno algo largo solo molesta si estrangula el paso en cuellos estrechos."
+      ],
+      "bullets": [
+        "Verifica que el tapón apagador ciego cierra por encima de la nueva piedra sin tocarla."
+      ],
+      "callout": {
+        "label": "Regla de Estanqueidad",
+        "text": "Si el tapón apagador queda un milímetro abierto al chocar con una piedra más alta, el alcohol isopropílico se evaporará en pocos días."
+      }
+    },
+    {
+      "id": "protocolo-instalacion-nueva-mecha-primer-uso",
+      "heading": "Cómo estrenar un quemador nuevo sin quemar el algodón",
+      "level": 2,
+      "paragraphs": [
+        "Nunca enciendas una mecha recién colocada sin dejarla empapar primero; quemarías el algodón seco y arruinarías el catalizador en dos minutos."
+      ],
+      "bullets": [
+        "1) Llena el frasco entre 1/2 y 2/3 con embudo.",
+        "2) Inserta la mecha nueva y cierra con el tapón apagador.",
+        "3) Espera de 20 a 30 minutos para que el alcohol suba hasta la piedra.",
+        "4) Enciende 2 minutos, sopla con suavidad y coloca la corona calada durante 20-30 min."
+      ]
+    },
+    {
+      "id": "como-limpiar-y-recuperar-un-quemador-obstruido",
+      "heading": "Cómo limpiar un quemador saturado y alargar su duración",
+      "level": 2,
+      "paragraphs": [
+        "Si una piedra de menos de un año pierde fuerza, suele bastar una limpieza con líquido Neutre (alcohol isopropílico purificado sin fragancia) o alcohol isopropílico al 99 %.",
+        "Haz un ciclo de 20 minutos con Neutre o sumerge solo la piedra cerámica 2 horas en alcohol isopropílico y déjala secar 24 horas antes de volver a impregnarla."
+      ],
+      "bullets": [
+        "Usa líquido Neutre cada 4-5 cargas con fragancias dulces o amaderadas.",
+        "Jamás laves la piedra con agua del grifo ni jabón: la cal inactiva el platino."
+      ]
+    },
+    {
+      "id": "errores-peligrosos-liquidos-prohibidos-en-lampara-catalitica",
+      "heading": "Líquidos prohibidos que destruyen cualquier mecha catalítica",
+      "level": 2,
+      "paragraphs": [
+        "La catálisis exige alcohol isopropílico anhidro y fragancias formuladas para resistir 500 °C sin carbonizarse.",
+        "Usar remedios caseros con etanol de farmacia de 96° (que lleva agua y desnaturalizantes) o aceites esenciales puros de difusor sella el platino en una sola tarde."
+      ],
+      "bullets": [
+        "Prohibido usar aceites esenciales de difusor ultrasónico.",
+        "Prohibido usar líquidos de mikado con glicoles o parafina de antorchas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué quemador de repuesto elegir según tu lámpara",
+    "paragraphs": [
+      "Elige Maison Berger Air Pur 3C para cualquier lámpara Maison Berger o cuello estándar de 13 mm si buscas máxima fiabilidad térmica. Opta por Ashleigh & Burwood Mecha Large o Small respetando el tamaño exacto de tu lámpara, o por la piedra universal de Boles d'olor para modelos estándar en España."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo se cambia la mecha de una lámpara catalítica?",
+      "answer": "Se recomienda cambiarla cada 200 encendidos o una vez al año. Si la piedra está negra, no mantiene la catálisis 20 minutos tras limpiarla con Neutre o cuesta encenderla, toca sustituirla."
+    },
+    {
+      "question": "¿Sirve un quemador Maison Berger en lámparas Ashleigh & Burwood?",
+      "answer": "En los modelos Large de cuello estándar (~13 mm) suele encajar bien si el tapón cierra sin rozar. En los modelos Small (~10 mm) solo sirve su mecha Small específica."
+    },
+    {
+      "question": "¿Por qué mi quemador nuevo se apaga a los pocos minutos?",
+      "answer": "Normalmente porque no esperaste 20-30 minutos con el tapón puesto para que el algodón se empapara, o porque soplaste la llama antes de cumplir 2 minutos completos."
+    },
+    {
+      "question": "¿Se puede cortar el cordón de algodón si sobra mucho?",
+      "answer": "Solo si hace bucles que impidan encajar el cuello. Si simplemente apoya en el fondo sin doblarse en exceso, déjalo entero para apurar el líquido restante."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "que-son-los-wax-melts-y-como-usarlos",
+    "air-wick-essential-mist"
+  ]
+}

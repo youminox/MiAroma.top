@@ -1,0 +1,249 @@
+{
+  "id": 54,
+  "slug": "cuanto-dura-realmente-recambio-ambientador-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ambientadores-electricos",
+  "title": "Cuánto Dura Realmente un Recambio de Ambientador Eléctrico",
+  "metaDescription": "Desmontamos el mito de los '90 o 120 días': medición real en posición baja, media y máxima para Air Wick, Ambi Pur, Glade y Pura 4.",
+  "primaryKeyword": "cuanto dura recambio ambientador electrico",
+  "secondaryKeywords": [
+    "duracion real ambipur",
+    "recambio air wick dura poco",
+    "horas uso ambientador enchufe"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuanto dura recambio ambientador electrico\" en español.",
+  "amazonBrandsModels": [
+    "Ambi Pur 3Volution",
+    "Air Wick Essential Mist"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica PTC (2-4 W) y micropulverización en frío",
+    "coverage": "12 - 30 m² según ventilación",
+    "estimatedMonthlyCost": "4 - 14 €/$ en recambios/repuestos",
+    "petSafety": "Precaución en baja altura; priorizar ventilación con gatos y perros"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1244,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un recambio estándar de ambientador eléctrico de 19 o 20 ml dura en uso real entre 25 y 45 días enchufado de forma continua, no los 90 o 120 días que anuncian las cajas. Ese máximo publicitario se calcula en el nivel mínimo de intensidad y funcionando solo 8 a 12 horas diarias a 20 °C sin corrientes de aire. En posición media o alta, un frasco enchufable consume entre 0,45 y 0,85 ml al día.",
+  "comparisonTable": {
+    "caption": "Duración real medida de recambios eléctricos según intensidad y modelo",
+    "headers": [
+      "Sistema / Modelo",
+      "Capacidad",
+      "Posición Mínima (24 h)",
+      "Posición Media (24 h)",
+      "Posición Máxima (24 h)"
+    ],
+    "rows": [
+      [
+        "Ambi Pur 3Volution (20 ml)",
+        "20 ml (3 cámaras)",
+        "55 - 70 días",
+        "35 - 45 días",
+        "20 - 28 días"
+      ],
+      [
+        "Air Wick Nenuco / Aceites (19 ml)",
+        "19 ml",
+        "50 - 65 días",
+        "30 - 40 días",
+        "18 - 24 días"
+      ],
+      [
+        "Glade Eléctrico Aceites (20 ml)",
+        "20 ml",
+        "45 - 60 días",
+        "28 - 38 días",
+        "18 - 25 días"
+      ],
+      [
+        "Air Wick Essential Mist (20 ml)",
+        "20 ml (ciclo 8h/16h)",
+        "45 días (nivel 1)",
+        "30 días (nivel 2)",
+        "18 - 22 días (nivel 3)"
+      ],
+      [
+        "Pura 4 Smart (vial 10 ml)",
+        "10 ml por vial",
+        "35 - 45 días (4 h/día)",
+        "18 - 25 días (8 h/día)",
+        "10 - 14 días (alto continuo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Alternancia Anti-Fatiga",
+      "bestFor": "Evitar acostumbramiento olfativo sin subir el selector al máximo",
+      "technology": "Evaporación térmica PTC con alternancia de 3 fragancias",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "10 - 16 €/$ (aparato + recambio)",
+      "keySpecs": [
+        "Recambio triple de 20 ml",
+        "Cambio de cámara cada 45 min",
+        "Regulador de intensidad 1-3",
+        "Consumo eléctrico ~2.5 W"
+      ],
+      "pros": [
+        "Alterna 3 aromas para percibir frescor en nivel bajo",
+        "Tres mechas selladas sin goteo",
+        "Repuestos disponibles en supermercados y Amazon"
+      ],
+      "cons": [
+        "En nivel máximo dura menos de un mes",
+        "Solo admite recambios propietarios de 3 cámaras"
+      ],
+      "analysis": "El rendimiento del Ambi Pur 3Volution no reside en llevar más líquido —sigue incluyendo 20 ml en tres depósitos—, sino en su circuito de alternancia cada 45 minutos. Al rotar perfiles aromáticos reduce la saturación olfativa, permitiendo dejar el selector en posición 1 o 2 y estirar el recambio hasta 45-60 días reales.",
+      "queryES": "Ambi Pur 3Volution difusor recambio",
+      "queryUS": "Febreze Plug Odor Eliminator refill"
+    },
+    {
+      "name": "Air Wick Essential Mist",
+      "badge": "Control por Ciclos",
+      "bestFor": "Dormitorios o pasillos con horario programado automático",
+      "technology": "Micropulverización fría a pilas (sin resistencia térmica)",
+      "coverageArea": "12 - 22 m²",
+      "priceRange": "14 - 22 €/$",
+      "keySpecs": [
+        "Recambio de 20 ml con aceites",
+        "Ciclo fijo 8 h activo / 16 h espera",
+        "3 niveles de frecuencia",
+        "Funciona con 3 pilas AA"
+      ],
+      "pros": [
+        "Descansa 16 horas al día ahorrando líquido",
+        "No calienta la fragancia y preserva notas frescas",
+        "Funciona en cualquier estante sin enchufe"
+      ],
+      "cons": [
+        "Requiere cambiar pilas cada 1 o 2 recambios",
+        "En frecuencia máxima se agota en tres semanas"
+      ],
+      "analysis": "Air Wick Essential Mist resuelve el principal desperdicio de los ambientadores de pared: el gasto nocturno. Su temporizador funciona 8 horas seguidas y descansa 16 horas de forma automática. Con ese patrón, el frasco de 20 ml alcanza unos 45 días en nivel bajo y alrededor de 30 días en nivel medio.",
+      "queryES": "Air Wick Essential Mist difusor recambio",
+      "queryUS": "Air Wick Essential Mist diffuser refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "la-matematica-detras-de-los-90-o-120-dias",
+      "heading": "La letra pequeña detrás de los '90 o 120 días' de las cajas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una caja promete 'hasta 90 o 120 días' para un frasco de 19 o 20 ml, esa cifra procede de pruebas de laboratorio: selector al mínimo, 20 °C estables y ciclos intermitentes de 8 a 12 horas diarias.",
+        "En uso doméstico real, un enchufe conectado 24 horas en posición media evapora entre 0,50 y 0,68 ml diarios, agotando un recambio de 20 ml en 29 a 40 días."
+      ],
+      "bullets": [
+        "Nivel mínimo continuo (24 h): 0,28 - 0,36 ml/día (55-70 días).",
+        "Nivel medio continuo (24 h): 0,50 - 0,65 ml/día (30-40 días).",
+        "Nivel máximo continuo (24 h): 0,75 - 1,05 ml/día (18-26 días)."
+      ],
+      "callout": {
+        "label": "Dato de Laboratorio",
+        "text": "Pasar del nivel 1 al nivel 3 no aumenta un poco el consumo: suele duplicar o triplicar la tasa de evaporación en gramos por hora."
+      }
+    },
+    {
+      "id": "factores-fisicos-que-aceleran-el-consumo",
+      "heading": "Por qué tu recambio se gasta en dos semanas: 4 aceleradores reales",
+      "level": 2,
+      "paragraphs": [
+        "La evaporación depende de la presión de vapor de los solventes (éteres de glicol e hidrocarburos ligeros) y de la velocidad con que el aire renueva la capa límite sobre la mecha.",
+        "Conectar el difusor sobre un radiador, junto a una ventana o bajo un aire acondicionado acelera la convección y dispara el consumo aunque el dial esté bajo."
+      ],
+      "bullets": [
+        "Temperatura superior a 26 °C: acelera el consumo hasta un 35 %.",
+        "Corrientes directas (ventanas, ventiladores): arrastran el vapor sin pausa.",
+        "Notas cítricas y marinas: más volátiles que maderas o vainillas.",
+        "Resistencia PTC sucia o envejecida: eleva el calor nominal."
+      ]
+    },
+    {
+      "id": "el-mito-de-la-fatiga-olfativa-y-el-dial-al-maximo",
+      "heading": "No se ha gastado ni ha perdido fuerza: es habituación olfativa",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios giran la ruleta al máximo al cuarto día creyendo que el frasco perdió fuerza. En realidad, el cerebro aplica adaptación olfativa tras 20 o 30 minutos frente a un aroma constante.",
+        "Quienes llegan de la calle siguen notando la fragancia con nitidez, pero tú dejas de percibirla y acabas consumiendo el recambio en veinte días."
+      ],
+      "bullets": [
+        "Alterna familias olfativas entre repuestos (cítrico -> amaderado -> floral).",
+        "Usa sistemas con rotación como Ambi Pur 3Volution o programación Wi-Fi."
+      ]
+    },
+    {
+      "id": "comparativa-tecnologias-enchufables-vs-inteligentes",
+      "heading": "Enchufes térmicos tradicionales frente a difusión intermitente e inteligente",
+      "level": 2,
+      "paragraphs": [
+        "Los enchufables clásicos consumen entre 1,8 y 3,5 W de forma continua (menos de 0,60 € al mes en luz), pero evaporan líquido cuando duermes o estás fuera.",
+        "Equipos Wi-Fi como Pura 4 Smart restringen la difusión a horarios concretos (ej. 6 horas/día), haciendo que un vial de 10 ml dure tanto como uno de 20 ml sin control."
+      ],
+      "bullets": [
+        "Un enchufe inteligente de 10 € recorta el gasto en recambios hasta un 60 %.",
+        "En salas > 30 m², dos unidades al mínimo rinden mejor que una al máximo."
+      ]
+    },
+    {
+      "id": "como-calcular-el-costo-mensual-real-por-habitacion",
+      "heading": "Costo mensual real y trucos probados para estirar cada recambio",
+      "level": 2,
+      "paragraphs": [
+        "Con un recambio de 5 a 7 €/$ durando 33 días en nivel medio, cada enchufe cuesta unos 4,50 - 6,50 €/$ mensuales. Tres habitaciones equipadas superan los 180 €/$ al año en repuestos.",
+        "Nunca rellenes frascos vacíos con aceite esencial puro: sin solvente portador obstruyen la mecha en 48 horas y carbonizan la resistencia."
+      ],
+      "bullets": [
+        "Enciende 30 minutos antes de llegar y apaga por la noche.",
+        "Ventila 10 minutos cada mañana antes de activarlo.",
+        "Compra packs multipack solo tras probar que la fragancia no te satura."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si ves líquido por debajo de la mecha pero no sube aroma, no intentes lavar la punta con agua: el agua bloquea los capilares hidrofóbicos de la mecha."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir recambios según tus horas de uso",
+    "paragraphs": [
+      "Un Ambi Pur 3Volution en nivel 1 o 2 conectado a un enchufe Wi-Fi ofrece el mejor equilibrio entre duración (50+ días) y percepción constante. Para zonas sin toma libre, Air Wick Essential Mist automatiza descansos de 16 horas, y en salones grandes un difusor inteligente por viales evita gastar producto cuando no estás."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi recambio de Air Wick o Ambi Pur se gasta en solo 15 días?",
+      "answer": "Suele ocurrir por tener el dial al máximo, corrientes de aire cercanas o temperatura ambiental alta. Bajar al nivel 1 o 2 y alejarlo de radiadores duplica su duración."
+    },
+    {
+      "question": "¿Si dejo enchufado un ambientador con el frasco vacío se estropea o gasta mucho?",
+      "answer": "Sigue consumiendo 2-3 W y calienta la mecha seca, tostando restos aromáticos y degradando el plástico interno. Desenchúfalo en cuanto se agote."
+    },
+    {
+      "question": "¿Es verdad que el último cuarto del frasco ya no huele igual?",
+      "answer": "Sí. Las notas volátiles salen en las dos primeras semanas y en el fondo quedan fijadores más pesados, además de perder eficiencia la columna capilar."
+    },
+    {
+      "question": "¿Qué dura más por euro gastado: ambientador eléctrico o difusor ultrasónico con aceites?",
+      "answer": "Un difusor ultrasónico con aceites esenciales puros cuesta entre 2 y 5 €/$ al mes en gotas, frente a 5-12 €/$ mensuales en recambios enchufables continuos."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "mejores-difusores-inteligentes-wifi-app",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

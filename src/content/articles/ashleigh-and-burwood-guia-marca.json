@@ -1,0 +1,277 @@
+{
+  "id": 223,
+  "slug": "ashleigh-and-burwood-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Ashleigh & Burwood London: Lámparas de Mosaico y Fragancias 500 ml",
+  "metaDescription": "Guía de compra de Ashleigh & Burwood: tamaños Small vs Large, fragancias top (Moroccan Spice, White Tea) y compatibilidad de mechas.",
+  "primaryKeyword": "ashleigh and burwood",
+  "secondaryKeywords": [
+    "ashleigh burwood mejores aromas",
+    "ashleigh burwood catalitica",
+    "ashleigh burwood amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir ashleigh and burwood en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Ashleigh & Burwood Twinkle Star",
+    "Ashleigh & Burwood Pearly Whites",
+    "Ashleigh & Burwood Moroccan Spice"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión catalítica sin llama en piedra porosa (~500 °C)",
+    "coverage": "20 - 50 m² (Small hasta 30 m² / Large hasta 50 m²)",
+    "estimatedMonthlyCost": "8 - 15 €/$ en líquidos de 500 ml",
+    "petSafety": "Apagar tras 25-30 min; vigilar corona caliente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1480,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ashleigh & Burwood London destaca en Amazon por sus lámparas catalíticas artesanales de mosaico de vidrio y sus fragancias de 500 ml de alta persistencia como Moroccan Spice o White Tea. El tamaño Small (180-220 ml) cubre habitaciones de hasta 30 m², mientras que el formato Large (300-450 ml) rinde en salones de 35-50 m². Sus líquidos isopropílicos sirven en otras lámparas catalíticas, aunque las piedras quemadoras usan cuello específico.",
+  "comparisonTable": {
+    "caption": "Comparativa de lámparas catalíticas y fragancias Ashleigh & Burwood en Amazon",
+    "headers": [
+      "Producto Ashleigh & Burwood",
+      "Tipo / Formato",
+      "Capacidad / Alcance",
+      "Autonomía",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ashleigh & Burwood Twinkle Star",
+        "Lámpara mosaico Large",
+        "~300 ml / 35-50 m²",
+        "~12 h por carga",
+        "Salones diáfanos y regalo"
+      ],
+      [
+        "Ashleigh & Burwood Pearly Whites",
+        "Lámpara mosaico Small",
+        "~200 ml / 15-30 m²",
+        "~8 h por carga",
+        "Dormitorios, baños y estudio"
+      ],
+      [
+        "Ashleigh & Burwood Moroccan Spice",
+        "Líquido catalítico especiado",
+        "Botella 500 ml",
+        "~20 h (40 sesiones)",
+        "Olores de cocina y calidez"
+      ],
+      [
+        "Ashleigh & Burwood White Tea",
+        "Líquido catalítico limpio",
+        "Botella 500 ml",
+        "~20 h (40 sesiones)",
+        "Uso diario limpio en salón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ashleigh & Burwood Twinkle Star",
+      "badge": "Mosaico Large Más Popular",
+      "bestFor": "Salones de 35 a 50 m² que buscan pieza artesanal protagonista",
+      "technology": "Oxidación catalítica por piedra cerámica porosa",
+      "coverageArea": "35 - 50 m²",
+      "priceRange": "38 - 52 €/$ (sin líquido)",
+      "keySpecs": [
+        "Formato Large (~15 x 10 cm)",
+        "Mosaico vidrio espejo y plata",
+        "Incluye piedra, embudo y apagador",
+        "Corona metálica protectora"
+      ],
+      "pros": [
+        "Acabado artesanal único con fragmentos de cristal",
+        "Depósito amplio para espaciar recargas",
+        "Neutraliza rápido olores de fritura o tabaco"
+      ],
+      "cons": [
+        "No incluye líquido de fragancia en caja",
+        "Requiere embudo en cada llenado"
+      ],
+      "analysis": "La Ashleigh & Burwood Twinkle Star en tamaño Large es la lámpara más vendida de la marca en Amazon. Su esfera recubierta a mano con teselas blancas, nacaradas y de espejo refleja la luz natural y funciona como pieza decorativa incluso apagada. En su interior emplea una piedra cerámica porosa con catalizador de platino que, tras arder dos o tres minutos y soplar la llama, sostiene una reacción exotérmica sin fuego cercana a 500 °C. Esa temperatura destruye moléculas de mal olor en suspensión (como fritura, tabaco o mascotas) mientras dispersa perfume por convección térmica en salones de hasta 50 m² en sesiones breves de 25 minutos, incluyendo embudo y apagador hermético.",
+      "queryES": "ashleigh and burwood twinkle star lampara",
+      "queryUS": "ashleigh and burwood twinkle star fragrance lamp"
+    },
+    {
+      "name": "Ashleigh & Burwood Pearly Whites",
+      "badge": "Mejor Formato Small",
+      "bestFor": "Dormitorios, baños y despachos de 15 a 30 m²",
+      "technology": "Oxidación catalítica sin llama en cuerpo compacto",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Formato Small (~11 x 8 cm)",
+        "Mosaico nácar y cristal claro",
+        "Corona plateada calada",
+        "Usa mecha repuesto Small"
+      ],
+      "pros": [
+        "Cabe sin estorbar en repisas de baño o mesillas",
+        "Perfuma cuartos medianos en 15-20 minutos",
+        "Precio más accesible que la serie Large"
+      ],
+      "cons": [
+        "Menor capacidad útil (~200 ml)",
+        "Exige repuesto de mecha tamaño Small"
+      ],
+      "analysis": "Para dormitorios, vestidores o cuartos de baño de 15 a 30 m², la Ashleigh & Burwood Pearly Whites en tamaño Small mantiene exactamente la misma tecnología catalítica en un frasco mucho más recogido. Al contar con un cuello más estrecho y menor altura de depósito (~200 ml útiles), utiliza el recambio de piedra y mecha tamaño Small para asegurar buena capilaridad hasta agotar las últimas gotas del fondo. En espacios medianos bastan 15 a 20 minutos de catálisis controlada para eliminar olor a humedad y dejar un fondo limpio y seco antes de colocar el tapón apagador hermético, deteniendo al instante el consumo de combustible.",
+      "queryES": "ashleigh and burwood pearly whites lampara",
+      "queryUS": "ashleigh and burwood pearly whites fragrance lamp"
+    },
+    {
+      "name": "Ashleigh & Burwood Moroccan Spice",
+      "badge": "Fragancia Top Ventas 500 ml",
+      "bestFor": "Olores intensos de cocina y ambientes cálidos",
+      "technology": "Solución catalítica de alcohol isopropílico y perfume",
+      "coverageArea": "25 - 50 m²",
+      "priceRange": "15 - 20 €/$ (500 ml)",
+      "keySpecs": [
+        "Miel, nuez moscada, sándalo y ámbar",
+        "Botella de 500 ml (~20 h de uso)",
+        "Compatible con Maison Berger",
+        "Tapón de seguridad"
+      ],
+      "pros": [
+        "Proyección intensa que tapa olores de cocina o mascotas",
+        "Se puede diluir al 50 % con líquido Neutro",
+        "Rinde unas 40 sesiones domésticas"
+      ],
+      "cons": [
+        "Perfil especiado algo denso en verano",
+        "Satura estancias menores de 15 m² sin diluir"
+      ],
+      "analysis": "Moroccan Spice es la recarga estrella de Ashleigh & Burwood por proyección y carácter aromático. Abre con naranja seca, bergamota y nuez moscada que evolucionan hacia miel caliente, madera de agar, sándalo, cuero y ámbar. Más allá de su atractivo olfativo, su base de alcohol isopropílico purificado y agua desmineralizada asciende de manera uniforme por la mecha de algodón sin carbonizar prematuramente la cerámica cuando respetas sesiones de 20 a 30 minutos. Cada botella de 500 ml cubre unas 20 horas reales de funcionamiento (alrededor de 40 sesiones domésticas) y permite rebajarse fácilmente al 50 % con líquido Neutro en habitaciones pequeñas o meses cálidos.",
+      "queryES": "ashleigh and burwood moroccan spice 500 ml",
+      "queryUS": "ashleigh and burwood moroccan spice lamp fragrance"
+    },
+    {
+      "name": "Ashleigh & Burwood White Tea",
+      "badge": "Mejor Aroma Limpio Diario",
+      "bestFor": "Salones luminosos, oficinas y uso frecuente todo el año",
+      "technology": "Solución catalítica ligera formulada en Reino Unido",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "15 - 20 €/$ (500 ml)",
+      "keySpecs": [
+        "Té blanco, fresia, violeta y cedro",
+        "Botella reciclable de 500 ml",
+        "Bajo residuo dulce en piedra",
+        "Apta para cualquier lámpara catalítica"
+      ],
+      "pros": [
+        "Sensación inmediata de aire limpio y hotel boutique",
+        "No empalaga tras varias sesiones semanales",
+        "Ensucia menos los poros de la piedra catalítica"
+      ],
+      "cons": [
+        "Menor pegada frente a humo denso de tabaco",
+        "Estela más sutil en techos muy altos"
+      ],
+      "analysis": "Si utilizas la lámpara catalítica varias veces por semana y huyes de acordes avainillados o especiados muy densos, Ashleigh & Burwood White Tea es la apuesta más equilibrada de toda la firma británica. Mezcla hojas frescas de té blanco con fresia, violeta suave y un fondo seco de madera de cedro que aporta sensación inmediata de casa ventilada y ropa limpia sin fatigar el olfato. Al incorporar menor carga de resinas dulces en su fórmula, mantiene permeable la piedra catalítica durante más ciclos de encendido antes de requerir limpieza con líquido Neutro, destacando en salones luminosos y despachos.",
+      "queryES": "ashleigh and burwood white tea 500 ml",
+      "queryUS": "ashleigh and burwood white tea lamp fragrance"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamanos-small-vs-large-ashleigh-burwood",
+      "heading": "Small vs Large en Ashleigh & Burwood: capacidad, cuello y alcance real",
+      "level": 2,
+      "paragraphs": [
+        "La marca divide su colección en formato Small (~11 cm, 180-220 ml) para habitaciones de 15 a 30 m² y formato Large (~15-17 cm, 300-450 ml) para salones diáfanos de 35 a 50 m².",
+        "La diferencia afecta también al repuesto del quemador: la piedra Small tiene un collar metálico más estrecho y mecha más corta que la piedra Large."
+      ],
+      "bullets": [
+        "Llena siempre la lámpara hasta dos tercios máximo para evitar derrames al meter la mecha.",
+        "Comprueba el tamaño de tu lámpara antes de pedir mechas de repuesto."
+      ]
+    },
+    {
+      "id": "como-funciona-catalisis-y-uso-paso-a-paso",
+      "heading": "Protocolo exacto de encendido y duración de sesión",
+      "level": 2,
+      "paragraphs": [
+        "Tras el primer llenado, coloca la mecha y deja el tapón apagador sólido puesto durante 20-30 minutos para que el algodón se empape por capilaridad.",
+        "Retira el apagador, enciende la piedra 2-3 minutos exactos, sopla la llama, coloca la corona calada de protección y deja actuar de 20 a 30 minutos. Al terminar, retira la corona caliente y pon de nuevo el apagador hermético."
+      ],
+      "callout": {
+        "label": "Error Común",
+        "text": "Dejarla encendida 2 horas seguidas consume casi 100 ml de líquido y satura demasiado la habitación."
+      }
+    },
+    {
+      "id": "compatibilidad-liquidos-y-mechas-maison-berger",
+      "heading": "Compatibilidad con Maison Berger: qué se puede intercambiar",
+      "level": 2,
+      "paragraphs": [
+        "Las botellas de fragancia de 500 ml de Ashleigh & Burwood son totalmente compatibles con lámparas Maison Berger Paris y viceversa, ya que comparten base isopropílica purificada.",
+        "En cambio, los quemadores y piedras difieren en diámetro de cuello: utiliza siempre piedras de repuesto Ashleigh & Burwood para lámparas de la marca."
+      ]
+    },
+    {
+      "id": "mejores-aromas-ashleigh-burwood-por-estancia",
+      "heading": "Mejores fragancias Ashleigh & Burwood 500 ml según estancia",
+      "level": 2,
+      "paragraphs": [
+        "El catálogo supera las 40 referencias de 500 ml. Además de Moroccan Spice y White Tea, conviene tener siempre líquido Neutral para purificar sin perfume o rebajar aromas intensos.",
+        "Selección rápida por estancia:"
+      ],
+      "bullets": [
+        "Cocina y mascotas: Sicilian Lemon, Moroccan Spice o Neutral.",
+        "Dormitorios y baños: Fresh Linen, Lavender & Bergamot o White Tea.",
+        "Salones amplios: Enchanted Forest o Amber & Sandalwood."
+      ]
+    },
+    {
+      "id": "mantenimiento-piedra-y-seguridad-mascotas",
+      "heading": "Mantenimiento de la piedra catalítica y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Cada mecha con piedra rinde entre 200 y 300 encendidos (~10-12 meses). Si cuesta mantener la temperatura, haz una sesión de 30 minutos con líquido Neutral para destapar poros cerámicos.",
+        "Coloca la lámpara en una balda alta fuera del alcance de niños o mascotas —la corona alcanza temperatura alta— y ventila suavemente tras finalizar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige una lámpara Large como Twinkle Star para salones de 35-50 m² o cocinas abiertas; opta por una Small como Pearly Whites en baños, dormitorios o estudios de 15-30 m².",
+      "Añade una botella de 500 ml (White Tea o Moroccan Spice) y otra de líquido Neutral en el mismo pedido para regular intensidad y mantener un coste estable de 8-15 €/$ al mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las lámparas Ashleigh & Burwood incluyen líquido en la caja?",
+      "answer": "La mayoría de modelos sueltos en Amazon solo traen la lámpara, quemador, embudo, corona y apagador. Salvo que compres un Gift Set con botella de 250 ml, debes añadir el líquido de 500 ml aparte."
+    },
+    {
+      "question": "¿Puedo usar aceite esencial puro o alcohol sanitario normal?",
+      "answer": "No. Los aceites esenciales solos taponan la piedra porosa con humo negro y el alcohol etílico sanitario no sostiene correctamente la reacción catalítica. Usa solo fluidos específicos para lámpara catalítica."
+    },
+    {
+      "question": "¿Cuánto dura una botella de 500 ml?",
+      "answer": "Ofrece unas 20 horas de catálisis real, equivalentes a unas 40 sesiones domésticas de 25-30 minutos (entre 1,5 y 2,5 meses de uso habitual)."
+    },
+    {
+      "question": "¿Por qué se apaga mi piedra al soplar la llama?",
+      "answer": "Suele ocurrir por no esperar 20-30 minutos a que la mecha se empape en el primer uso, soplar antes de cumplir 2 minutos de llama, corrientes de aire directas o saturación de la piedra."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "bombillas-repuesto-gu10-candle-warmer-35w-vs-50w",
+    "air-wick-essential-mist"
+  ]
+}

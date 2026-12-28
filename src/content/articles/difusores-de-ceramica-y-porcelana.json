@@ -1,0 +1,290 @@
+{
+  "id": 275,
+  "slug": "difusores-de-ceramica-y-porcelana",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Difusores de Aromas de Cerámica y Porcelana: Guía de Compra",
+  "metaDescription": "Comparamos los mejores difusores ultrasónicos de cerámica mate y porcelana artesanal que elevan la decoración sin plásticos visibles.",
+  "primaryKeyword": "difusores de ceramica y porcelana",
+  "secondaryKeywords": [
+    "difusor ceramica minimalista",
+    "difusor decorativo salon",
+    "difusor porcelana mate"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir difusores de ceramica y porcelana en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "InnoGear Cerámico 150ml",
+    "Beurer LA 40",
+    "Pranarôm Cera"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2.4 MHz bajo cubierta de cerámica o porcelana",
+    "coverage": "15 - 30 m²",
+    "estimatedMonthlyCost": "4 - 8 €/$ en aceites esenciales AEQT",
+    "petSafety": "Apto con dilución baja (1-3 gotas) en estantes altos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1455,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los mejores difusores de cerámica y porcelana combinan una cubierta exterior decorativa sin plásticos a la vista con un vaso interno de polipropileno sin BPA que protege el transductor de 2.4 MHz. El Vitruvi Stone lidera en diseño mate minimalista, el Beurer LA 40 y el Pranarôm Cera destacan con 180 ml y temporizador, y el InnoGear Cerámico 150 ml gana en calidad-precio.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores difusores de cerámica y porcelana en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Vitruvi Stone Diffuser",
+        "Ultrasónico + porcelana mate",
+        "20 - 30 m²",
+        "90 ml; 4 h continuo / 8 h alterno",
+        "Salones minimalistas sin LED RGB"
+      ],
+      [
+        "InnoGear Cerámico 150ml",
+        "Ultrasónico + cerámica esmaltada",
+        "15 - 25 m²",
+        "150 ml; 5 h continuo / 10 h alterno",
+        "Mejor calidad-precio con intervalo"
+      ],
+      [
+        "Beurer LA 40",
+        "Ultrasónico + porcelana y bambú",
+        "15 - 20 m²",
+        "180 ml; temporizador 1/3/7 h",
+        "Dormitorios con apagado horario"
+      ],
+      [
+        "Pranarôm Cera",
+        "Ultrasónico + cerámica calada y madera",
+        "18 - 30 m²",
+        "180 ml; continuo o alterno 30s/30s",
+        "Uso terapéutico con luz ambiental"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Ganador Diseño Minimalista",
+      "bestFor": "Salones modernos y dormitorios sin estética de electrodoméstico",
+      "technology": "Ultrasónico 2.4 MHz con capuchón de porcelana mate",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "100 - 120 €/$",
+      "keySpecs": [
+        "Porcelana mate artesanal",
+        "Depósito interno de 90 ml",
+        "4 h continuo / 8 h intermitente",
+        "Luz LED cálida sutil opcional"
+      ],
+      "pros": [
+        "Acabado mineral mate que luce como jarrón escultórico",
+        "Modo intermitente de 8 horas sin saturar habitaciones",
+        "Ausencia total de luces RGB cambiantes"
+      ],
+      "cons": [
+        "Precio alto frente a alternativas de mayor capacidad",
+        "Vaso de 90 ml que exige rellenar a diario en uso continuo",
+        "Porcelana mate exterior sensible a manchas de aceites oscuros"
+      ],
+      "analysis": "El Vitruvi Stone Diffuser demostró que un difusor ultrasónico podía integrarse en decoración de alto nivel sin plásticos ni luces llamativas. Su campana de porcelana mate envuelve todo el cuerpo con una abertura cónica superior limpia. Aunque su vaso interno contiene 90 ml, el modo intermitente de 30 segundos encendido y 30 en pausa alcanza 8 horas reales, frenando la fatiga olfativa y reduciendo el gasto diario de esencia.",
+      "queryES": "Vitruvi Stone Diffuser porcelana",
+      "queryUS": "Vitruvi Stone Diffuser ceramic"
+    },
+    {
+      "name": "InnoGear Cerámico 150ml",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Escritorios y dormitorios de 15 a 25 m² con presupuesto contenido",
+      "technology": "Ultrasónico bajo cubierta cerámica artesanal",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Depósito interno de 150 ml",
+        "Cubierta exterior cerámica",
+        "5 h continuo / 10 h intermitente",
+        "Luz 7 colores desconectable"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que el Vitruvi con cerámica real",
+        "Modo intermitente de 10 horas y apagado por falta de agua",
+        "Desmontaje rápido para aclarar a diario"
+      ],
+      "cons": [
+        "Acabado de cable y juntas más sencillo",
+        "Iluminación multicolor menos sobria si se deja activa",
+        "Justo para salones mayores de 28 m²"
+      ],
+      "analysis": "Quien busca cerámica auténtica por debajo de 40 €/$ encuentra en el InnoGear Cerámico 150 ml la compra más equilibrada. Supera en volumen al Vitruvi Stone (150 ml frente a 90 ml) y mantiene el modo intermitente hasta 10 horas de autonomía. Su compromiso reside en detalles secundarios como el cable más rígido o sus siete colores LED, pero al apagar la luz ofrece una silueta limpia y un rumor por debajo de 26 dB.",
+      "queryES": "InnoGear difusor ceramica 150ml",
+      "queryUS": "InnoGear ceramic essential oil diffuser 150ml"
+    },
+    {
+      "name": "Beurer LA 40",
+      "badge": "Mejor con Temporizador y Bambú",
+      "bestFor": "Dormitorios y despachos de 15 a 20 m² con apagado programado",
+      "technology": "Ultrasónico 2.4 MHz en porcelana traslúcida y bambú",
+      "coverageArea": "15 - 20 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Depósito interno de 180 ml",
+        "Porcelana blanca + bambú real",
+        "Temporizador 1, 3, 7 h y continuo",
+        "LED regulable en 2 intensidades"
+      ],
+      "pros": [
+        "Combinación cálida de porcelana luminosa y madera natural",
+        "Temporizador exacto de 1, 3 y 7 horas para uso nocturno",
+        "Respaldo habitual de tres años de garantía Beurer"
+      ],
+      "cons": [
+        "Sin modo intermitente de 30 s ON / OFF",
+        "Doble tapa interior que retirar al rellenar"
+      ],
+      "analysis": "El Beurer LA 40 une una base de bambú natural con una campana de porcelana auténtica que tamiza la luz interior como lámpara velador. Su depósito de 180 ml dobla la capacidad de modelos minimalistas pequeños e incorpora un selector horario de 1, 3 y 7 horas muy práctico para apagarlo automáticamente tras conciliar el sueño, trabajando a 12 W por debajo de 28 dB.",
+      "queryES": "Beurer LA 40 porcelana bambu",
+      "queryUS": "Beurer LA 40 porcelain diffuser"
+    },
+    {
+      "name": "Pranarôm Cera",
+      "badge": "Mejor Enfoque Terapéutico",
+      "bestFor": "Salones de hasta 30 m² y usuarios de aceites quimiotipados",
+      "technology": "Ultrasónico con cerámica calada y madera de Hevea",
+      "coverageArea": "18 - 30 m²",
+      "priceRange": "60 - 75 €/$",
+      "keySpecs": [
+        "Depósito de 180 ml",
+        "Cerámica perforada + madera Hevea",
+        "Continuo o alterno 30 s / 30 s",
+        "Luz ambiental, respiratoria o apagada"
+      ],
+      "pros": [
+        "Combina temporizador 1/3/7 h con modo alterno 30s/30s",
+        "Modo de luz rítmica para ejercicios de respiración",
+        "Diseñado por laboratorio europeo especialista en AEQT"
+      ],
+      "cons": [
+        "Precio medio-alto frente a marcas generalistas",
+        "Los relieves calados acumulan polvo fino"
+      ],
+      "analysis": "Desarrollado por el laboratorio belga Pranarôm para difundir aceites quimiotipados en frío, el Pranarôm Cera reúne 180 ml de capacidad, temporizadores de 1, 3 y 7 horas y alternancia 30 s ON / 30 s OFF sobre madera de Hevea y cerámica calada. Añade un modo de luz progresiva para acompañar respiraciones lentas antes de dormir.",
+      "queryES": "Pranarom Cera difusor ultrasonico",
+      "queryUS": "Pranarom Cera ceramic diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funcionan-realmente-por-dentro",
+      "heading": "Por qué los difusores cerámicos llevan depósito plástico interno",
+      "level": 2,
+      "paragraphs": [
+        "Al levantar la campana de cerámica o porcelana verás un vaso interior de polipropileno (PP). No es un recorte de calidad: el barro cocido sin vitrificar es poroso y absorbería agua y aceites esenciales, impidiendo además sellar el transductor piezoeléctrico de 2.4 MHz.",
+        "La porcelana actúa como carcasa exterior pesada y cámara acústica, mientras el depósito de polipropileno libre de BPA resiste los terpenos puros sin degradarse."
+      ],
+      "bullets": [
+        "Exige vaso interno de polipropileno (PP), superior al ABS frente a cítricos.",
+        "Comprueba que la campana asiente firme para evitar vibraciones."
+      ],
+      "callout": {
+        "label": "Dato Acústico",
+        "text": "La masa extra de la porcelana (250 a 450 g más que el plástico) amortigua resonancias del ventilador y reduce el ruido entre 2 y 3 dB."
+      }
+    },
+    {
+      "id": "porcelana-mate-vs-esmaltada-vs-terracota",
+      "heading": "Porcelana mate, esmaltada o calada: diferencias prácticas",
+      "level": 2,
+      "paragraphs": [
+        "La porcelana mate sin esmaltar (como Vitruvi Stone) aporta un tacto mineral contemporáneo sin reflejos, aunque puede retener manchas si cae aceite cítrico puro por fuera.",
+        "La porcelana esmaltada satinada o traslúcida (Beurer LA 40, InnoGear) se limpia con un paño húmedo en segundos y deja pasar una iluminación ambiental uniforme."
+      ],
+      "bullets": [
+        "Mate: integración diurna discreta y cero brillos.",
+        "Esmaltada traslúcida: limpieza fácil y efecto lámpara suave."
+      ]
+    },
+    {
+      "id": "cobertura-real-capacidad-y-difusion-alterna",
+      "heading": "Capacidad en ml, cobertura en m² y valor del modo intermitente",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos cerámicos suelen moverse entre 90 y 180 ml porque una campana mayor resultaría pesada e incómoda al rellenar. Su rango real cubre entre 12 y 30 m².",
+        "El modo intermitente (30 s encendido / 30 s pausa) resulta clave en vasos compactos: duplica la autonomía, evita la habituación olfativa y controla la condensación."
+      ],
+      "bullets": [
+        "90-100 ml: 4 horas continuas u 8 horas en intervalo.",
+        "150-180 ml: 7 a 10 horas cómodas sin recargas."
+      ]
+    },
+    {
+      "id": "consumo-mensual-y-cuidado-de-maderas",
+      "heading": "Consumo mensual en aceites y cuidado de bases de bambú",
+      "level": 2,
+      "paragraphs": [
+        "Con 10 a 12 W de potencia eléctrica, el gasto de luz no supera los 0,30 €/$ al mes. En cubetas de 90 a 180 ml bastan 2 a 5 gotas por sesión, equivalente a unos 4-8 €/$ mensuales en aceites AEQT.",
+        "Si tu modelo incorpora base de bambú o madera de Hevea, seca de inmediato salpicaduras de agua o gotas de esencia para no hinchar ni decolorar el barniz."
+      ],
+      "bullets": [
+        "Usa agua destilada para evitar cal en la boquilla.",
+        "Protege muebles barnizados antiguos con un posavasos fino."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-y-limpieza-interna",
+      "heading": "Limpieza sin dañar la porcelana y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Vacía el depósito tras cada uso y limpia semanalmente el vaso interno con agua tibia y vinagre blanco sobre el disco ultrasónico. No metas campanas mate en lavavajillas ni uses estropajos abrasivos.",
+        "El peso de la cerámica evita vuelcos accidentales por mascotas, pero limita la dosis a 1 o 2 gotas de aceites seguros con perros y puerta abierta, evitando salas cerradas con gatos."
+      ],
+      "bullets": [
+        "Seca cualquier gota externa antes de conectar el aparato."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu difusor de cerámica o porcelana en Amazon",
+    "paragraphs": [
+      "Elige el Vitruvi Stone Diffuser si buscas máxima pureza minimalista mate sin luces multicolor y te bastan 90 ml en modo intermitente. Si prefieres equilibrar presupuesto y autonomía de hasta 10 horas, el InnoGear Cerámico de 150 ml ofrece la mejor relación calidad-precio.",
+      "Para dormitorios donde necesitas apagado programado sin levantarte, apuesta por el Beurer LA 40 con temporizador de 1, 3 y 7 horas, o da el salto al Pranarôm Cera si buscas además difusión alterna de 30 segundos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se rompen fácil los difusores de cerámica o pesan mucho?",
+      "answer": "Pesan entre 450 y 700 gramos en vacío, dándoles gran estabilidad frente a tirones, aunque la campana exterior es frágil ante caídas al suelo y conviene situarlos en muebles firmes."
+    },
+    {
+      "question": "¿La porcelana mate blanca se mancha con aceites esenciales?",
+      "answer": "Sí, aceites oscuros o cítricos puros pueden dejar marca sobre porcelana mate sin esmaltar. Retira siempre la campana antes de dosificar las gotas en el vaso interior."
+    },
+    {
+      "question": "¿Calientan los aceites los difusores ultrasónicos de porcelana?",
+      "answer": "No. A diferencia de los quemadores con vela, atomizan en frío mediante vibración a 2.4 MHz sin resistencia térmica, conservando intactas las moléculas aromáticas."
+    },
+    {
+      "question": "¿Qué capacidad conviene para perfumar un salón de 25 m²?",
+      "answer": "Conviene un depósito de 150 a 180 ml (como Beurer LA 40 o Pranarôm Cera) o bien un equipo con modo intermitente para cubrir toda la tarde sin rellenar agua."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "medisana-ad-625",
+    "air-wick-essential-mist"
+  ]
+}

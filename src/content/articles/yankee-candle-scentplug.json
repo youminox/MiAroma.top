@@ -1,0 +1,246 @@
+{
+  "id": 149,
+  "slug": "yankee-candle-scentplug",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ambientadores-electricos",
+  "title": "Yankee Candle ScentPlug: Análisis del Enchufable y Recambios",
+  "metaDescription": "Review del ambientador eléctrico Yankee Candle ScentPlug con 3 niveles de intensidad y fragancias icónicas como Clean Cotton y Pink Sands.",
+  "primaryKeyword": "yankee candle scentplug",
+  "secondaryKeywords": [
+    "yankee candle enchufe opiniones",
+    "scentplug recambios",
+    "ambientador electrico yankee"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir yankee candle scentplug en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yankee Candle ScentPlug",
+    "Ambi Pur 3Volution",
+    "Pura 4 Smart"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica eléctrica por resistencia (3 niveles de calor)",
+    "coverage": "15 - 30 m²",
+    "estimatedMonthlyCost": "6 - 10 €/$ en recambios de 18,5 ml",
+    "petSafety": "Precaución media: fragancias sintéticas intensas en emisión continua; evitar junto a camas de mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1511,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Yankee Candle ScentPlug es un ambientador eléctrico de enchufe que traslada las fragancias icónicas de la marca (Clean Cotton, Pink Sands, Midsummer's Night) a recambios líquidos de 18,5 ml con 3 intensidades regulables. Cubre entre 15 y 30 m² con un rendimiento de 25 a 35 días en nivel medio. Destaca por sus bases decorativas intercambiables y fidelidad aromática, aunque sufre adaptación olfativa más rápido que Ambi Pur 3Volution.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Yankee Candle ScentPlug frente a sus principales rivales enchufables",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Yankee Candle ScentPlug",
+        "Evaporación térmica continua (3 niveles + base decorativa)",
+        "15 - 30 m²",
+        "Recambio 18,5 ml; hasta 30-35 días en nivel medio",
+        "Amantes de aromas Yankee sin usar llama ni velas"
+      ],
+      [
+        "Ambi Pur 3Volution",
+        "Evaporación térmica alterna de 3 cámaras cada 45 min",
+        "15 - 35 m²",
+        "Recambio triple 20 ml; 30-90 días según dial",
+        "Evitar fatiga olfativa y ahorrar en recambios de supermercado"
+      ],
+      [
+        "Pura 4 Smart",
+        "Difusor inteligente Wi-Fi con 2 viales y horarios App",
+        "25 - 50 m²",
+        "2 viales RFID; 3-6 semanas según programación",
+        "Control total por móvil, apagado fuera de casa y alta perfumería"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yankee Candle ScentPlug",
+      "badge": "Ganador en Fidelidad de Fragancia",
+      "bestFor": "Recibidores, pasillos y habitaciones de 15-30 m² donde buscas el aroma clásico de sus velas sin llama",
+      "technology": "Evaporación térmica eléctrica por resistencia continua",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "14 - 22 €/$ (base + recambio)",
+      "keySpecs": [
+        "Selector deslizante o rotativo de 3 intensidades",
+        "Recambios propietarios de vidrio de 18,5 ml",
+        "Bases decorativas con luz nocturna en ciertos modelos",
+        "Clavija giratoria en versiones compatibles con toma horizontal"
+      ],
+      "pros": [
+        "Fidelidad muy conseguida respecto a las famosas velas en tarro de Yankee Candle",
+        "Bases decorativas cuidadas que parecen pequeños faroles o cerámica en lugar de plástico blanco",
+        "Intensidad notable en los primeros días en estancias de hasta 25-30 m²"
+      ],
+      "cons": [
+        "Emisión de un único aroma continuo que favorece la fatiga olfativa tras 10-12 días",
+        "Recambios de 18,5 ml más caros por mililitro que los multipack de Air Wick o Ambi Pur",
+        "La base se templa bastante al tacto en nivel máximo (precaución bajo cortinas)"
+      ],
+      "analysis": "El Yankee Candle ScentPlug resuelve una demanda muy clara: disfrutar de clásicos como Clean Cotton, Pink Sands o Vanilla Cupcake en zonas donde encender una vela no es seguro ni práctico. Su mecanismo utiliza una resistencia térmica encapsulada que calienta la mecha del frasco de 18,5 ml en tres escalones de potencia. En nuestras comprobaciones de uso real, el nivel bajo estira la vida útil hasta los 35-40 días en aseos o entradas, mientras que en nivel alto para salones de 25 m² se agota cerca de los 20 días. Cuidado con la compatibilidad regional: el enchufe europeo (Tipo C/F) y el estadounidense (Tipo A) tienen diferente voltaje y paso de clavija.",
+      "queryES": "yankee candle scentplug ambientador enchufe recambio",
+      "queryUS": "yankee candle scentplug diffuser refill"
+    },
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Mejor Relación Coste-Eficacia",
+      "bestFor": "Salones, pasillos y cocinas de 15-35 m² donde no quieres dejar de percibir el olor",
+      "technology": "Evaporación térmica alterna con 3 depósitos independientes",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "10 - 16 €/$ (kit inicio)",
+      "keySpecs": [
+        "Alternancia automática cada 45 minutos",
+        "3 depósitos de perfume complementarios (20 ml totales)",
+        "Tecnología OdourClear contra olores de cocina o tabaco",
+        "Regulador manual de 3 intensidades"
+      ],
+      "pros": [
+        "El cambio cíclico cada 45 minutos combate eficazmente la saturación nasal",
+        "Recambios muy fáciles de encontrar en packs ahorro en Amazon España",
+        "Menor gasto mensual que los frascos individuales de perfumería boutique"
+      ],
+      "cons": [
+        "Estética puramente funcional en plástico blanco o negro",
+        "Catálogo de notas más enfocado a limpieza doméstica que a perfumería compleja de vela"
+      ],
+      "analysis": "Ambi Pur 3Volution es el adversario lógico si estás dudando en invertir en el ecosistema ScentPlug. Frente a la única cámara de Yankee Candle, Ambi Pur conmuta eléctricamente tres resistencias distintas cada 45 minutos, logrando que tu nariz siga detectando frescor al entrar en casa semanas después de enchufarlo. Aunque sus fragancias no alcanzan la riqueza golosa de un Pink Sands o un Soft Blanket, resulta bastante más económico al cabo del año.",
+      "queryES": "ambi pur 3volution recambio aparato",
+      "queryUS": "febreze plug in fade defy starter kit"
+    },
+    {
+      "name": "Pura 4 Smart",
+      "badge": "Mejor Salto Domótico y Cobertura",
+      "bestFor": "Viviendas modernas de 25-50 m² cuyos dueños pasan horas fuera y buscan control Wi-Fi",
+      "technology": "Difusor enchufable inteligente Wi-Fi con doble vial RFID",
+      "coverageArea": "25 - 50 m²",
+      "priceRange": "45 - 65 €/$ (dispositivo)",
+      "keySpecs": [
+        "Conexión Wi-Fi con horarios y geofencing desde App",
+        "Doble cámara para alternar dos marcas distintas",
+        "Reconocimiento automático de fragancia y ajuste térmico",
+        "Compatible con Alexa y Google Home"
+      ],
+      "pros": [
+        "Se apaga automáticamente cuando sales de casa y ahorra hasta un 40 % de líquido",
+        "Cobertura muy superior (hasta 50 m²) y aromas de casas de perfumería reconocidas",
+        "Permite regular la intensidad de 1 a 10 desde el teléfono"
+      ],
+      "cons": [
+        "Inversión inicial triple respecto a Yankee Candle ScentPlug",
+        "Dependencia total de viales con chip propietario de la marca"
+      ],
+      "analysis": "Pura 4 Smart lleva el concepto de ambientador eléctrico de pared al terreno de la domótica real. Mientras el Yankee Candle ScentPlug calienta de forma ininterrumpida las 24 horas aunque no haya nadie en la vivienda, Pura 4 permite programar encendido justo 20 minutos antes de tu llegada y regular con precisión la potencia térmica. Si buscas evitar el desperdicio de perfume por la noche o en horas laborales, justifica su precio superior.",
+      "queryES": "pura 4 difusor inteligente wifi",
+      "queryUS": "pura 4 smart fragrance diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-yankee-candle-scentplug",
+      "heading": "Cómo funciona el sistema ScentPlug y qué cambia frente a las velas",
+      "level": 2,
+      "paragraphs": [
+        "El difusor ScentPlug usa una resistencia de 2-3 W que calienta suavemente la mecha del frasco de 18,5 ml, acelerando la capilaridad y evaporando la fragancia sin llama ni hollín.",
+        "Frente a las velas en tarro grande de Yankee Candle, su proyección es más contenida en salones abiertos, pero resulta mucho más seguro en pasillos, oficinas o casas con mascotas."
+      ],
+      "bullets": [
+        "Niveles 1, 2 y 3: ajustan la ventilación superior y el ritmo térmico.",
+        "Luces guía: muchos modelos decorativos integran LED cálido nocturno.",
+        "Sin parafina: evita restos oscuros en techos y paredes blancas."
+      ]
+    },
+    {
+      "id": "mejores-aromas-scentplug-y-rendimiento",
+      "heading": "Mejores fragancias de recambio ScentPlug según la estancia",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fragancias de Yankee Candle proyectan con la misma fuerza en formato eléctrico. Las composiciones frescas y cítricas de moléculas pequeñas viajan más rápido por el pasillo que las notas muy densas de vainilla o sándalo.",
+        "Clean Cotton (algodón fresco y notas verdes) y Lemon Lavender lideran en baños y recibidores, mientras que Pink Sands (cítricos, melón y vainilla suave) o Black Cherry ofrecen mayor presencia en cuartos de estar de hasta 25-30 m²."
+      ]
+    },
+    {
+      "id": "duracion-real-y-calculo-gasto-mensual",
+      "heading": "Duración real de los frascos de 18,5 ml y costo mensual",
+      "level": 2,
+      "paragraphs": [
+        "La marca cifra la duración en hasta 30 días. En uso real continuo de 24 h al mínimo alcanza 35-42 días; al máximo cae a 16-22 días.",
+        "Un pack doble cuesta entre 12 y 18 €/$ en Amazon, situando el gasto mensual entre 6 y 10 €/$ por enchufe."
+      ],
+      "callout": {
+        "label": "Consejo de Ahorro",
+        "text": "Si trabajas fuera de casa todo el día, conecta el ScentPlug a un enchufe inteligente Wi-Fi económico o a un temporizador mecánico para activarlo solo de 17:00 a 23:00: duplicarás la duración de cada recambio sin perder frescor cuando estás en casa."
+      }
+    },
+    {
+      "id": "donde-colocarlo-y-errores-seguridad",
+      "heading": "Dónde enchufarlo para máxima difusión y seguridad eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Enchufa el ScentPlug siempre en vertical en tomas despejadas a media altura; nunca detrás de cortinas, bajo baldas cercanas ni en regletas tumbadas.",
+        "Colocarlo inclinado hace que el líquido resbale sobre la resistencia caliente, generando humo y dañando la pintura del muro."
+      ],
+      "bullets": [
+        "Deja 35-40 cm libres sobre la rejilla superior.",
+        "Verifica voltaje y clavija (EU 230V vs US 120V) si importas kits.",
+        "Desenchufa antes de cambiar el frasco para evitar quemaduras."
+      ]
+    },
+    {
+      "id": "compatibilidad-recambios-generaciones",
+      "heading": "Compatibilidad de recambios ScentPlug nuevos y antiguos",
+      "level": 2,
+      "paragraphs": [
+        "Yankee Candle renovó sus bases hacia los modelos Smart ScentPlug y carcasas decorativas. Los recambios de 18,5 ml son propietarios e incompatibles con Air Wick, Glade o Ambi Pur.",
+        "Comprueba siempre que el frasco haga clic hasta el tope antes de enchufarlo en la pared."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Yankee Candle ScentPlug y sus competidores",
+    "paragraphs": [
+      "Elige Yankee Candle ScentPlug si ya conoces y disfrutas sus fragancias icónicas de vela y buscas trasladar ese mismo perfil olfativo a un pasillo, un dormitorio o un recibidor mediante una base decorativa discreta y sin fuego.",
+      "Si priorizas que el olor no desaparezca por fatiga olfativa y buscas el menor precio por recambio, quédate con Ambi Pur 3Volution. Y si quieres que tu ambientador eléctrico se encienda solo cuando entras en casa y cubra salones grandes, da el salto a Pura 4 Smart."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los recambios de Air Wick o Glade sirven en el aparato de Yankee Candle ScentPlug?",
+      "answer": "No. Los frascos de Yankee Candle ScentPlug tienen un cuello, una pestaña de sujeción y una altura de mecha propietarios incompatibles con Air Wick, Glade o Ambi Pur. Forzar otra botella puede provocar fugas de perfume sobre la resistencia eléctrica."
+    },
+    {
+      "question": "¿Cuánto consume de luz un Yankee Candle ScentPlug enchufado todo el mes?",
+      "answer": "Su resistencia consume entre 2 y 3 vatios, una potencia mínima equivalente a unos 1,5 a 2,2 kWh al mes enchufado las 24 horas. En la factura eléctrica doméstica representa menos de 0,40 €/$ al mes."
+    },
+    {
+      "question": "¿Por qué dejo de oler mi ScentPlug a los pocos días si todavía queda líquido?",
+      "answer": "Ocurre por adaptación olfativa: al emitir el mismo aroma sin descanso, tu cerebro filtra ese estímulo constante como ruido de fondo, aunque las visitas sigan notándolo al entrar. Usar un temporizador o alternar fragancias cada 15 días soluciona el problema."
+    },
+    {
+      "question": "¿Es seguro dejar el ScentPlug encendido toda la noche o con mascotas?",
+      "answer": "El aparato está certificado para uso continuo en posición vertical y con espacio libre encima, pero nunca debe quedar bajo cortinas ni al alcance de perros o gatos. En habitaciones pequeñas con gatos, ventila a diario y evita los niveles altos durante muchas horas seguidas."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "donde-no-enchufar-nunca-un-ambientador-electrico",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

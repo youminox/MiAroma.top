@@ -1,0 +1,224 @@
+{
+  "id": 48,
+  "slug": "como-limpiar-difusor-ultrasonico-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Cómo Limpiar un Difusor Ultrasónico sin Dañar la Membrana Cerámica",
+  "metaDescription": "Guía paso a paso con agua templada, bastoncillo y ácido cítrico o vinagre diluido para eliminar cal y residuos de aceite cada semana.",
+  "primaryKeyword": "como limpiar difusor de aromas ultrasonico",
+  "secondaryKeywords": [
+    "descalcificar difusor aromas",
+    "limpiar placa ultrasonica vinagre",
+    "mantenimiento difusor agua"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como limpiar difusor de aromas ultrasonico\" en español.",
+  "amazonBrandsModels": [
+    "Asakuki 500ml Premium",
+    "Cecotec PureAroma 550 Connected"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Mantenimiento de transductor piezoeléctrico (2,4 MHz) y cubeta PP",
+    "coverage": "Equipos domésticos de 100 a 550 ml (15 - 45 m²)",
+    "estimatedMonthlyCost": "< 1 €/mes en ácido cítrico o vinagre blanco y agua destilada",
+    "petSafety": "Aclarar siempre a fondo para no nebulizar restos ácidos con mascotas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar un difusor ultrasónico sin dañar su membrana cerámica, desenchúfalo y vacía la cubeta por el lado contrario a la salida del ventilador. Limpia entre aromas con agua templada y bastoncillo suave; cada 1–4 semanas descalcifica dejando actuar 10 minutos ácido cítrico (5 g en 200 ml de agua) o vinagre blanco al 1:5, enciende 5 minutos en zona ventilada, vacía y aclara dos veces.",
+  "comparisonTable": {
+    "caption": "Calendario de limpieza según uso y dureza del agua",
+    "headers": [
+      "Frecuencia",
+      "Limpieza",
+      "Producto",
+      "Tiempo",
+      "Qué evita"
+    ],
+    "rows": [
+      [
+        "Cambio de aceite",
+        "Enjuague rápido",
+        "Agua templada + microfibra",
+        "1 - 2 min",
+        "Biopelícula y mezcla rancia"
+      ],
+      [
+        "Semanal",
+        "Placa cerámica",
+        "Bastoncillo suave + gota alcohol",
+        "2 - 3 min",
+        "Resinas y caída de bruma"
+      ],
+      [
+        "Cada 2 - 4 semanas",
+        "Descalcificación",
+        "Ácido cítrico (5 g / 200 ml) o vinagre 1:5",
+        "10 min + 5 min ciclo",
+        "Costra de cal en disco 2,4 MHz"
+      ],
+      [
+        "Incrustación severa",
+        "Choque sin rayar",
+        "Ácido cítrico tibio + aclarado",
+        "20 min apagado",
+        "Recupera cavitación segura"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Depósito Muy Accesible",
+      "bestFor": "Uso diario en salones de 25 a 40 m² con limpieza semanal rápida",
+      "technology": "Transductor ultrasónico 2,4 MHz en cubeta de polipropileno (PP)",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "25 - 38 €/$",
+      "keySpecs": [
+        "Depósito ancho 500 ml",
+        "Polipropileno sin BPA",
+        "Tapa desmontable sencilla",
+        "Apagado sin agua"
+      ],
+      "pros": [
+        "Boca amplia cómoda para limpiar el disco",
+        "Plástico PP resistente a aceites cítricos",
+        "Buena relación entre caudal y autonomía"
+      ],
+      "cons": [
+        "Base no sumergible bajo el grifo",
+        "Canal de salida requiere secado periódico"
+      ],
+      "analysis": "El Asakuki 500ml Premium facilita el mantenimiento diario gracias a su cubeta ancha de paredes lisas en polipropileno estable frente a terpenos. El disco piezoeléctrico queda centrado y visible, permitiendo limpiar el borde con un bastoncillo sin forzar ni rayar la cerámica.",
+      "queryES": "Asakuki difusor aceites esenciales 500ml",
+      "queryUS": "Asakuki 500ml essential oil diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Temporización por App",
+      "bestFor": "Controlar sesiones cortas y evitar agua estancada varios días",
+      "technology": "Ultrasónico 2,4 MHz con programación Wi-Fi",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Capacidad de 550 ml",
+        "Temporizador desde app",
+        "Cámara de niebla accesible",
+        "Sensor nivel mínimo"
+      ],
+      "pros": [
+        "Evita ciclos eternos con agua parada",
+        "Gran autonomía para uso nocturno",
+        "Marca de nivel máximo bien visible"
+      ],
+      "cons": [
+        "Secar juntas tras aceites resinosos",
+        "Agradece agua blanda en uso intenso"
+      ],
+      "analysis": "Espaciar las descalcificaciones resulta mucho más sencillo si no dejas mezcla estancada durante días. El Cecotec PureAroma 550 Connected permite ajustar sesiones exactas por aplicación y cuenta con un depósito amplio de 550 ml fácil de vaciar y secar en un minuto.",
+      "queryES": "Cecotec PureAroma 550 Connected difusor",
+      "queryUS": "550ml smart WiFi essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-membrana-ceramica-2-4-mhz",
+      "heading": "Qué es la membrana cerámica de 2,4 MHz y por qué pierde vapor",
+      "level": 2,
+      "paragraphs": [
+        "En la base del depósito hay un pequeño disco piezoeléctrico que vibra a 2,4 millones de ciclos por segundo (2,4 MHz). Esa cavitación rompe el agua en microgotas frías que el ventilador expulsa como niebla.",
+        "Cuando se acumula cal del grifo o resinas de aceites densos (naranja, cedro, pachulí), la costra amortigua la vibración: el LED sigue encendiendo, pero el chorro de vapor disminuye o desaparece."
+      ],
+      "callout": {
+        "label": "Advertencia Clave",
+        "text": "Nunca rasques la membrana cerámica con objetos metálicos ni estropajos duros: una mínima rayadura inutiliza la vibración piezoeléctrica de forma definitiva."
+      }
+    },
+    {
+      "id": "limpieza-rapida-despues-de-cada-uso",
+      "heading": "Limpieza rápida tras cada sesión o cambio de aroma",
+      "level": 2,
+      "paragraphs": [
+        "Dejar agua con aceite varios días oxida los terpenos y genera biopelícula viscosa. Dedica un minuto al terminar el ciclo:"
+      ],
+      "bullets": [
+        "Desenchufa el difusor de la corriente antes de manipularlo.",
+        "Vacía el depósito por el lado opuesto a la rejilla de salida del ventilador.",
+        "Pasa microfibra húmeda con agua templada por las paredes y seca bien.",
+        "Repasa el disco cerámico con un bastoncillo suave (seco o con una gota de alcohol)."
+      ]
+    },
+    {
+      "id": "descalcificacion-acido-citrico-vinagre-paso-a-paso",
+      "heading": "Descalcificación paso a paso con ácido cítrico o vinagre diluido",
+      "level": 2,
+      "paragraphs": [
+        "Cada una a cuatro semanas —según la dureza del agua— disuelve la cal acumulada. El ácido cítrico alimentario limpia igual que el vinagre sin dejar olor agrio en el plástico."
+      ],
+      "bullets": [
+        "Mezcla 1 cucharadita rasa (5 g) de ácido cítrico en 200 ml de agua templada (o 1 parte de vinagre blanco por 5 de agua).",
+        "Deja reposar 10 minutos dentro del depósito cubriendo el disco.",
+        "Enciende 3 a 5 minutos en un cuarto ventilado para despejar también el conducto de la tapa.",
+        "Desenchufa, vacía hacia el lado seguro, repasa con bastoncillo y aclara dos veces con agua limpia."
+      ]
+    },
+    {
+      "id": "errores-que-estropean-un-difusor-ultrasonico",
+      "heading": "Errores frecuentes que estropean un difusor en semanas",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las averías tempranas vienen de prácticas evitables durante el vaciado o lavado:"
+      ],
+      "bullets": [
+        "Vaciar sobre la rejilla del ventilador: entra agua en el motor y la placa electrónica.",
+        "Usar vinagre puro sin diluir o lejía: reseca la junta de silicona del transductor.",
+        "Sumergir la base motorizada bajo el grifo en lugar de enjuagar solo la tapa.",
+        "Echar jabón lavavajillas: crea espuma persistente que bloquea la cavitación.",
+        "Superar la línea MAX: impide que salga la columna de bruma."
+      ]
+    },
+    {
+      "id": "calidad-agua-seguridad-salud-mascotas",
+      "heading": "Agua destilada frente a grifo y seguridad respiratoria",
+      "level": 2,
+      "paragraphs": [
+        "En zonas de agua dura, usar agua filtrada, osmotizada o destilada evita el polvillo blanco mineral y espacia las descalcificaciones.",
+        "Nunca rellenes encima de agua estancada de días anteriores para no inhalar microorganismos. Tras usar ácido cítrico o vinagre, aclara a fondo antes de difundir cerca de niños o mascotas, y recuerda moderar los aceites esenciales con gatos por su menor glucuronil transferasa hepática."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar vinagre blanco puro en el depósito?",
+      "answer": "No conviene sin diluir. Aunque disuelve la cal rápido, su acidez concentrada deteriora con el tiempo la junta de silicona que sella la placa y deja olor penetrante. Diluido 1:5 en agua templada resulta seguro y eficaz."
+    },
+    {
+      "question": "¿Por qué enciende la luz pero no sale vapor?",
+      "answer": "Suele deberse a cal o resina pegada sobre la membrana cerámica —solucionable descalcificando con ácido cítrico— o a exceso de agua sobre la marca máxima. Si tampoco suena el ventilador interno, pudo entrar agua en la placa."
+    },
+    {
+      "question": "¿Qué hago si entra agua en la salida del ventilador?",
+      "answer": "Desenchufa de inmediato, vacía el resto por el lado seguro y deja el equipo boca abajo sobre una toalla en lugar seco y ventilado de 24 a 48 horas antes de volver a probarlo, sin aplicar aire muy caliente cerca."
+    },
+    {
+      "question": "¿Es obligatorio usar agua destilada?",
+      "answer": "No en zonas de agua blanda, aunque ayuda mucho cuando el agua del grifo es calcárea. Usar agua filtrada o destilada protege el transductor de 2,4 MHz y reduce la limpieza a la mitad."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "vitruvi-stone-diffuser",
+    "air-wick-essential-mist"
+  ]
+}

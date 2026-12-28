@@ -1,0 +1,232 @@
+{
+  "id": 70,
+  "slug": "como-usar-lampara-calentadora-velas-candle-warmer",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Usar una Lámpara Calentadora de Velas para Duplicar su Duración",
+  "metaDescription": "Distancia exacta de la bombilla GU10, ajuste del dimmer y cuándo retirar la capa superior de cera agotada para recuperar toda la intensidad.",
+  "primaryKeyword": "como usar lampara calentadora de velas",
+  "secondaryKeywords": [
+    "cuando cambiar cera candle warmer",
+    "bombilla lampara velas gu10",
+    "como funciona candle warmer"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como usar lampara calentadora de velas\" en español.",
+  "amazonBrandsModels": [
+    "Candle Warmer Lamp Altura Ajustable",
+    "Yankee Candle Clean Cotton Large Jar"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Fusión superior por radiación infrarroja halógena (GU10 35W-50W)",
+    "coverage": "15 - 35 m² sin llama ni hollín",
+    "estimatedMonthlyCost": "1 - 3 €/$ en electricidad + velas que duran 2x más",
+    "petSafety": "Muy segura sin llama abierta; mantener el foco caliente fuera de alcance"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar correctamente una lámpara calentadora de velas (candle warmer), sitúa la bombilla halógena GU10 (35W o 50W, nunca LED) entre 5 y 8 cm sobre la cera, ajusta el regulador (dimmer) al 75%-100% durante 40 minutos hasta crear un estanque líquido de 1,5 cm y bájalo al 50% para mantener el aroma. Como la cera no se quema, retira los 1-2 cm superiores cuando pierdan olor tras 15-20 horas de uso.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos según tipo de cera y formato de vela",
+    "headers": [
+      "Tipo de cera / Vela",
+      "Punto de fusión",
+      "Distancia GU10",
+      "Dimmer",
+      "Retirada capa agotada"
+    ],
+    "rows": [
+      [
+        "Cera de soja 100% (200-350 g)",
+        "48 - 54 °C",
+        "6 - 8 cm",
+        "50% - 75%",
+        "Cada 15 - 20 horas"
+      ],
+      [
+        "Parafina refinada (tarro > 500 g)",
+        "52 - 60 °C",
+        "5 - 6 cm",
+        "75% - 100% (50W)",
+        "Cada 20 - 25 horas"
+      ],
+      [
+        "Mezcla soja-coco aromática",
+        "46 - 52 °C",
+        "7 - 9 cm",
+        "50% continuo",
+        "Cada 12 - 18 horas"
+      ],
+      [
+        "Cera de abeja perfumada",
+        "62 - 65 °C",
+        "4 - 5 cm",
+        "100% (50W)",
+        "Cada 25 - 30 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Diseño Técnico Recomendado",
+      "bestFor": "Tarros pequeños, medianos y grandes con control térmico preciso",
+      "technology": "Halógena superior GU10 50W con mástil telescópico, dimmer y temporizador",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "28 - 45 €/$",
+      "keySpecs": [
+        "Altura regulable 23 a 33 cm",
+        "2 bombillas GU10 50W incluidas",
+        "Dimmer en 4 niveles",
+        "Temporizador 2h / 4h / 8h"
+      ],
+      "pros": [
+        "Mantiene la distancia óptima al ir retirando capas de cera",
+        "Temporizador automático que evita olvidos nocturnos",
+        "Elimina por completo el efecto túnel y el hollín"
+      ],
+      "cons": [
+        "La campana metálica se calienta bastante al tacto",
+        "Requiere toma de corriente cercana"
+      ],
+      "analysis": "La altura fija es el gran defecto de las lámparas baratas: cuando retiras las primeras capas agotadas y el nivel de cera baja cuatro centímetros, la distancia excesiva impide fundir el vaso. Un modelo con mástil telescópico regulable, temporizador y dimmer resuelve ese problema de raíz, permitiendo acercar la bombilla halógena GU10 y regular la temperatura exacta según uses soja blanda o parafina densa.",
+      "queryES": "lampara calentadora velas altura ajustable temporizador",
+      "queryUS": "candle warmer lamp adjustable height timer dimmer"
+    },
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Vela Ideal Para Calentador",
+      "bestFor": "Salones amplios buscando máxima proyección sin túnel ni humo",
+      "technology": "Tarro grande de 623 g en cera de parafina de alta carga",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "24 - 32 €/$",
+      "keySpecs": [
+        "Peso neto 623 g (17 cm alto)",
+        "250+ horas en candle warmer",
+        "Tapa de vidrio hermética",
+        "Aroma algodón limpio y flores"
+      ],
+      "pros": [
+        "Funde de borde a borde en 45 min sin desperdiciar cera lateral",
+        "Cero olor a mecha quemada al apagar",
+        "Duplica su rendimiento aromático frente a la llama"
+      ],
+      "cons": [
+        "Sus 17 cm requieren lámpara alta o telescópica",
+        "Hay que quitar la tapa antes de encender"
+      ],
+      "analysis": "Los tarros grandes de 623 g sufren fácilmente efecto túnel si se encienden con mecha en sesiones cortas o con corrientes de aire. Bajo una lámpara calentadora regulable, toda la superficie funde por igual en menos de una hora, liberando sus notas de algodón limpio sin generar hollín negro sobre techos ni cortinas.",
+      "queryES": "yankee candle tarro grande clean cotton",
+      "queryUS": "yankee candle clean cotton large jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-calentador-bombilla-gu10",
+      "heading": "Cómo funciona un candle warmer y por qué exige bombilla halógena GU10",
+      "level": 2,
+      "paragraphs": [
+        "Una lámpara calentadora funde la vela mediante radiación infrarroja descendente emitida por una bombilla halógena GU10 (35 W o 50 W). Su reflector dicroico concentra el calor hacia abajo hasta llevar la superficie entre 50 °C y 65 °C, licuando la cera y liberando las moléculas aromáticas.",
+        "El fallo más frecuente al sustituir la bombilla es instalar una GU10 LED porque comparte el mismo casquillo. Los focos LED producen luz fría sin radiación infrarroja suficiente y jamás lograrán fundir cera de soja o parafina; usa siempre recambios halógenos."
+      ],
+      "bullets": [
+        "Halógena GU10 35 W: adecuada para vasos pequeños de soja blanda o coco.",
+        "Halógena GU10 50 W: estándar necesario para tarros grandes de 400 a 650 g.",
+        "GU10 LED: incompatible con calentadores de velas."
+      ],
+      "callout": {
+        "label": "Regla de Oro Eléctrica",
+        "text": "Retira siempre la tapa de la vela antes de encender la lámpara y comprueba que quedan al menos 4 cm libres entre el borde del vaso y la bombilla caliente."
+      }
+    },
+    {
+      "id": "distancia-exacta-y-uso-del-dimmer",
+      "heading": "Distancia exacta de la bombilla y ajuste del dimmer sin quemar la esencia",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la lente frontal de la bombilla entre 5 y 8 centímetros por encima de la cera. A más de 10 cm apenas ablandarás el centro; a menos de 3 cm sobrecalentarás las notas de salida y agotarás la fragancia en dos tardes.",
+        "Utiliza el dimmer al 75%-100% los primeros 40 minutos hasta formar una piscina líquida homogénea de 1 a 2 cm de profundidad de pared a pared. Después, bájalo al 50% para sostener la difusión limpia durante el resto de la sesión."
+      ],
+      "bullets": [
+        "Sesiones óptimas: entre 2 y 4 horas usando el temporizador.",
+        "No muevas el tarro mientras la capa superior esté líquida para evitar quemaduras."
+      ]
+    },
+    {
+      "id": "cuando-retirar-capa-cera-agotada",
+      "heading": "Por qué la cera no baja y cuándo retirar la capa superior agotada",
+      "level": 2,
+      "paragraphs": [
+        "Al no existir combustión, solo se evaporan los aceites aromáticos mientras la masa de cera permanece dentro del tarro. Tras unas 15 a 25 horas de calentamiento acumulado, notarás que la vela sigue casi igual de llena pero ya no desprende olor.",
+        "Ese primer centímetro y medio superior ya agotó su perfume y sella la cera fresca que permanece intacta debajo. Retira esa capa líquida para recuperar el 100% de intensidad inicial."
+      ],
+      "bullets": [
+        "Con algodón: apaga la lámpara, espera 5 minutos y absorbe el centímetro líquido con 2 o 3 bolas de algodón.",
+        "Por vertido: vuelca esa fina capa derretida sobre papel o un envase desechable (nunca en el desagüe)."
+      ]
+    },
+    {
+      "id": "por-que-duplica-duracion",
+      "heading": "Por qué duplica la duración de tus velas frente al encendido con mecha",
+      "level": 2,
+      "paragraphs": [
+        "La llama supera los 800 °C en la punta del pabilo, quemando parte de los compuestos aromáticos por pirólisis y dejando cera desperdiciada en las paredes por efecto túnel. Al fundir suavemente a 55-60 °C desde arriba, aprovechas casi toda la carga perfumada sin humo negro."
+      ],
+      "bullets": [
+        "Recupera velas con túnel previo fundiendo todo el borde de cristal de manera uniforme."
+      ]
+    },
+    {
+      "id": "seguridad-en-casa-y-alternancia-mecha",
+      "heading": "Seguridad doméstica y cómo alternar entre lámpara y mecha tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Aunque elimina la llama abierta, la campana metálica y la cera fundida alcanzan temperaturas altas. Sitúa la lámpara sobre superficies niveladas lejos de cortinas y mascotas, y mantén el vaso centrado en la base."
+      ],
+      "bullets": [
+        "Si luego quieres encender la mecha con fuego, recorta el pabilo antes y verifica que siga centrado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Protocolo en 4 pasos para duplicar la vida de tus velas",
+    "paragraphs": [
+      "1) Ajusta el mástil a 5-8 cm de la cera. 2) Arranca al 75%-100% hasta fundir de borde a borde y baja al 50%. 3) Programa el temporizador a 2 o 4 horas.",
+      "4) Cuando baje el olor tras 15-25 horas totales, absorbe con algodón el centímetro superior agotado para destapar cera nueva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner una bombilla LED GU10 en mi lámpara calentadora de velas?",
+      "answer": "No. Aunque el conector encaja, las bombillas LED emiten luz fría sin calor infrarrojo suficiente para fundir cera. Necesitas bombillas halógenas GU10 de 35 W o 50 W."
+    },
+    {
+      "question": "¿Por qué mi vela ya no huele en el candle warmer aunque sigue llena?",
+      "answer": "Porque solo se evapora el aceite aromático, no la cera base. Tras 15-25 horas de uso, el centímetro superior pierde su perfume y tapa la cera nueva inferior; al retirarlo vuelve la intensidad."
+    },
+    {
+      "question": "¿Cuántas horas seguidas conviene dejar encendida una lámpara de velas?",
+      "answer": "Lo ideal son sesiones de 2 a 4 horas usando el temporizador. Dejarla al 100% más de 6 horas seguidas recalienta la campana y agota el perfume antes de tiempo."
+    },
+    {
+      "question": "¿Sirve una lámpara calentadora para arreglar una vela con efecto túnel?",
+      "answer": "Sí. Coloca la vela bajo el foco al 75%-100% durante 1 o 2 horas hasta nivelar toda la cera líquida de las paredes; después puedes seguir con la lámpara o volver a encender la mecha."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "mejores-velas-aromaticas-duraderas",
+    "air-wick-essential-mist"
+  ]
+}

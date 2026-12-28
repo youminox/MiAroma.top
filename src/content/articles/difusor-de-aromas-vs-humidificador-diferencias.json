@@ -1,0 +1,213 @@
+{
+  "id": 94,
+  "slug": "difusor-de-aromas-vs-humidificador-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Diferencia entre Difusor de Aromas y Humidificador: No Son lo Mismo",
+  "metaDescription": "Por qué echar aceites esenciales puros en un humidificador corriente agrieta el plástico ABS y cuándo conviene elegir un modelo híbrido.",
+  "primaryKeyword": "diferencia entre difusor de aromas y humidificador",
+  "secondaryKeywords": [
+    "echar aceite esencial en humidificador",
+    "difusor humidifica la habitacion",
+    "diferencia humidificador difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"diferencia entre difusor de aromas y humidificador\" en español.",
+  "amazonBrandsModels": [
+    "Levoit Dual 200S",
+    "Asakuki 500ml Premium"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor ultrasónico 2,4 MHz (difusor PP) vs 1,7 MHz (humidificador ABS)",
+    "coverage": "20 - 40 m² (aromatización) vs 20 - 50 m² (control de humedad relativa)",
+    "estimatedMonthlyCost": "4 - 12 €/$ en aceites esenciales puros + agua filtrada",
+    "petSafety": "Usar agua destilada y respetar dosis bajas de aceite si hay mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1121,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un difusor de aromas (100-500 ml) usa polipropileno (PP) resistente a aceites esenciales puros para perfumar sin elevar apenas la humedad relativa. Un humidificador (2-6 litros) sí sube la humedad al 40-60 %, pero su plástico ABS se agrieta y corroe si viertes aceites esenciales en el agua; para ambos usos a la vez necesitas un modelo híbrido.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Difusor de aromas ultrasónico frente a humidificador y modelo híbrido",
+    "headers": [
+      "Parámetro técnico",
+      "Difusor de aromas ultrasónico",
+      "Humidificador doméstico estándar",
+      "Híbrido (humidificador + bandeja o PP)"
+    ],
+    "rows": [
+      [
+        "Objetivo principal",
+        "Dispersar aceites esenciales en el aire",
+        "Elevar la humedad relativa al 40-60 %",
+        "Humidificar y perfumar de forma segura"
+      ],
+      [
+        "Capacidad del depósito",
+        "100 - 500 ml (rareza > 700 ml)",
+        "2,000 - 6,000 ml (2 a 6 litros)",
+        "2,500 - 4,000 ml (con bandeja o PP)"
+      ],
+      [
+        "Material del depósito",
+        "Polipropileno (PP) libre de BPA (resistente)",
+        "Plástico ABS o SAN (vulnerable a terpenos)",
+        "PP o bandeja aromática separada en base"
+      ],
+      [
+        "Tasa de evaporación",
+        "25 - 60 ml/h (impacto mínimo en % HR)",
+        "200 - 450 ml/h (sube +10 a +25 % HR)",
+        "220 - 300 ml/h + difusión suave"
+      ],
+      [
+        "Acepta aceite en el agua",
+        "Sí (3 a 10 gotas según ml)",
+        "No (corroe juntas, sensor y carcasa)",
+        "Sí en modelo PP o solo en almohadilla aparte"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Levoit Dual 200S",
+      "badge": "Mejor Híbrido con Higrostato",
+      "bestFor": "Dormitorios secos de 15 a 30 m² donde buscas subir la humedad y añadir aroma seguro",
+      "technology": "Humidificador ultrasónico híbrido con depósito de polipropileno apto para aceites",
+      "coverageArea": "15 - 27 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Depósito de 3 litros (carga superior)",
+        "Sensor de humedad integrado + app VeSync",
+        "Bandeja / depósito apto para aceites esenciales",
+        "Ruido nocturno 26 dB"
+      ],
+      "pros": [
+        "Sube la humedad real de la habitación con control automático en %",
+        "Admite aceites esenciales sin degradar el plástico gracias a su diseño específico",
+        "Hasta 25 horas de autonomía continua por recarga"
+      ],
+      "cons": [
+        "Menos intenso perfumando que un nebulizador puro o difusor concentrado",
+        "Requiere limpieza semanal de la cubeta de 3 litros contra el biofilm"
+      ],
+      "analysis": "El Levoit Dual 200S funciona como un humidificador real de 3 litros con higrostato inteligente para mantener el 40-55 % de humedad en invierno, pero emplea plásticos compatibles y llenado superior aptos para añadir gotas de aceite esencial sin agrietar la cubeta. Es ideal frente a la sequedad nasal, aunque su intensidad aromática resulta más sutil que la de un difusor dedicado.",
+      "queryES": "Levoit Dual 200S humidificador inteligente difusor",
+      "queryUS": "Levoit Dual 200S smart humidifier aroma"
+    },
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Mejor Difusor Puro de Aromas",
+      "bestFor": "Salones y dormitorios de 20 a 40 m² centrados en aromaterapia y ambientación",
+      "technology": "Difusor ultrasónico de polipropileno (2,4 MHz)",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "25 - 38 €/$",
+      "keySpecs": [
+        "Depósito 500 ml de PP libre de BPA",
+        "Temporizador 1h / 3h / 6h / continuo",
+        "2 modos de intensidad de niebla",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Excelente proyección aromática con solo 6-8 gotas de aceite esencial",
+        "Material PP 100 % resistente a cítricos y resinas",
+        "Muy fácil de vaciar y secar en 30 segundos"
+      ],
+      "cons": [
+        "Apenas aporta humedad relevante a una estancia de más de 15 m²",
+        "Sin sensor de humedad ni control por app"
+      ],
+      "analysis": "El Asakuki 500ml Premium representa al difusor de aromas dedicado: cubeta de polipropileno de 500 ml y transductor de 2,4 MHz para dispersar aceites esenciales con nitidez y mínima limpieza. Proyecta mejor el perfume con 6-8 gotas, pero no corrige ambientes secos por debajo del 30 % de humedad.",
+      "queryES": "Asakuki difusor aceites esenciales 500ml",
+      "queryUS": "Asakuki 500ml essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-capacidad-tasa-evaporacion",
+      "heading": "Capacidad y tasa de vapor: por qué un difusor casi no humidifica la habitación",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor estándar evapora entre 25 y 50 ml/h: en un dormitorio de 20 m² apenas modifica la humedad relativa en un 1-2 %.",
+        "Para subir la humedad del 28 % al 45-50 % hace falta inyectar 200-350 ml/h con depósitos de 2,5 a 6 litros y transductores de 1,7 MHz."
+      ],
+      "bullets": [
+        "Si te despiertas con garganta seca o electricidad estática, necesitas un humidificador de al menos 2,5 litros.",
+        "Si tu hogar ya tiene entre 45 % y 60 % de humedad, añadir un humidificador puede favorecer ácaros y condensación en ventanas."
+      ]
+    },
+    {
+      "id": "quimica-plastico-abs-vs-pp",
+      "heading": "Por qué echar aceite esencial en un humidificador corriente agrieta el plástico ABS",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites cítricos ricos en d-limoneno, la menta o el árbol de té disuelven polímeros acrílicos como el ABS o policarbonato usados en humidificadores corrientes.",
+        "Verter gotas en un depósito ABS causa microfisuras, fallo del flotador de nivel y película oleosa sobre el disco ultrasónico que acaba quemando la cerámica piezoeléctrica."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Verifica siempre las siglas moldeadas bajo la base del depósito: 'PP' (polipropileno) resiste aceites esenciales; 'ABS', 'PS' o 'PC' solo admiten agua limpia."
+      }
+    },
+    {
+      "id": "bandeja-aromas-vs-deposito-mixto",
+      "heading": "Humidificadores con almohadilla aromática frente a modelos híbridos de cubeta PP",
+      "level": 2,
+      "paragraphs": [
+        "La primera vía segura son humidificadores con cajetín lateral de fieltro: el aire arrastra el aroma sin que el aceite toque el depósito.",
+        "La segunda son modelos híbridos en polipropileno (PP), como el Levoit Dual 200S, aunque el perfume queda más diluido en varios litros de agua que en un difusor de 300 ml."
+      ]
+    },
+    {
+      "id": "agua-cal-mantenimiento-salud-respiratoria",
+      "heading": "Calidad del agua, polvo blanco mineral y mantenimiento higiénico semanal",
+      "level": 2,
+      "paragraphs": [
+        "En zonas de agua dura, la vibración ultrasónica dispersa minerales como 'polvo blanco' de carbonato cálcico, más notable en humidificadores de gran caudal.",
+        "Emplea agua destilada o filtrada, vacía restos cada 48 horas y limpia la cubeta semanalmente con vinagre blanco al 10 % para evitar biopelículas."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-tu-caso",
+      "heading": "Guía rápida de decisión según tu clima, salud y objetivo olfativo",
+      "level": 2,
+      "paragraphs": [
+        "Mide primero la humedad con un higrómetro: por debajo del 38 % prioriza un humidificador con higrostato (o un híbrido si buscas aroma suave).",
+        "Si tu casa está entre el 45 % y 60 % y solo quieres ambientar con nitidez, elige un difusor PP de 300-500 ml o un nebulizador sin agua en climas húmedos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner 2 o 3 gotas de aceite esencial en mi humidificador de bebés?",
+      "answer": "No lo hagas salvo que el manual especifique expresamente que cuenta con depósito de polipropileno compatible o bandeja independiente con esponja. Aparte de dañar el plástico ABS del humidificador, la difusión continua de aceites esenciales concentrados durante horas no es recomendable en habitaciones de lactantes."
+    },
+    {
+      "question": "¿Un difusor de aromas sube mucho la humedad en casas con moho?",
+      "answer": "En habitaciones normales de 15 a 30 m² ventiladas, un difusor de 300 ml en modo intermitente añade muy poca humedad (alrededor de 20 ml/h). No obstante, si ya sufres problemas severos de humedad por encima del 65 % o moho en paredes, te conviene un nebulizador sin agua, un mikado o un quemador."
+    },
+    {
+      "question": "¿Por qué un difusor de aromas es más pequeño que un humidificador?",
+      "answer": "Porque no necesita almacenar varios litros de agua para modificar el clima de una habitación. Con 300 o 500 ml tiene líquido suficiente para mantener en suspensión entre 5 y 10 gotas de aceite esencial durante 6 a 12 horas, permitiendo además renovar el agua fresca cada día."
+    },
+    {
+      "question": "¿Conviene usar agua caliente o fría en ambos aparatos?",
+      "answer": "Usa siempre agua a temperatura ambiente o fría limpia (preferiblemente filtrada o destilada). El agua caliente puede deformar las juntas de silicona, acelerar la evaporación descontrolada y reducir la vida útil del disco piezoeléctrico ultrasónico."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "cecotec-purearoma-500-smart",
+    "air-wick-essential-mist"
+  ]
+}

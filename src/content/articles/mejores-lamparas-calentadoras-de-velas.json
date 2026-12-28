@@ -1,0 +1,294 @@
+{
+  "id": 10,
+  "slug": "mejores-lamparas-calentadoras-de-velas",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Mejores Lámparas Calentadoras de Velas (Candle Warmers)",
+  "metaDescription": "Ranking de las mejores candle warmer lamps con altura ajustable, dimmer y temporizador para fundir velas Yankee Candle y WoodWick sin llama.",
+  "primaryKeyword": "mejores lamparas calentadoras de velas",
+  "secondaryKeywords": [
+    "candle warmer lamp amazon",
+    "lampara derretir velas sin fuego",
+    "calentador velas con temporizador",
+    "lampara halogena velas"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking): ayudar al comprador a evaluar y elegir mejores lamparas calentadoras de velas en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Candle Warmer Lamp Altura Ajustable",
+    "Lámpara Calentadora Base Mármol",
+    "Candle Warmers Etc Aurora",
+    "Calentador Halógeno Vintage Dimmer"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Radiación térmica halógena GU10 (35-50 W)",
+    "coverage": "20 a 35 m² sin humo ni hollín",
+    "estimatedMonthlyCost": "2 € - 4 €/mes en luz (duplica vida de velas)",
+    "petSafety": "Cero llama viva; precaución con cera líquida a 65 °C"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1560,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-lamparas-calentadoras-de-velas.webp",
+  "imageAlt": "Lámpara calentadora de velas con tulipa de cristal estriado ámbar y base de mármol blanco derritiendo suavemente una vela en tarro sin llama",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Las mejores lámparas calentadoras de velas (candle warmer lamps) integran bombillas halógenas GU10 de 50 W con regulador dimmer, temporizador automático y mástil telescópico regulable en altura para adaptarse desde vasos medianos hasta tarros grandes de 623 g tipo Yankee Candle. Al derretir la cera desde arriba sin combustión, evitan el hollín negro, eliminan el efecto túnel y duplican la duración aromática.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores lámparas calentadoras de velas en Amazon",
+    "headers": [
+      "Modelo",
+      "Bombilla",
+      "Altura regulable",
+      "Timer y Dimmer",
+      "Compatibilidad"
+    ],
+    "rows": [
+      [
+        "Candle Warmer Lamp Altura Ajustable",
+        "Halógena GU10 50 W",
+        "Sí (10-16 cm libres)",
+        "Dimmer 4 niv. + 2/4/8 h",
+        "Yankee 623 g, WoodWick"
+      ],
+      [
+        "Lámpara Calentadora Base Mármol",
+        "Halógena GU10 35-50 W",
+        "Fija (14 cm libres)",
+        "Dimmer + Timer 2/4/8 h",
+        "Tarros medianos y grandes"
+      ],
+      [
+        "Candle Warmers Etc Aurora",
+        "Halógena NP5 25 W",
+        "Fija (15 cm libres)",
+        "Dial sin timer",
+        "Tarros grandes Yankee / Jo Malone"
+      ],
+      [
+        "Calentador Halógeno Vintage Dimmer",
+        "Halógena GU10 50 W",
+        "Ajustable 11-17 cm",
+        "Dimmer 4 niv. + 2/4/8 h",
+        "Vasos, tarros y latas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Ganador Polivalente",
+      "bestFor": "Colecciones con velas de distintas alturas (150 g a 623 g)",
+      "technology": "Halógena GU10 de 50 W con mástil telescópico",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "32 - 45 € / 29 - 42 $",
+      "keySpecs": [
+        "Mástil ajustable entre 26 cm y 35 cm",
+        "Dimmer de 4 niveles + timer 2/4/8 horas",
+        "Incluye 2 bombillas halógenas GU10 50 W"
+      ],
+      "pros": [
+        "Acerca el foco a velas bajas o sube para tarros altos Yankee",
+        "Apagado automático 2-4-8 horas evita olvidos nocturnos",
+        "Derrite cera de soja en apenas 15-20 minutos"
+      ],
+      "cons": [
+        "Hay que apretar firme la rosca telescópica",
+        "La pantalla alcanza alta temperatura al 100 %"
+      ],
+      "analysis": "Este formato con mástil telescópico se ha convertido en el referente práctico de Amazon frente a las lámparas fijas. La radiación infrarroja pierde fuerza con la distancia: si tienes un tarro alto de 623 g de Yankee Candle y luego pones una vela baja de Bath & Body Works, una lámpara rígida tarda más de una hora en fundir la segunda. Al poder situar la bombilla a 4 o 6 cm sobre cualquier borde, formas una piscina aromática pareja en veinte minutos en todo tipo de vasos. Su controlador en línea integra dimmer de cuatro intensidades y temporizador de 2, 4 y 8 horas para ofrecer seguridad total sin llama abierta.",
+      "queryES": "lampara calentadora velas altura ajustable temporizador",
+      "queryUS": "candle warmer lamp height adjustable timer"
+    },
+    {
+      "name": "Lámpara Calentadora Base Mármol",
+      "badge": "Mejor Acabado Decorativo",
+      "bestFor": "Mesillas de noche, salones y regalo elegante",
+      "technology": "Halógena GU10 35-50 W con tulipa de cristal estriado",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "38 - 52 € / 35 - 49 $",
+      "keySpecs": [
+        "Base pesada de mármol natural antideslizante",
+        "Tulipa de vidrio ámbar o ahumado plisado",
+        "Dimmer continuo + temporizador 2/4/8 horas"
+      ],
+      "pros": [
+        "Estabilidad superior frente a golpes gracias al peso del mármol",
+        "Luz cálida tamizada ideal como lámpara ambiental nocturna",
+        "Aísla la madera del mueble del calor superior"
+      ],
+      "cons": [
+        "Altura libre fija en torno a 14-15 cm",
+        "Veteado de piedra variable respecto a fotos"
+      ],
+      "analysis": "La lámpara calentadora con base de mármol y tulipa de cristal acanalado destaca por resolver la estabilidad mecánica cuando sostienes tarros pesados llenos de cera líquida. La piedra natural absorbe el peso de la vela y equilibra el brazo superior para prevenir vuelcos accidentales si rozas el mueble. Su tulipa estriada proyecta una luz cálida de unos 2,700 K muy acogedora como lámpara auxiliar nocturna. Con una bombilla GU10 de 50 W al 75 %, funde los primeros 1.5 cm de una vela de tres mechas en unos 25 minutos sin humo ni chisporroteo en mechas WoodWick.",
+      "queryES": "lampara calentadora velas base marmol cristal",
+      "queryUS": "marble base candle warmer lamp fluted glass"
+    },
+    {
+      "name": "Candle Warmers Etc Aurora",
+      "badge": "Marca Original EE. UU.",
+      "bestFor": "Tarros altos clásicos y máxima fiabilidad eléctrica",
+      "technology": "Bombilla halógena específica NP5 de 25 W",
+      "coverageArea": "20 - 28 m²",
+      "priceRange": "36 - 48 € / 32 - 44 $",
+      "keySpecs": [
+        "Espacio libre para tarros de hasta 15.5 cm",
+        "Certificación UL y bajo consumo de 25 W",
+        "Cuerpo metálico tipo linterna vintage"
+      ],
+      "pros": [
+        "Calor suave calibrado que no quema esencias delicadas",
+        "Consumo eléctrico de la mitad que modelos de 50 W",
+        "Estructura rígida duradera sin piezas móviles flojas"
+      ],
+      "cons": [
+        "Sin temporizador automático integrado",
+        "Bombilla NP5 menos común en Europa que la GU10"
+      ],
+      "analysis": "Candle Warmers Etc es el fabricante estadounidense que patentó este formato mucho antes de su auge actual. Su modelo Aurora apuesta por la sencillez eléctrica frente a controladores baratos: emplea una bombilla halógena NP5 de 25 W calibrada para generar una piscina controlada sin volatilizar en exceso las notas altas del perfume. Su arco admite con holgura tarros altos de Yankee Candle y velas Jo Malone o Voluspa, aunque no regula altura. Si priorizas durabilidad mecánica y deseas apagado automático, basta añadir un enchufe inteligente Wi-Fi.",
+      "queryES": "candle warmers etc aurora lamp",
+      "queryUS": "candle warmers etc aurora lamp"
+    },
+    {
+      "name": "Calentador Halógeno Vintage Dimmer",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Escritorios, dormitorios juveniles y primer calentador",
+      "technology": "Halógena GU10 50 W regulable",
+      "coverageArea": "18 - 30 m²",
+      "priceRange": "24 - 34 € / 22 - 30 $",
+      "keySpecs": [
+        "Pantalla metálica negra y base de madera",
+        "Dimmer 4 niveles + timer 2/4/8 horas",
+        "Casquillo universal GU10 hasta 17 cm libres"
+      ],
+      "pros": [
+        "Precio muy económico manteniendo dimmer y timer",
+        "Base con rebaje circular para centrar velas de 8-10 cm",
+        "Repuestos halógenos GU10 fáciles de comprar"
+      ],
+      "cons": [
+        "La madera puede mancharse con salpicaduras de cera",
+        "Base más liviana que las versiones de mármol"
+      ],
+      "analysis": "Los calentadores halógenos de estética industrial con base de madera y tulipa metálica negra ofrecen el acceso más económico a todas las funciones clave de una candle warmer lamp moderna. Por unos treinta euros incluyen casquillo universal GU10 de 50 W, ajuste telescópico vertical hasta 17 cm y temporizador en línea de 2, 4 y 8 horas. Al 75 % del dimmer funde velas de parafina o soja de pared a pared durante toda la sesión sin formar túnel. Recuerda reemplazar siempre la bombilla con otra halógena GU10 y nunca con LED, ya que el LED no emite radiación infrarroja suficiente para derretir cera.",
+      "queryES": "lampara calentadora velas vintage madera dimmer",
+      "queryUS": "vintage candle warmer lamp wood base dimmer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-lampara-calentadora-duplica-vida-velas",
+      "heading": "Por qué una lámpara calentadora duplica la duración de tus velas",
+      "level": 2,
+      "paragraphs": [
+        "Una llama supera los 1,000 °C y quema parte del perfume junto con la cera generando hollín. La bombilla halógena emite calor infrarrojo entre 55 °C y 75 °C que funde toda la capa superior de pared a pared sin combustión ni efecto túnel."
+      ],
+      "callout": {
+        "label": "Halógena GU10 obligatoria (nunca LED)",
+        "text": "Jamás uses bombillas LED GU10 en una lámpara de velas: emiten luz fría sin infrarrojos y no derretirán la cera. Usa halógenas GU10 de 35 W a 50 W."
+      }
+    },
+    {
+      "id": "mantenimiento-cera-cuando-pierde-aroma",
+      "heading": "Qué hacer cuando la capa superior de la vela deja de oler",
+      "level": 2,
+      "paragraphs": [
+        "Tras 4 a 6 sesiones (15-25 horas acumuladas), la capa superior de 1.5 cm agota su fragancia aunque la cera siga ahí. Apaga la lámpara y absorbe con papel o vierte esa fina capa líquida en un envase desechable para descubrir cera aromática fresca debajo."
+      ],
+      "bullets": [
+        "Nunca tires cera líquida por el fregadero porque solidifica en las tuberías.",
+        "Si luego decides encender la mecha con fuego, recórtala a 5 mm."
+      ]
+    },
+    {
+      "id": "dimmer-y-altura-segun-tipo-de-cera",
+      "heading": "Regulación del dimmer y altura según el punto de fusión de la cera",
+      "level": 2,
+      "paragraphs": [
+        "La cera de soja funde alrededor de 50 °C mientras que la parafina refinada y cera de abejas necesitan entre 58 °C y 68 °C. El dimmer y el mástil regulable ajustan la potencia a cada fórmula."
+      ],
+      "table": {
+        "caption": "Ajuste recomendado del dimmer según tipo de cera",
+        "headers": [
+          "Tipo de cera",
+          "Punto de fusión",
+          "Dimmer sugerido",
+          "Distancia foco-cera"
+        ],
+        "rows": [
+          [
+            "Soja pura y coco-soja",
+            "48 - 54 °C",
+            "50 % - 75 %",
+            "5 - 7 cm"
+          ],
+          [
+            "Parafina clásica (Yankee)",
+            "56 - 62 °C",
+            "75 % - 100 %",
+            "4 - 6 cm"
+          ],
+          [
+            "Cera de abejas dura",
+            "62 - 68 °C",
+            "100 % inicial / 75 %",
+            "3 - 5 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-mascotas-y-consumo",
+      "heading": "Seguridad doméstica sin llama, mascotas y consumo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Eliminar el fuego reduce riesgos por cortinas o colas de mascotas y mantiene techos limpios sin hollín. Aun así, sitúa la lámpara lejos de gatos curiosos porque la cera líquida alcanza 65 °C y la tulipa supera 80 °C."
+      ]
+    },
+    {
+      "id": "voltaje-compatible-230v-vs-120v",
+      "heading": "Comprueba el voltaje (230 V vs 120 V) antes de pedir en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "España y la mayoría de Sudamérica usan 220-240 V, mientras que Estados Unidos y México operan a 110-127 V. Verifica siempre la tensión de red en la ficha técnica para no quemar el dimmer ni el foco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu candle warmer lamp ideal",
+    "paragraphs": [
+      "Mide primero tus velas más altas (un tarro grande de Yankee mide unos 14.5 cm sin tapa) y exige casquillo universal GU10 de 50 W, dimmer regulable y temporizador automático de 2/4/8 horas.",
+      "Si alternas tarros altos y velas bajas, la Candle Warmer Lamp Altura Ajustable resulta la más versátil; si buscas peso antirvuelco y presencia decorativa en el salón, la Lámpara Calentadora Base Mármol marca la diferencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda una lámpara calentadora en perfumar la sala?",
+      "answer": "Con bombilla halógena de 50 W a 5 cm de la cera, empieza a fundirse en 10-15 minutos y aromatiza una estancia media en unos 20-25 minutos."
+    },
+    {
+      "question": "¿Por qué enciende la luz pero no derrite la cera?",
+      "answer": "Normalmente porque se instaló una bombilla LED sin calor infrarrojo o porque la vela está a más de 10 cm del foco halógeno en una lámpara sin altura regulable."
+    },
+    {
+      "question": "¿Sirve para velas WoodWick con mecha de madera?",
+      "answer": "Sí, las funde de manera uniforme sin hollín y evita que la mecha se ahogue, aunque al no haber combustión no escucharás el crepitar de la madera."
+    },
+    {
+      "question": "¿Cuánto gasta de luz una halógena de 50 W al mes?",
+      "answer": "Usada 3 horas diarias al 75 % de potencia consume unos 3.4 kWh mensuales, lo que equivale a menos de 0.70 € al mes en electricidad."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-cataliticas",
+    "maison-berger-vs-ashleigh-burwood",
+    "mejores-velas-aromaticas-duraderas",
+    "air-wick-essential-mist"
+  ]
+}

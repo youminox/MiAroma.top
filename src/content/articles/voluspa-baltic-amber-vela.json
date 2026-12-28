@@ -1,0 +1,250 @@
+{
+  "id": 127,
+  "slug": "voluspa-baltic-amber-vela",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Voluspa Baltic Amber: Análisis de la Vela de Cera de Coco",
+  "metaDescription": "Evaluamos la vela de lujo accesible Voluspa Baltic Amber (resina de ámbar, sándalo y orquídea vainilla): combustión limpia y vaso reutilizable.",
+  "primaryKeyword": "voluspa baltic amber",
+  "secondaryKeywords": [
+    "voluspa opiniones",
+    "vela cera de coco lujo",
+    "voluspa japonica amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir voluspa baltic amber en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Voluspa Baltic Amber",
+    "WoodWick Fireside Hourglass",
+    "Yankee Candle Clean Cotton Large Jar"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Vela aromática en mezcla propia de cera de coco y mecha de algodón",
+    "coverage": "20 - 30 m² (formato grande 18 oz / 510 g)",
+    "estimatedMonthlyCost": "12 - 20 €/$ según horas de encendido diario",
+    "petSafety": "Baja emisión de hollín; mantener fuera del alcance de gatos y aves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1600,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Voluspa Baltic Amber es una vela aromática de lujo accesible fabricada en California con una mezcla propia de cera de coco y mecha 100 % algodón libre de ftalatos y parabenos. Su perfil cálido combina resina de ámbar, sándalo, cedro y orquídea vainilla sin resultar empalagoso. En su icónico vaso de cristal repujado de 18 oz (510 g) ofrece hasta 100 horas de combustión muy limpia y uniforme en salones de 20 a 30 m².",
+  "comparisonTable": {
+    "caption": "Voluspa Baltic Amber frente a WoodWick Fireside y Yankee Candle Clean Cotton",
+    "headers": [
+      "Modelo / Criterio",
+      "Tipo de cera y mecha",
+      "Cobertura",
+      "Duración / Formato",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Voluspa Baltic Amber (18 oz)",
+        "Cera de coco; mecha 100 % algodón",
+        "20 - 30 m²",
+        "Hasta 100 h (510 g) / 60 h (255 g)",
+        "Salones cálidos, regalo elegante y combustión limpia"
+      ],
+      [
+        "WoodWick Fireside Hourglass",
+        "Mezcla soja-parafina; mecha de madera",
+        "25 - 35 m²",
+        "110 - 130 h (609 g)",
+        "Ambiente chimenea con crepitar acústico intenso"
+      ],
+      [
+        "Yankee Candle Clean Cotton Large Jar",
+        "Parafina refinada / mezcla soja; algodón",
+        "25 - 40 m²",
+        "110 - 150 h (623 g)",
+        "Máxima proyección fresca y duración por euro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Voluspa Baltic Amber",
+      "badge": "Mejor Combustión en Cera de Coco",
+      "bestFor": "Salones, dormitorios elegantes y regalo con envase decorativo reutilizable",
+      "technology": "Combustión lenta en mezcla cremosa de cera de coco",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "28 - 42 €/$",
+      "keySpecs": [
+        "Cera de coco sin ftalatos, parabenos ni sulfatos",
+        "Vaso de vidrio grueso repujado (colección Japonica)",
+        "Notas de ámbar resinoso, sándalo, cedro y orquídea vainilla",
+        "Autonomía de ~100 h (510 g) o ~60 h (255 g)"
+      ],
+      "pros": [
+        "Combustión limpia con mínimo hollín si se recorta la mecha a 5 mm",
+        "Aroma cálido complejo y sofisticado, menos sintético que la parafina clásica",
+        "Vaso reutilizable con tapa metálica decorativa de alta calidad"
+      ],
+      "cons": [
+        "Proyección olfativa media: no llena lofts diáfanos de más de 40 m²",
+        "Punto de fusión bajo: requiere sesiones mínimas de 2 h para evitar túnel",
+        "Precio por hora superior a velas de gran consumo como Yankee Candle"
+      ],
+      "analysis": "Voluspa Baltic Amber pertenece a la colección Japonica y demuestra por qué la cera de coco marca la diferencia frente a la parafina económica. Al tener un punto de fusión más bajo (48-52 °C), libera las notas de resina de ámbar, sándalo cremoso, cedro seco y orquídea vainilla de forma progresiva sin humo negro ni olor a queroseno. Su vaso grande de 18 oz (510 g) cubre salones de hasta 30 m², mientras que la lata de 4 oz funciona mejor en escritorios o baños.",
+      "queryES": "voluspa baltic amber vela",
+      "queryUS": "voluspa baltic amber candle"
+    },
+    {
+      "name": "WoodWick Fireside Hourglass",
+      "badge": "Mejor Alternativa Amaderada con Sonido",
+      "bestFor": "Noches de otoño e invierno buscando chisporroteo de madera real",
+      "technology": "Vela de soja-parafina con mecha de madera Pluswick",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Formato reloj de arena de 609 g",
+        "Mecha de madera orgánica que crepita al arder",
+        "Notas de ámbar, vetiver y almizcle ahumado",
+        "Hasta 120 horas de combustión"
+      ],
+      "pros": [
+        "Efecto acústico único similar a una chimenea encendida",
+        "Piscina de cera ancha que proyecta con rapidez en salones medios",
+        "Perfil amaderado muy cercano al espíritu cálido de Baltic Amber"
+      ],
+      "cons": [
+        "La mecha de madera genera algo más de ruido y ceniza que el algodón",
+        "Si hay corriente de aire, la llama ancha oscila y consume más rápido"
+      ],
+      "analysis": "Quien duda con Voluspa Baltic Amber por su perfil de ámbar y madera suele valorar también la WoodWick Fireside en formato reloj de arena de 609 g. Su acorde combina ámbar, vetiver y un matiz ligeramente ahumado más marcado que el fondo de vainilla de Voluspa. A cambio de renunciar al vaso repujado artesanal y a la cera de coco pura, aporta una proyección ligeramente mayor en salones de 30 m² y el atractivo sonoro de la mecha Pluswick.",
+      "queryES": "woodwick fireside vela grande",
+      "queryUS": "woodwick fireside large hourglass candle"
+    },
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Mayor Duración y Alcance Económico",
+      "bestFor": "Espacios amplios de hasta 40 m² y aromas limpios de uso diario",
+      "technology": "Vela clásica en tarro de vidrio hermético con mecha de algodón",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "22 - 32 €/$",
+      "keySpecs": [
+        "Tarro grande de 623 g (22 oz)",
+        "Hasta 110-150 horas de encendido",
+        "Perfil fresco de algodón limpio, bergamota y flores blancas",
+        "Tapa de vidrio con aro de silicona"
+      ],
+      "pros": [
+        "Excelente relación coste por hora de aromatización",
+        "Proyección olfativa muy intensa capaz de cubrir estancias amplias",
+        "Amplia disponibilidad y ofertas frecuentes en Amazon ES y US"
+      ],
+      "cons": [
+        "Aroma más lineal y jabonoso frente a la perfumería compleja de Voluspa",
+        "Mayor tendencia a formar túnel o hollín si se apaga antes de fundir los bordes"
+      ],
+      "analysis": "Mientras Voluspa apuesta por la estética botánica y una cera de coco suave, Yankee Candle Clean Cotton juega en la liga de la máxima potencia y longevidad. Con 623 g de peso y más de 110 horas reales de quemado, sale notablemente más barata por hora encendida y perfuma pasillos o salones abiertos de hasta 40 m², aunque su estela de ropa recién lavada es mucho más directa y menos envolvente que el ámbar especiado de Voluspa.",
+      "queryES": "yankee candle clean cotton tarro grande",
+      "queryUS": "yankee candle clean cotton large jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-olfativo-real-voluspa-baltic-amber",
+      "heading": "A qué huele realmente Voluspa Baltic Amber: pirámide olfativa y evolución",
+      "level": 2,
+      "paragraphs": [
+        "Baltic Amber es un clásico de la colección Japonica por su equilibrio entre calidez resinosa y suavidad aterciopelada. Las notas de salida muestran un ámbar dorado seco que da paso en quince minutos a un corazón de sándalo y cedro blanco.",
+        "El fondo de orquídea vainilla redondea las maderas y aporta atmósfera de hotel boutique sin empalagar. En frío ya perfuma al abrir la tapa y en caliente ofrece una proyección media elegante, libre de dolores de cabeza."
+      ],
+      "bullets": [
+        "Salida: resina de ámbar báltico cálida y ligeramente especiada.",
+        "Corazón: sándalo cremoso y virutas de cedro limpio.",
+        "Fondo: orquídea vainilla suave sin exceso de azúcar."
+      ]
+    },
+    {
+      "id": "ventajas-cera-de-coco-y-composicion",
+      "heading": "Cera de coco frente a parafina y soja: por qué quema más limpio",
+      "level": 2,
+      "paragraphs": [
+        "Voluspa formula sus velas con una mezcla patentada a base de aceite de coco prensado en frío (sin ftalatos, parabenos, sulfatos ni pruebas en animales). Desde el punto de vista físico-químico, la cera de coco presenta un punto de fusión más bajo y una estructura molecular muy homogénea que retiene un porcentaje elevado de aceite aromático sin exudar gotitas en la superficie.",
+        "Gracias a esa menor temperatura de fusión, la piscina de cera líquida se forma más rápido que en la parafina dura y genera significativamente menos hollín negro en las paredes del cristal. Al apagarla mediante tapa o apagavelas, apenas queda humo residual."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "La cera de coco se ablanda por encima de 32-35 °C ambientales: no guardes tu Voluspa Baltic Amber junto a radiadores ni bajo sol directo en verano."
+      }
+    },
+    {
+      "id": "formatos-baltic-amber-cual-comprar",
+      "heading": "Qué formato de Baltic Amber elegir: 18 oz, Classic 9 oz, lata o 3 mechas",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual al comprar Voluspa Baltic Amber es fijarse solo en el precio sin mirar el gramaje, pues el mismo diseño Japonica existe en cinco tamaños. Para salones de 20 a 30 m², el formato óptimo por coste por hora es el Large Jar de 18 oz (510 g)."
+      ],
+      "bullets": [
+        "Decorative Tin 4 oz (113 g / ~25 h): perfecta para probar la fragancia o colocar en baños y escritorios.",
+        "Classic Embossed Jar 9 oz (255 g / ~60 h): recomendada para dormitorios de 12 a 18 m².",
+        "Large Embossed Jar 18 oz (510 g / ~100 h): el formato estrella para salones de 20 a 30 m².",
+        "3-Wick Tin 12 oz (340 g / ~40 h): tres mechas para crear piscina completa en solo 45 minutos."
+      ]
+    },
+    {
+      "id": "uso-con-lampara-calentadora-y-cuidado-mecha",
+      "heading": "Cómo evitar el efecto túnel y aprovecharla con lámpara calentadora de velas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la cera de coco funde con facilidad, en el vaso de 18 oz conviene dejar la vela encendida entre 2 y 3 horas en el primer uso para que la cera líquida alcance todo el borde de cristal y no cree memoria de túnel. Recorta la mecha de algodón a 5 mm antes de cada encendido.",
+        "Además, Baltic Amber rinde especialmente bien bajo una lámpara calentadora de velas (top-down halogen warmer): al derretir solo los 2 cm superiores sin llama abierta, el punto de fusión bajo de la cera de coco libera el ámbar y la vainilla en 15 minutos con cero hollín y alargando la vida del aroma."
+      ],
+      "bullets": [
+        "Recorta la bolita carbonizada de la punta a 4-5 mm antes de volver a encender.",
+        "No superes las 4 horas seguidas de combustión para no sobrecalentar el vaso repujado.",
+        "Cuando quede 1 cm de cera, limpia el recipiente con agua caliente y jabón para usarlo como portabrochas o macetero."
+      ]
+    },
+    {
+      "id": "costo-mensual-y-seguridad-hogar",
+      "heading": "Coste mensual real y precauciones con mascotas o alergias",
+      "level": 2,
+      "paragraphs": [
+        "Encender el vaso de 18 oz unas 2 horas diarias da para 45-50 días (15-22 €/$ al mes). Conviene ventilar tras apagarla si convives con gatos, perros sensibles o personas con asma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Compra la Voluspa Baltic Amber en formato Large Jar de 18 oz (510 g) si buscas una vela decorativa de cera de coco con aroma ambarado elegante para habitaciones de 20 a 30 m² o para regalar con acierto seguro.",
+      "Si tu prioridad es llenar salones grandes por debajo de 0,25 €/$ la hora, el tarro gigante Yankee Candle Clean Cotton rinde más tiempo; si te atrae el crepitar de chimenea junto a las notas de ámbar y madera, elige la WoodWick Fireside Hourglass."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Huele mucho la Voluspa Baltic Amber en habitaciones grandes?",
+      "answer": "Su intensidad es media-alta y envolvente, nunca abrumadora. El vaso de 18 oz (510 g) cubre muy bien entre 20 y 30 m²; para salones abiertos de más de 40 m² conviene elegir la versión de 3 o 5 mechas o combinar dos velas."
+    },
+    {
+      "question": "¿Es 100 % cera de soja o cera de coco?",
+      "answer": "Voluspa utiliza una mezcla patentada de cera de coco (coconut wax blend) combinada con una pequeña proporción de otras ceras vegetales refinadas para darle estabilidad estructural, manteniendo cero ftalatos, cero parabenos y cero parafina tradicional."
+    },
+    {
+      "question": "¿Sirve el vaso repujado para usarlo después de gastar la vela?",
+      "answer": "Sí, es uno de sus puntos fuertes. Cuando quede menos de un centímetro de cera en el fondo, vierte agua muy caliente para que la cera flote al solidificarse, retírala y lava el cristal con detergente lavavajillas."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Baltic Amber y Voluspa French Cade Lavender o Santiago Huckleberry?",
+      "answer": "Baltic Amber es cálida, resinosa, amaderada y ligeramente avainillada, ideal para otoño, invierno y noches relajadas. French Cade Lavender es herbal y fresca de madera de enebro, mientras que Santiago Huckleberry es marcadamente frutal y dulce."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "cuidar-velas-mecha-de-madera-woodwick-guia",
+    "air-wick-essential-mist"
+  ]
+}

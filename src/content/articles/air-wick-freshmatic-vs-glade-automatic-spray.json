@@ -1,0 +1,211 @@
+{
+  "id": 263,
+  "slug": "air-wick-freshmatic-vs-glade-automatic-spray",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ambientadores-electricos",
+  "title": "Air Wick Freshmatic Max vs Glade Automatic Spray: Comparativa",
+  "metaDescription": "Enfrentamos los dos dispensadores en aerosol más populares en Amazon: compatibilidad de recambios, intervalos, ruido y costo por día.",
+  "primaryKeyword": "air wick freshmatic vs glade automatic spray",
+  "secondaryKeywords": [
+    "freshmatic o glade automatico",
+    "comparativa sprays automaticos",
+    "recambios compatibles freshmatic glade"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): ayudar al comprador a evaluar y elegir air wick freshmatic vs glade automatic spray en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Air Wick Freshmatic Max",
+    "Glade Automatic Spray"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Dispensador motorizado de aerosol presurizado a pilas",
+    "coverage": "20 - 45 m²",
+    "estimatedMonthlyCost": "2,50 - 5 €/$ al mes en recambios + pilas AA",
+    "petSafety": "Precaución: mantener en estante alto y evitar cerca de aves o gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1280,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Air Wick Freshmatic Max destaca por la enorme disponibilidad de recambios de 250 ml en España y Latinoamérica, disparos enérgicos para salas de hasta 45 m² y packs ahorro muy baratos. El Glade Automatic Spray (269 ml) sobresale por su diseño cónico más discreto, intervalo máximo de 36 minutos y fragancias cálidas intensas. Aunque físicamente comparten tamaño cercano, conviene usar latas de la misma marca para evitar fallos del empujador.",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Air Wick Freshmatic Max vs Glade Automatic Spray",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Air Wick Freshmatic Max",
+        "Aerosol automático (2x AA)",
+        "25 - 45 m²",
+        "Lata 250 ml; 60-70 días en ajuste largo",
+        "Salones amplios, baños y recambios económicos"
+      ],
+      [
+        "Glade Automatic Spray",
+        "Aerosol automático (2x AA)",
+        "20 - 40 m²",
+        "Lata 269 ml; 60 días a 36 min",
+        "Recibidores, estética discreta y aromas dulces"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Air Wick Freshmatic Max",
+      "badge": "Ganador Versatilidad",
+      "bestFor": "Salones, pasillos y baños con recambios muy fáciles de conseguir en ES/Latam",
+      "technology": "Dispensador mecánico temporizado con aerosol de 250 ml",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "12 - 20 €/$ (kit con recambio)",
+      "keySpecs": [
+        "3 intervalos (~9 / 18 / 32 min)",
+        "Botón superior boost manual",
+        "2 pilas alcalinas AA",
+        "Recambios de 250 ml (~2.400 disparos)"
+      ],
+      "pros": [
+        "Amplísimo catálogo de recambios en supermercados y packs Amazon",
+        "Proyección potente capaz de neutralizar olor de baño o tabaco",
+        "Apertura trasera rápida para sustituir la lata en segundos"
+      ],
+      "cons": [
+        "El chasquido del motor y el spray (~55 dB) molestan en dormitorios",
+        "Carcasa plástica algo más voluminosa que Glade",
+        "Botón manual superior poco accesible si va colgado alto"
+      ],
+      "analysis": "El Air Wick Freshmatic Max es el referente indiscutible de los sprays automáticos en España y buena parte de Latinoamérica. Dos pilas AA accionan una leva plástica que presiona la válvula de latas de 250 ml en tres frecuencias (aprox. 9, 18 y 32 minutos). En ajuste largo alcanza entre 60 y 70 días por recambio con un coste imbatible al comprar multipacks de 4 o 6 unidades en Amazon. Sus fragancias frescas tipo Ropa Limpia o Nenuco cubren salones de hasta 45 m², aunque conviene colocarlo fuera del dormitorio por su pico sonoro de ~55 dB durante cada pulverización.",
+      "queryES": "air wick freshmatic max difusor automatico",
+      "queryUS": "air wick freshmatic ultra automatic spray"
+    },
+    {
+      "name": "Glade Automatic Spray",
+      "badge": "Mejor Diseño y Ergonomía",
+      "bestFor": "Quien busca un cuerpo estilizado, intervalo de 36 min y notas cálidas",
+      "technology": "Dispensador motorizado con aerosol de 269 ml (6,2 oz)",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "13 - 22 €/$ (kit con recambio)",
+      "keySpecs": [
+        "Selector 9, 18 y 36 minutos",
+        "Botón frontal/trasero de disparo extra",
+        "Alimentación con 2 pilas AA",
+        "Carcasa cónica apta para pared"
+      ],
+      "pros": [
+        "Silueta cónica más estrecha y fácil de disimular en estantes",
+        "Intervalo de 36 minutos estira más cada lata en salas pequeñas",
+        "Fragancias con alta fijación (Vainilla, Clean Linen, Hawaiian)"
+      ],
+      "cons": [
+        "En España cuesta más hallar packs ahorro que en EE. UU. o México",
+        "Puede humedecer madera si se coloca en baldas bajas",
+        "Leva sensible si se fuerzan latas genéricas más cortas"
+      ],
+      "analysis": "El Glade Automatic Spray de SC Johnson compite de tú a tú con Air Wick apostando por una carcasa cónica más estilizada y un selector preciso de 9, 18 o 36 minutos. Esos cuatro minutos adicionales en el modo económico ayudan a superar los dos meses en baños y recibidores sin cargar demasiado el ambiente. Sus aromas muestran una firma olfativa algo más cálida y envolvente que la media de Freshmatic, además de contar con un botón de disparo manual muy práctico, aunque en Europa resulta ligeramente menos ubicuo en supermercados que su rival directo.",
+      "queryES": "glade automatic spray ambientador automatico",
+      "queryUS": "glade automatic spray starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-disparo-e-intervalos",
+      "heading": "Intervalos reales, botón boost y mecánica de disparo frente a frente",
+      "level": 2,
+      "paragraphs": [
+        "Ambos equipos comparten principio electromecánico: dos pilas AA mueven un pequeño motor con reductora que baja una leva sobre la boquilla de la lata presurizada. No emplean calor ni agua, sino gas propelente para micronizar el perfume.",
+        "Glade marca exactamente 9, 18 y 36 minutos, mientras Air Wick Freshmatic Max ofrece tres escalones en torno a 9, 18 y 32 minutos según generación. Glade resulta más cómodo para disparo manual rápido en el baño."
+      ],
+      "bullets": [
+        "9 minutos: solo útil en baños con mucho tránsito por su alto gasto.",
+        "32-36 minutos: ajuste óptimo doméstico para evitar fatiga olfativa."
+      ]
+    },
+    {
+      "id": "compatibilidad-recambios-air-wick-glade",
+      "heading": "Compatibilidad real entre recambios de Air Wick Freshmatic y Glade",
+      "level": 2,
+      "paragraphs": [
+        "Las latas de Air Wick (250 ml) y Glade (269 ml) comparten diámetro casi idéntico y suelen entrar físicamente en la carcasa contraria. Sin embargo, la altura de la boquilla y el reborde plástico varían entre 1 y 3 milímetros según el lote.",
+        "Una lata Glade suele funcionar aceptablemente dentro de un Freshmatic moderno, pero al colocar un recambio Air Wick en Glade la leva puede quedar corta, disparar al aire o trabar los engranajes consumiendo las pilas."
+      ],
+      "callout": {
+        "label": "Compatibilidad Segura",
+        "text": "Para evitar roturas en la leva del motor, usa cada marca con su propio recambio original o busca latas de marca blanca con anillo adaptador homologado para ambos."
+      }
+    },
+    {
+      "id": "cobertura-intensidad-y-ruido-db",
+      "heading": "Cobertura en m², ruido del disparo en decibelios y fijación",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a la presión del aerosol, ambos cubren entre 20 y 45 m² mucho más rápido que un mikado pasivo. Air Wick proyecta una nube ligeramente más seca en vertical, mientras Glade fija algo más sus notas dulces en pasillos.",
+        "Su punto débil común es la acústica: aunque permanecen a 0 dB entre ciclos, el disparo alcanza entre 52 y 58 dB a un metro durante un segundo, demasiado brusco para dormitorios."
+      ],
+      "bullets": [
+        "Coloca siempre el dispensador por encima de 1,80 metros mirando al centro de la sala.",
+        "Mantén mínimo 60 cm libres frente a cortinas, espejos o madera barnizada."
+      ]
+    },
+    {
+      "id": "gasto-mensual-recambios-y-pilas",
+      "heading": "Costo por día y gasto mensual en recambios y pilas AA",
+      "level": 2,
+      "paragraphs": [
+        "En el intervalo económico (32-36 minutos), una lata supera los 2.200 disparos y rinde unos 55 a 70 días continuos. Comprando packs de 4 o 6 recambios en Amazon (3,50-5 €/$ por lata), el gasto mensual ronda 2,00 a 3,00 €/$ más unos 0,30 €/$ en pilas alcalinas AA cada cinco meses.",
+        "Apagar el dial por la noche antes de dormir o durante las horas en que la vivienda queda vacía duplica la duración de cada bote por encima de cuatro meses. Si además aprovechas recambios estacionales en formato multipack, el coste anual apenas supera los 28-35 €/$ por estancia."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-alergias-y-alternativas",
+      "heading": "Propelentes, seguridad con mascotas y alternativas sin gas",
+      "level": 2,
+      "paragraphs": [
+        "Estos aerosoles dispersan fragancias sintéticas bajo norma IFRA junto a gases propelentes ligeros (como butano y propano) y solventes portadores. En hogares con personas asmáticas, migrañas frecuentes o bebés pequeños, las ráfagas repentinas pueden resultar más irritantes que una difusión suave.",
+        "Con gatos, perros sensibles o aves, coloca el aparato por encima de 1,80 metros para evitar que respiren la nube descendente o sustitúyelo por geles neutralizadores o difusores ultrasónicos diluidos con puerta abierta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige Air Wick Freshmatic Max si buscas encontrar recambios baratos en cualquier supermercado de España o Latinoamérica y prefieres aromas limpios para baño, cocina o salón amplio.",
+      "Elige Glade Automatic Spray si valoras una silueta cónica más estética, el intervalo de 36 minutos para espaciar más las ráfagas y fragancias cálidas con gran fijación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más tiempo, Air Wick Freshmatic o Glade Automatic?",
+      "answer": "El Glade Automatic Spray rinde ligeramente más en ajuste mínimo al espaciar los disparos cada 36 minutos (frente a ~32 minutos de muchos Freshmatic) y contener 269 ml frente a 250 ml, rondando ambos los 60-70 días reales."
+    },
+    {
+      "question": "¿Sirven recambios de marca blanca en estos dispensadores?",
+      "answer": "Sí, muchas marcas blancas fabrican latas compatibles con Freshmatic y algunas con Glade. Revisa siempre la etiqueta de compatibilidad porque un milímetro de diferencia en la boquilla impide accionar la válvula."
+    },
+    {
+      "question": "¿Hacen mucho ruido al disparar automáticamente?",
+      "answer": "Emiten un breve zumbido mecánico seguido del sonido del spray (~55 dB durante un segundo). En baños, pasillos y salones pasan desapercibidos, pero no se recomiendan junto a la cama."
+    },
+    {
+      "question": "¿Qué diferencia hay con el Air Wick Essential Mist?",
+      "answer": "Freshmatic y Glade Automatic emplean latas presurizadas con gas propelente para cubrir salas grandes de golpe; Essential Mist usa frascos sin gas y emite una bruma fría mucho más silenciosa y discreta."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "difusores-inteligentes-pura-guia-marca",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

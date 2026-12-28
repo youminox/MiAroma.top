@@ -1,0 +1,271 @@
+{
+  "id": 243,
+  "slug": "la-casa-de-los-aromas-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "mikados-y-varillas",
+  "title": "La Casa de los Aromas: Mikados, Esencias Hidrosolubles y Sprays",
+  "metaDescription": "Guía completa de la marca española La Casa de los Aromas en Amazon: líneas más intensas, recambios XL y relación calidad-precio.",
+  "primaryKeyword": "la casa de los aromas",
+  "secondaryKeywords": [
+    "la casa de los aromas catalogo",
+    "mejores aromas la casa de los aromas",
+    "la casa de los aromas opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir la casa de los aromas en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "La Casa de los Aromas Mikado Bambú",
+    "La Casa de los Aromas Hidrosoluble",
+    "La Casa de los Aromas Recambio 500ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión capilar con varillas de ratán/fibra y esencias hidrosolubles",
+    "coverage": "10 - 30 m² según formato",
+    "estimatedMonthlyCost": "3 - 6 €/$ al mes con recambios XL",
+    "petSafety": "Fórmulas económicas con base alcohólica o glicol; ventilar en cuartos pequeños"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1495,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Casa de los Aromas es una firma española referente en ambientación económica que destaca en Amazon por el bajo coste por mililitro de sus recambios XL de 500 ml, sus mikados clásicos (Bambú, Dama de Noche o Ropa Limpia) y su gama de esencias hidrosolubles de 50 ml formuladas para mezclarse en difusores ultrasónicos sin dejar película grasa.",
+  "comparisonTable": {
+    "caption": "Comparativa de las líneas principales de La Casa de los Aromas en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Mikado Bambú (50 / 100 / 180 ml)",
+        "Evaporación pasiva por capilaridad",
+        "10 - 20 m²",
+        "4 - 8 semanas según volumen",
+        "Baños, aseos y recibidores"
+      ],
+      [
+        "Esencia Hidrosoluble (50 ml)",
+        "Concentrado soluble en agua para difusor",
+        "15 - 35 m²",
+        "60 - 90 cargas de difusor",
+        "Difusores ultrasónicos y humidificadores"
+      ],
+      [
+        "Recambio Mikado XL (500 ml)",
+        "Botella de recarga para frascos y cañas",
+        "15 - 30 m²",
+        "4 - 5 rellenos de 100 ml (~6 meses)",
+        "Máximo ahorro en toda la vivienda"
+      ],
+      [
+        "Spray Ambiental (250 - 500 ml)",
+        "Pulverización manual sin propelentes",
+        "Hasta 35 m²",
+        "2 - 4 meses de uso puntual",
+        "Cocinas y choque rápido contra olores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "La Casa de los Aromas Mikado Bambú",
+      "badge": "Top Ventas Fresco",
+      "bestFor": "Baños, recibidores y dormitorios de 10 a 20 m²",
+      "technology": "Mikado capilar en vidrio con varillas",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "5 - 12 €/$",
+      "keySpecs": [
+        "Formatos de 50 ml, 100 ml y 180 ml",
+        "Notas verdes acuosas y herbales limpias",
+        "Incluye varillas absorbentes",
+        "Versiones renovadas 0 % alcohol"
+      ],
+      "pros": [
+        "Perfil olfativo limpio que no satura cuartos pequeños",
+        "Precio muy accesible frente a firmas boutique",
+        "Fácil regulación de intensidad quitando varillas"
+      ],
+      "cons": [
+        "Alcance corto en salones diáfanos mayores de 25 m²",
+        "Varillas básicas pierden capilaridad tras 5 semanas",
+        "Evaporación rápida si recibe sol directo"
+      ],
+      "analysis": "El Mikado Bambú encabeza las ventas de La Casa de los Aromas porque resuelve el mantenimiento olfativo de baños y entradas con un aroma verde acuoso que transmite sensación inmediata de limpieza. Frente a perfumes dulces o avainillados que empalagan rápido en cuartos cerrados, su frescura vegetal resulta equilibrada para cualquier época del año. Para aprovechar al máximo el frasco de 100 ml o 180 ml, conviene introducir todas las varillas el primer día, darles la vuelta a las 24 horas y después espaciar el giro cada cinco días para evitar consumo prematuro. Si lo colocas en un baño muy pequeño de 4 o 5 m², deja solo cuatro varillas y lograrás entre seis y ocho semanas de difusión constante por un precio inferior al de cualquier vela aromática.",
+      "queryES": "la casa de los aromas mikado bambu",
+      "queryUS": "la casa de los aromas reed diffuser bamboo"
+    },
+    {
+      "name": "La Casa de los Aromas Hidrosoluble",
+      "badge": "Mejor Para Ultrasónicos",
+      "bestFor": "Difusores ultrasónicos y humidificadores en 15-35 m²",
+      "technology": "Esencia hidrosoluble emulsionada al 100 % en agua",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "5 - 8 €/$",
+      "keySpecs": [
+        "Frasco de 50 ml con gotero dosificador",
+        "Sin película aceitosa en la cubeta",
+        "Aromas: Dama de Noche, Ropa Limpia, Frutos Rojos",
+        "Válido para quemadores cerámicos y agua fría"
+      ],
+      "pros": [
+        "Se disuelve al instante protegiendo el disco piezoeléctrico",
+        "Facilita el aclarado semanal de depósitos plásticos",
+        "Frasco de 50 ml con gran rendimiento por euro"
+      ],
+      "cons": [
+        "No posee propiedades terapéuticas de un aceite esencial puro AEQT",
+        "Aroma más lineal y sintético que un extracto botánico",
+        "Precisa 10-15 gotas para llenar salones de 35 m²"
+      ],
+      "analysis": "Quienes utilizan difusores ultrasónicos a diario para perfumar la casa sin ensuciar la cubeta con aceites densos encuentran en la gama Hidrosoluble de 50 ml una alternativa cómoda y muy económica. Al incorporar solubilizantes seguros para fase acuosa, basta verter de 10 a 15 gotas en 300-500 ml de agua para obtener una bruma homogénea sin gotas flotantes ni residuos pegajosos en el transductor de 2.4 MHz. Aunque no sustituye a un aceite esencial quimiotipado si buscas aromaterapia respiratoria, resulta imbatible para mantener notas familiares como Dama de Noche, Azahar o Ropa Limpia en despachos y salones, rindiendo más de sesenta ciclos completos con un único frasco de apenas seis euros.",
+      "queryES": "la casa de los aromas esencia hidrosoluble",
+      "queryUS": "la casa de los aromas water soluble fragrance oil"
+    },
+    {
+      "name": "La Casa de los Aromas Recambio 500ml",
+      "badge": "Ganador Ahorro XL",
+      "bestFor": "Viviendas con varios mikados que buscan mínimo gasto mensual",
+      "technology": "Botella de recarga líquida gran formato",
+      "coverageArea": "15 - 30 m² (por relleno)",
+      "priceRange": "10 - 15 €/$",
+      "keySpecs": [
+        "Contenido de 500 ml (cinco cargas de 100 ml)",
+        "Aromas: Ropa Limpia, Dama de Noche, Magnolia",
+        "Incluye varillas de repuesto en muchos packs",
+        "Tapón dosificador práctico"
+      ],
+      "pros": [
+        "Reduce cada recarga de 100 ml a unos 2,50 €/$",
+        "Reutiliza tus envases decorativos de vidrio",
+        "Permite reponer líquido en varias habitaciones a la vez"
+      ],
+      "cons": [
+        "Conviene guardar la botella en armario oscuro",
+        "Si no cambias varillas al rellenar pierde intensidad",
+        "Algunos lotes traen solo un juego de cañas"
+      ],
+      "analysis": "La ventaja más clara de La Casa de los Aromas frente a otras marcas de supermercado aparece en sus botellas recambio XL de 500 ml. Mientras un mikado completo de 100 ml cuesta entre 6 y 8 €/$, el formato de medio litro reduce el coste de cada relleno a unos 2,50 €/$ en Amazon. Para que cada recarga rinda igual que un envase nuevo, resulta fundamental lavar y secar por completo tu frasco de cristal antes de verter el perfume nuevo y estrenar siempre varillas limpias. Si reutilizas cañas antiguas, el polvo y los restos secos bloquean los microconductos capilares y reducen drásticamente la proyección de aromas tan populares como Ropa Limpia, Dama de Noche o Mango.",
+      "queryES": "la casa de los aromas recambio mikado 500ml",
+      "queryUS": "la casa de los aromas diffuser refill 500ml"
+    },
+    {
+      "name": "La Casa de los Aromas Spray Ambiental",
+      "badge": "Choque Rápido Olores",
+      "bestFor": "Cocinas, baños y entrada tras cocinar o ventilar",
+      "technology": "Pulverizador manual acuoso sin gas a presión",
+      "coverageArea": "Hasta 35 m²",
+      "priceRange": "4 - 8 €/$",
+      "keySpecs": [
+        "Atomizador de gatillo de 250 a 500 ml",
+        "Sin propelentes inflamables tipo propano",
+        "Dispersión inmediata en aire y textiles",
+        "Fragancias intensas de Azahar o Ropa Limpia"
+      ],
+      "pros": [
+        "Gasto bajo demanda sin consumo continuo 24h",
+        "Pistola pulverizadora cómoda sin olor a gas de aerosol",
+        "Muy económico para cocina y cubos de basura"
+      ],
+      "cons": [
+        "Estela breve de entre 30 y 90 minutos",
+        "Puede humedecer suelos si se apunta hacia abajo",
+        "No reemplaza a un difusor continuo"
+      ],
+      "analysis": "Como refuerzo puntual frente a olores de fritura, humedad o mascotas antes de recibir visitas, el Spray Ambiental con gatillo ofrece una pulverización húmeda fina sin gases propelentes a presión. Dos o tres pulsaciones dirigidas hacia el centro superior de la habitación bastan para limpiar el ambiente durante cerca de una hora con un gasto mínimo. Funciona especialmente bien en referencias frescas como Ropa Limpia, Limón y Azahar o Brisa Marina cerca de la lavandería o el recibidor, cuidando de no pulverizar a corta distancia sobre maderas sin barnizar, pantallas o tejidos delicados de seda.",
+      "queryES": "la casa de los aromas spray ambientador",
+      "queryUS": "la casa de los aromas room spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicionamiento-marca-espana-amazon",
+      "heading": "Quién fabrica La Casa de los Aromas y por qué lidera en precio",
+      "level": 2,
+      "paragraphs": [
+        "Fabricada en España por Jescollection desde Valencia, La Casa de los Aromas domina Amazon en gama económica gracias a aromas reconocibles y botellas XL de recambio difíciles de batir en precio.",
+        "Frente a casas boutique como Boles d'Olor o Rituals, simplifica las pirámides olfativas apostando por notas directas para el uso diario."
+      ],
+      "bullets": [
+        "Gamas clave: Mikados clásicos, Mikado Intense, Esencias Hidrosolubles, Sprays y ambientadores de coche."
+      ]
+    },
+    {
+      "id": "ranking-aromas-mas-duraderos-intensos",
+      "heading": "Los aromas más intensos según cada habitación",
+      "level": 2,
+      "paragraphs": [
+        "Las referencias florales blancas y jabonosas persisten mucho más que los cítricos puros. Dama de Noche y Ropa Limpia encabezan la intensidad; Bambú y Té Verde funcionan mejor en baños; y Frutos Rojos encaja en cuartos juveniles."
+      ],
+      "callout": {
+        "label": "Control de Intensidad",
+        "text": "En aseos menores de 6 m², estrena Dama de Noche con solo 3 o 4 varillas para evitar saturación olfativa."
+      }
+    },
+    {
+      "id": "varillas-fibra-vs-ratan-trucos-duracion",
+      "heading": "Varillas de fibra vs ratán y cómo alargar cada recambio",
+      "level": 2,
+      "paragraphs": [
+        "El ratán natural ofrece una difusión suave, mientras las fibras prensadas resisten mejor líquidos densos sin taponarse. Al rellenar con la garrafa de 500 ml, cambia siempre las varillas viejas y llena el frasco solo hasta tres cuartos para frenar la evaporación."
+      ]
+    },
+    {
+      "id": "hidrosolubles-vs-aceites-esenciales-puros",
+      "heading": "Esencias hidrosolubles vs aceites esenciales puros",
+      "level": 2,
+      "paragraphs": [
+        "Las esencias hidrosolubles de 50 ml combinan fragancia aromática con un solubilizante seguro para agua fría, evitando películas grasas en el transductor ultrasónico, pero carecen de acción fitoterápica de un aceite esencial puro AEQT."
+      ]
+    },
+    {
+      "id": "costo-mensual-comparado-alternativas",
+      "heading": "Costo mensual comparado: La Casa de los Aromas vs Cristalinas y Rituals",
+      "level": 2,
+      "paragraphs": [
+        "Usando el recambio de 500 ml (100 ml cada 5 semanas), el gasto mensual ronda los 2,20-3,00 €/$ por estancia. Cristalinas cuesta entre 4 y 6 €/$ al mes y Rituals sube a 10-14 €/$ mensuales con perfumería más compleja."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar La Casa de los Aromas",
+    "paragraphs": [
+      "Para probar la firma en un baño o entrada, elige el Mikado Bambú o Ropa Limpia de 100-180 ml; si ya tienes varios frascos en casa, pasa directo al Recambio XL de 500 ml junto a un paquete de varillas nuevas.",
+      "Si prefieres difusor ultrasónico eléctrico sin manchas en la cubeta, la línea Hidrosoluble de 50 ml ofrece la mejor relación duración-precio del catálogo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un mikado de 100 ml de La Casa de los Aromas?",
+      "answer": "A temperatura interior estándar (20-23 °C) con un volteo semanal, dura entre 4 y 6 semanas. Cerca de radiadores o ventanas abiertas puede agotarse en unas 3 semanas."
+    },
+    {
+      "question": "¿Las esencias hidrosolubles dañan el difusor ultrasónico?",
+      "answer": "No. Están formuladas para mezclarse completamente con el agua sin dejar aceites espesos sobre el disco piezoeléctrico; basta aclarar la cubeta una vez por semana."
+    },
+    {
+      "question": "¿Cuáles son los aromas que más huelen de la marca?",
+      "answer": "Dama de Noche, Ropa Limpia, Frutos Rojos y las versiones Mikado Intense (como Cedro o Jazmín) ofrecen mayor alcance que las notas cítricas suaves."
+    },
+    {
+      "question": "¿Tienen alcohol los mikados de La Casa de los Aromas?",
+      "answer": "Algunas gamas clásicas emplean base hidroalcohólica para acelerar la subida capilar, mientras que sus líneas renovadas ya especifican fórmula 0 % alcohol de evaporación progresiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "como-hacer-saquitos-de-lavanda-y-cedro-armarios",
+    "air-wick-essential-mist"
+  ]
+}

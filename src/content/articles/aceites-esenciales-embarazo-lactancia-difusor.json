@@ -1,0 +1,250 @@
+{
+  "id": 38,
+  "slug": "aceites-esenciales-embarazo-lactancia-difusor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Uso de Difusores y Aceites Esenciales en el Embarazo y Lactancia",
+  "metaDescription": "Qué fragancias resultan suaves en difusión ambiental durante el embarazo, qué aceites evitar por precaución y cómo ventilar estancias.",
+  "primaryKeyword": "aceites esenciales en el embarazo difusor",
+  "secondaryKeywords": [
+    "ambientadores seguros embarazadas",
+    "difusor embarazo primer trimestre",
+    "aromas suaves gestacion"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites esenciales en el embarazo difusor\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Lavanda AEQT",
+    "Vitruvi Stone Diffuser"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico diluido (2.4 MHz) con agua",
+    "coverage": "20 - 35 m² con ventilación cruzada",
+    "estimatedMonthlyCost": "5 - 12 €/$ en AEQT certificados",
+    "petSafety": "Precaución según mascota; evitar difusión continua"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Durante el embarazo y la lactancia, la difusión ambiental es más segura en sesiones breves de 15 a 20 minutos usando un difusor ultrasónico con agua, a partir del segundo trimestre y con 2 a 3 gotas de aceites esenciales quimiotipados (AEQT) suaves como lavanda verdadera, mandarina roja o manzanilla romana. Evita el primer trimestre por precaución, descarta cetonas o fenoles y ventila siempre la habitación.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de aceites esenciales en difusión durante gestación y lactancia",
+    "headers": [
+      "Aceite / Formato",
+      "Periodo recomendado",
+      "Moléculas clave",
+      "Dosis máx. (200 ml)",
+      "Precaución"
+    ],
+    "rows": [
+      [
+        "Lavanda verdadera (L. angustifolia)",
+        "2.º, 3.º y lactancia",
+        "Linalol, acetato linalilo",
+        "2 - 3 gotas",
+        "No confundir con lavandín"
+      ],
+      [
+        "Mandarina roja / Naranja dulce",
+        "2.º, 3.º y puntual",
+        "Limoneno",
+        "2 - 3 gotas",
+        "Solo difusión ambiental"
+      ],
+      [
+        "Manzanilla romana",
+        "2.º, 3.º y lactancia",
+        "Ésteres alifáticos",
+        "1 - 2 gotas",
+        "Estancias >= 18 m²"
+      ],
+      [
+        "Menta piperita / Eucalipto globulus",
+        "Evitar con bebés",
+        "Mentol, 1,8-cineol",
+        "0 gotas",
+        "Irrita vías aéreas infantiles"
+      ],
+      [
+        "Salvia, Romero alcanfor, Clavo, Canela",
+        "Prohibidos gestación",
+        "Tuyona, alcanfor, eugenol",
+        "0 gotas",
+        "Riesgo neurotóxico / uterotónico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Lavanda Verdadera AEQT",
+      "badge": "Pureza Quimiotipada AEQT",
+      "bestFor": "Difusión nocturna suave desde el segundo trimestre",
+      "technology": "Aceite esencial quimiotipado 100 % puro",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "8 - 14 €/$",
+      "keySpecs": [
+        "Lavandula angustifolia certificada",
+        "Rico en linalol y acetato linalilo",
+        "Frasco vidrio ámbar 10 ml",
+        "Cuentagotas de precisión"
+      ],
+      "pros": [
+        "Quimiotipo verificado sin alcanfor elevado",
+        "Sin ftalatos ni disolventes",
+        "Perfil floral suave"
+      ],
+      "cons": [
+        "No aplicar puro sobre la piel",
+        "Respetar límite de 2-3 gotas"
+      ],
+      "analysis": "En gestación, confundir la lavanda verdadera (Lavandula angustifolia) con el lavandín introduce hasta un 10 % de alcanfor en el aire. Pranarôm especifica especie botánica y quimiotipo AEQT por lote, garantizando ésteres calmantes sin cetonas agresivas. Dos gotas en 200 ml bastan para perfumar un dormitorio de 20 m² durante 15 minutos sin provocar náuseas.",
+      "queryES": "Pranarom Lavanda Verdadera AEQT aceite esencial",
+      "queryUS": "Pranarom Lavender essential oil pure"
+    },
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Cerámica y Modo Intermitente",
+      "bestFor": "Dosificación mínima en dormitorios y lactancia",
+      "technology": "Ultrasónico 2.4 MHz sin BPA",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Cubierta cerámica mate",
+        "Depósito 90 ml",
+        "Modo 4 h continuo / 8 h intermitente",
+        "Apagado automático"
+      ],
+      "pros": [
+        "Bruma fina que no humedece en exceso",
+        "Modo intermitente espacia el aroma",
+        "Limpieza sencilla del disco"
+      ],
+      "cons": [
+        "Precio superior a modelos plásticos",
+        "Capacidad contenida de 90 ml"
+      ],
+      "analysis": "Con hiperosmia gestacional o un recién nacido en casa, un difusor potente satura la sala enseguida. El Vitruvi Stone Diffuser vibra a 2.4 MHz generando una columna fina y silenciosa; su modo intermitente pausa la salida de vapor y su depósito de 90 ml admite dosis mínimas de una gota diluida en agua filtrada.",
+      "queryES": "Vitruvi Stone Diffuser difusor ceramica",
+      "queryUS": "Vitruvi Stone Diffuser ultrasonic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cambios-olfativos-y-absorcion-respiratoria",
+      "heading": "Hiperosmia en el embarazo y absorción de moléculas volátiles",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras doce semanas de gestación, el ascenso hormonal agudiza el olfato (hiperosmia), haciendo que aromas cotidianos desencadenen náuseas o cefaleas en segundos.",
+        "La difusión introduce compuestos volátiles de bajo peso molecular (< 500 daltons) desde los alvéolos pulmonares hacia el torrente sanguíneo. Aunque la dosis ambiental es menor que la tópica, estas moléculas liposolubles pueden cruzar la barrera placentaria o pasar en trazas a la leche materna."
+      ],
+      "bullets": [
+        "Primer trimestre (semanas 1-12): evita la difusión diaria; prioriza ventilación natural.",
+        "Segundo y tercer trimestre: sesiones breves con aceites AEQT suaves muy diluidos.",
+        "Lactancia: evita fragancias intensas cerca del pecho para no interferir con el reconocimiento olfativo del bebé."
+      ],
+      "callout": {
+        "label": "Criterio Clínico",
+        "text": "Ante embarazo de riesgo, asma o dudas médicas, consulta con tu obstetra o matrona antes de difundir aceites."
+      }
+    },
+    {
+      "id": "aceites-prohibidos-vs-suaves-aeqt",
+      "heading": "Aceites a evitar por completo y opciones con mejor tolerancia",
+      "level": 2,
+      "paragraphs": [
+        "Exige siempre aceites quimiotipados (AEQT) conforme a normas IFRA y descarta ambientadores sintéticos con ftalatos, almizcles artificiales o propelentes. En fitoterapia clínica se excluyen aceites ricos en cetonas neurotóxicas (tuyona, pulegona, alcanfor) y fenoles cáusticos (eugenol, timol).",
+        "Por el contrario, ciertos cítricos prensados en frío y florales ricos en ésteres ofrecen buena tolerancia ambiental dosificados con moderación."
+      ],
+      "bullets": [
+        "Prohibidos en gestación: salvia oficial, poleo menta, tuya, hisopo, canela corteza, clavo, orégano, albahaca exótica, romero alcanfor y gaulteria.",
+        "Precaución en lactancia: menta piperita y salvia pueden reducir la secreción láctea; eucalipto globulus y romero cineol no deben usarse cerca de menores de 3 años.",
+        "Opciones suaves: mandarina roja, naranja dulce, limón, lavanda verdadera y manzanilla romana."
+      ]
+    },
+    {
+      "id": "elegir-tecnologia-difusion-segura",
+      "heading": "Ultrasónico con agua frente a nebulizadores puros, velas y enchufables",
+      "level": 2,
+      "paragraphs": [
+        "Un nebulizador de aire frío por efecto Venturi atomiza aceite puro al 100 % en partículas de 1 a 3 micras, saturando el aire en minutos; no es recomendable en embarazo ni lactancia.",
+        "El difusor ultrasónico (2.4 MHz) dispersa un 99 % de agua y menos del 1 % de aceite. Descarta también velas de parafina e inciensos por su emisión de hollín, benceno y partículas PM2.5."
+      ],
+      "bullets": [
+        "Ultrasónico con agua: dilución segura y apagado automático.",
+        "Cerámica porosa sin calor: opción pasiva ideal con 1 gota lejos de la cuna.",
+        "Enchufables térmicos: desaconsejados por su emisión continua de disolventes."
+      ]
+    },
+    {
+      "id": "protocolo-dosificacion-y-ventilacion",
+      "heading": "Protocolo práctico: dosis, tiempos y ventilación cruzada",
+      "level": 2,
+      "paragraphs": [
+        "Añade entre 1 y 3 gotas de aceite AEQT por cada 200 ml de agua fría en estancias de 20 a 30 m². Programa sesiones de 15 a 20 minutos y apaga el equipo antes de acostarte.",
+        "Ventila con ventana entreabierta durante 10 minutos tras cada ciclo para renovar el oxígeno y evitar acumulación en textiles."
+      ],
+      "bullets": [
+        "Frecuencia: máximo 1 o 2 sesiones breves al día, nunca toda la noche.",
+        "Limpieza semanal: vacía el vaso tras cada uso y limpia el transductor con vinagre blanco diluido para evitar moho.",
+        "Posparto: difunde cuando el recién nacido esté en otra sala y espera 30 minutos tras ventilar."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si el aroma se percibe intenso al entrar en la sala, reduce la dosis a la mitad o usa modo intermitente."
+      }
+    },
+    {
+      "id": "alternativas-sin-aceites-para-malos-olores",
+      "heading": "Alternativas sin aroma para neutralizar olores si tienes náuseas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando las náuseas vuelven molesto cualquier perfume, conviene adsorber los malos olores sin emitir compuestos volátiles al aire.",
+        "El carbón activo de bambú, el bicarbonato sódico en cubos de pañales y los purificadores HEPA H13 con carbón activado eliminan olores orgánicos sin fragancia."
+      ],
+      "bullets": [
+        "Ventilación cruzada matutina de 15 minutos.",
+        "Saquitos de carbón activo regenerables al sol cada mes.",
+        "Hidrolatos florales suaves sin alcohol como bruma textil puntual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir difusores y frascos",
+    "paragraphs": [
+      "Verifica en el frasco el nombre botánico en latín, la parte destilada y el quimiotipo AEQT bajo estándar IFRA. En el equipo, prioriza depósitos sin BPA o cerámica con temporizador automático."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un difusor en el primer trimestre de embarazo?",
+      "answer": "Por precaución médica se aconseja evitar la difusión diaria durante las primeras 12 semanas. Ante náuseas leves, resulta más prudente oler puntualmente un pañuelo con una gota de limón al aire libre y priorizar la ventilación."
+    },
+    {
+      "question": "¿Qué aromas alivian mejor las náuseas sin irritar?",
+      "answer": "A partir del segundo trimestre suelen tolerarse bien el limón (Citrus limon) y la mandarina roja en dosis de 1 a 2 gotas en 200 ml de agua, siempre en ciclos cortos de 15 minutos."
+    },
+    {
+      "question": "¿Puedo dormir con el difusor encendido toda la noche?",
+      "answer": "No. Ocho horas continuas elevan la humedad ambiental y mantienen una exposición respiratoria innecesaria. Enciéndelo 20 minutos antes de acostarte, ventila y apágalo antes de dormir."
+    },
+    {
+      "question": "¿Es seguro difundir aceites mientras doy el pecho?",
+      "answer": "Durante la lactancia es mejor difundir en salas ventiladas sin el bebé presente, evitando menta piperita, eucalipto globulus y alcanfor, ya que el lactante necesita reconocer el olor natural materno."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromatizacion-para-personas-con-asma-alergias-migranas",
+    "como-hacer-que-tu-casa-huela-a-hotel-cinco-estrellas",
+    "air-wick-essential-mist"
+  ]
+}

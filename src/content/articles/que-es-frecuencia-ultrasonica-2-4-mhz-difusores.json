@@ -1,0 +1,206 @@
+{
+  "id": 232,
+  "slug": "que-es-frecuencia-ultrasonica-2-4-mhz-difusores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Frecuencia 2.4 MHz vs 1.7 MHz en Difusores: Por Qué Importa la Bruma",
+  "metaDescription": "Cómo influye la frecuencia del disco piezoeléctrico en el tamaño de la microgota, la flotabilidad del aroma y que no moje superficies.",
+  "primaryKeyword": "frecuencia ultrasonica 2.4 mhz difusor",
+  "secondaryKeywords": [
+    "como funciona difusor ultrasonico",
+    "tecnologia 2.4 mhz aromaterapia",
+    "bruma ultrafina difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"frecuencia ultrasonica 2.4 mhz difusor\" en español.",
+  "amazonBrandsModels": [
+    "Stadler Form Jasmine",
+    "Vitruvi Stone Diffuser"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor piezoeléctrico cerámico de 2.4 MHz frente a 1.7 MHz",
+    "coverage": "15 - 35 m² con microgotas de 1 a 5 micras",
+    "estimatedMonthlyCost": "1 - 3 €/$ en electricidad y agua filtrada",
+    "petSafety": "Bruma fría sin calor; evitar aceites tóxicos en cuartos cerrados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1055,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un difusor ultrasónico de 2.4 MHz hace vibrar su disco cerámico piezoeléctrico 2,4 millones de veces por segundo, rompiendo el agua y el aceite esencial en microgotas de 1 a 5 micras. Frente a los módulos de 1.7 MHz usados en humidificadores de gran caudal (gotas de 5 a 10 micras), la frecuencia de 2.4 MHz genera una bruma más ligera que flota mucho más tiempo sin mojar el mobiliario.",
+  "comparisonTable": {
+    "caption": "Diferencias físicas entre transductores de 2.4 MHz y 1.7 MHz",
+    "headers": [
+      "Parámetro técnico",
+      "Frecuencia 2.4 MHz",
+      "Frecuencia 1.7 MHz"
+    ],
+    "rows": [
+      [
+        "Oscilaciones/s",
+        "2.400.000 ciclos/s",
+        "1.700.000 ciclos/s"
+      ],
+      [
+        "Diámetro de microgota",
+        "1 - 5 micras (bruma ligera)",
+        "5 - 10 micras (bruma densa)"
+      ],
+      [
+        "Flotabilidad aérea",
+        "Alta; se dispersa rápido",
+        "Media-baja; precipita antes"
+      ],
+      [
+        "Humedad sobre la mesa",
+        "Muy baja en uso normal",
+        "Mayor condensación alrededor"
+      ],
+      [
+        "Uso habitual",
+        "Difusores aroma (100 - 500 ml)",
+        "Humidificadores (2 - 6 litros)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stadler Form Jasmine",
+      "badge": "Bruma Seca 2.4 MHz",
+      "bestFor": "Escritorios y mesas sensibles a la humedad",
+      "technology": "Ultrasónico 2.4 MHz con modo intervalo 10/20 min",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Depósito de 100 ml",
+        "Modo intervalo 10 min on / 20 min off",
+        "Nivel sonoro inferior a 26 dB"
+      ],
+      "pros": [
+        "Bruma fina que se disipa sin mojar papeles",
+        "El modo intervalo evita saturar cuartos pequeños"
+      ],
+      "cons": [
+        "Depósito limitado a 100 ml",
+        "Sin aplicación Wi-Fi"
+      ],
+      "analysis": "El Stadler Form Jasmine aprovecha un transductor de 2.4 MHz bien calibrado junto con una chimenea estrecha que impulsa microgotas finas hacia arriba antes de precipitar. Su modo intermitente (10 minutos activo, 20 en pausa) permite perfumar despachos o dormitorios de hasta 25 m² manteniendo limpia y seca la superficie de madera donde descansa.",
+      "queryES": "stadler form jasmine difusor aromas",
+      "queryUS": "stadler form jasmine aroma diffuser"
+    },
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Diseño Cerámico 2.4 MHz",
+      "bestFor": "Salones que priorizan dispersión limpia y estética",
+      "technology": "Ultrasónico 2.4 MHz con cubierta de porcelana mate",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Carcasa exterior de cerámica mate",
+        "Depósito de 90 ml con apagado automático",
+        "Modo continuo (4 h) e intermitente (8 h)"
+      ],
+      "pros": [
+        "Niebla uniforme que respeta notas altas de aceites",
+        "Acabado cerámico sobrio y muy silencioso"
+      ],
+      "cons": [
+        "Precio elevado para 90 ml de capacidad",
+        "Requiere cuidado al apoyar la tapa cerámica"
+      ],
+      "analysis": "Vitruvi Stone Diffuser combina porcelana artesanal con cavitación fría a 2.4 MHz enfocada exclusivamente en aceites esenciales puros. Aunque su consumo de agua ronda apenas 20-25 ml/h, el pequeño tamaño de gota hace que la fragancia flote con soltura por estancias de hasta 30 m² sin condensarse alrededor de la base.",
+      "queryES": "vitruvi stone difusor ceramica",
+      "queryUS": "vitruvi stone diffuser ceramic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-disco-piezoelectrico",
+      "heading": "Cómo genera la niebla un disco piezoeléctrico ultrasónico",
+      "level": 2,
+      "paragraphs": [
+        "En la base de la cubeta de todo difusor ultrasónico se aloja un pequeño disco cerámico piezoeléctrico. Cuando la placa electrónica aplica corriente alterna de alta frecuencia, ese cristal se expande y contrae mecánicamente millones de veces por segundo.",
+        "La vibración atraviesa el agua creando ondas de presión acústica que producen cavitación capilar en la superficie: crestas microscópicas colapsan y liberan gotículas suspendidas junto con el aceite esencial flotante, sin necesidad de resistencias térmicas que degraden los ésteres y monoterpenos."
+      ],
+      "bullets": [
+        "Temperatura neutra: el agua apenas sube 1-2 °C por fricción.",
+        "A mayor frecuencia, menor longitud de onda capilar y gota más pequeña."
+      ]
+    },
+    {
+      "id": "por-que-2-4-mhz-gana-en-aromaterapia",
+      "heading": "Por qué 2.4 MHz supera a 1.7 MHz al difundir aceites esenciales",
+      "level": 2,
+      "paragraphs": [
+        "Según la ley de Stokes, la velocidad de caída de una partícula en el aire crece de forma cuadrática con su diámetro. Una microgota de 2-3 micras salida de un módulo de 2.4 MHz pesa casi diez veces menos que una gota de 6 micras generada a 1.7 MHz, por lo que las corrientes térmicas de la habitación la mantienen en suspensión.",
+        "Los humidificadores grandes usan 1.7 MHz porque mueven más caudal de agua (250-400 ml/h) para subir la humedad relativa rápido, pero si les añades perfume buena parte cae cerca del aparato dejando cercos húmedos."
+      ],
+      "callout": {
+        "label": "Regla Práctica",
+        "text": "Para subir la humedad de un cuarto seco necesitas un humidificador (1.7 MHz o evaporativo); para perfumar con aceites sin mojar la mesa, elige un difusor de 2.4 MHz."
+      }
+    },
+    {
+      "id": "papel-del-ventilador-y-chimenea",
+      "heading": "El ventilador interno y la geometría de la chimenea",
+      "level": 2,
+      "paragraphs": [
+        "Un buen transductor de 2.4 MHz rinde mal si falla el flujo de aire. El ventilador radial de la base empuja la bruma hacia arriba; si sopla con poca fuerza, las microgotas chocan dentro de la cámara (coalescencia) y forman gotas pesadas que caen alrededor.",
+        "Una chimenea cónica bien diseñada actúa como separador inercial: retiene las gotas gruesas en las paredes internas para que vuelvan al depósito y expulsa únicamente el aerosol fino."
+      ],
+      "bullets": [
+        "Respeta siempre la línea MAX del depósito: el exceso de agua amortigua la onda acústica.",
+        "No pegues el difusor a cortinas o paredes donde el chorro vertical condense."
+      ]
+    },
+    {
+      "id": "desgaste-cal-y-mantenimiento-transductor",
+      "heading": "Cómo la cal y los aceites espesos frenan los 2.4 MHz",
+      "level": 2,
+      "paragraphs": [
+        "El agua dura deposita carbonato cálcico sobre el disco cerámico, creando una costra que amortigua la vibración mecánica, reduce la columna de bruma y recalienta la base. Aceites muy resinosos como vetiver o benjuí también forman película si no se limpian.",
+        "Usa agua filtrada de mineralización débil y limpia el disco cada semana con un bastoncillo humedecido en vinagre blanco o alcohol isopropílico, sin raspar nunca con metal."
+      ]
+    },
+    {
+      "id": "comparativa-con-nebulizadores-sin-agua",
+      "heading": "2.4 MHz con agua vs nebulizador de aire frío sin agua",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico de 2.4 MHz siempre pulveriza agua acompañada de unas gotas de aceite esencial (3 a 8 gotas por cada 100 ml), ofreciendo un uso económico y agradable en hogares. Cuando necesites perfumar locales de 60-100 m² sin aportar humedad alguna, la alternativa superior es un nebulizador por efecto Venturi que atomiza aceite puro en seco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si un difusor es de 2.4 MHz si no figura en la caja?",
+      "answer": "La capacidad y el caudal suelen indicarlo: casi todos los difusores dedicados de 90 a 500 ml con consumos de 15-35 ml/h operan a 2.4 MHz, mientras que los humidificadores de 2 a 5 litros (más de 200 ml/h) suelen usar 1.7 MHz."
+    },
+    {
+      "question": "¿Puede un difusor de 2.4 MHz estropear muebles de madera?",
+      "answer": "En condiciones normales la bruma se evapora antes de posarse, pero si llenas por encima del límite MAX o lo colocas en una esquina fría sin circulación de aire puede condensar. Usa un posavasos protector."
+    },
+    {
+      "question": "¿Afecta la frecuencia de 2.4 MHz a perros o gatos?",
+      "answer": "No. El oído de perros (~45 kHz) y gatos (~64 kHz) queda muy lejos de los 2.400 kHz de oscilación del disco; solo perciben el suave rumor del agua y del ventilador."
+    },
+    {
+      "question": "¿Por qué deja de salir niebla tras unos meses de uso?",
+      "answer": "En la mayoría de los casos el disco piezoeléctrico acumula cal o resina que frena su vibración. Aplica vinagre blanco diluido 10 minutos, limpia suavemente con algodón y prueba con agua filtrada."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "vitruvi-stay-diffuser",
+    "air-wick-essential-mist"
+  ]
+}

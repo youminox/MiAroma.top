@@ -1,0 +1,206 @@
+{
+  "id": 224,
+  "slug": "como-hacer-bruma-de-almohada-casera-segura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Cómo Hacer una Bruma de Almohada Casera que No Manche las Sábanas",
+  "metaDescription": "Proporción exacta de agua destilada, solubilizante o alcohol neutro y 10 gotas de lavanda/manzanilla para pulverizar sobre ropa de cama.",
+  "primaryKeyword": "como hacer bruma de almohada casera",
+  "secondaryKeywords": [
+    "spray almohada lavanda receta",
+    "perfume sabanas casero",
+    "bruma textil no mancha"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como hacer bruma de almohada casera\" en español.",
+  "amazonBrandsModels": [
+    "Puressentiel Spray Sueño",
+    "Pranarôm Lavanda AEQT"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Emulsión hidroalcohólica o con solubilizante vegetal (0,5 % - 1 % AEQT)",
+    "coverage": "Aplicación textil directa a 30-40 cm",
+    "estimatedMonthlyCost": "1 - 3 €/$ por frasco de 100 ml",
+    "petSafety": "No rociar camas donde duerman gatos; esperar secado completo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1001,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar 100 ml de bruma de almohada casera sin manchar las sábanas mezcla 75 ml de agua destilada, 25 ml de alcohol neutro (etanol de 70°-96° o vodka puro) —o un solubilizante tipo Solubol en proporción 1:4— y 10 a 15 gotas de aceites esenciales claros como lavanda verdadera y manzanilla romana. Sin alcohol ni solubilizante, el aceite flota en el agua y deja cercos grasos en el algodón.",
+  "comparisonTable": {
+    "caption": "Fórmulas de bruma de almohada para 100 ml según dispersante",
+    "headers": [
+      "Fórmula (100 ml)",
+      "Base acuosa",
+      "Dispersante",
+      "Aceite esencial",
+      "Mancha y duración"
+    ],
+    "rows": [
+      [
+        "Hidroalcohólica",
+        "75 ml agua destilada",
+        "25 ml etanol 96° o vodka",
+        "10 - 15 gotas claras",
+        "Sin cerco; dura 3-6 meses"
+      ],
+      [
+        "Sin alcohol (Solubol)",
+        "97 ml agua destilada",
+        "40-60 gotas Solubol (1:4)",
+        "10 - 15 gotas claras",
+        "Sin alcohol; dura 3-4 semanas"
+      ],
+      [
+        "Solo agua + aceite",
+        "100 ml agua",
+        "Ninguno (inmiscible)",
+        "10 gotas flotando",
+        "Mancha tela y cría bacterias"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Base Esencial Segura",
+      "bestFor": "Preparar brumas textiles caseras limpias y económicas",
+      "technology": "Aceite esencial 100 % puro Lavandula angustifolia",
+      "coverageArea": "Rinde ~15 frascos de 100 ml",
+      "priceRange": "9 - 15 €/$ (10 ml)",
+      "keySpecs": [
+        "Color muy pálido que no tiñe fundas",
+        "Quimiotipo linalol / acetato de linalilo",
+        "Gotero preciso calibrado"
+      ],
+      "pros": [
+        "Sin pigmentos oscuros ni resinas espesas",
+        "Menos de 1 €/$ de aceite por cada 100 ml de bruma"
+      ],
+      "cons": [
+        "Exige comprar aparte frasco ámbar y alcohol o solubilizante",
+        "Conviene agitar el bote antes de pulverizar"
+      ],
+      "analysis": "La pureza del aceite decide si la bruma mancha. Pranarôm Lavanda Oficinal AEQT es casi incoloro, carece de resinas pesadas y aporta ésteres suaves adecuados para textiles. Con un frasco de 10 ml preparas más de quince sprays de 100 ml gastando céntimos por aplicación.",
+      "queryES": "pranarom lavanda oficinal aceite esencial aeqt",
+      "queryUS": "pranarom true lavender essential oil organic"
+    },
+    {
+      "name": "Puressentiel Spray Sueño",
+      "badge": "Opción Lista sin Mezclar",
+      "bestFor": "Quienes buscan bruma comercial estabilizada lista para usar",
+      "technology": "Spray con 12 aceites esenciales sin gas propelente",
+      "coverageArea": "60 - 120 noches",
+      "priceRange": "13 - 22 €/$",
+      "keySpecs": [
+        "Fórmula vegetal sin cercos en algodón",
+        "Sin colorantes ni propelentes",
+        "Uso directo a 30-40 cm"
+      ],
+      "pros": [
+        "Estabilidad garantizada más de un año",
+        "Mezcla compleja de 12 aceites lista al momento"
+      ],
+      "cons": [
+        "Mayor precio por mililitro que la versión casera",
+        "Concentración fija no personalizable"
+      ],
+      "analysis": "Si no quieres comprar etanol neutro, vidrio topacio ni solubilizantes, Puressentiel Spray Sueño aplica el mismo principio técnico listo para usar. Su base vegetal volatiliza rápido sobre el aire y las sábanas evitando humedad residual si rocías a distancia.",
+      "queryES": "puressentiel spray sueno descanso 12 aceites",
+      "queryUS": "puressentiel rest and relax air spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-agua-y-aceite-manchan-sabanas",
+      "heading": "Por qué mezclar solo agua y aceite esencial arruina la ropa de cama",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales son lipófilos y no se disuelven en agua por mucho que agites el envase: el tubo pulverizador acaba aspirando agua por un lado y gotas concentradas de aceite por otro.",
+        "Cuando esas microgotas puras caen sobre algodón blanco, lino o seda, dejan cercos grasos difíciles de quitar y pueden irritar mejillas u ojos al apoyar la cara."
+      ],
+      "bullets": [
+        "Nunca añadas aceites vegetales (almendras, coco o jojoba) en sprays textiles: engrasan las sábanas."
+      ]
+    },
+    {
+      "id": "receta-paso-a-paso-100-ml-sin-cercos",
+      "heading": "Receta exacta para 100 ml de bruma nocturna (dilución 0,5-0,8 %)",
+      "level": 2,
+      "paragraphs": [
+        "Para dispersar el aceite esencial de forma homogénea y lograr secado rápido sobre algodón utiliza alcohol etílico neutro de 70° a 96° sin alcanfor (evita alcohol sanitario perfumado o con cloruro de benzalconio) o vodka puro sin sabor.",
+        "Paso 1: en un spray de vidrio ámbar de 100 ml vierte primero 25 ml de alcohol neutro. Paso 2: añade 10-15 gotas totales de aceites esenciales (por ejemplo, 8 gotas de lavanda verdadera + 4 de manzanilla romana + 2 de mandarina verde) y remueve para disolverlos bien. Paso 3: completa con 75 ml de agua destilada y agita cinco segundos antes de cada uso."
+      ],
+      "callout": {
+        "label": "Versión Sin Alcohol",
+        "text": "Mezcla las 12 gotas de aceite esencial con 48 gotas de solubilizante Solubol en un vasito antes de añadir 97 ml de agua destilada."
+      }
+    },
+    {
+      "id": "aceites-que-tiñen-y-aceites-seguros-para-telas-blancas",
+      "heading": "Qué aceites esenciales manchan telas blancas y cuáles son seguros",
+      "level": 2,
+      "paragraphs": [
+        "Algunos aceites poseen pigmentos o resinas densas que tiñen fundas blancas incluso bien diluidos.",
+        "Usa aceites claros como lavanda verdadera, mejorana dulce, petitgrain, palo de ho o manzanilla romana. Evita manzanilla alemana (azul intenso), pachulí oscuro, vetiver, benjuí y cítricos prensados sin destilar en dosis altas."
+      ]
+    },
+    {
+      "id": "como-aplicar-y-conservar-sin-bacterias",
+      "heading": "Cómo aplicarla y evitar bacterias o moho en el frasco",
+      "level": 2,
+      "paragraphs": [
+        "Pulveriza dos o tres veces a unos 30-40 cm de distancia sobre la sábana encimera, las esquinas de la almohada o las cortinas entre 10 y 15 minutos antes de acostarte para que el alcohol evapore dejando el tejido seco al tacto.",
+        "La mezcla con 25 % de alcohol y agua destilada aguanta estable de 3 a 6 meses en vidrio oscuro lejos de radiadores. La versión sin alcohol ni conservante cosmético debe prepararse en lotes pequeños de 50 ml y renovarse cada 3 semanas para prevenir hongos o bacterias."
+      ]
+    },
+    {
+      "id": "precauciones-seda-mascotas-y-ninos",
+      "heading": "Precauciones con seda, bebés y mascotas en la cama",
+      "level": 2,
+      "paragraphs": [
+        "En seda natural o maderas barnizadas del cabecero prueba antes en una esquina oculta para comprobar que el alcohol no altera el acabado.",
+        "No rocíes mantas donde duerman gatos —su hígado no metaboliza bien los terpenos al acicalarse— ni apliques brumas esenciales en cunas de bebés menores de 6 meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de mezclar tu bruma casera",
+    "paragraphs": [
+      "Usa siempre frasco spray de vidrio oscuro de 100 ml (nunca plástico PET fino), agua destilada, alcohol neutro sin alcanfor y lavanda verdadera AEQT. Agita suavemente antes de cada noche y rocía a 35 cm para lograr textiles frescos sin manchas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve agua del grifo o mineral en vez de agua destilada?",
+      "answer": "No es recomendable: las sales minerales y microorganismos del grifo enturbian la mezcla, obstruyen la boquilla del pulverizador y acortan mucho la conservación."
+    },
+    {
+      "question": "¿Puedo usar hidrolato de lavanda directamente como bruma de almohada?",
+      "answer": "Sí, es una alternativa muy suave y segura sin necesidad de alcohol. Rocia directamente hidrolato bio de lavanda o azahar, guardándolo en sitio fresco o nevera durante 4-6 semanas."
+    },
+    {
+      "question": "¿Sirve el vodka para disolver el aceite esencial en la bruma?",
+      "answer": "Sí, siempre que sea vodka neutro sin saborizantes con mínimo 40 % de volumen alcohólico (80 proof). Subiendo la proporción al 30-35 % en la mezcla suele dispersar bien 10 gotas tras agitar antes de rociar."
+    },
+    {
+      "question": "¿Por qué se atasca el pulverizador tras varias semanas?",
+      "answer": "Suele ocurrir por usar aceites resinosos sin suficiente dispersante o agua dura con cal. Desmonta el cabezal y pulveriza agua tibia con un chorrito de alcohol limpio para destapar la válvula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "packs-regalo-aceites-esenciales-aromaterapia",
+    "air-wick-essential-mist"
+  ]
+}

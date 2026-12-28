@@ -1,0 +1,246 @@
+{
+  "id": 129,
+  "slug": "pura-car-pro-smart",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "neutralizadores-y-espacios",
+  "title": "Pura Car Pro: Análisis del Difusor Inteligente para Coche",
+  "metaDescription": "Evaluamos el Pura Car Pro con acelerómetro (se enciende al arrancar el coche) y control por app Bluetooth: pros, contras y costo de viales.",
+  "primaryKeyword": "pura car pro",
+  "secondaryKeywords": [
+    "pura car pro opiniones",
+    "difusor inteligente coche",
+    "ambientador coche bluetooth"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir pura car pro en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pura Car Pro",
+    "JCloud Waterless USB-C",
+    "Rituals Car Perfume"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión en aire seco por microventilador con acelerómetro y Bluetooth",
+    "coverage": "Habitáculo de automóvil, SUV o furgoneta (2 - 6 m³)",
+    "estimatedMonthlyCost": "12 - 18 €/$ al mes por vial inteligente Pura Car",
+    "petSafety": "Nivel bajo recomendado si viajan perros; evitar fragancias intensas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1600,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pura Car Pro es un difusor inteligente para coche alimentado por USB-C que incorpora un acelerómetro integrado para encenderse de forma automática al iniciar la marcha y apagarse al aparcar. Se controla mediante Bluetooth desde la app de Pura con tres niveles de intensidad, avisos de recambio y fragancias limpias en viales secos sin líquidos derramables, aunque exige depender de cartuchos propietarios de la marca.",
+  "comparisonTable": {
+    "caption": "Pura Car Pro frente a nebulizador portátil USB-C y ambientador pasivo de rejilla",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Autonomía",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pura Car Pro",
+        "Microventilador seco + Bluetooth + acelerómetro (USB-C)",
+        "Cualquier habitáculo (2 - 6 m³)",
+        "~30 días por vial (uso 1 h/día); 3 intensidades",
+        "Automatización total y aromas limpios sin fugas"
+      ],
+      [
+        "JCloud Waterless USB-C",
+        "Nebulización sin agua con batería interna",
+        "Coche y habitación hasta 40 m²",
+        "Frasco libre de 10-15 ml (40-60 días)",
+        "Quienes prefieren aceites esenciales propios"
+      ],
+      [
+        "Rituals Car Perfume",
+        "Membrana sólida pasiva en clip de madera",
+        "Cabina estándar (2 - 4 m³)",
+        "6 - 8 semanas por recambio sin electricidad",
+        "Sencillez absoluta y menor coste en recambios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura Car Pro",
+      "badge": "Mejor Difusor Inteligente de Coche",
+      "bestFor": "Conductores diarios que quieren encendido automático al arrancar y cero fugas",
+      "technology": "Difusión de aire seco mediante cartucho propietario y app BLE",
+      "coverageArea": "Habitáculo completo (2 - 6 m³)",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Acelerómetro integrado: autoencendido por movimiento",
+        "Alimentación segura por USB-C (sin batería de litio)",
+        "Control Bluetooth vía app Pura con 3 intensidades",
+        "Lectura digital del porcentaje restante del vial"
+      ],
+      "pros": [
+        "No desperdicia perfume cuando el coche está aparcado",
+        "Sin batería interna: seguro frente a temperaturas de 65 °C en verano",
+        "Fragancias de diseñador formuladas sin parabenos ni ftalatos"
+      ],
+      "cons": [
+        "Ecosistema cerrado: solo funciona con viales Pura Car (~14-18 €/$)",
+        "Requiere mantener ocupado un puerto USB-C o adaptador de 12 V",
+        "Stock de recambios más amplio en EE. UU. que en Amazon España"
+      ],
+      "analysis": "El Pura Car Pro perfecciona la primera generación del difusor vehicular de Pura añadiendo conectividad Bluetooth más estable, alimentación directa por USB-C y acabado mate premium en formato vaso para posavasos o ranura de puerta. Su gran acierto técnico es combinar un acelerómetro sensible con la ausencia total de batería de ion-litio: así resiste veranos extremos dentro del coche sin riesgo térmico y solo difunde mientras detecta marcha. Desde la aplicación móvil ajustas la intensidad en tres escalones o verificas cuántas horas quedan en el cartucho sólido/seco, logrando un aroma homogéneo sin depender de que el climatizador esté encendido.",
+      "queryES": "pura car pro difusor coche inteligente",
+      "queryUS": "pura car pro smart car fragrance diffuser"
+    },
+    {
+      "name": "JCloud Waterless USB-C",
+      "badge": "Alternativa Libre de Cartuchos",
+      "bestFor": "Usuarios de aceites esenciales puros que no quieren suscripciones ni viales cerrados",
+      "technology": "Nebulización en frío sin agua compatible con frascos 10-15 ml",
+      "coverageArea": "Coche y estancias hasta 40 m²",
+      "priceRange": "30 - 45 €/$",
+      "keySpecs": [
+        "Acepta botellas estándar de aceites esenciales",
+        "Batería interna recargable por USB-C",
+        "3 modos de ráfaga intermitente",
+        "Cabe en el portavasos del automóvil"
+      ],
+      "pros": [
+        "Coste mensual mínimo usando tus propios aceites",
+        "Doble uso: sirve tanto en el coche como en la oficina",
+        "Neutraliza rápido olor a tabaco o comida en cabina"
+      ],
+      "cons": [
+        "No tiene acelerómetro: debes encenderlo y apagarlo a mano",
+        "Lleva batería interna que conviene retirar del coche bajo sol fuerte"
+      ],
+      "analysis": "Si la idea de pagar 15 euros al mes por cartuchos exclusivos de Pura te frena, el JCloud Waterless USB-C ofrece total libertad al roscar cualquier botella de 10 o 15 ml de aceite esencial puro. Su potencia es superior para eliminar olores rebeldes en pocos minutos, aunque exige recordar apagarlo al bajar del coche y no dejarlo en el salpicadero bajo el sol de agosto por su batería interna.",
+      "queryES": "jcloud difusor sin agua portavasos",
+      "queryUS": "jcloud waterless car essential oil diffuser"
+    },
+    {
+      "name": "Rituals Car Perfume",
+      "badge": "Mejor Opción Pasiva Económica",
+      "bestFor": "Quienes buscan elegancia en rejilla de ventilación sin cables ni app",
+      "technology": "Evaporación pasiva activada por el flujo de aire del climatizador",
+      "coverageArea": "2 - 4 m³",
+      "priceRange": "18 - 25 €/$",
+      "keySpecs": [
+        "Soporte de madera reutilizable para rejilla de aire",
+        "Duración de 6 a 8 semanas por membrana",
+        "Packs de 2 recambios económicos (~20 €/$)",
+        "Cero cables ni consumo eléctrico"
+      ],
+      "pros": [
+        "Coste mensual muy inferior al de los viales inteligentes",
+        "Estética cuidada y discreta en el salpicadero",
+        "Recambios fáciles de encontrar en toda Europa y América"
+      ],
+      "cons": [
+        "No perfuma cuando el ventilador del coche está apagado",
+        "Menor intensidad en días fríos hasta que sale aire caliente"
+      ],
+      "analysis": "Rituals Car Perfume representa la antítesis práctica del Pura Car Pro: sin electrónica, sin cables USB-C y con menos de la mitad de coste anual en recambios. A cambio de renunciar a la regulación por intensidad desde el móvil y a la difusión constante sin climatizador, ofrece fragancias muy logradas (como Ritual of Sakura u Homme) que duran hasta dos meses con un acabado de madera elegante.",
+      "queryES": "rituals car perfume ambientador coche",
+      "queryUS": "rituals life is a journey car perfume"
+    }
+  ],
+  "sections": [
+    {
+      "id": "acelerometro-bluetooth-como-funciona-pura-car-pro",
+      "heading": "Cómo funciona el acelerómetro y el control Bluetooth del Pura Car Pro",
+      "level": 2,
+      "paragraphs": [
+        "El mayor problema de los ambientadores líquidos clásicos es que siguen evaporándose al sol con el coche aparcado. Pura Car Pro lo evita con un acelerómetro triaxial que detecta vibraciones de marcha.",
+        "Al conectarlo al USB-C del vehículo, entra en reposo tras unos minutos parado y reactiva el microventilador en cuanto arrancas. Toda la configuración se ajusta por Bluetooth Low Energy (BLE) desde la app móvil."
+      ],
+      "bullets": [
+        "Modo Automático por movimiento: ideal si el puerto USB de tu coche sigue dando corriente tras apagar el motor.",
+        "Modo Manual desde el botón superior: permite alternar entre bajo, medio, alto y apagado sin abrir el teléfono mientras conduces.",
+        "Temporizador de sesión en app: útil para viajes largos en los que no quieres saturar el olfato tras la primera hora."
+      ]
+    },
+    {
+      "id": "seguridad-termica-sin-bateria-y-posavasos",
+      "heading": "Por qué no lleva batería interna y dónde colocarlo dentro del coche",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de muchos difusores chinos con batería de litio 18650 integrada, Pura ha prescindido deliberadamente de batería en el Car Pro. En un automóvil aparcado al sol, el habitáculo supera con facilidad los 60-70 °C, una temperatura crítica capaz de hinchar o degradar celdas de litio.",
+        "Su cuerpo cilíndrico de unos 7 cm de diámetro encaja en el portavasos central sin tapar las rejillas de ventilación del salpicadero ni bloquear pantallas multimedia. Además, el sistema de cartucho en fase seca evita derrames de aceites esenciales corrosivos sobre el plástico del túnel central si tomas una rotonda fuerte."
+      ],
+      "callout": {
+        "label": "Consejo de Instalación",
+        "text": "Si tu coche solo tiene puertos USB-A antiguos, utiliza un adaptador de mechero de 12 V con salida USB-C estable de al menos 5 V / 1 A para evitar reinicios del Bluetooth."
+      }
+    },
+    {
+      "id": "fragancias-compatibles-y-costo-mensual-real",
+      "heading": "Viales Pura Car, duración real en días y gasto anual en recambios",
+      "level": 2,
+      "paragraphs": [
+        "El Pura Car Pro no acepta aceites esenciales genéricos ni los viales grandes de pared del Pura 4 doméstico: requiere los cartuchos específicos Pura Car (de unos 11 ml / 0,37 fl oz) con chip RFID/identificador que la app lee automáticamente para saber qué fragancia has insertado.",
+        "La marca estima unos 30 días de duración por vial conduciendo una hora diaria en intensidad media. Si pasas más de 2 horas al día al volante o usas el nivel alto en verano, la vida real ronda las 2 a 3 semanas. El catálogo incluye aromas muy apreciados como Volcano (Capri Blue), Sea Salt & Driftwood o Linens & Surf, formulados sin ftalatos, formaldehído ni parabenos."
+      ],
+      "bullets": [
+        "Nivel 1 (Bajo): hasta 40-45 días para trayectos urbanos cortos.",
+        "Nivel 2 (Medio): ~30 días de equilibrio óptimo.",
+        "Nivel 3 (Alto): ~15-20 días para eliminar olores tras gimnasio o comida rápida."
+      ]
+    },
+    {
+      "id": "errores-comunes-puerto-usb-y-suspension",
+      "heading": "Compatibilidad con puertos USB siempre encendidos y fallos típicos",
+      "level": 2,
+      "paragraphs": [
+        "En algunos modelos de Volkswagen, Ford o BMW, la toma de 12 V o USB permanece energizada de forma continua tras cerrar las puertas. En ese escenario el acelerómetro marca la diferencia frente a un difusor estándar que vaciaría la batería de arranque del coche si se quedara girando sin parar.",
+        "No obstante, ten en cuenta que la placa Bluetooth en espera consume unos miliamperios residuales; si dejas el coche parado dos semanas en un aeropuerto, conviene desconectar el cable USB-C manualmente."
+      ]
+    },
+    {
+      "id": "comparativa-vs-alternativas-sin-suscripcion",
+      "heading": "Pura Car Pro frente a nebulizadores libres y clips de rejilla",
+      "level": 2,
+      "paragraphs": [
+        "El valor del Pura Car Pro reside en olvidarte por completo del ambientador: subes al coche, huele bien en dos minutos, y cuando bajas se detiene solo. Frente a un nebulizador de aceites esenciales como el JCloud USB-C, pierde flexibilidad económica y potencia de choque contra olores fuertes (como tabaco impregnado), pero gana por goleada en comodidad, limpieza sin líquidos y seguridad térmica.",
+        "Si conduces menos de 20 minutos al día, el gasto de ~15 €/$ por cartucho puede resultar elevado comparado con un clip pasivo de Rituals o Yankee Candle; para trayectos diarios de 45 a 90 minutos, la experiencia es claramente superior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el Pura Car Pro si valoras la comodidad total del encendido por acelerómetro, quieres aromas limpios estilo perfumería de hogar sin goteros derramados y aceptas un gasto de 12-18 €/$ al mes en recambios originales.",
+      "Si prefieres usar tus propios aceites esenciales puros sin atarte a cartuchos de marca, opta por el JCloud Waterless USB-C. Y si buscas la solución más barata y sin cables para el día a día, el Rituals Car Perfume cumple con nota."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Pura Car Pro usa los mismos viales que el Pura 4 de casa?",
+      "answer": "No. El difusor de coche utiliza cartuchos específicos denominados Pura Car Fragrance, más compactos y preparados para difusión en aire seco dentro del vehículo. Los frascos líquidos domésticos del Pura 3 o Pura 4 no encajan ni están preparados para vibraciones."
+    },
+    {
+      "question": "¿Funciona el Pura Car Pro sin estar conectado por cable?",
+      "answer": "No. Carece de batería recargable por seguridad frente al calor extremo dentro de los coches estacionados al sol. Debe permanecer enchufado mediante su cable USB-C a un puerto del vehículo o adaptador de 12 V."
+    },
+    {
+      "question": "¿Necesita Wi-Fi o tarifa de datos en el coche?",
+      "answer": "No necesita Wi-Fi para funcionar. El difusor se enlaza directamente con tu móvil por Bluetooth cuando estás dentro del coche para ajustar intensidades y consultar el nivel del vial; una vez configurado, funciona de forma autónoma con su acelerómetro."
+    },
+    {
+      "question": "¿Puede gastar la batería del coche si lo dejo enchufado?",
+      "answer": "En vehículos donde los puertos USB se apagan al cerrar el coche, el consumo es cero. Si tu toma queda siempre con corriente, el modo reposo tras detenerse el movimiento consume una corriente mínima, aunque se recomienda desenchufarlo si no vas a mover el coche en más de 7-10 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neutralizadores-de-olores-mascotas-hogar",
+    "mejores-ambientadores-coche-larga-duracion",
+    "mejores-sprays-textiles-brumas-almohada",
+    "como-quitar-olor-a-fritura-y-pescado-cocina-abierta",
+    "air-wick-essential-mist"
+  ]
+}

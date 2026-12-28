@@ -1,0 +1,209 @@
+{
+  "id": 142,
+  "slug": "cuanto-tiempo-dejar-encendido-difusor-ultrasonico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "¿Cuánto Tiempo Conviene Dejar Encendido un Difusor de Aromas?",
+  "metaDescription": "Por qué la aromaterapia clínica recomienda ciclos de 30–60 minutos con descansos en lugar de 10 horas continuas en habitaciones cerradas.",
+  "primaryKeyword": "cuanto tiempo dejar encendido difusor",
+  "secondaryKeywords": [
+    "es malo dormir con difusor encendido",
+    "horas recomendadas difusor",
+    "modo intermitente difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuanto tiempo dejar encendido difusor\" en español.",
+  "amazonBrandsModels": [
+    "Stadler Form Jasmine",
+    "Vitruvi Stone Diffuser"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión ultrasónica en frío (2.4 MHz) por ciclos",
+    "coverage": "15 - 40 m²",
+    "estimatedMonthlyCost": "4 - 9 €/$ en aceites esenciales AEQT",
+    "petSafety": "Obligatorio respetar pausas de ventilación y puerta abierta con gatos o perros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1042,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tiempo óptimo para dejar encendido un difusor ultrasónico es de 30 a 60 minutos seguidos en habitaciones estándar (15 a 30 m²), seguidos de al menos 60 minutos de pausa o ventilación. Dejarlo 8 o 10 horas continuas en un cuarto cerrado provoca fatiga olfativa, desperdicia aceite esencial y puede irritar vías respiratorias sensibles.",
+  "comparisonTable": {
+    "caption": "Pauta recomendada de uso según tamaño de estancia y modalidad del difusor",
+    "headers": [
+      "Estancia",
+      "Modo recomendado",
+      "Duración por sesión",
+      "Dosis orientativa (AEQT)"
+    ],
+    "rows": [
+      [
+        "Dormitorio (10 - 15 m²)",
+        "Continuo breve antes de dormir",
+        "20 - 30 min (apagar al acostarse)",
+        "3 - 5 gotas"
+      ],
+      [
+        "Despacho (15 - 25 m²)",
+        "Intermitente (30 s/30 s o 10/20 min)",
+        "2 - 3 ciclos de 45 min al día",
+        "5 - 7 gotas"
+      ],
+      [
+        "Salón (25 - 40 m²)",
+        "Continuo o intermitente",
+        "45 - 60 min ON + 60 min pausa",
+        "8 - 12 gotas"
+      ],
+      [
+        "Hogar con mascotas o bebés",
+        "Ciclos cortos, puerta abierta",
+        "15 - 30 min máximo y ventilar",
+        "2 - 4 gotas suaves"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stadler Form Jasmine",
+      "badge": "Mejor Modo Intermitente",
+      "bestFor": "Escritorios y dormitorios que buscan ciclos automáticos sin saturar el aire",
+      "technology": "Ultrasónico 2.4 MHz con ciclo inteligente de intervalos",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Modo intervalo 10 min ON / 20 min OFF",
+        "Depósito compacto de 100 ml",
+        "Hasta 24 h totales en intervalo",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Su ciclo 10/20 evita la fatiga olfativa y respeta las pausas clínicas",
+        "Muy silencioso (< 26 dB) y estética discreta"
+      ],
+      "cons": [
+        "Depósito pequeño para salones grandes continuos",
+        "Sin mando ni aplicación móvil"
+      ],
+      "analysis": "A diferencia de los difusores baratos que solo funcionan sin parar hasta vaciar medio litro de agua, el Stadler Form Jasmine integra un modo intervalo real de 10 minutos activos por 20 de reposo. Mantiene el aire agradablemente perfumado durante toda la jornada sin saturar mucosas ni obligarte a apagarlo a mano.",
+      "queryES": "stadler form jasmine difusor aromas intervalo",
+      "queryUS": "stadler form jasmine aroma diffuser interval"
+    },
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Temporizador Preciso",
+      "bestFor": "Dormitorios de diseño que priorizan sesiones controladas de 4 u 8 horas",
+      "technology": "Ultrasónico con carcasa cerámica mate y temporizador dual",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Selector de 4 h continuas u 8 h intermitentes",
+        "Carcasa cerámica artesanal mate",
+        "Depósito de 90 ml fácil de lavar",
+        "Apagado automático de seguridad"
+      ],
+      "pros": [
+        "Permite difusión intermitente larga sin sobrecargar la habitación",
+        "Cerámica fácil de limpiar sin absorber olores previos"
+      ],
+      "cons": [
+        "Precio alto frente a equipos de plástico",
+        "No sirve como humidificador de gran caudal"
+      ],
+      "analysis": "El Vitruvi Stone simplifica el control horario en un botón: 4 horas continuas o un modo intermitente de 8 horas que alterna ráfagas breves con descansos. Su depósito de 90 ml evita verter dosis excesivas en tanques gigantes donde el agua acaba estancada.",
+      "queryES": "vitruvi stone difusor ceramico aceites esenciales",
+      "queryUS": "vitruvi stone diffuser ceramic ultrasonic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-conviene-8-horas-seguidas",
+      "heading": "Por qué no conviene dejar el difusor 8 o 10 horas continuas",
+      "level": 2,
+      "paragraphs": [
+        "Que un tanque de 500 ml alcance 12 horas de autonomía no significa que convenga mantener el disco piezoeléctrico vibrando sin descanso. En habitaciones cerradas de 15 a 25 m², los terpenos y ésteres volátiles alcanzan su concentración óptima durante la primera hora.",
+        "Prolongar la difusión cuatro horas extra no mejora el efecto aromático: satura el aire respirable, dispara el gasto de aceites esenciales puros (AEQT) y puede provocar pesadez de cabeza o sequedad faríngea."
+      ],
+      "bullets": [
+        "Limitar las sesiones a 30-60 minutos recorta a la mitad tu gasto mensual de aceites.",
+        "Las notas de salida frescas se perciben mucho mejor tras cada pausa de ventilación."
+      ]
+    },
+    {
+      "id": "fatiga-olfativa-adaptacion-sensorial",
+      "heading": "Fatiga olfativa: por qué dejas de oler el aroma a los 20 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando percibes menos olor tras media hora junto al difusor, no falla la máquina: ocurre adaptación olfativa. Tus receptores nasales atenúan la señal ante un estímulo constante para conservar sensibilidad frente a olores nuevos.",
+        "Añadir más gotas o encadenar horas continuas solo empeora la saturación sin que vuelvas a olerlo con nitidez. Hacer descansos de una hora o usar modo intermitente devuelve la percepción natural del perfume."
+      ],
+      "callout": {
+        "label": "Regla 45 / 60",
+        "text": "Difunde entre 30 y 45 minutos, deja reposar el aire al menos una hora y vuelve a iniciar un ciclo corto cuando quieras renovar el ambiente."
+      }
+    },
+    {
+      "id": "dormir-con-difusor-encendido-noche",
+      "heading": "¿Es malo dormir con el difusor encendido toda la noche?",
+      "level": 2,
+      "paragraphs": [
+        "Dormir ocho horas seguidas con niebla aromática cerca de la almohada no resulta aconsejable. Incluso con lavanda verdadera (Lavandula angustifolia), la inhalación ininterrumpida durante el sueño puede resecar mucosas, activar reflejos bronquiales en personas asmáticas y elevar la humedad local.",
+        "Lo óptimo es encender el difusor 30 minutos antes de acostarte con 3 o 4 gotas y usar el temporizador de 1 hora para que se apague mientras concilias el sueño."
+      ],
+      "bullets": [
+        "Sitúa el equipo al menos a 1,5 metros de la cama y apaga sus luces LED nocturnas."
+      ]
+    },
+    {
+      "id": "modo-continuo-vs-intermitente",
+      "heading": "Modo continuo vs modo intermitente: cuándo usar cada uno",
+      "level": 2,
+      "paragraphs": [
+        "El modo continuo sirve para ambientar con rapidez un salón amplio de 30-40 m² durante 45 minutos al llegar a casa. En despachos, baños o dormitorios de menos de 20 m², el modo intermitente (30 s ON / 30 s OFF o intervalos de 10/20 min) dosifica mejor la bruma y evita condensación sobre muebles."
+      ]
+    },
+    {
+      "id": "seguridad-ninos-mascotas-humedad",
+      "heading": "Precauciones con mascotas, asma y control de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Los gatos carecen de la enzima hepática glucuronil transferasa para metabolizar muchos compuestos de aceites esenciales. Con mascotas en casa, limita las sesiones a 15-30 minutos con puerta abierta para que puedan salir de la estancia, y evita aceites ricos en fenoles o cetonas.",
+        "Controla también el higrómetro: un ultrasónico aporta 20-40 ml/h de agua. Si tu vivienda supera el 60 % de humedad relativa, reduce las horas de difusión para prevenir condensación y ácaros, y renueva el agua cada día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para programar tu rutina diaria",
+    "paragraphs": [
+      "Al elegir difusor, prioriza modelos con temporizador físico de 1 h / 3 h o modo intermitente real frente a depósitos enormes sin control de ciclos: ganarás seguridad respiratoria y ahorrarás aceite esencial cada mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos minutos tarda en oler una habitación de 20 m²?",
+      "answer": "En un cuarto de unos 20 m², un difusor ultrasónico de 2.4 MHz tarda entre 8 y 15 minutos en repartir el aroma de forma uniforme, según la ventilación y la volatilidad del aceite."
+    },
+    {
+      "question": "¿Puedo reutilizar el agua con aceite que sobró ayer en el depósito?",
+      "answer": "No conviene dejar agua estancada varios días: genera biopelícula microbiana y el aceite se oxida. Llena solo la cantidad necesaria para una sesión de 30-60 minutos o cambia la mezcla a diario."
+    },
+    {
+      "question": "¿Dejar el difusor muchas horas gasta mucha electricidad?",
+      "answer": "No, su consumo ronda apenas 10 a 15 vatios. El inconveniente de usarlo muchas horas seguidas no es eléctrico, sino la fatiga olfativa, el exceso de humedad y el desperdicio de aceite esencial."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "cecotec-purearoma-1300-hydra-speaker",
+    "air-wick-essential-mist"
+  ]
+}

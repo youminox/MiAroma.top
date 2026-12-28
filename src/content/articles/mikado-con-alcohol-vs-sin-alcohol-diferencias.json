@@ -1,0 +1,212 @@
+{
+  "id": 132,
+  "slug": "mikado-con-alcohol-vs-sin-alcohol-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "Mikado Con Alcohol vs Sin Alcohol 0%: Proyección, Duración y Salud",
+  "metaDescription": "Ventajas e inconvenientes reales de los solventes alcohólicos (arranque potente, evaporación rápida) frente a bases sin alcohol de liberación lenta.",
+  "primaryKeyword": "mikado con alcohol vs sin alcohol",
+  "secondaryKeywords": [
+    "diferencia mikado 0 alcohol",
+    "por que algunos mikados pican nariz",
+    "base sin alcohol difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"mikado con alcohol vs sin alcohol\" en español.",
+  "amazonBrandsModels": [
+    "Cristalinas Cerezo en Flor",
+    "Rituals The Ritual of Sakura"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión pasiva por capilaridad (base alcohólica vs glicol/éter 0%)",
+    "coverage": "8 - 25 m² según número de varillas",
+    "estimatedMonthlyCost": "3 - 9 €/$ según formato (90-250 ml)",
+    "petSafety": "Menor irritación nasal con fórmulas 0% alcohol sin ftalatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un mikado con alcohol (etanol o alcohol denat) proyecta con mucha fuerza desde el primer día por su alta presión de vapor, pero se agota antes y suele picar en la nariz. Los mikados 0% sin alcohol usan solventes de evaporación lenta (éteres de glicol o Augeo) que evitan el golpe químico inicial, no decoloran las varillas y mantienen un aroma estable durante 10 a 16 semanas.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre mikados con base alcohólica y fórmulas 0% sin alcohol",
+    "headers": [
+      "Criterio técnico",
+      "Mikado con Alcohol (Etanol)",
+      "Mikado 0% Sin Alcohol"
+    ],
+    "rows": [
+      [
+        "Solvente portador",
+        "Alcohol denat (60-80 %) + agua",
+        "DPM, DPG o Augeo (0 % etanol)"
+      ],
+      [
+        "Proyección olfativa",
+        "Muy potente al inicio; cae rápido",
+        "Progresiva y constante todo el ciclo"
+      ],
+      [
+        "Duración media (100 ml)",
+        "4 a 7 semanas",
+        "10 a 16 semanas"
+      ],
+      [
+        "Confort respiratorio",
+        "Posible picor nasal al entrar",
+        "Suave, sin vapor punzante"
+      ],
+      [
+        "Varillas idóneas",
+        "Ratán natural",
+        "Fibra sintética comprimida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cristalinas Cerezo en Flor",
+      "badge": "Referente Fórmula 0% Alcohol",
+      "bestFor": "Recibidores, baños y dormitorios de 10-18 m²",
+      "technology": "Mikado pasivo 0% alcohol con varillas absorbentes",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "10 - 16 €/$ (180 ml)",
+      "keySpecs": [
+        "Fórmula 0% alcohol",
+        "Frasco de 180 ml",
+        "Más de 16 semanas de uso"
+      ],
+      "pros": [
+        "Aroma lineal que no pica en la garganta al entrar",
+        "Alto rendimiento por semana frente a frascos con etanol",
+        "No decolora ni tapona rápido las varillas"
+      ],
+      "cons": [
+        "No llena salones de 35 m² con impacto inmediato",
+        "Tarda 24-48 horas en empapar por completo las varillas"
+      ],
+      "analysis": "Cristalinas ha consolidado la difusión pasiva sin etanol gracias a su base 0% alcohol. En el formato de 180 ml de Cerezo en Flor, su solvente de baja volatilidad entrega una fragancia limpia que supera las 16 semanas sin el picor típico del alcohol denat. Resulta ideal para dormitorios, baños y recibidores donde prima una presencia constante y económica.",
+      "queryES": "cristalinas mikado cerezo en flor 180 ml",
+      "queryUS": "cristalinas reed diffuser cherry blossom alcohol free"
+    },
+    {
+      "name": "Rituals The Ritual of Sakura",
+      "badge": "Estándar Lujo Alta Proyección",
+      "bestFor": "Salones y entradas amplias de 15-25 m²",
+      "technology": "Mikado de perfumería fina de alta volatilidad",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "28 - 34 €/$ (250 ml)",
+      "keySpecs": [
+        "Frasco de 250 ml",
+        "Duración de hasta 3 meses",
+        "Varillas largas de madera"
+      ],
+      "pros": [
+        "Estela intensa capaz de llenar entradas y salones amplios",
+        "Formulación perfumada compleja con versión recargable"
+      ],
+      "cons": [
+        "Mayor coste por mililitro y evaporación rápida con calor",
+        "Puede saturar aseos pequeños si se colocan todas las varillas"
+      ],
+      "analysis": "The Ritual of Sakura representa la gama de alta proyección pensada para salones y vestíbulos amplios. Su carga aromática y portador volátil perfuman 20 m² en cuestión de horas, rondando los 3 meses en el envase de 250 ml. En habitaciones pequeñas conviene retirar la mitad de las varillas para evitar sobrecarga.",
+      "queryES": "rituals sakura mikado barritas aromaticas 250 ml",
+      "queryUS": "rituals the ritual of sakura fragrance sticks 250ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-solvente-presion-vapor-mikado",
+      "heading": "Qué papel cumple el solvente: presión de vapor y capilaridad",
+      "level": 2,
+      "paragraphs": [
+        "Un mikado no contiene solo perfume puro: los aceites densos no subirían por las varillas. El solvente portador (70-85 % del frasco) fluidifica la mezcla para que ascienda por capilaridad.",
+        "El etanol tiene altísima presión de vapor: empuja con fuerza la fragancia los primeros días, pero se evapora antes que los aceites pesados y deja el resto estancado en el fondo."
+      ],
+      "callout": {
+        "label": "Física de Capilaridad",
+        "text": "Si un mikado alcohólico conserva un cuarto de líquido en la base pero ya no huele, el etanol escapó primero y dejó sellados los poros de la madera."
+      }
+    },
+    {
+      "id": "por-que-pican-nariz-mikados-alcohol",
+      "heading": "Por qué algunos mikados pican en la nariz o dan dolor de cabeza",
+      "level": 2,
+      "paragraphs": [
+        "Esa punzada nasal al abrir la puerta procede casi siempre de la nube repentina de alcohol etílico y COV volátiles, que estimulan los receptores trigeminales de la mucosa.",
+        "En personas con rinitis o migrañas olfativas conviene usar fórmulas 0% alcohol con certificación IFRA, ya que liberan los compuestos aromáticos sin vapor alcohólico punzante."
+      ],
+      "bullets": [
+        "Evita frascos con alcohol denat alto en dormitorios cerrados."
+      ]
+    },
+    {
+      "id": "bases-sin-alcohol-dpm-augeo-dpg",
+      "heading": "Cómo funcionan las bases 0% alcohol (DPM, DPG y Augeo)",
+      "level": 2,
+      "paragraphs": [
+        "Las fórmulas sin alcohol sustituyen el etanol por éteres de glicol de baja volatilidad como DPM, DPG o Augeo Clean Multi (derivado de glicerina vegetal). Su punto de ebullición alto frena la pérdida rápida.",
+        "Un frasco de 100 ml sin alcohol dura entre 10 y 16 semanas a 21 °C, aunque tarda 24-48 horas en arrancar y proyecta menos en salones abiertos de más de 25 m²."
+      ]
+    },
+    {
+      "id": "varillas-ratan-vs-fibra-eleccion-segun-base",
+      "heading": "Varillas de ratán frente a fibra comprimida según la base",
+      "level": 2,
+      "paragraphs": [
+        "El ratán natural trabaja bien con alcohol fluido, pero sus vasos irregulares se obstruyen con líquidos más viscosos. Las varillas de fibra sintética comprimida ofrecen microcanales uniformes pensados para bases 0% alcohol, sin decolorarse ni requerir volteo semanal."
+      ],
+      "bullets": [
+        "Con alcohol: usa 4-6 varillas de ratán y voltéalas solo cada 10-15 días.",
+        "Sin alcohol 0%: prioriza varillas de fibra y usa posavasos bajo el vidrio."
+      ]
+    },
+    {
+      "id": "seguridad-hogar-mascotas-inflamabilidad",
+      "heading": "Inflamabilidad, muebles barnizados y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "El etanol inflama a partir de 13-17 °C, mientras que DPG o DPM superan los 75-90 °C de punto de inflamación. Aun así, ambos solventes dañan lacas de madera si gotean y son tóxicos si un gato o perro lame las varillas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir entre mikado con alcohol o 0% alcohol",
+    "paragraphs": [
+      "Elige base 0% alcohol (como Cristalinas) para dormitorios, baños pequeños y hogares con personas sensibles: disfrutarás 3 a 4 meses de aroma suave sin picor nasal.",
+      "Reserva las fórmulas más volátiles para recibidores amplios o salones de 20-25 m² dosificando el número de varillas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mikado 0% alcohol huele poco los dos primeros días?",
+      "answer": "Al no contener etanol de evaporación rápida, el líquido sin alcohol es más denso y tarda entre 24 y 48 horas en empapar por capilaridad toda la longitud de las varillas. Voltéalas una vez a las 3 horas para cebarlas."
+    },
+    {
+      "question": "¿Se puede añadir alcohol sanitario a un mikado para que huela más?",
+      "answer": "No es recomendable: el alcohol de 96° rompe el equilibrio del solvente, enturbia los aceites aromáticos, dispara el olor químico inicial y seca el frasco en menos de dos semanas."
+    },
+    {
+      "question": "¿Los mikados sin alcohol son inocuos para gatos y perros?",
+      "answer": "No son inocuos por ingestión aunque no lleven etanol. Tanto los glicoles como los aceites esenciales del perfume son tóxicos si la mascota lame el líquido o mastica las varillas, por lo que deben quedar siempre en alto."
+    },
+    {
+      "question": "¿Cuántas varillas debo usar en un baño pequeño de 5 m²?",
+      "answer": "En aseos de 4 a 6 m² bastan 3 o 4 varillas si el mikado lleva alcohol, o 4 a 5 varillas de fibra en fórmulas 0% alcohol. Poner todas solo gasta el líquido más rápido y satura el cuarto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "cristalinas-mikado-cerezo-en-flor",
+    "air-wick-essential-mist"
+  ]
+}

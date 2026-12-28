@@ -1,0 +1,221 @@
+{
+  "id": 78,
+  "slug": "cuantas-gotas-aceite-esencial-poner-en-difusor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Cuántas Gotas de Aceite Esencial Poner según los ml del Difusor",
+  "metaDescription": "Tabla de dosificación exacta para depósitos de 100 ml, 150 ml, 300 ml y 500 ml según intensidad deseada, estancia y presencia de niños.",
+  "primaryKeyword": "cuantas gotas de aceite poner en difusor",
+  "secondaryKeywords": [
+    "dosis gotas difusor 500ml",
+    "cuanto aceite esencial por 100ml",
+    "proporcion agua aceite difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuantas gotas de aceite poner en difusor\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Difusión Zen",
+    "Asakuki 500ml Premium"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusor ultrasónico piezoeléctrico (2.4 MHz) con agua",
+    "coverage": "10 - 50 m² según depósito y caudal",
+    "estimatedMonthlyCost": "5 - 12 €/$ en aceites esenciales quimiotipados",
+    "petSafety": "Reducir dosis a 1-2 gotas totales con niños o perros y ventilar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla práctica para un difusor ultrasónico con agua es añadir entre 2 y 3 gotas de aceite esencial por cada 100 ml de capacidad del depósito. Así, un equipo de 100 ml lleva 2-4 gotas, uno de 150 ml entre 4 y 6 gotas, uno de 300 ml entre 6 y 10 gotas y un depósito grande de 500 ml entre 10 y 15 gotas como máximo para lograr un aroma limpio sin saturar ni dañar la membrana.",
+  "comparisonTable": {
+    "caption": "Tabla de dosificación exacta de gotas según capacidad del depósito e intensidad",
+    "headers": [
+      "Capacidad del Depósito",
+      "Dosis Suave (Dormitorio / Niños)",
+      "Dosis Estándar (Uso Diario)",
+      "Dosis Intensa (Salón Amplio)",
+      "Autonomía Aprox. (30 ml/h)"
+    ],
+    "rows": [
+      [
+        "100 ml (compacto)",
+        "1 - 2 gotas",
+        "3 - 4 gotas",
+        "5 gotas máx.",
+        "3 - 4 horas"
+      ],
+      [
+        "150 ml (escritorio / baño)",
+        "2 - 3 gotas",
+        "4 - 6 gotas",
+        "6 - 7 gotas",
+        "4 - 5 horas"
+      ],
+      [
+        "300 ml (uso mixto)",
+        "3 - 5 gotas",
+        "6 - 9 gotas",
+        "10 - 12 gotas",
+        "8 - 10 horas"
+      ],
+      [
+        "500 ml (salón grande)",
+        "5 - 7 gotas",
+        "10 - 14 gotas",
+        "15 - 18 gotas máx.",
+        "12 - 16 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Precisión Aromaterapia",
+      "bestFor": "Dormitorios y despachos de 15-25 m² con dosificación controlada",
+      "technology": "Ultrasónico 2.4 MHz de dispersión fina",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "38 - 55 €/$",
+      "keySpecs": [
+        "Depósito calibrado ~150-180 ml",
+        "Modo continuo e intermitente",
+        "Luz LED cálida ambiental",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Caudal estable que evita saturar el ambiente",
+        "Plásticos libres de BPA resistentes a cítricos",
+        "Modo intermitente ideal para estirar 4-5 gotas"
+      ],
+      "cons": [
+        "Menor autonomía que modelos de 500 ml",
+        "Precio superior a difusores genéricos"
+      ],
+      "analysis": "Cuando trabajas con dosis precisas de aceites quimiotipados (AEQT), la estabilidad de la placa piezoeléctrica importa. El Pranarôm Difusión Zen usa una cubeta compacta pensada para 4-6 gotas por carga, generando una bruma fina que dispersa notas cítricas y florales sin formar charcos alrededor. Su modo intermitente alarga la sesión en dormitorios o despachos de 15 a 25 m² sin provocar fatiga olfativa.",
+      "queryES": "Pranarom difusor ultrasonico aceites esenciales",
+      "queryUS": "Pranarom ultrasonic essential oil diffuser"
+    },
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Mejor Depósito Gran Capacidad",
+      "bestFor": "Salones amplios de 30-50 m² con control de niebla baja/alta",
+      "technology": "Ultrasónico 2.4 MHz con depósito XL sin BPA",
+      "coverageArea": "30 - 50 m²",
+      "priceRange": "25 - 38 €/$",
+      "keySpecs": [
+        "Cubeta de 500 ml (hasta 16 h)",
+        "Temporizador 60 / 120 / 180 min",
+        "Doble caudal High / Low",
+        "Nivel sonoro < 25 dB"
+      ],
+      "pros": [
+        "Admite 10-14 gotas para perfumar salones grandes de una carga",
+        "Selector High/Low para modular la liberación por hora",
+        "Excelente relación capacidad-precio en Amazon"
+      ],
+      "cons": [
+        "Exige limpieza semanal por su mayor cubeta",
+        "Llenarlo entero para sesiones cortas desperdicia aceite"
+      ],
+      "analysis": "En salones diáfanos mayores de 30 m², los depósitos pequeños obligan a recargar muy pronto. El Asakuki 500ml Premium admite una carga equilibrada de 10 a 14 gotas para toda la jornada en caudal bajo o sesiones intensas en modo alto. Su temporizador de 1, 2 o 3 horas ayuda a dosificar la exposición sin consumir los 500 ml seguidos.",
+      "queryES": "Asakuki difusor 500ml aceites esenciales",
+      "queryUS": "Asakuki 500ml essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-proporcional-por-100ml-de-agua",
+      "heading": "La regla de las 2-3 gotas por cada 100 ml y por qué no echar más",
+      "level": 2,
+      "paragraphs": [
+        "En un difusor ultrasónico, el transductor piezoeléctrico vibra a 2,4 MHz rompiendo agua y aceite en microgotas frías. La proporción equilibrada es de 2 a 3 gotas por cada 100 ml de agua (1 ml equivale aproximadamente a 20-25 gotas).",
+        "Añadir 25 o 30 gotas para que huela más fuerte produce lo contrario: el exceso forma una capa densa que amortigua el disco cerámico, provoca adaptación olfativa en diez minutos y deja resina pegajosa en el fondo."
+      ],
+      "bullets": [
+        "Llena primero la cubeta con agua y añade el aceite al final para mejorar la dispersión.",
+        "1 gota estándar aporta unos 0,04-0,05 ml según el cuentagotas."
+      ]
+    },
+    {
+      "id": "ajustar-dosis-segun-metros-cuadrados-y-caudal",
+      "heading": "Ajuste según metros cuadrados y tiempo real de uso",
+      "level": 2,
+      "paragraphs": [
+        "No requiere la misma carga un baño de 6 m² que un salón de 42 m². Más útil que llenar siempre al límite MAX es adaptar agua y gotas a la duración deseada: en un equipo de 500 ml para 2 horas, pon solo 200 ml con 5-6 gotas.",
+        "De ese modo evitas que al día siguiente quede aceite oxidado flotando en agua estancada."
+      ],
+      "bullets": [
+        "8 a 15 m²: 3-5 gotas totales durante 30-60 minutos.",
+        "20 a 35 m²: 6-10 gotas con caudal medio o alto.",
+        "35 a 50 m²: 10-15 gotas en cubeta de 500 ml."
+      ]
+    },
+    {
+      "id": "dosis-segun-familia-olfativa-citricos-vs-especias",
+      "heading": "Cítricos volátiles frente a especias y resinas densas",
+      "level": 2,
+      "paragraphs": [
+        "Los cítricos prensados en frío (naranja, limón, bergamota) evaporan rápido sus notas de salida y aceptan el rango alto de la tabla. En cambio, especias ricas en fenoles o aldehídos (canela, clavo, orégano) y flores intensas irritan fácilmente: usa máximo 1-2 gotas combinadas con 4-5 de lavanda o mandarina."
+      ],
+      "callout": {
+        "label": "Cuidado con las Resinas",
+        "text": "Vetiver, pachulí, sándalo y mirra son muy viscosos y se pegan al disco piezoeléctrico; mézclalos con cítricos ligeros y no superes 2 gotas."
+      }
+    },
+    {
+      "id": "dosificacion-en-dormitorios-ninos-y-mascotas",
+      "heading": "Dosis reducida en dormitorios, con niños y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "En dormitorios adultos bastan 2-4 gotas de lavanda verdadera o manzanilla en 300 ml durante 30 minutos antes de acostarse, evitando 8 horas seguidas a puerta cerrada. Con bebés menores de 2 años se desaconseja difundir en su cuarto; en niños mayores limita a 1-2 gotas ventiladas sin eucalipto globulus ni menta.",
+        "Con perros reduce a 1-2 gotas en 300 ml con puerta abierta, y con gatos extrema la precaución por su carencia hepática de glucuronil transferasa."
+      ]
+    },
+    {
+      "id": "errores-dosificacion-agua-y-limpieza-disco",
+      "heading": "Errores comunes, tipo de agua y limpieza del disco",
+      "level": 2,
+      "paragraphs": [
+        "Rellenar sobre agua del día anterior acumula cal y mezcla restos rancios que frenan la columna de niebla. Usa agua filtrada baja en cal (evita 100 % destilada si el sensor de nivel pide conductividad mínima) y limpia el disco semanalmente con un bastoncillo y alcohol o vinagre muy diluido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para acertar con tu mezcla y ahorrar aceite",
+    "paragraphs": [
+      "Utiliza aceites esenciales 100 % puros quimiotipados (AEQT) o fragancias hidrosolubles específicas para ultrasónicos, descartando aceites vegetales portadores (almendra o jojoba) porque engrasan el transductor. Anota tus fórmulas en gotas —por ejemplo, 4 naranja + 2 cedro en 200 ml— para repetir el resultado sin malgastar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas de aceite esencial poner en un difusor de 500 ml?",
+      "answer": "Para un depósito lleno de 500 ml lo ideal son entre 10 y 14 gotas en uso estándar de salón, bajando a 5-7 gotas si prefieres aroma suave. Superar 18 gotas suele saturar el ambiente y dejar residuos en la cubeta."
+    },
+    {
+      "question": "¿Qué pasa si pongo aceite esencial sin agua en un difusor ultrasónico?",
+      "answer": "No generará bruma y puede averiarse. Los ultrasónicos necesitan el agua para transmitir la vibración de 2,4 MHz y refrigerar el transductor; además, el aceite puro ataca ciertos plásticos y sensores."
+    },
+    {
+      "question": "¿Puedo mezclar varios aceites esenciales en el mismo depósito?",
+      "answer": "Sí, combinar nota alta cítrica, media floral y base amaderada equilibra el aroma. Respeta siempre el total de gotas por volumen: por ejemplo, en 300 ml suma 4 de limón, 3 de lavanda y 1 de cedro."
+    },
+    {
+      "question": "¿Por qué deja de oler tras una hora aunque siga echando niebla?",
+      "answer": "Las moléculas más volátiles se evaporan al principio quedando agua casi sola, y además el cerebro sufre fatiga olfativa tras 20-30 minutos continuos. El modo intermitente mantiene viva la percepción."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "mejores-difusores-silenciosos-dormitorio",
+    "air-wick-essential-mist"
+  ]
+}

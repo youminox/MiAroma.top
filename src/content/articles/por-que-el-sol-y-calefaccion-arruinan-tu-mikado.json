@@ -1,0 +1,213 @@
+{
+  "id": 164,
+  "slug": "por-que-el-sol-y-calefaccion-arruinan-tu-mikado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "Por Qué el Sol Directo y los Radiadores Arruinan tu Mikado en Días",
+  "metaDescription": "Efecto térmico en la presión de vapor de las fragancias, oxidación de notas cítricas y cómo proteger tus frascos en invierno y verano.",
+  "primaryKeyword": "sol y calefaccion mikado evaporacion",
+  "secondaryKeywords": [
+    "mikado cerca radiador",
+    "evaporacion rapida mikado verano",
+    "donde no poner mikado"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"sol y calefaccion mikado evaporacion\" en español.",
+  "amazonBrandsModels": [
+    "Cristalinas Dama de Noche",
+    "Cocodor Reed Diffuser 200ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación pasiva por capilaridad (ratán o fibra sintética)",
+    "coverage": "10 - 25 m²",
+    "estimatedMonthlyCost": "4 - 9 €/$ (puede duplicarse si se expone a calor o sol)",
+    "petSafety": "Ubicar fuera del alcance de gatos y lejos de zonas de paso calientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 968,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Colocar un mikado bajo sol directo o sobre un radiador multiplica su evaporación entre 2 y 3 veces y degrada la fragancia en días. El calor eleva la presión de vapor del disolvente y reduce su viscosidad, vaciando el frasco en semanas en lugar de meses, mientras la radiación ultravioleta oxida las notas cítricas y florales dejando un olor agrio o plano.",
+  "comparisonTable": {
+    "caption": "Impacto de la temperatura y radiación solar en un mikado de 200 ml",
+    "headers": [
+      "Ubicación del frasco",
+      "Temperatura",
+      "Duración (200 ml)",
+      "Efecto en el aroma"
+    ],
+    "rows": [
+      [
+        "Estantería interior en sombra",
+        "19 - 23 °C",
+        "10 - 14 semanas",
+        "Difusión estable y fiel"
+      ],
+      [
+        "Repisa con sol directo",
+        "28 - 40 °C + UV",
+        "3 - 5 semanas",
+        "Oxidación rápida y cambio de color"
+      ],
+      [
+        "Encima o cerca de radiador",
+        "35 - 55 °C",
+        "2 - 4 semanas",
+        "Evaporación disparada y saturación"
+      ],
+      [
+        "Junto a ventana o split de aire",
+        "Corriente continua",
+        "4 - 6 semanas",
+        "El aroma se escapa sin fijarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cristalinas Dama de Noche",
+      "badge": "Base 0% Alcohol Más Estable",
+      "bestFor": "Salones y dormitorios cálidos donde los mikados alcohólicos vuelan",
+      "technology": "Mikado sin alcohol con varillas de fibra",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "8 - 14 €/$ (100-180 ml)",
+      "keySpecs": [
+        "Fórmula 0% alcohol progresiva",
+        "Varillas de fibra negra",
+        "Duración superior a 8 semanas"
+      ],
+      "pros": [
+        "Su base sin alcohol resiste mejor los meses calurosos",
+        "Las varillas de fibra absorben de forma homogénea"
+      ],
+      "cons": [
+        "El vidrio transparente no bloquea rayos UV",
+        "Sobre radiador sigue consumiéndose antes de tiempo"
+      ],
+      "analysis": "Al prescindir de alcohol etílico volátil, el Cristalinas Dama de Noche ofrece una evaporación mucho más contenida que los mikados hidroalcohólicos baratos. Aun así, su vidrio transparente no filtra la luz UV: alejado de ventanas soleadas y calefacción supera con facilidad los dos meses.",
+      "queryES": "cristalinas mikado dama de noche sin alcohol",
+      "queryUS": "cristalinas reed diffuser alcohol free"
+    },
+    {
+      "name": "Cocodor Reed Diffuser 200ml",
+      "badge": "Gran Formato Protegible",
+      "bestFor": "Recibidores y mesas alejadas de fuentes térmicas",
+      "technology": "Difusor de fibra con base DPMA de evaporación lenta",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "12 - 18 €/$ (200 ml)",
+      "keySpecs": [
+        "Botella de 200 ml",
+        "5 varillas de fibra densa",
+        "Fórmula sin ftalatos ni tolueno"
+      ],
+      "pros": [
+        "200 ml permiten regular intensidad usando 3 o 4 varillas",
+        "Disolvente de baja volatilidad ideal en climas secos"
+      ],
+      "cons": [
+        "Las flores preservadas decoloran bajo sol directo",
+        "Con corriente de aire acondicionado dura menos"
+      ],
+      "analysis": "El Cocodor Reed Diffuser de 200 ml destaca por su portador DPMA estable y amplio volumen. En sombra a 21 °C supera los tres meses con tres o cuatro varillas, pero al sol de mediodía el líquido amarillea, decolora sus flores y duplica el gasto.",
+      "queryES": "cocodor difusor varillas 200ml",
+      "queryUS": "cocodor reed diffuser 200ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-presion-vapor-viscosidad-calor",
+      "heading": "Física de la evaporación: presión de vapor y caída de la viscosidad",
+      "level": 2,
+      "paragraphs": [
+        "Un mikado opera por capilaridad: el líquido sube por los microcanales de la varilla y pasa al aire. Cuando la temperatura sube de 20 °C a 35 °C, la presión de vapor del disolvente crece de forma exponencial (ecuación de Clausius-Clapeyron) y cae su viscosidad.",
+        "Al volverse más fluido y volátil, asciende más rápido por las varillas y se evapora de golpe: huele muy fuerte los primeros siete días y el frasco queda vacío en tres o cuatro semanas."
+      ],
+      "bullets": [
+        "Cada subida de 10 °C puede duplicar la pérdida diaria en bases alcohólicas.",
+        "El calor excesivo desequilibra las notas de salida frente al fondo."
+      ]
+    },
+    {
+      "id": "fotodegradacion-uv-notas-citricas-florales",
+      "heading": "Radiación UV y oxidación: por qué cambia el color y el olor al sol",
+      "level": 2,
+      "paragraphs": [
+        "La luz solar directa aporta radiación ultravioleta capaz de romper enlaces en compuestos terpénicos sensibles como el limoneno cítrico o el linalool floral, oxidándolos en peróxidos.",
+        "El líquido transparente se vuelve amarillo oscuro o ámbar turbio y el aroma fresco adquiere un matiz rancio o metálico incluso con medio bote lleno."
+      ],
+      "callout": {
+        "label": "Señal de Deterioro",
+        "text": "Si tu mikado cítrico o floral ha tornado a color té oscuro junto a la ventana, se ha fotooxidado; ni cambiando varillas recuperará el frescor inicial."
+      }
+    },
+    {
+      "id": "radiadores-conveccion-corrientes-aire",
+      "heading": "El efecto chimenea de los radiadores y las corrientes de aire acondicionado",
+      "level": 2,
+      "paragraphs": [
+        "Poner el frasco sobre un cubre-radiador o cerca de la calefacción genera convección ascendente continua que barre la capa de vapor alrededor de los palitos, disparando el consumo.",
+        "Frente a un ventilador o split de aire acondicionado pasa algo similar: la corriente arrastra el perfume hacia el techo o la ventana sin dejarlo fijarse a altura de olfato."
+      ],
+      "bullets": [
+        "Mantén al menos 1,2 metros respecto a radiadores, estufas o televisores calientes.",
+        "Evita repisas orientadas al sur o al oeste con sol directo de tarde."
+      ]
+    },
+    {
+      "id": "diferencia-bases-alcohol-vs-glicol-envases",
+      "heading": "Alcohol frente a glicol/DPMA y el papel del vidrio opaco o ámbar",
+      "level": 2,
+      "paragraphs": [
+        "Los mikados económicos con etanol o isopropanol vuelan con el calor estival. Las fórmulas sin alcohol basadas en dipropilenglicol o DPMA tienen menor presión de vapor y aguantan mucho mejor el verano.",
+        "Asimismo, los frascos ámbar, lacados u opacos filtran la luz ultravioleta mucho mejor que el vidrio transparente."
+      ]
+    },
+    {
+      "id": "donde-colocar-mikado-invierno-verano",
+      "heading": "Mapa práctico de ubicación segura en invierno y verano",
+      "level": 2,
+      "paragraphs": [
+        "El punto ideal es una consola de recibidor, balda interior o encimera de baño a media altura (80-120 cm) en sombra estable, donde el paso suave de personas disperse el aroma sin corrientes fuertes.",
+        "Si en verano la estancia supera los 28 °C, deja solo 3 o 4 varillas en el frasco y espacia los giros semanales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para conservar tus mikados el doble de tiempo",
+    "paragraphs": [
+      "Prioriza fórmulas 0 % alcohol en frascos tintados y colócalos en sombra entre 19 y 23 °C; si la sala es calurosa, retira un par de varillas para frenar el gasto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Conviene poner el mikado encima del radiador para que huela más?",
+      "answer": "No. El calor de 40-50 °C triplica la evaporación, deforma la fragancia y agota un frasco de 200 ml en menos de tres semanas."
+    },
+    {
+      "question": "¿Se recupera un mikado que amarilleó por darle el sol?",
+      "answer": "No del todo, porque indica oxidación fotoquímica de la fragancia. Muévelo de inmediato a la sombra y sustituye las varillas."
+    },
+    {
+      "question": "¿Por qué dura 3 meses en invierno y apenas 1 mes en verano?",
+      "answer": "Porque en verano sube la temperatura interior a 28-32 °C y abrimos más ventanas y ventiladores, multiplicando la evaporación capilar."
+    },
+    {
+      "question": "¿Resisten mejor el calor las varillas de ratán o las de fibra?",
+      "answer": "Las de fibra mantienen un flujo más estable y no se obstruyen tan rápido, aunque en cuartos cálidos conviene poner solo 3 o 4 varillas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "cocodor-reed-diffuser-flores-preservadas",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": 193,
+  "slug": "recambios-mikado-500ml-y-1-litro",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mikados-y-varillas",
+  "title": "Recambios de Mikado en Garrafa (250 ml, 500 ml y 1 L): Ahorro Real",
+  "metaDescription": "Cómo rellenar tus frascos decorativos de Rituals, Boles d'Olor o Cristalinas reduciendo el gasto mensual a la mitad con recambios XL.",
+  "primaryKeyword": "recambio mikado 500ml",
+  "secondaryKeywords": [
+    "relleno ambientador mikado",
+    "liquido recambio varillas 500ml",
+    "recambio mikado olor ropa limpia"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir recambio mikado 500ml en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Rituals Recambio Sakura 250ml",
+    "Boles d'Olor Recambio 500ml",
+    "La Casa de los Aromas Recambio 500ml",
+    "Prady Recambio Mikado 1L"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación pasiva por capilaridad (varillas de ratán o fibra)",
+    "coverage": "15 - 40 m² según tamaño del frasco",
+    "estimatedMonthlyCost": "2,00 - 5,50 €/$ al rellenar desde formatos XL",
+    "petSafety": "Precaución media-alta: mantener envase abierto fuera del alcance para evitar ingestión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "8 min de lectura",
+  "wordCount": 1595,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Comprar un recambio de mikado en garrafa de 500 ml o 1 litro recorta el coste por cada 100 ml entre un 45 % y un 65 % frente a comprar botellas nuevas. Por duración y fidelidad olfativa sobresale Boles d'Olor 500 ml (incluye varillas nuevas); para máximo ahorro en toda la casa gana Prady 1 Litro, mientras que el relleno oficial de Rituals 250 ml conserva exactamente el aroma original en sus frascos de vidrio.",
+  "comparisonTable": {
+    "caption": "Comparativa de recambios de mikado en formato ahorro en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Formato y Base",
+      "Cobertura",
+      "Duración estimada",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Boles d'Olor Recambio 500ml",
+        "500 ml (baja en alcohol + varillas)",
+        "20 - 35 m²",
+        "4 a 6 meses (2 cargas de 250 ml)",
+        "Persistencia estable sin evaporación rápida"
+      ],
+      [
+        "Rituals Recambio Sakura 250ml",
+        "250 ml oficial + varillas nuevas",
+        "15 - 30 m²",
+        "2,5 a 3 meses por carga",
+        "Conservar perfume exacto en jarrones Rituals"
+      ],
+      [
+        "La Casa de los Aromas 500ml",
+        "Botella PET 500 ml",
+        "15 - 25 m²",
+        "3 a 5 meses según palitos",
+        "Aromas limpios y frescos cotidianos"
+      ],
+      [
+        "Prady Recambio Mikado 1L",
+        "Garrafa 1.000 ml (0 % alcohol)",
+        "15 - 30 m²",
+        "7 a 10 meses en varias estancias",
+        "Máximo ahorro en hogares grandes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Boles d'Olor Recambio 500ml",
+      "badge": "Ganador Calidad y Persistencia",
+      "bestFor": "Salones, recibidores y dormitorios de 20-35 m²",
+      "technology": "Evaporación lenta en solvente de baja volatilidad",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "18 - 25 €/$",
+      "keySpecs": [
+        "Recambio de 500 ml",
+        "Incluye varillas de repuesto",
+        "Gama Flor Blanca, Cotonet, Frutos Rojos",
+        "Baja proporción de alcohol"
+      ],
+      "pros": [
+        "Proyección constante desde la primera semana hasta el final",
+        "Incluye juegos de varillas nuevas en el envase",
+        "Se evapora mucho más lento que recambios alcohólicos baratos"
+      ],
+      "cons": [
+        "Precio por litro superior a marcas económicas",
+        "Notas dulces algo intensas en aseos diminutos"
+      ],
+      "analysis": "El recambio de 500 ml de Boles d'Olor es la referencia española de gama media-alta para rellenar frascos decorativos. Su base con bajo contenido alcohólico evita el fallo clásico de los mikados baratos, que huelen fuerte diez días y desaparecen en tres semanas. Al incluir varillas nuevas dentro del estuche, garantiza una capilaridad limpia sin poros obstruidos por polvo ambiental. Rinde entre 4 y 6 meses repartido en dos cargas completas de un recipiente de 200-250 ml, bajando notablemente el gasto frente a comprar botellas nuevas.",
+      "queryES": "boles d olor recambio mikado 500ml",
+      "queryUS": "boles d olor reed diffuser refill 500ml"
+    },
+    {
+      "name": "Rituals Recambio Sakura 250ml",
+      "badge": "Mejor Recambio Original Premium",
+      "bestFor": "Dueños de botellas Rituals que buscan fidelidad exacta a flor de cerezo y leche de arroz",
+      "technology": "Evaporación por capilaridad con varillas calibradas",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "22 - 28 €/$",
+      "keySpecs": [
+        "Botella reciclable de 250 ml",
+        "Incluye varillas nuevas originales",
+        "Fórmula oficial The Ritual of Sakura",
+        "Apta para frasco estándar"
+      ],
+      "pros": [
+        "Pirámide olfativa de perfumería fina sin notas sintéticas",
+        "Trae varillas nuevas ajustadas a la densidad del líquido",
+        "Ahorro del 20-25 % frente al kit completo"
+      ],
+      "cons": [
+        "Coste por 100 ml elevado frente a garrafas XL",
+        "Solo aporta 250 ml (una única carga completa)"
+      ],
+      "analysis": "El recambio oficial de 250 ml de The Ritual of Sakura conserva intacta la combinación de flor de cerezo y leche de arroz con la misma densidad que el frasco original, sumando un juego nuevo de varillas calibradas. Aunque su precio por mililitro supera a las garrafas genéricas, evita estropear un frasco Rituals con líquidos demasiado volátiles que se evaporan en tres semanas. Basta lavar la botella de cristal con agua templada y secarla antes de verter el relleno.",
+      "queryES": "rituals recambio mikado sakura 250ml",
+      "queryUS": "rituals sakura fragrance sticks refill 250ml"
+    },
+    {
+      "name": "La Casa de los Aromas Recambio 500ml",
+      "badge": "Mejor Opción Aromas Limpios",
+      "bestFor": "Aseos, vestidores y dormitorios con fragancias frescas cotidianas",
+      "technology": "Evaporación pasiva compatible con fibra o ratán",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "9 - 14 €/$",
+      "keySpecs": [
+        "Botella de 500 ml",
+        "Aromas Ropa Limpia, Frutos Rojos, Bambú",
+        "Fluidez ágil de rápida difusión",
+        "Tapón de rosca práctico"
+      ],
+      "pros": [
+        "Excelente relación precio-volumen para uso diario",
+        "Aromas frescos limpios muy fáciles de aceptar",
+        "Fácil reposición en Amazon"
+      ],
+      "cons": [
+        "No suele incluir varillas de repuesto",
+        "Consumo algo más rápido que fórmulas densas"
+      ],
+      "analysis": "La Casa de los Aromas popularizó el formato XL con sus recambios de 500 ml en perfiles frescos como Ropa Limpia, Dama de Noche o Algodón. Su líquido fluido sube rápido por varillas de fibra negra desde la primera hora, siendo muy eficaz en baños y recibidores donde buscas frescor inmediato. Conviene limitar a 3 o 4 palitos en habitaciones pequeñas para que cada carga de 100 ml dure más de cinco semanas y comprar aparte un paquete económico de varillas de fibra de 3 mm.",
+      "queryES": "la casa de los aromas recambio mikado 500ml",
+      "queryUS": "la casa de los aromas reed diffuser refill 500ml"
+    },
+    {
+      "name": "Prady Recambio Mikado 1L",
+      "badge": "Campeón en Ahorro XL",
+      "bestFor": "Hogares con varios mikados, oficinas y apartamentos",
+      "technology": "Base 0 % alcohol de evaporación prolongada",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "Garrafa de 1.000 ml",
+        "Fórmula 0 % alcohol",
+        "Aromas Nube de Algodón, Bebé, Lavanda",
+        "Rinde hasta 10 cargas de 100 ml"
+      ],
+      "pros": [
+        "El coste por mililitro más bajo del mercado",
+        "Sin alcohol para frenar la volatilidad prematura",
+        "Permite unificar olor en toda la vivienda"
+      ],
+      "cons": [
+        "Sin varillas ni embudo incluidos",
+        "Proyección suave en salones muy amplios"
+      ],
+      "analysis": "Con un litro completo a precio de un mikado pequeño de tienda, la garrafa de Prady reduce drásticamente el presupuesto si mantienes tres o cuatro frascos activos en casa. Su base 0 % alcohol frena la evaporación rápida y permite que 100 ml superen los 45 a 60 días en pasillos o aseos. En salones diáfanos mayores de 30 m² su estela resulta más sutil que la de Rituals o Boles d'Olor, por lo que conviene combinarla con varillas de fibra prensada de mayor capilaridad.",
+      "queryES": "prady recambio mikado 1 litro",
+      "queryUS": "prady reed diffuser refill 1000ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-solvente-dpm-alcohol-vs-aceite",
+      "heading": "Química del solvente: DPM, alcohol vegetal y duración real",
+      "level": 2,
+      "paragraphs": [
+        "Un líquido de mikado contiene entre un 75 % y un 85 % de base portadora y un 15 % a 25 % de esencia. Las fórmulas baratas ricas en etanol ascienden rápido, huelen intenso diez días y se agotan enseguida.",
+        "Los recambios duraderos sustituyen el alcohol por solventes lentos como el DPM (dipropilenglicol metil éter) o glicerinas vegetales '0 % alcohol', que mantienen una difusión homogénea durante meses."
+      ],
+      "bullets": [
+        "Base alcohólica: impacto fuerte inicial, menor duración y mayor volatilidad.",
+        "Base DPM / 0 % alcohol: aroma estable de 6 a 12 semanas por recarga.",
+        "Nunca diluyas con agua ni uses aceite esencial puro solo; obstruyen las varillas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si el líquido baja rápido pero apenas huele la sala, el recambio contiene demasiado alcohol volátil que se evapora más deprisa que el perfume."
+      }
+    },
+    {
+      "id": "cuando-cambiar-varillas-ratan-vs-fibra",
+      "heading": "Cuándo renovar las varillas de ratán o fibra al rellenar",
+      "level": 2,
+      "paragraphs": [
+        "Reutilizar las varillas viejas tras dos meses de uso bloquea el rendimiento del recambio nuevo porque el polvo, la grasa ambiental y los restos oxidados sellan los canales internos.",
+        "Las varillas de fibra sintética prensada absorben mejor líquidos densos sin alcohol, mientras que el ratán natural funciona muy bien en fórmulas ligeras."
+      ],
+      "bullets": [
+        "Usa varillas de fibra (negras o blancas) en recambios 0 % alcohol o base DPM.",
+        "Cambia todo el juego de palitos en cada carga limpia del frasco.",
+        "Ten a mano un paquete de 50-100 varillas de 25 cm x 3 mm si compras garrafas de 1 L."
+      ]
+    },
+    {
+      "id": "calculo-ahorro-real-garrafa-vs-frasco-nuevo",
+      "heading": "Cálculo real de ahorro: garrafa XL frente a frascos nuevos de 100 ml",
+      "level": 2,
+      "paragraphs": [
+        "Con tres mikados activos en casa, comprar 18 frascos nuevos de 100 ml al año a 7-10 €/$ cuesta entre 125 y 180 €/$ anuales.",
+        "Rellenando tus propias botellas desde garrafas de 500 ml o 1 L más varillas sueltas, esos mismos 1.800 ml cuestan de 28 a 55 €/$ al año: un ahorro real del 55 % al 70 %."
+      ],
+      "bullets": [
+        "Frasco nuevo 100 ml: 7,00 - 12,00 €/$ por cada 100 ml.",
+        "Boles d'Olor 500 ml: ~4,00 - 4,80 €/$ por cada 100 ml con varillas.",
+        "Prady 1.000 ml + varillas sueltas: menos de 2,20 €/$ por cada 100 ml."
+      ]
+    },
+    {
+      "id": "limpieza-del-frasco-original-antes-del-trasvase",
+      "heading": "Cómo limpiar frascos de Rituals o Cristalinas antes de rellenar",
+      "level": 2,
+      "paragraphs": [
+        "Nunca mezcles esencia nueva sobre el poso oxidado del fondo aunque sea el mismo olor; altera la fragancia y apaga las notas frescas en pocos días.",
+        "Lava el vidrio con agua caliente y jabón neutro (o alcohol de limpieza si persiste el olor) y deja secar boca abajo al menos tres horas antes del trasvase."
+      ],
+      "bullets": [
+        "Llena solo al 75-80 % para evitar desbordamientos al meter las varillas.",
+        "Utiliza un embudo pequeño para proteger muebles barnizados de salpicaduras.",
+        "Seca de inmediato cualquier gota sobre madera o mármol poroso."
+      ]
+    },
+    {
+      "id": "conservacion-garrafa-abierta-para-no-perder-aroma",
+      "heading": "Conservación del sobrante para evitar oxidación y evaporación",
+      "level": 2,
+      "paragraphs": [
+        "Una garrafa de 1 litro permanecerá abierta varios meses. La luz solar y el calor oxidan los compuestos cítricos y florales dentro de botellas semitransparentes.",
+        "Cierra con fuerza el tapón tras cada relleno y almacena en un armario fresco, oscuro y vertical."
+      ],
+      "bullets": [
+        "Evita repisas junto a radiadores o ventanas soleadas.",
+        "Conserva entre 15 °C y 24 °C.",
+        "Consume en un plazo óptimo de 12 a 18 meses tras abrir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué recambio XL comprar según tu presupuesto y exigencia",
+    "paragraphs": [
+      "Si buscas equilibrio entre duración, intensidad y comodidad sin comprar varillas aparte, Boles d'Olor 500 ml ofrece la mejor experiencia general. Para mantener exactamente el perfume original en tu botella Rituals, elige su recambio oficial de 250 ml.",
+      "Para viviendas con muchos puntos perfumados y presupuesto ajustado, Prady 1 Litro o La Casa de los Aromas 500 ml combinados con varillas de fibra nuevas ofrecen el coste mensual más bajo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier recambio de mikado en un frasco de Rituals o Cristalinas?",
+      "answer": "Sí, puedes reutilizar cualquier frasco de cristal siempre que lo laves y seques completamente antes de rellenar y estrenes varillas nuevas adaptadas a la altura del cuello."
+    },
+    {
+      "question": "¿Cuántos frascos de 100 ml rellena una garrafa de 500 ml?",
+      "answer": "Aporta cinco cargas completas de 100 ml, o hasta seis si llenas cada recipiente al 80 % de su capacidad para dejar espacio al volumen desplazado por las varillas."
+    },
+    {
+      "question": "¿Es mejor un recambio con alcohol o 0 % alcohol?",
+      "answer": "Para uso continuo en casa rinde mejor la fórmula 0 % alcohol basada en solventes lentos (como DPM), porque dura casi el doble de semanas sin golpe agresivo inicial ni evaporación acelerada."
+    },
+    {
+      "question": "¿Cada cuánto conviene girar las varillas con recambios XL?",
+      "answer": "Gíralas una vez por semana para mantener un aroma equilibrado, o cada 3-4 días en salones grandes. Voltearlas a diario multiplica el consumo sin necesidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "la-casa-de-los-aromas-mikado-bambu",
+    "air-wick-essential-mist"
+  ]
+}

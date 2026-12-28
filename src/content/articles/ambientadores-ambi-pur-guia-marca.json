@@ -1,0 +1,269 @@
+{
+  "id": 229,
+  "slug": "ambientadores-ambi-pur-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ambientadores-electricos",
+  "title": "Ambientadores Ambi Pur: 3Volution, Baño, Car y Recambios",
+  "metaDescription": "Guía de toda la gama Ambi Pur en Amazon: qué sistema elegir para salón, aseo o coche y qué fragancias neutralizan mejor el olor a mascotas.",
+  "primaryKeyword": "ambientadores ambi pur",
+  "secondaryKeywords": [
+    "ambipur catalogo",
+    "mejor ambipur para casa",
+    "ambipur opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir ambientadores ambi pur en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Ambi Pur 3Volution",
+    "Ambi Pur Baño",
+    "Ambi Pur Car",
+    "Ambi Pur 3Volution Mascotas"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica alterna (220V), membrana pasiva y flujo de aire",
+    "coverage": "De 3 m² (coche) hasta 35 m² (salones con 3Volution)",
+    "estimatedMonthlyCost": "3 - 6 €/$ comprando multipacks de recambio",
+    "petSafety": "Conectar a media altura, lejos de camas y comederos animales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1575,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Ambi Pur en Amazon (Febreze en EE. UU.) destaca por su tecnología OdourClear, formulada para neutralizar malos olores en lugar de taparlos. Para salones de 15-35 m² destaca el eléctrico Ambi Pur 3Volution (hasta 90 días por cartucho de 20 ml); para aseos sin enchufe, Ambi Pur Baño de 7,5 ml rinde 45-50 días; para perros y gatos, 3Volution Mascotas; y para el vehículo, Ambi Pur Car dura hasta 30 días.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Ambi Pur según estancia, recambio y duración",
+    "headers": [
+      "Modelo Ambi Pur",
+      "Sistema",
+      "Capacidad",
+      "Duración real",
+      "Estancia ideal"
+    ],
+    "rows": [
+      [
+        "Ambi Pur 3Volution",
+        "Enchufe 220V (alterno 45 min)",
+        "20 ml (3 cámaras)",
+        "35-90 días según dial",
+        "Salones y pasillos (15-35 m²)"
+      ],
+      [
+        "Ambi Pur Baño",
+        "Membrana pasiva sin pilas",
+        "7,5 ml sellados",
+        "45 - 50 días",
+        "Baños y aseos (4-10 m²)"
+      ],
+      [
+        "Ambi Pur Car",
+        "Pinza en rejilla de aire",
+        "2 a 7,5 ml",
+        "Hasta 30 días",
+        "Interior del coche"
+      ],
+      [
+        "Ambi Pur 3Volution Mascotas",
+        "Enchufe 220V anti-olor",
+        "20 ml (3 cámaras)",
+        "35-90 días según dial",
+        "Zonas con perros o gatos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Rey del Hogar",
+      "bestFor": "Recibidores, pasillos y salones medianos de 15-35 m²",
+      "technology": "Evaporación térmica controlada con triple resistencia alterna",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "10 - 16 €/$ (kit inicio)",
+      "keySpecs": [
+        "Cartuchos de 20 ml con 3 aromas",
+        "Cambio automático cada 45 minutos",
+        "Dial superior de 3 intensidades",
+        "Cero ruido mecánico (0 dB)"
+      ],
+      "pros": [
+        "Evita la fatiga olfativa al rotar fragancia cada 45 minutos",
+        "Consumo eléctrico mínimo inferior a 0,60 €/$ al mes",
+        "Gran ahorro en multipacks de 4-6 recambios en Amazon"
+      ],
+      "cons": [
+        "Necesita toma vertical de pared sin obstáculos encima",
+        "A veces una cámara se agota ligeramente antes que las otras"
+      ],
+      "analysis": "El Ambi Pur 3Volution es el pilar central de la marca y ataca directamente la adaptación olfativa por la que dejamos de percibir un ambientador fijo a los pocos días. Cada recambio de 20 ml divide la fórmula en tres fragancias complementarias con mechas propias, y el cabezal eléctrico alterna cuál de las tres resistencias calienta cada 45 minutos, señalándolo mediante su LED frontal. En el nivel mínimo durante 12 horas al día alcanza los 90 días oficiales; en uso continuo de 24 horas en posición media ofrece de 35 a 45 días estables en salones y recibidores de hasta 35 m². Al trabajar por evaporación térmica a 0 dB, no produce chasquidos de spray ni requiere cambiar pilas AA cada mes, por lo que resulta comodísimo para entradas y pasillos con toma vertical libre.",
+      "queryES": "ambi pur 3volution aparato recambios pack",
+      "queryUS": "febreze plug fade defy 3volution starter"
+    },
+    {
+      "name": "Ambi Pur Baño",
+      "badge": "Mejor Sin Cables para Aseos",
+      "bestFor": "Baños sin enchufe libre y aseos pequeños (4-10 m²)",
+      "technology": "Difusión continua por membrana microporosa",
+      "coverageArea": "4 - 10 m²",
+      "priceRange": "4 - 6 €/$ por unidad",
+      "keySpecs": [
+        "Depósito sellado de 7,5 ml",
+        "Sin electricidad, pilas ni llama",
+        "Activación en 1 clic trasero",
+        "Protección en toallas y textiles"
+      ],
+      "pros": [
+        "Cero mantenimiento durante 45 a 50 días continuos",
+        "Soporta vapor de duchas calientes sin averías",
+        "Formato compacto discreto tras el lavabo"
+      ],
+      "cons": [
+        "Unidad desechable completa sin recambio intercambiable",
+        "Alcance limitado si el baño supera 12 m²"
+      ],
+      "analysis": "Pensado para cuartos de baño sin tomas de pared disponibles ni espacio en la encimera, el Ambi Pur Baño sustituye la electrónica por una membrana microporosa sellada tras un depósito de 7,5 ml. Al pulsar el botón trasero se perfora el sello interno y el líquido impregna la película trasera, liberando tecnología OdourClear de forma constante durante 45 a 50 días. Su ventaja práctica frente a los sprays automáticos a pilas en baños pequeños es doble: no asusta a las visitas con disparos ruidosos ni sufre cortocircuitos por condensación tras la ducha. Además, su formulación ayuda a evitar que la humedad y los olores orgánicos se queden fijados en las fibras de toallas y alfombrillas, manteniendo un frescor limpio y discreto en aseos de cortesía de hasta 10 m² sin mantenimiento alguno.",
+      "queryES": "ambi pur bano ambientador pack ahorro",
+      "queryUS": "febreze small spaces bathroom air freshener"
+    },
+    {
+      "name": "Ambi Pur Car",
+      "badge": "Estabilidad en Carretera",
+      "bestFor": "Vehículos con olor a humedad, comida o tabaco",
+      "technology": "Evaporación asistida por ventilación de rejilla",
+      "coverageArea": "2 - 4 m² (coche)",
+      "priceRange": "4 - 8 €/$ (packs 2-4)",
+      "keySpecs": [
+        "Pinza para rejillas de aireación",
+        "Dial lateral regulador",
+        "Cápsula líquida de 2 a 7,5 ml",
+        "Hasta 30 días de duración"
+      ],
+      "pros": [
+        "Intensidad regulable al instante desde el dial lateral",
+        "Aroma limpio sin efecto pesado de cartón clásico",
+        "Aprovecha el flujo de climatización para desodorizar tapicería"
+      ],
+      "cons": [
+        "En verano con sol directo dura cerca de 20 días",
+        "Pinza menos firme en algunas rejillas redondas"
+      ],
+      "analysis": "A diferencia de los geles en lata o los pinos de celulosa que descargan casi toda su fragancia durante la primera semana de calor, el Ambi Pur Car utiliza una membrana regulable acoplada mediante pinza a la rejilla de ventilación del salpicadero. El flujo de aire del climatizador arrastra de manera uniforme la fragancia OdourClear por todo el habitáculo, neutralizando olores persistentes atrapados en asientos textiles, moquetas y alfombrillas. Gracias a su ruedecilla lateral puedes reducir la difusión al mínimo en trayectos largos con pasajeros sensibles o abrirla al máximo tras transportar comida caliente o mascotas mojadas. Cada recambio líquido de 2 a 7,5 ml rinde hasta 30 días en uso diario moderado y su tamaño compacto evita cualquier distracción visual en el parabrisas durante la conducción.",
+      "queryES": "ambi pur car ambientador coche recambios",
+      "queryUS": "febreze car vent clip odor eliminator"
+    },
+    {
+      "name": "Ambi Pur 3Volution Mascotas",
+      "badge": "Fórmula Anti-Olor Animal",
+      "bestFor": "Casas con perros o gatos (pasillos y zonas de estar)",
+      "technology": "Evaporación alterna con OdourClear reforzado",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "12 - 18 €/$ (multipack)",
+      "keySpecs": [
+        "Compatible con bases 3Volution",
+        "Tres notas limpias sin dulzor excesivo",
+        "Neutraliza aminas y ácidos grasos",
+        "Cartucho de 20 ml hasta 90 días"
+      ],
+      "pros": [
+        "Mejor control del olor a perro mojado que aromas dulces",
+        "Perfil fresco que no satura en salas de estar",
+        "Buen precio por unidad en cajas de 4-6 en Amazon"
+      ],
+      "cons": [
+        "Enchufar siempre lejos de camas y areneros",
+        "No sustituye el lavado periódico de mantas"
+      ],
+      "analysis": "Dentro de los recambios compatibles con el difusor eléctrico 3Volution, la versión Mascotas (como Frescor Mascotas o Nube de Algodón) reemplaza las notas frutales empalagosas por acordes limpios y una dosificación de agentes neutralizadores orientada a compuestos grasos del pelaje y arena animal. En lugar de crear esa mezcla artificial de vainilla sobre olor a perro mojado, rebaja la percepción del mal olor en recibidores y pasillos mientras mantiene la alternancia automática de tres cámaras cada 45 minutos. Un cartucho de 20 ml rinde entre 35 y 90 días según el ajuste del dial superior y la ventilación de la estancia. Conviene conectarlo en tomas elevadas a media altura, siempre alejado de las zonas de descanso, areneros y comederos del animal, y comprarlo en cajas ahorro.",
+      "queryES": "ambi pur 3volution mascotas recambio pack",
+      "queryUS": "febreze plug pet odor eliminator refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-odourclear-como-funciona",
+      "heading": "Cómo funciona la tecnología OdourClear de Ambi Pur",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un spray genérico que solo superpone perfume intenso, la fórmula OdourClear de Ambi Pur (Febreze en Norteamérica) combina fragancia ligera con moléculas atrapadoras de olor que reducen la volatilidad de aminas y compuestos sulfurados en el aire."
+      ],
+      "callout": {
+        "label": "Equivalencia ES / US",
+        "text": "Ambi Pur 3Volution equivale a Febreze Plug (Fade Defy); Ambi Pur Baño a Febreze Small Spaces; y Ambi Pur Car a Febreze Car."
+      }
+    },
+    {
+      "id": "comparativa-fragancias-salon-bano-cocina",
+      "heading": "Qué aroma Ambi Pur elegir según cada habitación",
+      "level": 2,
+      "paragraphs": [
+        "Las notas limpias, marinas y de algodón funcionan mejor en salones, recibidores y casas con mascotas. Reserva los tonos florales acuáticos para el cuarto de baño y evita acordes muy dulces cerca de la cocina."
+      ],
+      "bullets": [
+        "Salón y entrada: Brisa Marina, Frescor de Primavera o Nubes de Algodón.",
+        "Casas con perros o gatos: 3Volution Mascotas.",
+        "Aseos interiores: Ambi Pur Baño Oro y Orquídea o Algodón Fresco."
+      ]
+    },
+    {
+      "id": "consumo-real-y-trucos-ahorro-recambios",
+      "heading": "Duración real, consumo de luz y ahorro en multipacks",
+      "level": 2,
+      "paragraphs": [
+        "Los 90 días anunciados se miden 12 horas diarias al nivel 1. En uso continuo 24 horas al nivel 2, un recambio de 20 ml dura entre 35 y 45 días. La resistencia térmica consume unos 2-3 W (menos de 0,50 €/$ al mes en electricidad), y comprar cajas de 4 a 6 recambios en Amazon reduce el coste a unos 3,50-4,20 €/$ por cartucho."
+      ]
+    },
+    {
+      "id": "seguridad-enchufes-y-mascotas",
+      "heading": "Seguridad en enchufes, muebles y convivencia con animales",
+      "level": 2,
+      "paragraphs": [
+        "Conecta siempre el 3Volution en posición vertical con al menos 40 cm libres encima para que el vapor templado no marque baldas barnizadas ni cortinas. En casas con gatos, perros o aves, usa enchufes altos y ventila a diario."
+      ]
+    },
+    {
+      "id": "ambi-pur-vs-air-wick-o-difusor-ultrasonico",
+      "heading": "Ambi Pur frente a Air Wick y difusores ultrasónicos",
+      "level": 2,
+      "paragraphs": [
+        "Frente a un ultrasónico o un nebulizador con pilas como Air Wick Essential Mist, Ambi Pur gana en funcionamiento desatendido: ni pilas AA ni rellenado de agua. A cambio, no permite usar aceites esenciales puros de aromaterapia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu sistema Ambi Pur sin gastar de más",
+    "paragraphs": [
+      "Revisa tus enchufes libres: para recibidores y salones, compra un kit inicial 3Volution más un multipack de 4-6 recambios (Mascotas si tienes animales) y ajústalo al nivel 1 o 2.",
+      "Para aseos sin toma alta utiliza Ambi Pur Baño por su resistencia a la humedad, y completa con Ambi Pur Car si buscas el mismo perfil limpio al volante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué en el 3Volution se vacía una cámara antes que las otras?",
+      "answer": "Puede existir una pequeña diferencia por la viscosidad distinta de cada fragancia o las corrientes de aire. Comprueba que las tres mechas estén encajadas a fondo y que el LED frontal cambie de posición cada 45 minutos."
+    },
+    {
+      "question": "¿Sirven recambios individuales antiguos en el aparato 3Volution?",
+      "answer": "No. El cabezal 3Volution requiere exclusivamente los cartuchos triples de tres depósitos y triple mecha para acoplarse a sus tres resistencias."
+    },
+    {
+      "question": "¿Cuánto gasta de electricidad al mes?",
+      "answer": "Consume alrededor de 2 a 3 vatios (unos 1,5-2,2 kWh mensuales en uso continuo), lo que equivale a menos de 0,50 €/$ al mes en la factura doméstica."
+    },
+    {
+      "question": "¿Es seguro si convivo con perros o gatos?",
+      "answer": "Sí respetando distancias y ventilación: enchúfalo a media altura lejos de camas, comederos y areneros, evita el nivel máximo en cuartos cerrados y prioriza la gama Mascotas."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "aroma-en-alojamientos-turisticos-sistemas-sin-manipulacion",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

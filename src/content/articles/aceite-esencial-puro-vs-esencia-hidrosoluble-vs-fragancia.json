@@ -1,0 +1,218 @@
+{
+  "id": 37,
+  "slug": "aceite-esencial-puro-vs-esencia-hidrosoluble-vs-fragancia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Aceite Esencial Puro vs Esencia Hidrosoluble vs Aceite de Fragancia",
+  "metaDescription": "Aprende a distinguir extracción por destilación/prensado frente a fragancias sintéticas e hidrosolubles para elegir según tu equipo y objetivo.",
+  "primaryKeyword": "diferencia aceite esencial y aceite aromatico",
+  "secondaryKeywords": [
+    "aceite esencial vs esencia difusor",
+    "que es aceite hidrosoluble",
+    "como saber si aceite es puro"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"diferencia aceite esencial y aceite aromatico\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Lavanda AEQT",
+    "Boles d'Olor Bruma Cotonet"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Destilado puro (AEQT) vs Bruma hidrosoluble vs Fragancia sintética IFRA",
+    "coverage": "15 - 60 m² según difusor compatible",
+    "estimatedMonthlyCost": "4 - 14 €/$ según formato y dosificación",
+    "petSafety": "Mayor riesgo con aceites puros concentrados y fenoles; vigilar dosis"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un aceite esencial puro se extrae exclusivamente de plantas mediante destilación por vapor o prensado en frío de cáscaras cítricas, es liposoluble y sirve tanto en difusores ultrasónicos como en nebulizadores sin agua. Una esencia hidrosoluble (bruma) incorpora solubilizantes seguros para mezclarse de forma homogénea en agua de equipos ultrasónicos sin ensuciarlos. Un aceite de fragancia sintética busca perfumería decorativa (velas, quemadores, mikados) y suele estropear nebulizadores y membranas piezoeléctricas.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas entre aceite esencial puro, bruma hidrosoluble y aceite de fragancia",
+    "headers": [
+      "Tipo de Líquido",
+      "Origen / Composición",
+      "Solubilidad en Agua",
+      "Equipos Compatibles",
+      "Riesgo en Equipos / Uso"
+    ],
+    "rows": [
+      [
+        "Aceite esencial puro (AE / AEQT)",
+        "100 % vegetal (destilado o prensado en frío)",
+        "No soluble (flota en microgotas)",
+        "Ultrasónico 2.4 MHz y nebulizador Venturi",
+        "Limpieza semanal en cítricos y resinas"
+      ],
+      [
+        "Esencia / bruma hidrosoluble",
+        "Perfume o aceite + emulsionante acuoso",
+        "Soluble / dispersión uniforme",
+        "Difusores ultrasónicos y humidificadores compatibles",
+        "Prohibido en nebulizadores sin agua (atasca vidrio)"
+      ],
+      [
+        "Aceite de fragancia / aromático",
+        "Moléculas sintéticas IFRA + portador DPG o aceite",
+        "Inmiscible o denso en fondo",
+        "Quemadores térmicos, cerámica fría y mikados",
+        "Engrasa discos piezoeléctricos y obstruye Venturi"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Referencia en Aceite Esencial Puro",
+      "bestFor": "Nebulizadores sin agua, difusores ultrasónicos y aromaterapia botánica real",
+      "technology": "Aceite esencial 100 % puro quimiotipado",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "8 - 12 €/$ (10 ml)",
+      "keySpecs": [
+        "Destilación al vapor de Lavandula angustifolia",
+        "Quimiotipo declarado: linalol y acetato de linalilo",
+        "Cero disolventes añadidos ni perfume sintético",
+        "Apto para nebulización fría y ultrasónica"
+      ],
+      "pros": [
+        "Pureza verificada por cromatografía sin diluyentes grasos",
+        "Máxima fidelidad botánica y versatilidad en todo difusor de frío",
+        "Fácil limpieza con alcohol isopropílico en cualquier depósito"
+      ],
+      "cons": [
+        "Menor variedad de aromas golosos o tipo ropa limpia frente a fragancias",
+        "Precio por ml superior al de brumas aromáticas de gran volumen"
+      ],
+      "analysis": "Pranarôm Lavanda Verdadera AEQT ejemplifica un aceite esencial legítimo: nombre científico en latín, parte destilada y moléculas clave (linalol y acetato de linalilo). Sin aceites portadores ni dipropilenglicol, se volatiliza limpio en nebulizadores Venturi y funciona en difusores ultrasónicos con solo 4 o 5 gotas.",
+      "queryES": "pranarom lavanda aeqt aceite esencial puro",
+      "queryUS": "pranarom organic true lavender essential oil"
+    },
+    {
+      "name": "Boles d'Olor Bruma Cotonet",
+      "badge": "Referencia en Esencia Hidrosoluble",
+      "bestFor": "Perfumería ambiental duradera en difusores ultrasónicos con agua sin cerco graso",
+      "technology": "Bruma aromática hidrosoluble para agua",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "8 - 13 €/$ (50 ml)",
+      "keySpecs": [
+        "Envase de 50 ml de alto rendimiento en agua",
+        "Fórmula hidrosoluble que se integra sin flotar",
+        "Aroma limpio a algodón recién lavado (Cotonet)",
+        "Bajo residuo sobre el transductor cerámico"
+      ],
+      "pros": [
+        "No deja aro aceitoso pegado en las paredes del depósito plástico",
+        "Permite notas de perfumería (ropa limpia, frutos, talco) imposibles de destilar",
+        "Gran autonomía gracias al bote de 50 ml a precio moderado"
+      ],
+      "cons": [
+        "Incompatible con nebulizadores de vidrio sin agua (efecto Venturi)",
+        "No posee propiedades de aromaterapia clínica ni uso cutáneo"
+      ],
+      "analysis": "Las brumas hidrosolubles de Boles d'Olor (como Cotonet de 50 ml) están formuladas para disolverse en el agua de difusores ultrasónicos. Sus solubilizantes compatibles con normas IFRA dispersan la esencia en el vaso sin formar gotas flotantes ni película resinosa en la membrana piezoeléctrica, permitiendo aromas a ropa limpia imposibles de destilar.",
+      "queryES": "boles dolor bruma ambiente hidrosoluble cotonet",
+      "queryUS": "boles d olor water soluble fragrance mist"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aceite-esencial-puro-extraccion-y-fisica",
+      "heading": "Qué es un aceite esencial puro y cómo se comporta en agua",
+      "level": 2,
+      "paragraphs": [
+        "Un aceite esencial se extrae de flores, hojas, maderas o raíces por destilación al vapor, o por prensado en frío en cítricos (naranja, limón, bergamota).",
+        "No contiene triglicéridos como un aceite de cocina, pero es liposoluble y flota en el agua formando gotículas. En un difusor ultrasónico, el transductor a 2.4 MHz rompe esas microgotas junto con la niebla fría."
+      ]
+    },
+    {
+      "id": "esencia-hidrosoluble-bruma-ultrasonica",
+      "heading": "Qué es una esencia hidrosoluble (bruma de ambiente) y cuándo usarla",
+      "level": 2,
+      "paragraphs": [
+        "Aromas populares como manzana, brisa marina o ropa limpia no se obtienen por destilación vegetal; para difusores de agua nacieron las brumas hidrosolubles.",
+        "Combinan perfume regulado por IFRA con solubilizantes suaves que dispersan la mezcla en el depósito sin dejar cercos grasos, aunque carecen de propiedades terapéuticas botánicas."
+      ],
+      "bullets": [
+        "Úsalas solo en difusores ultrasónicos o humidificadores aptos para aromas.",
+        "Evítalas en nebulizadores sin agua (vidrio o HVAC), ya que la base acuosa atasca la boquilla."
+      ]
+    },
+    {
+      "id": "aceite-de-fragancia-sintetica-riesgos",
+      "heading": "Aceites de fragancia o aromáticos: por qué dañan algunos difusores",
+      "level": 2,
+      "paragraphs": [
+        "Los frascos rotulados como «aceite aromático» o «fragrance oil» suelen diluir aromas sintéticos en dipropilenglicol (DPG) o aceites portadores densos.",
+        "Están pensados para velas, quemadores cerámicos o cerámica fría; en ultrasónicos engrasan el disco piezoeléctrico y en nebulizadores Venturi obstruyen el capilar."
+      ],
+      "callout": {
+        "label": "Aviso de Mantenimiento",
+        "text": "Si tu difusor ultrasónico deja de sacar bruma o emite menos niebla tras probar una esencia barata, limpia suavemente el disco metálico del fondo con un bastoncillo humedecido en alcohol isopropílico."
+      }
+    },
+    {
+      "id": "como-identificar-aceite-puro-etiqueta",
+      "heading": "5 pistas fiables en la etiqueta para saber si un aceite es puro",
+      "level": 2,
+      "paragraphs": [
+        "La etiqueta «100 % puro» sin datos técnicos no garantiza pureza. Revisa siempre la ficha del reverso antes de comprar.",
+        "En papel secante blanco, la lavanda o el eucalipto puros evaporan sin cerco graso persistente (salvo resinas como mirra, pachulí o cítricos prensados)."
+      ],
+      "bullets": [
+        "Nombre botánico en latín (ej. Citrus reticulata) y parte de la planta.",
+        "Ausencia de 'Parfum' o 'Fragrance' en el listado INCI.",
+        "Frasco de vidrio ámbar o azul cobalto frente a la luz UV.",
+        "Precio coherente según rendimiento vegetal de cada especie."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-y-uso-respiratorio",
+      "heading": "Impacto en la salud respiratoria y convivencia con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Ni todo aceite puro es inocuo ni toda fragancia es nociva: fenoles o cetonas naturales (clavo, canela, árbol del té) irritan igual que una fragancia mal formulada.",
+        "Exige conformidad IFRA, ventila tras 30-45 minutos y extrema la precaución con gatos por su déficit hepático de glucuronil transferasa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir el líquido exacto según tu equipo",
+    "paragraphs": [
+      "Si utilizas un nebulizador de aire frío sin agua o buscas aromaterapia botánica auténtica, compra exclusivamente aceites esenciales puros quimiotipados (AEQT / HEBBD).",
+      "Si tienes un difusor ultrasónico con agua y te apetecen aromas decorativos duraderos a ropa limpia o vainilla manteniendo el depósito impecable, opta por brumas hidrosolubles específicas. Reserva los aceites aromáticos de fragancia para quemadores de vela, cerámica fría o popurrí."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar un aceite esencial puro con una esencia hidrosoluble en el mismo depósito?",
+      "answer": "No es recomendable combinarlos en la misma carga de agua. Pueden generarse precipitados o grumos por la interacción de los emulsionantes de la bruma con los terpenos del aceite puro, ensuciando el transductor cerámico."
+    },
+    {
+      "question": "¿Por qué las brumas hidrosolubles suelen venir en frascos de 50 ml más baratos que un aceite esencial de 10 ml?",
+      "answer": "Porque extraer un litro de aceite esencial puro requiere cientos de kilos de planta (en la lavanda unos 150 kg y en el azahar más de 1.000 kg), mientras que una bruma hidrosoluble combina un porcentaje menor de aroma diluido en base acuosa solubilizada."
+    },
+    {
+      "question": "¿Qué pasa si echo aceite de fragancia para velas en mi difusor ultrasónico?",
+      "answer": "Los portadores oleosos o cerosos de las fragancias para velas no se atomizan por ultrasonidos; flotan o se pegan al transductor de 2.4 MHz, bloquean la vibración, reducen la niebla y pueden provocar sobrecalentamiento y avería."
+    },
+    {
+      "question": "¿Todos los aceites esenciales puros sirven para ponerlos sobre la piel?",
+      "answer": "No. Aunque sean 100 % puros, en su mayoría son dermocáusticos o fotosensibilizantes (como cítricos o canela) si no se diluyen antes en un aceite vegetal portador según ficha técnica. Para difusión ambiental nunca necesitan aceite portador."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "mejores-fragancias-aroma-hotel-lujo",
+    "air-wick-essential-mist"
+  ]
+}

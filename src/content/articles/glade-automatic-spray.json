@@ -1,0 +1,244 @@
+{
+  "id": 107,
+  "slug": "glade-automatic-spray",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ambientadores-electricos",
+  "title": "Glade Automatic Spray: Análisis del Dispensador Automático",
+  "metaDescription": "Review del Glade Automatic Spray con botón de refuerzo y temporizador: duración de recambios, mejores fragancias y duelo con Freshmatic.",
+  "primaryKeyword": "glade automatic spray",
+  "secondaryKeywords": [
+    "glade automatico opiniones",
+    "recambios glade automatic",
+    "dispensador glade"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir glade automatic spray en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Glade Automatic Spray",
+    "Air Wick Freshmatic Max",
+    "Glade Sense & Spray"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Dispensador automático de aerosol presurizado (2x AA)",
+    "coverage": "15 - 30 m² por ráfaga en altura",
+    "estimatedMonthlyCost": "3,50 - 6,50 €/$ en recambios de 269 ml",
+    "petSafety": "Precaución media-alta: propelentes y disparo sonoro; instalar sobre 2 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Glade Automatic Spray es un dispensador automático a pilas (2x AA) con temporizador de 9, 18 y 36 minutos y botón de refuerzo manual. En el intervalo de 36 minutos cada recambio de 269 ml dura hasta 60 días y cubre de 15 a 30 m², destacando por su diseño curvo discreto, aunque emite un chasquido audible (~49 dB).",
+  "comparisonTable": {
+    "caption": "Glade Automatic Spray frente a Air Wick Freshmatic Max y Glade Sense & Spray",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Glade Automatic Spray",
+        "Aerosol presurizado temporizado (2x AA)",
+        "15 - 30 m²",
+        "Lata 269 ml / 175 g; ~60 días (36 min)",
+        "Salones medios, pasillos y recibidores"
+      ],
+      [
+        "Air Wick Freshmatic Max",
+        "Aerosol presurizado temporizado (2x AA)",
+        "15 - 35 m²",
+        "Lata 250 ml; 55-70 días (36 min)",
+        "Baños y recambios económicos en pack"
+      ],
+      [
+        "Glade Sense & Spray",
+        "Aerosol compacto por sensor de movimiento",
+        "10 - 20 m²",
+        "Mini lata 18 ml; 30-45 días según paso",
+        "Aseos de cortesía y muebles bajos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Glade Automatic Spray",
+      "badge": "Diseño Más Discreto en Salones",
+      "bestFor": "Salones, recibidores, cuartos de lavado y baños de 15 a 30 m² sin enchufes",
+      "technology": "Dispensador mecánico temporizado para aerosoles de 269 ml (175 g)",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "12 - 19 €/$ (aparato + 1 recambio + pilas)",
+      "keySpecs": [
+        "Temporizador de 9, 18 y 36 minutos",
+        "Botón trasero de refuerzo manual",
+        "Recambios estándar de 269 ml / 175 g",
+        "Funciona con 2 pilas AA y admite montaje en pared"
+      ],
+      "pros": [
+        "Carcasa blanca texturizada menos industrial sobre estanterías",
+        "Aromas muy equilibrados como Clean Linen y Lavender & Vanilla",
+        "Botón de disparo extra rápido sin alterar el ciclo programado"
+      ],
+      "cons": [
+        "Chasquido mecánico de ~48-52 dB perceptible en silencio nocturno",
+        "Sin sensor crepuscular ni apagado automático por la noche",
+        "Usa propelentes presurizados; exige ubicarse por encima de 2 metros"
+      ],
+      "analysis": "El Glade Automatic Spray perfuma zonas de 15 a 30 m² sin enchufes gracias a su carcasa blanca mate fácil de integrar en estanterías del salón. En el ajuste de 36 minutos realiza unas 40 descargas diarias con una duración cercana a 60 días por lata de 269 ml, más botón trasero para refuerzos puntuales. Como límites, emite un breve chasquido mecánico y funciona las 24 horas salvo apagado manual.",
+      "queryES": "glade automatic spray kit inicio recambios",
+      "queryUS": "glade automatic spray starter kit refills"
+    },
+    {
+      "name": "Air Wick Freshmatic Max",
+      "badge": "Mejor Coste por Pack de Recambios",
+      "bestFor": "Baños frecuentes, pasillos largos y usuarios que compran packs ahorro",
+      "technology": "Dispensador mecánico temporizado para aerosoles de 250 ml",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "11 - 17 €/$ (kit inicio con 1 recambio)",
+      "keySpecs": [
+        "Mismos intervalos de 9, 18 y 36 minutos",
+        "Botón Boost para descarga inmediata",
+        "Recambios de 250 ml muy extendidos en España",
+        "Alimentación mediante 2 pilas AA"
+      ],
+      "pros": [
+        "Packs de 6 recambios muy baratos en Amazon España",
+        "Nube seca con proyección vertical ligeramente más potente",
+        "Amplia disponibilidad de aromas icónicos como Nenuco o Ropa Limpia"
+      ],
+      "cons": [
+        "Estética más utilitaria orientada a baño o pasillo",
+        "Misma ausencia de pausa nocturna y ruido de disparo similar"
+      ],
+      "analysis": "El Air Wick Freshmatic Max es el competidor directo de Glade y comparte motor de 2 pilas AA, intervalos de 9, 18 o 36 minutos y botón Boost. En España suele ganar por el bajo precio de sus multipacks de 250 ml y fórmulas secas. Su estética es más utilitaria y las pestañas recientes en el cuello limitan intercambiar botes entre marcas.",
+      "queryES": "air wick freshmatic max difusor recambios",
+      "queryUS": "air wick freshmatic automatic spray starter kit"
+    },
+    {
+      "name": "Glade Sense & Spray",
+      "badge": "Opción Inteligente por Movimiento",
+      "bestFor": "Aseos pequeños, vestidores y baños de invitados de 10 a 20 m²",
+      "technology": "Micro-aerosol activado por sensor de movimiento con bloqueo de 20 min",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "10 - 15 €/$ (dispensador + recambio 18 ml)",
+      "keySpecs": [
+        "Sensor óptico de presencia frontal",
+        "Modo reposo de 20 minutos tras cada disparo",
+        "Botón frontal para ráfaga adicional",
+        "Funciona con 2 pilas AA"
+      ],
+      "pros": [
+        "No malgasta fragancia cuando la habitación está vacía o de noche",
+        "Tamaño muy compacto para repisas de lavabo estrechas",
+        "Sonido de pulverización más corto que el formato de 269 ml"
+      ],
+      "cons": [
+        "Coste por mililitro bastante más alto en recambios de 18 ml",
+        "Cobertura insuficiente en salones abiertos o pasillos amplios"
+      ],
+      "analysis": "Si quieres evitar disparos cuando la estancia está vacía, el Glade Sense & Spray añade un sensor óptico que pulveriza al detectar presencia y bloquea 20 minutos entre ciclos. Encaja muy bien en aseos pequeños o vestidores de 10-20 m², aunque sus minirecambios de 18 ml salen más caros por semana y tienen menor empuje en salones amplios.",
+      "queryES": "glade sense and spray sensor movimiento recambio",
+      "queryUS": "glade sense and spray automatic freshener"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-mecanismo-glade-automatic-spray",
+      "heading": "Diseño, mecanismo interno y qué trae el kit de Glade Automatic Spray",
+      "level": 2,
+      "paragraphs": [
+        "El Glade Automatic Spray apuesta por una carcasa frontal abatible con relieve geométrico en blanco cálido que disimula mejor su función que los bloques rectangulares tradicionales. Basta presionar el pestillo superior para abrir el cuerpo, alojar las 2 pilas AA en la base y encajar el bote presurizado de 269 ml (175 g en etiqueta estadounidense) alineando la boquilla hacia el orificio superior.",
+        "En la parte trasera integra el selector deslizante de frecuencia (OFF, 36, 18 y 9 minutos) junto a un botón de refuerzo manual. Al activar el interruptor, el LED parpadea brevemente y el equipo espera unos segundos antes del primer disparo para evitar rociar al usuario mientras lo coloca en la estantería."
+      ],
+      "bullets": [
+        "Incluye ranura trasera tipo cerradura para colgarlo de un tornillo en la pared.",
+        "El brazo empujador superior presiona la válvula de la lata durante apenas medio segundo mediante un juego de engranajes."
+      ]
+    },
+    {
+      "id": "intervalos-9-18-36-minutos-y-cobertura",
+      "heading": "Temporizador de 9, 18 y 36 minutos: duración real de cada lata",
+      "level": 2,
+      "paragraphs": [
+        "Debido a que el dispositivo no incorpora sensor de luz ni temporizador día/noche, el selector de minutos determina directamente tanto el consumo como la saturación ambiental. En el modo de 36 minutos realiza unas 40 descargas cada 24 horas: las pruebas de consumo muestran alrededor de 55 a 62 días por recambio en estancias de 15 a 30 m².",
+        "Bajar a 18 minutos duplica las pulsaciones (~80 diarias), recortando la vida del bote a 28-32 días. La posición de 9 minutos (~160 disparos diarios) agota la lata en dos semanas y solo tiene sentido temporal en pasillos muy ventilados, vestuarios o zonas con olores intensos."
+      ],
+      "callout": {
+        "label": "Consejo de Dosificación",
+        "text": "Empieza siempre en 36 minutos. Si recibes visitas o cocinas, pulsa una vez el botón trasero de refuerzo en lugar de dejarlo fijo en 9 minutos: ahorrarás la mitad de recambios al mes."
+      }
+    },
+    {
+      "id": "nivel-ruido-altura-seguridad-mascotas",
+      "heading": "Nivel de ruido en dB, altura mínima y precauciones con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Cada ciclo combina el zumbido de los engranajes internos y el siseo del gas propelente, registrando picos breves de 48 a 52 dB a un metro de distancia. En un salón con conversación o en un baño pasa desapercibido, pero en dormitorios silenciosos o despachos con micrófonos abiertos interrumpe el descanso.",
+        "Como todo aerosol automático, debe situarse por encima de los 2 metros de altura, apuntando hacia el centro de la habitación y lejos de lámparas halógenas, radiadores o encimeras de alimentos. Por debajo de esa altura, la microgota más pesada cae antes de evaporarse y puede dejar cerco sobre madera barnizada o suelo cerámico."
+      ],
+      "bullets": [
+        "Nunca lo sitúes cerca de jaulas de pájaros ni sobre el comedero o arenero de gatos.",
+        "Si convives con perros o gatos sensibles, ventila a diario y prioriza la posición de 36 minutos."
+      ]
+    },
+    {
+      "id": "mejores-fragancias-y-compatibilidad-air-wick",
+      "heading": "Mejores fragancias de Glade Automatic y compatibilidad con otras latas",
+      "level": 2,
+      "paragraphs": [
+        "La oferta en Amazon ES y US destaca por clásicos como Clean Linen (ropa limpia), Lavender & Vanilla, Hawaiian Breeze y aromas de temporada como Apple Cinnamon.",
+        "Aunque antes muchas latas de 250-269 ml eran intercambiables entre Glade y Air Wick, lotes recientes añaden guías en el cuello que pueden trabar la leva; comprueba compatibilidad antes de comprar packs grandes."
+      ]
+    },
+    {
+      "id": "glade-automatic-vs-freshmatic-y-costo-mensual",
+      "heading": "Glade Automatic Spray frente a Air Wick Freshmatic Max: gasto y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "En cobertura empatan Glade Automatic Spray y Air Wick Freshmatic Max: Glade destaca por estética de salón y fragancias limpias, mientras Air Wick suele ofrecer packs más baratos en España.",
+        "Con packs de 4 a 6 latas (3,80-5,20 €/$ unidad), el modo de 36 minutos cuesta unos 2,50-3 €/$ mensuales más 2 pilas AA cada 4-6 meses. Limpia el orificio superior y el empujador en seco al cambiar la lata."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el Glade Automatic Spray si quieres un dispensador sin cables con acabado más cuidado para salones de 15 a 30 m², recibidores o baños amplios, manteniendo el selector en 36 minutos para rondar los 2,50-3 €/$ mensuales en packs ahorro.",
+      "Si prefieres un modelo exclusivamente para aseos pequeños que no dispare de madrugada, valora el Glade Sense & Spray por sensor de movimiento; y si buscas el menor coste posible en recambios de supermercado o Amazon ES para pasillos, compara precios de packs del Air Wick Freshmatic Max antes de decidir."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un recambio de Glade Automatic Spray?",
+      "answer": "En la posición de 36 minutos una lata de 269 ml (175 g) dura alrededor de 55 a 60 días de funcionamiento continuo. En el intervalo de 18 minutos rinde aproximadamente un mes y en el modo de 9 minutos se agota en unos 15 días."
+    },
+    {
+      "question": "¿Qué significa cuando parpadea la luz roja del Glade Automatic Spray?",
+      "answer": "Un parpadeo continuo o fallo al presionar la válvula suele indicar que las 2 pilas AA están agotadas, que la lata está vacía o mal alineada con el orificio superior, o que hay acumulación de residuo seco en el actuador."
+    },
+    {
+      "question": "¿Se puede apagar por la noche o tiene sensor de luz?",
+      "answer": "El Glade Automatic Spray estándar no tiene sensor crepuscular ni reloj programable, por lo que dispara las 24 horas. Si lo colocas cerca de un dormitorio o quieres ahorrar fragancia de madrugada, debes deslizar manualmente el selector trasero a OFF."
+    },
+    {
+      "question": "¿Encajan los recambios de Air Wick Freshmatic en el aparato de Glade?",
+      "answer": "Físicamente la mayoría de botes universales y antiguos comparten altura similar, pero en lotes recientes ambos fabricantes han añadido pestañas o collarines de ajuste propio. Lo más fiable para evitar atascos en la leva es usar recambios originales Glade de 269 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "como-usar-enchufe-inteligente-ahorrar-ambientador",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

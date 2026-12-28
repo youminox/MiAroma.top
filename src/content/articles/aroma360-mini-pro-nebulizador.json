@@ -1,0 +1,246 @@
+{
+  "id": 147,
+  "slug": "aroma360-mini-pro-nebulizador",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nebulizadores-profesionales",
+  "title": "Aroma360 Mini Pro: Análisis del Difusor Hotelero de Aire Frío",
+  "metaDescription": "Evaluamos el Aroma360 Mini Pro de aluminio anodizado: cobertura real hasta 55 m², coste de aceites oficiales vs compatibles y alternativas.",
+  "primaryKeyword": "aroma360 mini pro",
+  "secondaryKeywords": [
+    "aroma360 opiniones",
+    "difusor aroma360 merece la pena",
+    "mini pro aire frio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir aroma360 mini pro en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Aroma360 Mini Pro",
+    "Scentiment Air",
+    "JCloud HVAC Commercial"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización profesional en aire frío (efecto Venturi sin agua ni calor)",
+    "coverage": "35 - 55 m² (hasta ~600 sq ft)",
+    "estimatedMonthlyCost": "18 - 45 €/$ con aceites oficiales; 10 - 20 €/$ con aceites puros compatibles",
+    "petSafety": "Precaución alta: micropartículas secas muy concentradas (1-3 micras); usar ciclos cortos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1607,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Aroma360 Mini Pro es un nebulizador de aire frío en aluminio anodizado pensado para salones abiertos, boutiques y recepciones de 35 a 55 m² (600 sq ft). Funciona sin agua mediante compresor interno y efecto Venturi, pulverizando aceites en micropartículas secas programables en 4 horarios por Bluetooth/App. Su hardware ofrece acabados sobresalientes, aunque el coste mensual sube notablemente si dependes solo de sus aceites oficiales.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Aroma360 Mini Pro frente a nebulizadores de aire frío rivales en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Aroma360 Mini Pro",
+        "Nebulización aire frío (aluminio anodizado + App)",
+        "35 - 55 m²",
+        "Botella 120 ml; 30-60 días según ciclo",
+        "Salones modernos, despachos y boutiques de lujo"
+      ],
+      [
+        "Scentiment Air",
+        "Nebulización aire frío (compresor + control táctil/App)",
+        "40 - 65 m²",
+        "Botella 120 ml; 30-60 días según intensidad",
+        "Hogares grandes que buscan aroma tipo hotel sin suscripción"
+      ],
+      [
+        "JCloud HVAC Commercial",
+        "Nebulización Venturi + acople opcional a conducto HVAC",
+        "60 - 150 m²",
+        "Depósito 150-300 ml; uso comercial continuo",
+        "Oficinas amplias, clínicas y locales con climatización central"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Aroma360 Mini Pro",
+      "badge": "Estética Hotelera de Aluminio",
+      "bestFor": "Salones diáfanos, estudios de diseño y recepciones pequeñas de 35-55 m²",
+      "technology": "Nebulización Venturi en aire frío sin agua",
+      "coverageArea": "35 - 55 m²",
+      "priceRange": "180 - 250 €/$",
+      "keySpecs": [
+        "Cuerpo cilíndrico en aluminio anodizado",
+        "Depósito metálico o botella interna de 120 ml",
+        "Programación Bluetooth de 4 franjas horarias",
+        "9 niveles de densidad de niebla seca"
+      ],
+      "pros": [
+        "Construcción sólida y sobria en aluminio que supera ampliamente al plástico barato",
+        "Cero agua y cero calor: mantiene intactas las notas de salida cítricas y amaderadas",
+        "Programación fina de segundos de disparo y pausa para controlar el gasto de aceite"
+      ],
+      "cons": [
+        "Precio del aparato y de los frascos oficiales de Aroma360 muy por encima de la media",
+        "Ligero zumbido del compresor de aire (34-39 dB) perceptible en dormitorios de noche",
+        "Los aceites demasiado densos sin limpiar obstruyen la microboquilla si se descuida"
+      ],
+      "analysis": "El Aroma360 Mini Pro traslada la experiencia olfativa de los hoteles cinco estrellas a un cilindro compacto de escritorio o suelo. Al no usar agua, evita elevar la humedad relativa de la estancia y pulveriza micropartículas inferiores a 3 micras que quedan suspendidas durante horas sin mojar el mobiliario. Destaca su cuerpo de aluminio anodizado en negro, plata o champán y la gestión mediante aplicación móvil para ajustar días de la semana y ciclos en segundos. Su talón de Aquiles no es el hardware, sino el ecosistema de aceites oficiales, cuyo precio dispara el mantenimiento mensual frente a opciones equivalentes sin ataduras comerciales.",
+      "queryES": "aroma360 mini pro difusor aire frio",
+      "queryUS": "aroma360 mini pro cold air scent diffuser"
+    },
+    {
+      "name": "Scentiment Air",
+      "badge": "Mejor Alternativa Libre de Suscripción",
+      "bestFor": "Viviendas abiertas de 40-65 m² que buscan el mismo efecto hotelero con menor coste",
+      "technology": "Nebulización fría sin agua con bomba silenciosa",
+      "coverageArea": "40 - 65 m²",
+      "priceRange": "120 - 170 €/$",
+      "keySpecs": [
+        "Botella recargable de 120 ml con rosca estándar",
+        "Control desde aplicación móvil y panel superior",
+        "Cobertura efectiva hasta 65 m²",
+        "Compatible con aceites puros y fragancias Venturi"
+      ],
+      "pros": [
+        "Precio de entrada inferior al Mini Pro manteniendo estética minimalista metálica",
+        "Sin presiones de suscripción mensual para conservar garantía o uso",
+        "Buena disponibilidad de recambios inspirados en hoteles en Amazon US y ES"
+      ],
+      "cons": [
+        "El zumbido de la bomba sigue siendo audible en niveles altos de potencia",
+        "Acabado de tapa superior ligeramente menos robusto que el aluminio mecanizado de Aroma360"
+      ],
+      "analysis": "Scentiment Air compite de tú a tú contra el Aroma360 Mini Pro ofreciendo un formato de torre cilíndrica casi idéntico y la misma física de atomización en seco sin agua. Permite rellenar su botella de 120 ml tanto con las mezclas tipo hotel de la propia marca como con aceites esenciales puros fluidos de terceros, reduciendo el desembolso anual. En estancias de 40 a 65 m² logra una estela homogénea configurando ráfagas de 15 segundos y pausas de 120 segundos.",
+      "queryES": "scentiment difusor aire frio hotel",
+      "queryUS": "scentiment diffuser cold air waterless"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Ganador Potencia Comercial y Conductos",
+      "bestFor": "Oficinas, clínicas, gimnasios y casas con aire acondicionado por conductos de 60-150 m²",
+      "technology": "Nebulizador Venturi comercial autónomo o conectable a HVAC",
+      "coverageArea": "60 - 150 m²",
+      "priceRange": "95 - 160 €/$",
+      "keySpecs": [
+        "Depósito amplio de 150 a 300 ml según versión",
+        "Incluye tubo de poliuretano para acople a conducto HVAC",
+        "Panel digital o App Bluetooth programable 24/7",
+        "Chasis metálico preparado para fijación en pared"
+      ],
+      "pros": [
+        "Relación cobertura-precio imbatible frente a marcas boutique estadounidenses",
+        "Funciona tanto independiente en suelo como inyectando aroma en la red de climatización",
+        "Repuestos de boquilla y frascos universales económicos y fáciles de limpiar"
+      ],
+      "cons": [
+        "Estética industrial cuadrada pensada para pasillos o cuartos técnicos, no para mesitas de salón",
+        "Nivel sonoro mayor (38-44 dB) si se instala a la vista en una sala silenciosa"
+      ],
+      "analysis": "Cuando el objetivo es perfumar más de 60 m² o repartir la fragancia por varias habitaciones mediante el sistema de aire acondicionado central, el JCloud HVAC Commercial supera al Aroma360 Mini Pro por capacidad de depósito y caudal de aire. Aunque sacrifica el diseño escultórico de aluminio cilíndrico en favor de una caja metálica funcional, cuesta menos que el Mini Pro y acepta cualquier aceite esencial o mezcla Venturi sin restricciones de marca.",
+      "queryES": "jcloud difusor aroma comercial hvac",
+      "queryUS": "jcloud commercial scent air machine hvac"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-aire-frio-venturi-aroma360",
+      "heading": "Cómo funciona la atomización en frío del Aroma360 Mini Pro",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un difusor ultrasónico con transductor de 2.4 MHz, el Aroma360 Mini Pro trabaja en seco. Su microbomba de aire presurizado atraviesa un estrechamiento Venturi que succiona el aceite de la botella y lo atomiza internamente.",
+        "Genera una neblina seca de 1 a 3 micras que flota en las corrientes naturales sin calor ni resistencias, conservando intactas las notas cítricas y amaderadas."
+      ],
+      "bullets": [
+        "Sin humedad añadida: seguro cerca de parquet, cuadros y electrónica.",
+        "Mayor persistencia olfativa porque el 100 % de la nube es fragancia activa.",
+        "Sin agua estancada que acumule moho en paradas prolongadas."
+      ]
+    },
+    {
+      "id": "cobertura-real-y-ruido-decibelios",
+      "heading": "Cobertura real en m² y nivel de ruido medido en casa",
+      "level": 2,
+      "paragraphs": [
+        "Aroma360 declara hasta 600 sq ft (unos 55 m²). En viviendas con techos de 2,6 m cumple siempre que exista circulación mínima de aire y el equipo esté en una zona despejada.",
+        "En estancias con techos superiores a 3,5 m o varias estancias conviene subir la frecuencia o pasar a modelos HVAC. El compresor produce un zumbido de 34 a 39 dB durante cada ráfaga."
+      ],
+      "callout": {
+        "label": "Nota Acústica",
+        "text": "Para un dormitorio silencioso, el zumbido del compresor Venturi puede resultar notorio en mitad de la noche. En salón, recibidor o tienda con música ambiental queda prácticamente enmascarado."
+      }
+    },
+    {
+      "id": "costo-mensual-aceites-oficiales-vs-compatibles",
+      "heading": "El coste oculto: aceites oficiales de Aroma360 vs alternativas compatibles",
+      "level": 2,
+      "paragraphs": [
+        "El desembolso real del equipo está en sus recambios oficiales. Las botellas de 120 ml de Aroma360 (My Way, Dream On, 24K Magic) cuestan entre 45 y 70 €/$ según promociones.",
+        "En ciclos de 8 horas al día a intensidad media (15 s ON / 120 s OFF) consume de 35 a 55 ml al mes: unos 20-35 €/$ mensuales con aceites oficiales frente a 10-18 €/$ usando aceites Venturi compatibles."
+      ],
+      "bullets": [
+        "Evita aceites con base de agua, brumas hidrosolubles o fragancias densas con dipropilenglicol espeso.",
+        "No mezcles aceites portadores vegetales (almendra, jojoba) dentro de la botella: obstruyen el capilar de succión en horas.",
+        "Comprueba la rosca y altura del tubo aspirador antes de usar frascos de terceros."
+      ]
+    },
+    {
+      "id": "programacion-bluetooth-y-limpieza-boquilla",
+      "heading": "Configuración por App, consumo eléctrico y limpieza de la boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Su App permite crear cuatro programas diarios fijando inicio, fin, días y porcentaje de densidad, evitando desperdiciar aceite cuando no hay nadie en casa.",
+        "Consume entre 5 y 8 W en fase activa. Conviene purgar la boquilla cada 4-6 semanas haciendo funcionar el equipo 10 minutos con un poco de alcohol isopropílico al 99 %."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-y-superficies",
+      "heading": "Seguridad con mascotas y precaución cerca de muebles barnizados",
+      "level": 2,
+      "paragraphs": [
+        "Al pulverizar aceite sin diluir en agua, la concentración local en los primeros 30 cm sobre la salida es elevada. Coloca siempre el cilindro al menos a 60 cm por debajo de estantes de madera barnizada o televisores para evitar que microgotas pesadas se depositen sobre plásticos o lacados.",
+        "En hogares con perros o gatos, nunca apuntes el difusor hacia su cama y limita los ciclos a ráfagas cortas con buena ventilación. Recuerda que los gatos carecen de la enzima hepática glucuronil transferasa para metabolizar ciertos terpenos y fenoles concentrados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir si el Aroma360 Mini Pro compensa frente a sus rivales",
+    "paragraphs": [
+      "El Aroma360 Mini Pro merece la pena si valoras por encima de todo el diseño en aluminio anodizado, quieres un cilindro discreto para un salón o estudio de hasta 55 m² y te atraen las fragancias hoteleras listas para usar sin complicarte formulando mezclas.",
+      "Si buscas la misma tecnología de aire frío pero priorizas el ahorro a largo plazo sin depender de suscripciones o botellas caras, opciones como Scentiment Air o un equipo comercial versátil tipo JCloud HVAC te ofrecerán una estela equivalente por bastante menos dinero por mililitro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Aroma360 Mini Pro funciona con aceites esenciales normales o solo con los de la marca?",
+      "answer": "Funciona perfectamente con aceites esenciales 100 % puros y mezclas formuladas para nebulización en seco, siempre que no estén diluidos en aceite vegetal portador ni en agua. Evita esencias hidrosolubles o brumas para ultrasónicos, ya que el agua y los emulsionantes dañan el cabezal."
+    },
+    {
+      "question": "¿Cuánto dura realmente una botella de 120 ml en el Aroma360 Mini Pro?",
+      "answer": "Con un programa doméstico equilibrado de 8 horas al día y densidad baja-media (aproximadamente 15 segundos de disparo y 150 segundos de pausa), una botella de 120 ml suele durar entre 45 y 75 días. En intensidad alta para un local comercial abierto puede agotarse en 20 a 30 días."
+    },
+    {
+      "question": "¿Deja residuos aceitosos en el suelo o los muebles alrededor?",
+      "answer": "En condiciones normales de funcionamiento y usando aceites adecuados, las micropartículas de 1 a 3 micras se evaporan y dispersan en suspensión sin mojar. Solo aparecen restos si usas un aceite demasiado viscoso, hay una obstrucción parcial en la boquilla o colocas un objeto justo encima de la salida."
+    },
+    {
+      "question": "¿Hace demasiado ruido para ponerlo en un dormitorio?",
+      "answer": "Emite un zumbido mecánico intermitente de entre 34 y 39 dB cada vez que activa el compresor. Durante el día pasa casi desapercibido, pero en un dormitorio silencioso por la noche puede molestar a personas con sueño ligero; en ese caso conviene programarlo solo antes de acostarse o usar un difusor ultrasónico silencioso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "difusor-sin-agua-deja-residuo-aceitoso-en-muebles",
+    "air-wick-essential-mist"
+  ]
+}

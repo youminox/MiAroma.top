@@ -1,0 +1,230 @@
+{
+  "id": 80,
+  "slug": "ruido-bomba-aire-nebulizadores-como-reducirlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "¿Cuánto Ruido Hace un Nebulizador Sin Agua? Decibelios y Soluciones",
+  "metaDescription": "Por qué las bombas de aire oscilan entre 32 y 42 dB, dónde ubicarlas para no oírlas y cómo amortiguar vibraciones en estanterías.",
+  "primaryKeyword": "ruido nebulizador sin agua decibelios",
+  "secondaryKeywords": [
+    "nebulizador silencioso",
+    "vibracion bomba difusor sin agua",
+    "decibelios difusor comercial"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"ruido nebulizador sin agua decibelios\" en español.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "Puressentiel I'conic"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío por bomba de aire (32 - 42 dB)",
+    "coverage": "20 - 150 m² según caudal del compresor",
+    "estimatedMonthlyCost": "12 - 35 €/$ en aceites puros + juntas de mantenimiento",
+    "petSafety": "Solo en espacios amplios ventilados y con ciclos cortos ON/OFF"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1097,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un nebulizador sin agua hace entre 32 y 42 dB en funcionamiento activo —similar al zumbido de una nevera moderna o un ordenador portátil— porque usa una bomba de aire de diafragma para generar presión Venturi, frente a los 20-26 dB de un difusor ultrasónico. Puedes reducir la percepción acústica más de la mitad colocándolo sobre una base de silicona o neopreno, alejándolo de paredes huecas y programando ciclos cortos ON/OFF.",
+  "comparisonTable": {
+    "caption": "Nivel de ruido real en decibelios (dB) según tecnología de aromatización",
+    "headers": [
+      "Tecnología / Tipo",
+      "Ruido Medido (a 1 m)",
+      "Tipo de Sonido",
+      "Cobertura Típica",
+      "Apto para Dormitorio"
+    ],
+    "rows": [
+      [
+        "Mikado de varillas (pasivo)",
+        "0 dB",
+        "Silencio absoluto",
+        "8 - 20 m²",
+        "Sí (100 % silencioso)"
+      ],
+      [
+        "Ultrasónico con agua (2.4 MHz)",
+        "20 - 26 dB",
+        "Leve borboteo de agua",
+        "15 - 45 m²",
+        "Sí, muy discreto"
+      ],
+      [
+        "Nebulizador de vidrio (Puressentiel)",
+        "30 - 36 dB",
+        "Zumbido suave amortiguado",
+        "20 - 60 m²",
+        "Solo antes de dormir"
+      ],
+      [
+        "Nebulizador portátil USB",
+        "34 - 39 dB",
+        "Pulsos durante ráfaga ON",
+        "15 - 45 m²",
+        "Mejor en coche u oficina"
+      ],
+      [
+        "Nebulizador comercial (Scentiment)",
+        "36 - 44 dB",
+        "Compresor + flujo Venturi",
+        "60 - 200 m²",
+        "No (salón o local)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air",
+      "badge": "Potencia Comercial Controlable",
+      "bestFor": "Salones amplios, tiendas y oficinas de 50-150 m² con ruido ambiente normal",
+      "technology": "Nebulización en frío sin agua con compresor y app",
+      "coverageArea": "50 - 150 m²",
+      "priceRange": "120 - 190 €/$",
+      "keySpecs": [
+        "Depósito de 100-150 ml sin agua",
+        "Programación horaria por aplicación",
+        "Cuerpo metálico con patas de goma",
+        "Ruido aprox. 36-42 dB en ráfaga"
+      ],
+      "pros": [
+        "Ciclos cortos desde 5-15 s que reducen el tiempo sonoro",
+        "Cobertura homogénea tipo hotel en espacios diáfanos",
+        "Silencio total fuera del horario programado"
+      ],
+      "cons": [
+        "Audible en habitaciones en silencio por debajo de 2 m",
+        "Mayor inversión inicial y gasto en fragancias"
+      ],
+      "analysis": "En equipos de gran formato como Scentiment Air, el sonido nace del compresor encargado de impulsar micropartículas secas por grandes salas. Su ventaja acústica frente a modelos básicos radica en el control por app: permite fijar ráfagas de 10 segundos cada 3-4 minutos solo en horas activas, manteniendo la bomba apagada más del 90 % de la jornada.",
+      "queryES": "Scentiment difusor nebulizador sin agua comercial",
+      "queryUS": "Scentiment cold air diffuser waterless"
+    },
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Diseño Silencioso Doméstico",
+      "bestFor": "Salones y despachos de 20-60 m² que buscan vidrio soplado y bomba contenida",
+      "technology": "Nebulización directa por bomba de aire en cámara de vidrio",
+      "coverageArea": "20 - 60 m²",
+      "priceRange": "55 - 80 €/$",
+      "keySpecs": [
+        "Cámara de vidrio soplado artesanal",
+        "Base de madera de hevea amortiguadora",
+        "Regulador de caudal progresivo",
+        "Ruido contenido (~32-36 dB)"
+      ],
+      "pros": [
+        "Base de madera maciza que absorbe vibraciones",
+        "Dial para bajar presión de aire y decibelios",
+        "Apagado automático tras 60 minutos"
+      ],
+      "cons": [
+        "Cristal superior frágil al limpiarlo",
+        "Sin conectividad Wi-Fi ni aplicación"
+      ],
+      "analysis": "El Puressentiel I'conic muestra cuánto pesan los materiales en la acústica de un nebulizador. Al alojar la microbomba en una base pesada de madera de hevea con apoyos blandos, atenúa las bajas frecuencias que amplifican las carcasas de plástico hueco. Su regulador reduce la presión y deja el ruido en 32-34 dB.",
+      "queryES": "Puressentiel difusor nebulizador iconic vidrio",
+      "queryUS": "Puressentiel nebulizer glass essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suenan-nebulizadores-sin-agua",
+      "heading": "Por qué suenan los nebulizadores sin agua: bomba de aire y Venturi",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico vibra a 2,4 MHz en una frecuencia inaudible (20-25 dB). En cambio, un nebulizador sin agua debe romper aceite puro mucho más viscoso mediante aire comprimido.",
+        "Su base aloja una bomba electromagnética de diafragma que oscila a 50-60 Hz impulsando aire hacia la boquilla Venturi. La suma del motor y el siseo del chorro explica sus 32 a 42 dB reales."
+      ],
+      "bullets": [
+        "Dos fuentes: zumbido grave del motor (60-120 Hz) y silbido agudo del inyector.",
+        "Mayor cobertura (100-300 m²) implica compresor más grande y mayor caudal sonoro."
+      ]
+    },
+    {
+      "id": "ruido-aereo-vs-vibracion-estructural-mueble",
+      "heading": "Ruido aéreo frente a vibración amplificada por el mueble",
+      "level": 2,
+      "paragraphs": [
+        "Gran parte de la molestia no viaja por el aire sino por contacto sólido. Sobre una balda fina de aglomerado hueco o una mesa de cristal, el mueble actúa como caja de resonancia multiplicando el ronroneo grave.",
+        "Para comprobarlo, levanta el difusor dos centímetros en la palma de la mano: todo el sonido que desaparece al instante procede de la vibración sobre el apoyo."
+      ],
+      "callout": {
+        "label": "Prueba Rápida de Resonancia",
+        "text": "Sostén el equipo encendido en el aire; la diferencia acústica respecto a la mesa indica exactamente cuánto ruido puedes eliminar con un aislante blando."
+      }
+    },
+    {
+      "id": "soluciones-practicas-reducir-decibelios-vibracion",
+      "heading": "Cinco soluciones prácticas para silenciar tu nebulizador",
+      "level": 2,
+      "paragraphs": [
+        "Nunca envuelvas el aparato con telas ni lo encierres en cajas porque recalientas el motor y bloqueas la niebla. Aplica desacoplamiento mecánico y mejora la ubicación para rebajar entre 4 y 7 dB percibidos:"
+      ],
+      "bullets": [
+        "Base de silicona, neopreno o corcho de 5-10 mm: corta la transmisión hacia estanterías.",
+        "Sepáralo 20 cm de la pared para evitar rebotes acústicos en esquinas.",
+        "Sitúalo sobre madera maciza y cerca de cortinas o alfombras absorbentes.",
+        "En oficina, colócalo en zonas de paso o junto a equipos HVAC con 40-45 dB de fondo.",
+        "Reduce un 20-30 % la potencia en el dial si el modelo incluye regulador."
+      ]
+    },
+    {
+      "id": "programacion-ciclos-on-off-menos-percepcion",
+      "heading": "Programar ciclos ON/OFF para reducir el tiempo sonoro",
+      "level": 2,
+      "paragraphs": [
+        "Las micropartículas secas de 1-3 micras flotan durante horas, por lo que no hace falta difusión continua. Ajusta ráfagas de 15 segundos ON y 165-180 segundos OFF (8 % del tiempo activo) y programa pausas automáticas durante reuniones o descanso nocturno."
+      ]
+    },
+    {
+      "id": "cuando-el-ruido-es-averia-limpieza-boquilla",
+      "heading": "Cuándo el ruido indica obstrucción o desgaste de la bomba",
+      "level": 2,
+      "paragraphs": [
+        "Si aparece un silbido más agudo o golpeteo metálico nuevo, suele deberse a aceite oxidado obstruyendo parcialmente la boquilla y forzando contrapresión en el compresor.",
+        "Limpia haciendo funcionar el equipo 10 minutos con 3-5 ml de alcohol isopropílico o de 96°. Si tras purgar persiste un golpe seco, puede haberse soltado un amortiguador interno o fatigado el diafragma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir según tu tolerancia al ruido",
+    "paragraphs": [
+      "Si necesitas silencio absoluto junto a la cama o en despachos muy tranquilos, elige un difusor ultrasónico (< 25 dB) o un mikado de fibra (0 dB). Para salones grandes, tiendas u oficinas desde 40 m², un nebulizador sin agua como Scentiment Air o Puressentiel I'conic ofrece cobertura superior y se vuelve muy discreto sobre silicona con ciclos cortos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el nivel normal de decibelios de un nebulizador sin agua?",
+      "answer": "Oscilan entre 32 y 42 dB medidos a un metro durante la fase activa de disparo. Durante las pausas del ciclo ON/OFF el sonido baja a 0 dB."
+    },
+    {
+      "question": "¿Se puede usar un nebulizador de aire frío en el dormitorio para dormir?",
+      "answer": "No conviene dejarlo toda la noche junto a la cama por los arranques intermitentes de la bomba en silencio nocturno y la alta concentración de aceite puro. Úsalo 15 minutos antes de dormir."
+    },
+    {
+      "question": "¿Qué material absorbe mejor la vibración debajo del nebulizador?",
+      "answer": "Una alfombrilla de silicona gruesa, neopreno de al menos 5 mm o espuma EVA densa amortigua mucho mejor las bajas frecuencias que los fieltros finos."
+    },
+    {
+      "question": "¿Por qué suena más agudo cuando el frasco está casi vacío?",
+      "answer": "Al quedar el tubo sifón fuera del aceite, la bomba impulsa aire libre sin resistencia líquida por el inyector seco, produciendo un siseo más agudo que avisa para rellenar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "como-conectar-difusor-aromas-al-aire-acondicionado-hvac",
+    "air-wick-essential-mist"
+  ]
+}

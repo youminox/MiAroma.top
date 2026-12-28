@@ -1,0 +1,236 @@
+{
+  "id": 68,
+  "slug": "por-que-no-funciona-o-no-huele-ambientador-enchufe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ambientadores-electricos",
+  "title": "Mi Ambientador Eléctrico Se Calienta Pero No Huele: 5 Causas",
+  "metaDescription": "Posición vertical invertida, mecha reseca, saturación olfativa, enchufe en zona sin corriente de aire o resistencia térmica agotada.",
+  "primaryKeyword": "ambientador electrico no huele solucion",
+  "secondaryKeywords": [
+    "ambipur 3volution no gasta liquido",
+    "air wick enchufe no desprende olor",
+    "revisar mecha ambientador"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"ambientador electrico no huele solucion\" en español.",
+  "amazonBrandsModels": [
+    "Ambi Pur 3Volution",
+    "Air Wick Active Fresh"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica por resistencia PTC y mecha porosa",
+    "coverage": "15 - 35 m² con circulación de aire adecuada",
+    "estimatedMonthlyCost": "4 - 7 €/$ en recambios",
+    "petSafety": "Ubicar en enchufes medios-altos fuera del alcance de hocicos y patas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1229,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu ambientador eléctrico se calienta pero no huele ni consume líquido, el problema suele deberse a cinco causas concretas: un enchufe girado que inclina o invierte el frasco, una mecha endurecida o mal encajada que frena la capilaridad, fatiga olfativa tras horas oliendo la misma nota, ubicación en una esquina sin corriente de aire o el desgaste del termistor térmico interno tras años de uso continuo.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido para ambientadores eléctricos de enchufe que no difunden",
+    "headers": [
+      "Síntoma observable",
+      "Causa probable",
+      "Comprobación (10 seg)",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Frasco lleno tras 2 semanas",
+        "Mecha reseca o mal encajada",
+        "Desenchufa y toca la punta: ¿está seca?",
+        "Presiona hasta notar clic o cambia el recambio"
+      ],
+      [
+        "Huele cerca, nada a 2 metros",
+        "Zona muerta sin convección",
+        "¿Está tras un sofá, cortina o balda?",
+        "Cambia a una toma despejada de paso"
+      ],
+      [
+        "Visitas lo notan, tú no",
+        "Fatiga olfativa neuronal",
+        "Sal 20 minutos y vuelve a entrar",
+        "Usa sistemas alternos de 3 fragancias"
+      ],
+      [
+        "Carcasa fría o apenas tibia",
+        "Termistor PTC agotado",
+        "Sube el dial al máximo y espera 30 min",
+        "Renueva la base eléctrica cada 2 años"
+      ],
+      [
+        "Gotea aceite por abajo",
+        "Botella inclinada o invertida",
+        "Revisa verticalidad del frasco",
+        "Gira la clavija rotatoria o cambia de enchufe"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Antídoto Fatiga Olfativa",
+      "bestFor": "Evitar acostumbrarse al mismo olor tras los primeros días",
+      "technology": "Evaporación térmica alterna de 3 cámaras cada 45 min",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "10 - 16 €/$",
+      "keySpecs": [
+        "Alterna 3 aromas cada 45 min",
+        "LED indicador de cámara activa",
+        "Selector de 3 intensidades",
+        "Enchufe 220V (~2-3 W)"
+      ],
+      "pros": [
+        "Evita que el cerebro bloquee la percepción del aroma",
+        "El LED confirma al instante que recibe corriente",
+        "Cobertura constante en pasillos y salones"
+      ],
+      "cons": [
+        "Requiere toma vertical despejada",
+        "Puede gastar una cámara más lento si no encaja bien"
+      ],
+      "analysis": "Cuando el aparato funciona pero dejas de percibirlo al tercer día, el Ambi Pur 3Volution ataca directamente la adaptación neuronal. Su base alberga tres calentadores independientes que alternan tres depósitos de 20 ml cada 45 minutos. Al variar las notas aromáticas de forma cíclica, el epitelio olfativo vuelve a registrar el perfume sin subir el selector al máximo, mientras la luz superior facilita verificar que calienta.",
+      "queryES": "ambi pur 3volution difusor electrico recambio",
+      "queryUS": "febreze plug fade defy 3volution starter kit"
+    },
+    {
+      "name": "Air Wick Active Fresh",
+      "badge": "Solución Sin Enchufe",
+      "bestFor": "Salas con enchufes tapados por sofás, muebles o cortinas",
+      "technology": "Pulverizador automático a pilas sin aerosoles (base agua)",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "Funciona con 2 pilas AA",
+        "3 intervalos de disparo",
+        "Sin propelentes químicos",
+        "Ubicación libre en estanterías"
+      ],
+      "pros": [
+        "Independiente de la ubicación de los enchufes",
+        "Proyecta microgotas sin depender de convección térmica",
+        "Cero mechas secas ni resistencias agotadas"
+      ],
+      "cons": [
+        "Emite un breve sonido en cada pulsación",
+        "Menor continuidad ambiental que un enchufe fijo"
+      ],
+      "analysis": "Si todos los enchufes libres quedan ocultos detrás del mobiliario o en esquinas sin corriente de aire, un difusor térmico de pared nunca difundirá bien. Cambiar a un pulverizador sin aerosoles como Air Wick Active Fresh permite situar el equipo a media altura sobre cualquier estantería despejada, impulsando microgotas de fragancia hacia el centro de la estancia sin calor.",
+      "queryES": "air wick active fresh ambientador automatico",
+      "queryUS": "air wick active fresh automatic spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "posicion-vertical-e-inclinacion",
+      "heading": "1. Posición vertical invertida o enchufe horizontal mal orientado",
+      "level": 2,
+      "paragraphs": [
+        "Un ambientador eléctrico depende de que la mecha vertical absorba fragancia desde el fondo del frasco. Si la toma de pared está montada en horizontal o boca abajo y no giras la clavija del difusor, la botella queda inclinada o invertida.",
+        "En esa posición la mecha pierde contacto prematuro con el líquido o provoca fugas hacia la carcasa plástica. Comprueba siempre que el frasco cuelgue perpendicularmente al suelo."
+      ],
+      "bullets": [
+        "Nunca uses difusores de enchufe tumbados en regletas sobre el suelo.",
+        "Verifica si tu aparato incluye clavija giratoria de 90° para enchufes horizontales."
+      ]
+    },
+    {
+      "id": "mecha-reseca-o-mal-encajada",
+      "heading": "2. Mecha porosa reseca, resinificada o mal encajada",
+      "level": 2,
+      "paragraphs": [
+        "La mecha cilíndrica conecta el líquido con la cámara térmica. Si un recambio lleva años guardado o quedó enchufado con el frasco vacío, el calor endurece los aceites y sella sus microporos.",
+        "También es habitual no presionar el recambio hasta el clic final: si quedan dos milímetros de holgura, la punta queda por debajo del calentador y no evapora fragancia."
+      ],
+      "bullets": [
+        "Desenchufa y presiona el depósito hacia arriba hasta notar un tope firme.",
+        "Si tras 10 días el nivel no baja nada, la mecha está obstruida y requiere recambio nuevo."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Nunca raspes ni mojes la mecha con alcohol o agua para destaparla: alterar el líquido junto a una resistencia eléctrica puede generar humos irritantes o fallos eléctricos."
+      }
+    },
+    {
+      "id": "fatiga-olfativa-adaptacion-neuronal",
+      "heading": "3. Fatiga olfativa: funciona bien, pero tu nariz ya lo filtró",
+      "level": 2,
+      "paragraphs": [
+        "El olfato humano prioriza cambios en el entorno y reduce la señal neuronal tras 20 a 45 minutos de exposición continua a una misma molécula. Por eso crees que el difusor se apagó aunque siga gastando líquido normalmente.",
+        "Sal de casa 20 minutos o pregunta a alguien recién llegado. Si esa persona percibe el olor, el equipo funciona; usa modelos alternos de triple cámara o temporizadores para evitar la habituación."
+      ],
+      "bullets": [
+        "Los aromas cítricos y limpios fatigan antes que los amaderados o especiados.",
+        "Alternar fragancias cada recambio mantiene intacta la sensibilidad nasal."
+      ]
+    },
+    {
+      "id": "ubicacion-sin-conveccion-aire",
+      "heading": "4. Enchufado en una zona muerta sin corrientes de aire",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de ventilador, estos equipos mueven el aroma únicamente por convección térmica ascendente. Si quedan debajo de una balda baja, detrás de cortinas gruesas o pegados al sofá, el aire tibio perfumado se estanca contra la pared.",
+        "Por el contrario, enchufarlos justo bajo un extractor o junto a una ventana abierta expulsa la esencia fuera antes de perfumar la sala."
+      ],
+      "bullets": [
+        "Deja al menos 40 a 50 cm libres en vertical sobre la chimenea del aparato.",
+        "Prioriza tomas cercanas a puertas interiores donde el paso genera circulación natural."
+      ]
+    },
+    {
+      "id": "desgaste-termistor-ptc",
+      "heading": "5. Desgaste de la resistencia térmica PTC tras meses de uso continuo",
+      "level": 2,
+      "paragraphs": [
+        "La placa interna usa un termistor PTC que se estabiliza entre 55 °C y 70 °C consumiendo 2 a 4 W. Tras 18 a 24 meses enchufado 24/7, los contactos metálicos se fatigan y la resistencia pierde temperatura efectiva.",
+        "Si tras una hora al máximo la carcasa superior apenas está tibia, ya no volatiliza bien las notas medias y conviene reemplazar la base eléctrica completa."
+      ],
+      "bullets": [
+        "Comprueba la calidez superior tras 45 minutos encendido.",
+        "Retira de inmediato cualquier unidad con olor a plástico recalentado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido de diagnóstico antes de tirar tu difusor",
+    "paragraphs": [
+      "Revisa estos cuatro puntos en orden: verticalidad total del frasco con 50 cm libres encima, encaje firme de la mecha hasta el tope, descenso real del líquido al cabo de cinco días y comprobación externa de fatiga olfativa.",
+      "Si el problema persiste por mala ubicación de los enchufes o saturación nasal, pasa a un sistema alterno de tres fragancias o a un pulverizador sin calor a pilas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi Ambi Pur 3Volution no gasta líquido de uno de los tres depósitos?",
+      "answer": "Al alternar cada 45 minutos avanzan despacio, pero si tras dos semanas un depósito sigue intacto suele deberse a que esa mecha no encajó hasta el fondo o falló una de las tres resistencias. Retira el recambio y presiónalo hasta notar clic."
+    },
+    {
+      "question": "¿Cuánto tarda en oler un ambientador eléctrico recién enchufado?",
+      "answer": "La placa térmica tarda entre 20 y 45 minutos en alcanzar temperatura de trabajo. Si la mecha del recambio es nueva y viene seca, puede requerir entre 2 y 3 horas para saturarse."
+    },
+    {
+      "question": "¿Se puede rellenar el frasco eléctrico con aceites esenciales puros?",
+      "answer": "No es recomendable. Los recambios comerciales llevan solventes calibrados para esa mecha y temperatura; los aceites puros o el agua obstruyen la mecha y pueden dañar el plástico."
+    },
+    {
+      "question": "¿Cada cuánto conviene cambiar la base del ambientador de enchufe?",
+      "answer": "La vida útil óptima oscila entre 18 y 24 meses de conexión continua. Pasado ese tiempo, los residuos polimerizados y el desgaste del termistor reducen mucho el rendimiento."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "es-seguro-dejar-ambientador-electrico-enchufado-siempre",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": 242,
+  "slug": "como-usar-difusor-ultrasonico-primera-vez",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Cómo Usar un Difusor de Aromas por Primera Vez: Guía Completa",
+  "metaDescription": "Paso a paso desde el desembalaje: nivel de agua seguro, orden correcto al añadir gotas, vaciado del lado opuesto a la salida de aire y limpieza.",
+  "primaryKeyword": "como usar difusor de aromas primera vez",
+  "secondaryKeywords": [
+    "instrucciones difusor aromas",
+    "lado vaciar agua difusor",
+    "primer uso difusor ultrasonico"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como usar difusor de aromas primera vez\" en español.",
+  "amazonBrandsModels": [
+    "Asakuki 500ml Premium",
+    "InnoGear 150ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor piezoeléctrico ultrasónico a 2.4 MHz",
+    "coverage": "15 - 40 m² según depósito",
+    "estimatedMonthlyCost": "2 - 5 €/$ en agua y aceite",
+    "petSafety": "Empezar con 2-3 gotas y puerta abierta si hay mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para estrenar un difusor ultrasónico sin averías, apóyalo en una superficie firme y seca, conecta el cable antes de llenarlo, añade agua filtrada o de mineralización débil por debajo de la línea MAX, incorpora entre 3 y 5 gotas de aceite esencial puro después del agua y encaja bien la tapa. Al terminar, desenchufa y vacía siempre por el lado opuesto a la rejilla de ventilación.",
+  "comparisonTable": {
+    "caption": "Dosificación inicial recomendada según tamaño del depósito",
+    "headers": [
+      "Capacidad del depósito",
+      "Estancia ideal",
+      "Gotas primer uso",
+      "Autonomía típica"
+    ],
+    "rows": [
+      [
+        "100 - 150 ml",
+        "10 - 18 m² (dormitorio)",
+        "2 - 4 gotas",
+        "3 - 6 horas"
+      ],
+      [
+        "300 ml",
+        "15 - 28 m² (estudio)",
+        "4 - 7 gotas",
+        "6 - 8 horas"
+      ],
+      [
+        "500 ml",
+        "25 - 40 m² (salón)",
+        "6 - 10 gotas",
+        "8 - 12 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Gran Formato Fácil",
+      "bestFor": "Salones y dormitorios amplios de 25-40 m²",
+      "technology": "Ultrasónico 2.4 MHz en polipropileno libre de BPA",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "25 - 35 €/$",
+      "keySpecs": [
+        "Depósito 500 ml con marca MAX visible",
+        "Vaso medidor incluido en la caja",
+        "4 temporizadores y 2 niveles de niebla"
+      ],
+      "pros": [
+        "Señaliza claramente el lado de vaciado opuesto al ventilador",
+        "Boca ancha muy sencilla de limpiar para principiantes"
+      ],
+      "cons": [
+        "Tapa amplia en dos piezas que requiere buen encaje",
+        "Luz LED intensa en oscuridad total si no se apaga"
+      ],
+      "analysis": "Para debutar en salones amplios, el Asakuki 500ml Premium evita los errores más comunes de novato. Su cubeta incluye un escalón nítido de nivel máximo, vaso medidor en la caja y una flecha clara que marca hacia qué lado volcar el agua sin mojar la salida de aire. Trabaja a unos silenciosos 23 dB y corta automáticamente al agotarse el depósito.",
+      "queryES": "asakuki difusor 500ml aceites esenciales",
+      "queryUS": "asakuki 500ml essential oil diffuser"
+    },
+    {
+      "name": "InnoGear 150ml",
+      "badge": "Compacto Primer Uso",
+      "bestFor": "Mesillas de noche y escritorios de 10-18 m²",
+      "technology": "Ultrasónico compacto con modo intermitente 30s/30s",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Depósito de 150 ml",
+        "Modo intermitente cada 30 segundos",
+        "Dos botones simples (Mist y Light)"
+      ],
+      "pros": [
+        "Consume poquísimo aceite durante las pruebas iniciales",
+        "El modo a intervalos evita saturar habitaciones pequeñas"
+      ],
+      "cons": [
+        "Cobertura insuficiente para salones grandes",
+        "Requiere recarga diaria en uso continuo"
+      ],
+      "analysis": "Si prefieres empezar con un modelo sencillo de mesilla o escritorio, el InnoGear 150ml simplifica el manejo a dos botones físicos: niebla continua o intermitente de 30 segundos y control de luz. Su depósito pequeño se vacía y seca en segundos y requiere apenas 2 a 4 gotas por sesión, ideal para comprobar tolerancia olfativa sin desperdiciar aceite esencial.",
+      "queryES": "innogear difusor aceites esenciales 150ml",
+      "queryUS": "innogear essential oil diffuser 150ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-desembalaje-ubicacion",
+      "heading": "Paso 1: Desembalaje y ubicación sobre superficie firme",
+      "level": 2,
+      "paragraphs": [
+        "Retira la carcasa exterior y la tapa interna antisalpicaduras comprobando que el disco cerámico del fondo esté limpio. Apoya el difusor sobre una superficie plana y rígida, nunca sobre toallas o alfombras que tapen la entrada inferior de aire.",
+        "Deja 30 cm despejados sobre la boquilla para que la bruma no condense contra estantes ni cuadros."
+      ],
+      "bullets": [
+        "Conecta siempre la clavija de corriente debajo de la base en seco antes de llenar la cubeta."
+      ]
+    },
+    {
+      "id": "agua-adecuada-orden-gotas",
+      "heading": "Paso 2: Nivel MAX de agua y orden correcto al añadir gotas",
+      "level": 2,
+      "paragraphs": [
+        "Usa agua filtrada, de ósmosis o embotellada de mineralización débil a temperatura ambiente. Si el agua tiene mucha cal, dejará polvo blanco en los muebles e incrustará el transductor de 2.4 MHz.",
+        "Llena siempre por debajo de la línea MAX: si la rebasas, el peso del agua frena la vibración ultrasónica y apenas saldrá niebla."
+      ],
+      "callout": {
+        "label": "Orden Correcto",
+        "text": "Echa primero el agua y después las gotas de aceite esencial (3-5 gotas para debutar), nunca al revés sobre el disco seco."
+      }
+    },
+    {
+      "id": "que-aceites-evitar-primer-dia",
+      "heading": "Paso 3: Qué aceites usar y cuáles dañan el difusor",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza exclusivamente aceites esenciales puros (AEQT) o brumas hidrosolubles específicas para difusores ultrasónicos. Los aceites vegetales de almendras o coco y los aceites espesos de quemador engrasan la membrana e impiden la cavitación.",
+        "Empieza con aromas nobles y fluidos como lavanda fina, naranja dulce o eucalipto radiata."
+      ]
+    },
+    {
+      "id": "encendido-modos-lado-vaciado",
+      "heading": "Paso 4: Encendido y el lado exacto para vaciar el agua",
+      "level": 2,
+      "paragraphs": [
+        "Ajusta la tapa alineando las muescas para evitar fugas laterales y pulsa Mist: la primera pulsación activa flujo continuo y las siguientes el temporizador o el modo intermitente.",
+        "Al terminar la sesión, desenchufa primero. En el borde superior de la cubeta verás una ranura elevada por donde sale el aire del ventilador."
+      ],
+      "callout": {
+        "label": "Regla Antiautodestrucción",
+        "text": "Vierte el agua sobrante SIEMPRE por el lado OPUESTO a la salida de aire (busca la marca DRAIN SIDE). Si entra líquido por esa rejilla, moja la placa electrónica."
+      }
+    },
+    {
+      "id": "limpieza-tras-primer-uso",
+      "heading": "Paso 5: Secado rápido y limpieza tras los primeros usos",
+      "level": 2,
+      "paragraphs": [
+        "No dejes agua estancada varios días porque crea biopelícula y mezcla olores rancios. Tras vaciar por el lado seguro, seca el interior con papel absorbente o paño de microfibra.",
+        "Cada semana limpia con suavidad el disco cerámico usando un bastoncillo humedecido en unas gotas de alcohol isopropílico o vinagre blanco diluido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para no cometer errores de principiante",
+    "paragraphs": [
+      "Recuerda la secuencia: superficie rígida, cable conectado en seco, agua filtrada bajo la línea MAX, 3 a 5 gotas tras el agua y tapa bien asentada.",
+      "Al terminar, desenchufa, vuelca por el lado contrario a la rejilla de aire y seca el depósito."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi difusor nuevo no saca casi niebla?",
+      "answer": "Casi siempre ocurre por superar la línea MAX de agua o por colocar mal la tapa interna antisalpicaduras. Vacía un poco de agua hasta quedar 5 mm bajo la marca y comprueba que la chimenea central esté libre."
+    },
+    {
+      "question": "¿Puedo usar agua del grifo el primer día?",
+      "answer": "Solo si tu ciudad tiene agua blanda. En zonas con mucha cal conviene usar agua filtrada o mineralización débil para evitar polvo blanco en los muebles y sarro sobre el disco piezoeléctrico."
+    },
+    {
+      "question": "¿Qué hago si eché las gotas antes que el agua?",
+      "answer": "Si aún no lo encendiste, vacía la mezcla, pasa un bastoncillo suave por el disco del fondo para retirar el aceite adherido y vuelve a llenarlo empezando siempre por el agua."
+    },
+    {
+      "question": "¿Es normal que quede un fondo de agua cuando se apaga solo?",
+      "answer": "Sí. Los sensores detienen la vibración cuando quedan entre 5 y 15 ml de agua como protección térmica para impedir que el disco cerámico trabaje en seco."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "asakuki-smart-wifi-500ml",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": 59,
+  "slug": "por-que-mi-mikado-deja-de-oler-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "Por Qué Mi Mikado Deja de Oler (Aunque Quede Líquido): 5 Soluciones",
+  "metaDescription": "Saturación capilar por polvo y resinas, varillas gastadas, humedad ambiental y cómo revivir un difusor de varillas en 2 minutos.",
+  "primaryKeyword": "por que mi mikado no huele",
+  "secondaryKeywords": [
+    "mikado no huele truco",
+    "varillas obstruidas mikado",
+    "revivir ambientador varillas"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"por que mi mikado no huele\" en español.",
+  "amazonBrandsModels": [
+    "Varillas Fibra Negra 3mm Pack 100",
+    "Rituals The Ritual of Sakura"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión pasiva por capilaridad (ratán o fibra sintética)",
+    "coverage": "10 - 25 m² según cuello y ventilación",
+    "estimatedMonthlyCost": "3 - 9 €/$ (recambio + varillas nuevas)",
+    "petSafety": "Colocar en altura fuera del alcance; evitar ftalatos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1051,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un ambientador mikado deja de oler pese a conservar líquido, la causa suele ser el taponamiento capilar de las varillas por polvo, resinas del perfume o evaporación previa del alcohol portador, dejando solo aceite base denso en el fondo. Para revivirlo en dos minutos, limpia las varitas, recorta 1 cm de sus extremos o cámbialas por varillas de fibra sintética de 3 mm.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico: por qué deja de oler un mikado y solución",
+    "headers": [
+      "Síntoma",
+      "Causa física o química",
+      "Solución directa"
+    ],
+    "rows": [
+      [
+        "Líquido denso y varillas secas",
+        "Obstrucción capilar por polvo y resinas",
+        "Instalar varillas nuevas de fibra de 3 mm"
+      ],
+      [
+        "Huele solo al acercarse",
+        "Fatiga olfativa o humedad superior al 65 %",
+        "Mover a corriente suave o rotar aroma"
+      ],
+      [
+        "Bajó rápido al inicio y frenó",
+        "Evaporación desigual del alcohol portador",
+        "Agitar el frasco y usar varitas nuevas"
+      ],
+      [
+        "Ratán oscuro y curvado",
+        "Saturación irreversible de vasos vegetales",
+        "Renovar juego cada 6-8 semanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Varillas Fibra Negra 3mm Pack 100",
+      "badge": "Repuesto Más Eficaz",
+      "bestFor": "Revivir frascos obstruidos con flujo superior al ratán",
+      "technology": "Poliéster prensado de porosidad uniforme (3 mm)",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "7 - 11 €/$",
+      "keySpecs": [
+        "100 varillas de 24-25 cm x 3 mm",
+        "Porosidad uniforme sin nudos",
+        "Aptas para aceites y bases glicólicas"
+      ],
+      "pros": [
+        "Sin nudos vegetales que bloqueen la ascensión",
+        "Bombeo estable con fragancias espesas"
+      ],
+      "cons": [
+        "Consumen el líquido un 15 % más rápido",
+        "No reutilizar entre aromas distintos"
+      ],
+      "analysis": "Sustituir las varillas resuelve casi todos los mikados bloqueados. Estas varitas de fibra sintética de 3 mm unen filamentos de poliéster en conductos capilares rectos y uniformes. A diferencia del ratán barato —cuya savia seca frena los perfumes amaderados o avainillados—, mantienen el ascenso estable hasta agotar el frasco usando entre 5 y 7 unidades.",
+      "queryES": "varillas fibra negra 3mm recambio mikado pack 100",
+      "queryUS": "black fiber reed diffuser sticks 3mm 100 pack"
+    },
+    {
+      "name": "Rituals The Ritual of Sakura",
+      "badge": "Base Estable de Referencia",
+      "bestFor": "Dormitorios y recibidores de 12-20 m² durante 10-12 semanas",
+      "technology": "Difusión pasiva con solvente de baja volatilidad",
+      "coverageArea": "12 - 20 m²",
+      "priceRange": "28 - 35 €/$",
+      "keySpecs": [
+        "Frasco de vidrio de 250 ml",
+        "Autonomía aproximada de 3 meses",
+        "Recambios disponibles con varitas"
+      ],
+      "pros": [
+        "Evaporación equilibrada sin dejar poso aceitoso prematuro",
+        "Varillas calibradas al espesor de la fórmula"
+      ],
+      "cons": [
+        "Precio por mililitro superior a marcas básicas",
+        "Insuficiente por sí solo en salones mayores de 25 m²"
+      ],
+      "analysis": "Muchos mikados fallan pronto porque su exceso de etanol se evapora primero y abandona el aceite pesado abajo. Rituals The Ritual of Sakura equilibra portador y esencia para sostener una proyección constante durante tres meses en baños o dormitorios de hasta 20 m², siempre renovando el juego de varitas en cada recambio.",
+      "queryES": "rituals the ritual of sakura mikado 250ml",
+      "queryUS": "rituals the ritual of sakura fragrance sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "saturacion-capilar-polvo-resinas",
+      "heading": "Saturación capilar: cómo el polvo y las resinas sellan las varillas",
+      "level": 2,
+      "paragraphs": [
+        "Un mikado opera por capilaridad: el líquido sube por microtúbulos internos hasta evaporarse en las puntas. Con las semanas, esos poros acumulan polvo en suspensión, grasa ambiental y fijadores densos del propio perfume.",
+        "En notas dulces, ambaradas o de vainilla, el alcohol portador volatiliza primero y las resinas espesas sellan la boca superior de la fibra. Aunque quede líquido en la botella, la columna queda bloqueada."
+      ],
+      "bullets": [
+        "Pista visual: puntas secas, opacas o con halo pegajoso oscuro.",
+        "Error habitual: rellenar el frasco manteniendo las varitas viejas."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Reutilizar las mismas varillas en un segundo recambio reduce la difusión hasta un 60 %; conviene cambiarlas cada 6 a 8 semanas."
+      }
+    },
+    {
+      "id": "fatiga-olfativa-vs-fallo-real",
+      "heading": "Fatiga olfativa vs. pérdida real de difusión",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desechar un frasco, descarta la adaptación sensorial. Tras 20 o 30 minutos percibiendo una fragancia suave de continuo, el bulbo olfativo filtra la señal y deja de registrarla de forma consciente.",
+        "Pasa un dedo por la mitad de una varilla: si sale ligeramente húmedo y aromático, el difusor trabaja bien. Si está seco y apenas huele de cerca, existe bloqueo capilar real."
+      ],
+      "bullets": [
+        "Alterna dos familias olfativas cada mes (cítricos y maderas) para evitar ceguera olfativa."
+      ]
+    },
+    {
+      "id": "ratan-natural-vs-fibra-sintetica",
+      "heading": "Ratán natural frente a varillas de fibra sintética",
+      "level": 2,
+      "paragraphs": [
+        "El ratán natural posee entre 20 y 40 vasos vasculares por tallo, pero los lotes irregulares presentan nudos que cortan la subida. El bambú económico es peor porque sus tabiques internos casi cierran el paso.",
+        "Las varillas de fibra sintética (poliéster prensado) mantienen porosidad uniforme en todo el cilindro, conducen mejor bases aceitosas sin alcohol y tardan más en saturarse."
+      ],
+      "bullets": [
+        "Usa 3 mm en frascos de 100-250 ml y 3,5-4 mm en botellas de 500 ml."
+      ]
+    },
+    {
+      "id": "cinco-soluciones-revivir-mikado",
+      "heading": "5 soluciones prácticas para revivir un mikado en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Si aún queda al menos un tercio del líquido original en el recipiente, aplica estas cinco medidas por orden:"
+      ],
+      "bullets": [
+        "1. Cambia todas las varillas por fibra sintética de 3 mm.",
+        "2. Recorta 1 cm de base y punta con tijeras afiladas para destapar capilares limpios.",
+        "3. Voltea las varitas una vez por semana sobre papel, nunca a diario.",
+        "4. Retira el polvo con paño seco y agita suavemente el frasco cerrado.",
+        "5. Añade un 5-10 % de alcohol perfumista solo si el remanente quedó muy espeso."
+      ],
+      "callout": {
+        "label": "Cuidado con Muebles",
+        "text": "Nunca gires las varitas directamente sobre madera barnizada; una gota de aceite perfumado disuelve el lacado."
+      }
+    },
+    {
+      "id": "ubicacion-humedad-y-cuello-frasco",
+      "heading": "Humedad ambiental, corrientes y ubicación ideal",
+      "level": 2,
+      "paragraphs": [
+        "En baños poco ventilados con humedad superior al 70 %, el vapor ambiental frena la evaporación de la fragancia. Junto a un radiador o ventana soleada ocurre lo contrario: el portador desaparece en días y arruina la mezcla.",
+        "Ubica el mikado entre 80 y 120 cm de altura en una zona de paso con circulación suave de aire."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para alargar la vida de tus varillas",
+    "paragraphs": [
+      "Compra recambios sellados junto a paquetes de varillas de fibra nuevas para estrenar conductos en cada ciclo. En baños pequeños bastan 3 o 4 varitas; reserva juegos de 6 a 8 para salones de hasta 25 m²."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden lavar las varillas del mikado con agua para reutilizarlas?",
+      "answer": "No funciona: el agua hincha las fibras, emulsiona los restos de aceite dentro de los microcanales y bloquea la capilaridad al secarse. Es más práctico y económico poner varillas nuevas."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que girar las varitas?",
+      "answer": "Una vez cada 7 o 10 días es suficiente. Voltearlas todos los días desperdicia el portador volátil y acorta la duración del frasco a menos de la mitad."
+    },
+    {
+      "question": "¿Por qué un mikado dura meses casi lleno pero sin olor?",
+      "answer": "Ocurre por fórmulas con exceso de solvente denso (dipropilenglicol) o varillas de bambú con poros cerrados. Cambiar a fibra porosa de 3 o 4 mm reactiva la proyección de inmediato."
+    },
+    {
+      "question": "¿Es normal que quede un fondo espeso que ya no sube?",
+      "answer": "Sí: al evaporarse antes las notas ligeras, los fijadores pesados quedan abajo. Ese último 10-15 % ya no ascenderá y marca el momento de lavar el vidrio con alcohol y estrenar recambio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "rituals-sakura-vs-boles-dolor-mikado",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "id": 214,
+  "slug": "como-reutilizar-tarros-de-velas-yankee-y-voluspa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Limpiar y Reutilizar Tarros de Velas sin Romper el Cristal",
+  "metaDescription": "Método del congelador vs baño María suave para retirar el último centímetro de cera y la base metálica de la mecha de forma segura.",
+  "primaryKeyword": "como quitar restos cera tarro vela",
+  "secondaryKeywords": [
+    "quitar cera vaso vela",
+    "limpiar bote yankee candle",
+    "aprovechar restos cera vela"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como quitar restos cera tarro vela\" en español.",
+  "amazonBrandsModels": [
+    "Yankee Candle Clean Cotton Large Jar",
+    "Voluspa Baltic Amber"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Contracción térmica (congelador) o fusión suave (baño María)",
+    "coverage": "Tarros de vidrio y latas (parafina, soja o coco)",
+    "estimatedMonthlyCost": "0 €/$ en materiales domésticos",
+    "petSafety": "No verter cera en desagües ni dejar restos accesibles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 974,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método más seguro para limpiar un tarro de vela sin rajar el cristal es el congelador: mete el bote frío 3 o 4 horas a -18 °C para que la cera se contraiga y salte al presionar con un utensilio de madera. En tarros de cuello estrecho como Yankee Candle, usa baño María suave con agua tibia-caliente (sin hervir) para fundir el resto sin choque térmico.",
+  "comparisonTable": {
+    "caption": "Método del congelador frente a baño María suave según cera y tarro",
+    "headers": [
+      "Criterio",
+      "Congelador (-18 °C)",
+      "Baño María tibio (60-70 °C)"
+    ],
+    "rows": [
+      [
+        "Cera ideal",
+        "Parafina y mezclas duras",
+        "Cera de soja y coco blandas"
+      ],
+      [
+        "Forma del bote",
+        "Vasos rectos o boca ancha",
+        "Cuello estrecho (Yankee Large Jar)"
+      ],
+      [
+        "Tiempo estimado",
+        "3 - 4 horas frío + 2 min",
+        "10 - 15 minutos en agua"
+      ],
+      [
+        "Riesgo de rotura",
+        "Muy bajo (templar antes de lavar)",
+        "Bajo si no hierve el agua"
+      ],
+      [
+        "Reutilización",
+        "Disco entero para wax melter",
+        "Verter líquido en molde silicona"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Vaso Apotecario Reutilizable",
+      "bestFor": "Reutilizar botes herméticos de 623 g en baño o almacenaje seco",
+      "technology": "Tarro de vidrio grueso con tapa sellada y parafina refinada",
+      "coverageArea": "35 - 50 m²",
+      "priceRange": "24 - 32 €/$",
+      "keySpecs": [
+        "Tarro 623 g (hasta 150 h)",
+        "Boca más estrecha que el cuerpo",
+        "Tapa de vidrio con sello de goma"
+      ],
+      "pros": [
+        "Sirve como bote hermético para algodones o sales",
+        "La parafina se contrae fácil con el frío"
+      ],
+      "cons": [
+        "Su cuello estrecho exige partir el disco sólido",
+        "Adhesivo térmico fuerte bajo la mecha"
+      ],
+      "analysis": "Los tarros grandes de Yankee Candle Clean Cotton destacan para reutilizar gracias a su vidrio grueso y su tapa hermética con goma. Como la boca es más estrecha que el fondo, en el congelador conviene cortar el disco frío en dos gajos con cuchillo romo; o bien fundirlo al baño María suave a 65 °C para aprovechar esa parafina aromática en un quemador.",
+      "queryES": "yankee candle clean cotton tarro grande",
+      "queryUS": "yankee candle clean cotton large jar"
+    },
+    {
+      "name": "Voluspa Baltic Amber",
+      "badge": "Vaso de Cera de Coco",
+      "bestFor": "Aprovechar vasos tallados decorativos para brochas o lápices",
+      "technology": "Cera de coco cremosa de bajo punto de fusión (45-52 °C)",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "32 - 42 €/$",
+      "keySpecs": [
+        "Vaso de cristal tallado o lata",
+        "Cera de coco blanda",
+        "Sin ftalatos ni parabenos"
+      ],
+      "pros": [
+        "Funde rápido en agua caliente del grifo",
+        "Vaso de estética joya muy reutilizable"
+      ],
+      "cons": [
+        "Cera cremosa que engrasa si se raspa en frío",
+        "Relieve exterior delicado al lavar etiquetas"
+      ],
+      "analysis": "Las velas Voluspa Baltic Amber combinan cera de coco —con menor punto de fusión que la parafina— y vasos rectos tallados de gran valor decorativo. Por su boca abierta y cera blanda, basta sumergir el vaso cinco minutos en agua caliente del fregadero para retirar el bloque sin esfuerzo y lavar el vidrio con lavavajillas antigrasa.",
+      "queryES": "voluspa baltic amber vela tarro",
+      "queryUS": "voluspa baltic amber jar candle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-apagar-vela-por-seguridad",
+      "heading": "Por qué queda 1 cm de cera y cuándo dejar de encender la vela",
+      "level": 2,
+      "paragraphs": [
+        "Las velas de calidad dejan entre 1 y 1,5 cm de cera sin consumir en el fondo: la chapita de la mecha actúa como tope de seguridad para evitar que el calor directo raje el cristal.",
+        "Apaga la vela definitivamente al llegar a 1 cm de cera sólida. Apurar hasta ver el metal genera hollín negro y fatiga térmica en la base."
+      ],
+      "callout": {
+        "label": "Advertencia de Fontanería",
+        "text": "Nunca tires cera derretida por el fregadero ni el inodoro: solidifica al contacto con las tuberías frías y provoca atascos severos."
+      }
+    },
+    {
+      "id": "paso-a-paso-metodo-congelador",
+      "heading": "Método del congelador paso a paso: ideal para parafina y vasos rectos",
+      "level": 2,
+      "paragraphs": [
+        "El frío contrae la cera ligeramente más que el cristal, despegándola sin herramientas metálicas que rayen el vaso."
+      ],
+      "bullets": [
+        "1. Espera a que el tarro esté frío a temperatura ambiente.",
+        "2. Déjalo 3 o 4 horas en el congelador a -18 °C.",
+        "3. Presiona un borde con cuchara de madera hasta que salte el disco.",
+        "4. En tarros estrechos (Yankee Candle), parte el disco frío en gajos suaves."
+      ]
+    },
+    {
+      "id": "metodo-bano-maria-sin-choque-termico",
+      "heading": "Baño María tibio vs agua hirviendo: cómo evitar choque térmico",
+      "level": 2,
+      "paragraphs": [
+        "Verter agua recién hervida a 100 °C dentro de un tarro frío puede hacer estallar el cristal por choque térmico, especialmente en vasos ya desgastados por horas de llama.",
+        "Sumerge el bote diez minutos en un recipiente con agua a 60-70 °C sobre un paño. Cuando funda la cera, recógela con papel o viértela en un molde de silicona."
+      ]
+    },
+    {
+      "id": "quitar-base-metalica-pegamento-hollin",
+      "heading": "Cómo quitar la chapa de la mecha, el adhesivo y el hollín",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la base metálica 30 segundos con un secador de pelo para ablandar la silicona y desliza un palillo por debajo. Retira el resto de cola con algodón y alcohol isopropílico o aceite vegetal.",
+        "Frota manchas de hollín con pasta de bicarbonato y agua antes del lavado final con jabón desengrasante."
+      ]
+    },
+    {
+      "id": "como-aprovechar-sobras-cera-ideas-tarros",
+      "heading": "Cómo aprovechar los restos de cera y reutilizar los tarros limpios",
+      "level": 2,
+      "paragraphs": [
+        "El último centímetro conserva aún hasta un 40 % de fragancia sin quemar. Trocea el disco y úsalo en un calentador eléctrico de cera (wax melter) durante 10-15 horas más sin llama.",
+        "Los tarros herméticos sirven para algodones, sales o pinzas, y los vasos tallados como Voluspa funcionan genial como portabrochas o maceteros pequeños."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para cuidar el cristal de tus velas",
+    "paragraphs": [
+      "Recorta siempre la mecha a 5 mm antes de encender para evitar hollín incrustado, protege la vela de corrientes de aire y limpia el tarro en cuanto termines la cera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede meter un tarro de vela aún caliente al congelador?",
+      "answer": "Nunca. El cambio brusco de temperatura produce choque térmico y puede rajar o estallar el cristal al instante. Espera siempre a que el tarro esté completamente frío antes de meterlo al congelador o mojarlo."
+    },
+    {
+      "question": "¿Es seguro derretir la cera sobrante metiendo el tarro en el microondas?",
+      "answer": "No bajo ningún concepto: la chapa metálica inferior produce chispas eléctricas en el microondas y el calentamiento desigual de la cera puede sobrecalentar o romper el vidrio."
+    },
+    {
+      "question": "¿Puedo meter el tarro en el lavavajillas para quitar la película grasa?",
+      "answer": "Sí, pero únicamente después de retirar toda la cera y la base metálica. Si entran restos sólidos al lavavajillas se fundirán con el agua caliente y terminarán obstruyendo filtros y tuberías."
+    },
+    {
+      "question": "¿Sirve un tarro reutilizado para fabricar dentro una vela nueva?",
+      "answer": "Solo si procede de una vela gruesa intacta sin golpes ni arañazos profundos causados por cuchillos. Los vasos finos de cocina no soportan el calor directo de una mecha encendida."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "velas-cera-de-soja-natural-sin-parafina",
+    "air-wick-essential-mist"
+  ]
+}

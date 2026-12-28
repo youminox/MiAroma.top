@@ -1,0 +1,270 @@
+{
+  "id": 235,
+  "slug": "velas-yankee-candle-y-woodwick-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Yankee Candle y WoodWick: Guía de Formatos, Mechas y Mejores Velas",
+  "metaDescription": "Comparamos los formatos Large Jar, Signature, Hourglass y Ellipse Hearthwick de Yankee Candle y WoodWick para elegir la más duradera.",
+  "primaryKeyword": "yankee candle y woodwick",
+  "secondaryKeywords": [
+    "mejores olores yankee candle",
+    "mejores velas woodwick",
+    "formato velas yankee"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir yankee candle y woodwick en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yankee Candle Clean Cotton Large Jar",
+    "WoodWick Fireside Hourglass",
+    "WoodWick Ellipse Hearthwick",
+    "Yankee Candle Scenterpiece"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión de cera con mecha de algodón o madera crepitante",
+    "coverage": "20 - 45 m² según diámetro del vaso y mechas",
+    "estimatedMonthlyCost": "10 - 20 €/$ al mes en uso diario de 3 h",
+    "petSafety": "Vigilar llama abierta frente a mascotas; ventilar tras apagar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1258,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Yankee Candle y WoodWick pertenecen al mismo grupo (Newell Brands) con propuestas distintas: Yankee Candle lidera en duración por euro gracias al tarro Large Jar de 623 g (110-150 horas) y la gama Signature de soja con dos mechas, mientras WoodWick destaca por sus mechas de madera Pluswick y Hearthwick que crepitan como chimenea y funden la cera en piscina ancha con mayor rapidez.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de formatos principales Yankee Candle y WoodWick",
+    "headers": [
+      "Modelo / Formato",
+      "Peso y Cera",
+      "Tipo de mecha",
+      "Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Yankee Candle Clean Cotton Large Jar",
+        "623 g parafina refinada",
+        "1 mecha algodón",
+        "110 - 150 h",
+        "Máxima duración por euro"
+      ],
+      [
+        "WoodWick Fireside Hourglass",
+        "609 g mezcla soja-parafina",
+        "Madera Pluswick cruz",
+        "110 - 120 h",
+        "Ambiente acogedor crepitante"
+      ],
+      [
+        "WoodWick Ellipse Hearthwick",
+        "453 g mezcla soja-parafina",
+        "Madera larga Hearthwick",
+        "30 - 50 h",
+        "Salones amplios y fusión rápida"
+      ],
+      [
+        "Yankee Candle Scenterpiece",
+        "Calentador + MeltCup",
+        "Sin llama (eléctrico)",
+        "24 h por cápsula",
+        "Hogares con niños o gatos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Más Duradera por Euro",
+      "bestFor": "Salones de 20-35 m² con aroma limpio a ropa lavada",
+      "technology": "Vela en tarro hermético con 1 mecha de algodón",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "24 - 32 €/$",
+      "keySpecs": [
+        "Peso neto: 623 gramos",
+        "Duración de 110 a 150 horas",
+        "Notas de ozono, limón y algodón"
+      ],
+      "pros": [
+        "Coste por hora de los más bajos del mercado",
+        "Olor limpio icónico para uso diario",
+        "Apta para lámparas calentadoras"
+      ],
+      "cons": [
+        "Exige 2,5-3 h por sesión para evitar túnel",
+        "Hay que recortar mecha para evitar hollín"
+      ],
+      "analysis": "Clean Cotton en formato Large Jar de 623 gramos sigue siendo la referencia de rentabilidad en velas aromáticas. Combina hojas verdes, algodón secado al sol y cedro blanco discreto. Por la geometría estrecha del tarro y su única mecha central, encenderla menos de una hora genera efecto túnel y desperdicia cera en las paredes; en sesiones de unas 3 horas —o usando un accesorio Illuma-Lid— funde de lado a lado entregando más de 120 horas reales.",
+      "queryES": "yankee candle clean cotton grande",
+      "queryUS": "yankee candle clean cotton large jar"
+    },
+    {
+      "name": "WoodWick Fireside Hourglass",
+      "badge": "Mejor Experiencia Chimenea",
+      "bestFor": "Noches de invierno, lectura y salones acogedores",
+      "technology": "Mezcla soja-parafina con mecha de madera Pluswick",
+      "coverageArea": "22 - 38 m²",
+      "priceRange": "28 - 36 €/$",
+      "keySpecs": [
+        "Tarro reloj de arena (609 g Grande)",
+        "Mecha de madera en cruz Pluswick",
+        "Notas de ámbar, vetiver y leña"
+      ],
+      "pros": [
+        "Cera cremosa que funde antes que la parafina clásica",
+        "Sonido relajante de chimenea real",
+        "Alta proyección cálida en salones"
+      ],
+      "cons": [
+        "Sensible a corrientes de aire en boca estrecha",
+        "Retirar madera carbonizada antes de encender"
+      ],
+      "analysis": "Fireside resume a la perfección el espíritu de WoodWick, equilibrando bergamota sutil con madera ahumada, vetiver y ámbar sin oler a cenicero. La mecha Pluswick aporta un crepitar constante y una combustión más ancha que acelera la piscina de cera líquida frente a una Yankee de una mecha. Para evitar que la llama pierda fuerza, retira suavemente con papel seco el borde negro quemado en frío antes de cada encendido.",
+      "queryES": "woodwick fireside vela grande",
+      "queryUS": "woodwick fireside large hourglass candle"
+    },
+    {
+      "name": "WoodWick Ellipse Hearthwick",
+      "badge": "Mayor Potencia en Salones",
+      "bestFor": "Mesas amplias y estancias abiertas de hasta 45 m²",
+      "technology": "Mecha horizontal larga Hearthwick Flame en vaso elíptico",
+      "coverageArea": "30 - 45 m²",
+      "priceRange": "29 - 38 €/$",
+      "keySpecs": [
+        "453 gramos en formato barco elíptico",
+        "Llama horizontal tipo chimenea de 5 cm",
+        "Piscina total en menos de 45 minutos"
+      ],
+      "pros": [
+        "Proyección inmediata por gran superficie líquida",
+        "Prácticamente inmune al efecto túnel",
+        "Tapa de madera decorativa"
+      ],
+      "cons": [
+        "Duración más corta (30 a 50 horas)",
+        "Sensible a corrientes laterales"
+      ],
+      "analysis": "La intensidad de una vela depende de la superficie de cera líquida caliente, y ahí la Ellipse Hearthwick juega en otra liga. Su lámina de madera horizontal genera una llama alargada que funde todo el vaso ovalado en apenas media hora, resultando perfecta para encendidos cortos de 60-90 minutos en salones de 35-45 m². A cambio de esa potencia inmediata, consume cera bastante rápido y ronda las 40 horas totales.",
+      "queryES": "woodwick ellipse hearthwick vela",
+      "queryUS": "woodwick ellipse candle hearthwick"
+    },
+    {
+      "name": "Yankee Candle Scenterpiece",
+      "badge": "Cero Llama y Sin Hollín",
+      "bestFor": "Casas con niños, gatos o donde se evita el fuego",
+      "technology": "Calentador eléctrico + cápsulas de cera MeltCup",
+      "coverageArea": "15 - 28 m²",
+      "priceRange": "28 - 40 €/$ (kit) / 6 - 8 €/$ (MeltCup)",
+      "keySpecs": [
+        "Funde cera sin llama ni hollín",
+        "Temporizador automático (3, 6 o 9 h)",
+        "Cambio de cápsula en frío"
+      ],
+      "pros": [
+        "Cambias de olor el mismo día sin limpiar cera",
+        "Cero hollín en techos blancos",
+        "Seguridad alta con apagado programado"
+      ],
+      "cons": [
+        "Requiere enchufe cercano",
+        "Mayor coste por hora que un Large Jar"
+      ],
+      "analysis": "Scenterpiece elimina los dos grandes inconvenientes de las velas clásicas: fuego abierto y hollín. Este calentador cerámico aplica calor suave bajo tarrinas termoestables MeltCup con fragancias oficiales Yankee Candle, permitiendo alternar aromas entre la mañana y la noche en segundos. Cada cápsula rinde unas 24 horas; aunque resulta más cara por hora que un tarro grande, aporta limpieza y temporizador integrado.",
+      "queryES": "yankee candle scenterpiece calentador meltcup",
+      "queryUS": "yankee candle scenterpiece warmer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "yankee-candle-vs-woodwick-diferencias-reales",
+      "heading": "Yankee Candle vs WoodWick: qué cambia más allá del precio",
+      "level": 2,
+      "paragraphs": [
+        "Yankee Candle prioriza un catálogo enorme de olores directos sobre tarros pensados para maximizar horas de quemado. WoodWick emplea ceras con mayor proporción de soja y mechas de madera crepitantes que funden más rápido y aportan ambiente acústico de chimenea."
+      ],
+      "bullets": [
+        "Yankee Candle Large Jar/Signature: mejor relación horas-euro.",
+        "WoodWick Hourglass: mezcla equilibrada de duración y crepitar.",
+        "WoodWick Ellipse: potencia rápida para salones grandes."
+      ]
+    },
+    {
+      "id": "large-jar-clasico-vs-nueva-linea-signature",
+      "heading": "Tarro Large Jar clásico vs la nueva línea Signature de Yankee Candle",
+      "level": 2,
+      "paragraphs": [
+        "El Large Jar clásico (623 g, parafina, 1 mecha) alcanza 110-150 horas pero tarda en fundir los bordes. La gama Signature (567 g, mezcla de soja y 2 mechas de algodón) forma piscina completa en menos de 90 minutos y reduce el hollín, rindiendo entre 60 y 90 horas."
+      ]
+    },
+    {
+      "id": "mejores-olores-por-temporada-y-potencia",
+      "heading": "Mejores olores de Yankee Candle y WoodWick que realmente huelen",
+      "level": 2,
+      "paragraphs": [
+        "Para acertar online sin probar el tarro en tienda, conviene elegir referencias contrastadas por su buena proyección real:"
+      ],
+      "bullets": [
+        "Limpios todo el año: Clean Cotton y Fluffy Towels (Yankee); Linen (WoodWick).",
+        "Amaderados cálidos: Amber & Sandalwood (Yankee); Fireside (WoodWick).",
+        "Dulces e intensos: Red Apple Wreath y Black Cherry (Yankee); Vanilla & Sea Salt (WoodWick)."
+      ]
+    },
+    {
+      "id": "como-evitar-efecto-tunel-y-hollin",
+      "heading": "Cómo cuidar la mecha de algodón y la de madera para no perder cera",
+      "level": 2,
+      "paragraphs": [
+        "La cera tiene memoria térmica: el primer encendido debe durar al menos 2,5-3 horas hasta fundir toda la capa superior. Recorta la mecha de algodón a 3-5 mm antes de cada uso; en mechas de madera retira solo el filo negro carbonizado con los dedos dejando 3 mm limpios."
+      ],
+      "callout": {
+        "label": "Truco Profesional",
+        "text": "Apaga la vela tapando el frasco o con apagavelas en lugar de soplar: evitas salpicar cera y cortas el humo acre que estropea el perfume."
+      }
+    },
+    {
+      "id": "alternativa-lampara-calentadora-sin-fuego",
+      "heading": "Alternativa sin fuego: lámpara calentadora de velas con Yankee Candle",
+      "level": 2,
+      "paragraphs": [
+        "Usar una lámpara calentadora halógena GU10 sobre un tarro Large Jar funde la superficie sin quemar la mecha, duplica las horas útiles, elimina el hollín y evita el efecto túnel. Solo debes retirar el centímetro superior de cera cuando pierda olor tras 25-30 horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué formato comprar según tu habitación y hábitos de encendido",
+    "paragraphs": [
+      "Si enciendes velas sesiones largas de 3 horas en salones de hasta 30 m², el Large Jar clásico de Yankee Candle es el más rentable. Para encendidos breves de una hora tras cenar, elige Yankee Signature de dos mechas o WoodWick Ellipse para evitar túneles.",
+      "Si buscas efecto chimenea nocturno, apuesta por WoodWick Fireside Hourglass; si priorizas cero llama con mascotas o niños, elige Yankee Candle Scenterpiece o una lámpara calentadora con temporizador."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál dura más: Yankee Candle Large Jar o WoodWick Grande?",
+      "answer": "La Yankee Candle Large Jar clásica de 623 g dura entre 110 y 150 horas gracias a su única mecha de algodón. La WoodWick Hourglass Grande (609 g) rinde unas 110-120 horas por fundir ligeramente más rápido."
+    },
+    {
+      "question": "¿Por qué mi WoodWick deja de crepitar o se apaga?",
+      "answer": "Por exceso de ceniza quemada sobre la madera o por recortar demasiado la mecha. Espera a que enfríe, retira suavemente el borde carbonizado dejando 3 mm limpios y reenciende."
+    },
+    {
+      "question": "¿Qué olores de Yankee Candle no resultan empalagosos?",
+      "answer": "Clean Cotton, Fluffy Towels, Soft Blanket y Lemon Lavender ofrecen notas limpias, jabonosas o cítricas muy llevaderas durante todo el año."
+    },
+    {
+      "question": "¿Son seguras estas velas con perros o gatos?",
+      "answer": "Con ventilación normal y lejos de saltos no suelen dar problemas, pero evita corrientes que generen hollín, vigila siempre la llama abierta y ventila tras apagar."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "ashleigh-and-burwood-guia-marca",
+    "air-wick-essential-mist"
+  ]
+}

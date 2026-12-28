@@ -1,0 +1,217 @@
+{
+  "id": 244,
+  "slug": "aceites-esenciales-fotosensibles-precauciones-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Aceites Esenciales Fotosensibles (Cítricos): Qué Debes Saber al Difundir",
+  "metaDescription": "Diferencia real entre uso tópico y difusión ambiental con bergamota, limón y pomelo, y cómo limpiar salpicaduras en piel antes del sol.",
+  "primaryKeyword": "aceites esenciales fotosensibles precauciones",
+  "secondaryKeywords": [
+    "bergamota fotosensible difusor",
+    "citricos sol aceites esenciales",
+    "seguridad aceites verano"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites esenciales fotosensibles precauciones\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Lavanda AEQT",
+    "Now Foods Lavanda 118ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Furanocumarinas (bergapteno) en cáscaras prensadas en frío",
+    "coverage": "Seguro en difusión ambiental; cuidado tópico ante radiación UV",
+    "estimatedMonthlyCost": "4 - 10 €/$ en aceites seguros o FCF",
+    "petSafety": "Los cítricos ricos en limoneno requieren ventilación con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 972,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fototoxicidad de los aceites cítricos (bergamota, limón, lima y pomelo prensados en frío) se produce por las furanocumarinas al entrar en contacto con la piel y recibir luz UV solar, no por respirarlos en un difusor ambiental. En verano basta lavar bien cualquier salpicadura en los dedos tras rellenar el depósito, evitar nebulizadores sin agua apuntando a la piel o elegir variantes FCF o destiladas al vapor.",
+  "comparisonTable": {
+    "caption": "Riesgo de fotosensibilidad según aceite esencial y método de extracción",
+    "headers": [
+      "Aceite esencial",
+      "Extracción",
+      "Riesgo tópico al sol",
+      "Uso en difusor de verano"
+    ],
+    "rows": [
+      [
+        "Bergamota",
+        "Prensado en frío",
+        "Muy alto (bergapteno)",
+        "Seguro en aire; lavar manos o usar FCF"
+      ],
+      [
+        "Lima y Limón",
+        "Prensado vs Destilado",
+        "Alto prensado / Nulo destilado",
+        "Preferir destilado al vapor en verano"
+      ],
+      [
+        "Pomelo",
+        "Prensado en frío",
+        "Moderado (límite IFRA 4 %)",
+        "Seguro en difusión ambiental indirecta"
+      ],
+      [
+        "Naranja dulce y Mandarina",
+        "Prensado en frío",
+        "Prácticamente nulo",
+        "Alternativa cítrica segura al sol"
+      ],
+      [
+        "Lavanda, Menta y Eucalipto",
+        "Destilación al vapor",
+        "Nulo (sin furanocumarinas)",
+        "100 % libres de fototoxicidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Alternativa Verano Segura",
+      "bestFor": "Difusión diaria estival sin ningún riesgo fototóxico",
+      "technology": "Aceite esencial puro quimiotipado destilado al vapor",
+      "coverageArea": "15 - 40 m²",
+      "priceRange": "8 - 14 €/$",
+      "keySpecs": [
+        "Lavandula angustifolia AEQT certificada",
+        "Destilación al vapor sin furanocumarinas",
+        "Pureza verificada por cromatografía"
+      ],
+      "pros": [
+        "Cero fotosensibilidad incluso cerca de terrazas soleadas",
+        "Calma las tardes calurosas antes del descanso nocturno"
+      ],
+      "cons": [
+        "Perfil floral distinto al frescor ácido de los cítricos",
+        "Mayor precio por mililitro que mezclas genéricas"
+      ],
+      "analysis": "Cuando buscas perfumar habitaciones soleadas en verano sin preocuparte por salpicaduras accidentales en manos o brazos, Pranarôm Lavanda AEQT ofrece seguridad total. Al obtenerse por destilación al vapor de flores de Lavandula angustifolia, carece por completo de bergapteno o moléculas fototóxicas, garantizando un aroma limpio y trazable para toda la temporada estival.",
+      "queryES": "pranarom aceite esencial lavanda aeqt",
+      "queryUS": "pranarom lavender essential oil organic"
+    },
+    {
+      "name": "Now Foods Lavanda 118ml",
+      "badge": "Formato Familiar Verano",
+      "bestFor": "Uso abundante en difusores grandes durante meses cálidos",
+      "technology": "Destilado al vapor puro en botella ámbar anti-UV",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "14 - 20 €/$",
+      "keySpecs": [
+        "Frasco ámbar de 118 ml (4 oz)",
+        "Lavandula officinalis destilada al vapor",
+        "Testado de pureza sin diluyentes"
+      ],
+      "pros": [
+        "Relación cantidad-precio sobresaliente para todo el verano",
+        "El vidrio ámbar frena la oxidación por calor"
+      ],
+      "cons": [
+        "Sin gotero fino integrado; conviene usar pipeta",
+        "Matiz más herbal que la lavanda alpina francesa"
+      ],
+      "analysis": "Para difusores de 500 ml encendidos a diario en verano, Now Foods Lavanda 118ml proporciona autonomía para varios meses sin moléculas fotosensibles. Su botella de vidrio ámbar protege el aceite de la luz y las altas temperaturas estivales, resultando práctica si se dosifica con una pipeta graduada.",
+      "queryES": "now foods aceite esencial lavanda 118ml",
+      "queryUS": "now foods lavender essential oil 4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-fotosensibilidad-furanocumarinas",
+      "heading": "Por qué un aceite es fotosensible: furanocumarinas y prensado en frío",
+      "level": 2,
+      "paragraphs": [
+        "La fototoxicidad aparece por moléculas pesadas de la cáscara —sobre todo bergapteno— que absorben radiación UVA (320-380 nm) sobre la piel y causan inflamación o manchas oscuras.",
+        "Al extraer bergamota, limón o lima por prensado en frío, esas moléculas pasan al frasco. Si en cambio se destilan por arrastre de vapor, las furanocumarinas no se volatilizan y el aceite deja de ser fototóxico."
+      ],
+      "bullets": [
+        "Riesgo alto tópico: bergamota prensada, lima prensada, limón prensado y naranja amarga.",
+        "Cítricos seguros al sol: naranja dulce, mandarina y bergamota FCF (sin furanocumarinas)."
+      ]
+    },
+    {
+      "id": "difusion-ambiental-vs-aplicacion-topica",
+      "heading": "Difusión ambiental vs uso tópico: ¿hay peligro al respirarlo?",
+      "level": 2,
+      "paragraphs": [
+        "En un difusor ultrasónico convencional, la concentración ambiental es mínima y las furanocumarinas apenas llegan a depositarse en la piel. Difundir limón o bergamota en el salón con ventanas abiertas NO provoca quemaduras solares."
+      ],
+      "callout": {
+        "label": "Cuidado con Nebulizadores Puros",
+        "text": "Un nebulizador Venturi sin agua proyecta aceite al 100 %: no lo coloques en el escritorio apuntando a brazos o cara junto a una ventana al sol."
+      }
+    },
+    {
+      "id": "protocolo-limpieza-salpicaduras-piel",
+      "heading": "Cómo limpiar salpicaduras en la piel antes de salir al sol",
+      "level": 2,
+      "paragraphs": [
+        "Al rellenar el difusor puede resbalar una gota por el gotero hacia los dedos. Como los aceites esenciales son liposolubles, aclarar solo con agua no retira el bergapteno."
+      ],
+      "bullets": [
+        "1. Frota la zona con unas gotas de aceite vegetal o crema oleosa y retira con algodón.",
+        "2. Lava después con agua tibia y jabón abundante.",
+        "3. Cubre la zona o aplica fotoprotector UV durante 24 horas si hubo contacto directo con bergamota pura."
+      ]
+    },
+    {
+      "id": "alternativas-citricas-seguras-verano",
+      "heading": "Alternativas cítricas y frescas sin fototoxicidad para verano",
+      "level": 2,
+      "paragraphs": [
+        "Puedes mantener el frescor estival usando bergamota FCF, limón destilado al vapor, naranja dulce o mandarina, cuyas fracciones carecen de actividad fototóxica relevante. También funciona muy bien imitar el perfil cítrico combinando aceites destilados por arrastre de vapor como lemongrass (hierba limón), litsea cubeba (verbena exótica), citronela o menta piperita equilibrados con unas gotas de lavanda fina."
+      ]
+    },
+    {
+      "id": "conservacion-calor-oxidacion-terpenos",
+      "heading": "Conservación en verano: evita la oxidación del limoneno",
+      "level": 2,
+      "paragraphs": [
+        "Por encima de 28 °C, los aceites cítricos se oxidan rápido y el limoneno forma peróxidos más irritantes para las vías respiratorias y el plástico de la cubeta. Guarda tus frascos cerrados en un armario fresco o en la puerta del frigorífico lejos de ventanas soleadas y úsalos dentro de los 12 meses posteriores a su apertura."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico de seguridad estival en casa",
+    "paragraphs": [
+      "Disfruta de cítricos en tu difusor ultrasónico durante todo el verano lavando las manos con jabón tras dosificar y evitando brumas directas sobre la piel.",
+      "Si buscas cero preocupaciones incluso al manipular mezclas en terrazas soleadas, prioriza naranja dulce, litsea cubeba, bergamota FCF o lavanda destilada al vapor."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo difundir bergamota o limón si entra sol por la ventana?",
+      "answer": "Sí. La difusión ambiental diluida en el aire no provoca reacciones fototóxicas cutáneas. Basta con lavarte las manos tras rellenar el depósito y no acercar la piel a un nebulizador sin agua."
+    },
+    {
+      "question": "¿Qué significa bergamota FCF en la etiqueta?",
+      "answer": "FCF indica Furocoumarin-Free (libre de furanocumarinas o sin bergapteno). Es aceite de bergamota purificado para eliminar los compuestos que causan manchas solares."
+    },
+    {
+      "question": "¿La naranja dulce es fotosensible al sol?",
+      "answer": "No en uso habitual. Aunque se obtiene por prensado en frío, su nivel de furanocumarinas es tan bajo que las normas IFRA la consideran no fototóxica, al contrario que la naranja amarga o la lima."
+    },
+    {
+      "question": "¿Cuántas horas dura el riesgo si me mancho con aceite fotosensible?",
+      "answer": "Si no se retira con limpieza oleosa y jabón a tiempo, la sensibilidad frente a los rayos UV en esa zona de la piel puede mantenerse entre 12 y 24 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "como-hacer-bruma-de-almohada-casera-segura",
+    "air-wick-essential-mist"
+  ]
+}

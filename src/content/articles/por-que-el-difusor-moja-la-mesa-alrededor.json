@@ -1,0 +1,207 @@
+{
+  "id": 110,
+  "slug": "por-que-el-difusor-moja-la-mesa-alrededor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Por Qué un Difusor Ultrasónico Moja la Mesa (y Cómo Corregirlo)",
+  "metaDescription": "Causas físicas de condensación alrededor del difusor: humedad relativa alta (>60%), salida obstruida, agua fría o ubicación pegada a la pared.",
+  "primaryKeyword": "difusor de aromas moja la mesa",
+  "secondaryKeywords": [
+    "condensacion difusor ultrasonico",
+    "difusor deja charco agua",
+    "humedad alrededor difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"difusor de aromas moja la mesa\" en español.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "Puressentiel I'conic"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor piezoeléctrico ultrasónico (2.4 MHz) vs nebulización seca",
+    "coverage": "15 - 35 m²",
+    "estimatedMonthlyCost": "0 €/$ en ajustes físicos o 5-15 €/$ en aceites",
+    "petSafety": "Evitar charcos con aceite concentrado al alcance de patas o lenguas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un difusor ultrasónico moja la mesa cuando la bruma de microgotas (3-5 micras) no logra evaporarse antes de caer por gravedad. Las causas habituales son humedad relativa mayor del 60 %, colocar el equipo bajo o pegado a una pared, superar la marca MAX de agua o tener la chimenea obstruida por residuos de aceite.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido: por qué aparece agua alrededor del difusor y solución exacta",
+    "headers": [
+      "Síntoma en la mesa",
+      "Causa física probable",
+      "Solución inmediata",
+      "Prevención definitiva"
+    ],
+    "rows": [
+      [
+        "Cerco húmedo uniforme en toda la base",
+        "Humedad ambiental > 60 % o habitación fría",
+        "Cambiar a modo intermitente (30s ON / 30s OFF)",
+        "Medir humedad con higrómetro y ventilar"
+      ],
+      [
+        "Charco concentrado en un solo lado",
+        "Chorro pegado a pared o corriente de aire",
+        "Separar el equipo al menos 30-40 cm de obstáculos",
+        "Elevar el difusor a > 70 cm del suelo"
+      ],
+      [
+        "Salpicaduras gruesas desde la boquilla",
+        "Depósito sobrepasando la marca MAX o placa sucia",
+        "Vaciar hasta debajo de MAX y limpiar disco",
+        "Usar agua templada/filtrada sin pasarse de ml"
+      ],
+      [
+        "Pérdida por la junta o base inferior",
+        "Agua entrada en la rejilla de ventilación",
+        "Desenchufar, vaciar por lado opuesto y secar 24 h",
+        "Rellenar siempre con jarra sin desbordar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Diseño Cerámico con Pluma Vertical Alta",
+      "bestFor": "Mesas de madera o mesillas donde buscas niebla fina bien elevada",
+      "technology": "Ultrasónico 2.4 MHz con cubierta de porcelana mate",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Chimenea vertical estrecha que proyecta hacia arriba",
+        "Modo continuo (4 h) e intermitente (8 h)",
+        "Depósito compacto de 90-100 ml",
+        "Apagado automático de seguridad"
+      ],
+      "pros": [
+        "Boquilla elevada de baja condensación en su modo intermitente",
+        "Menor volumen de agua atomizada por hora que modelos de 500 ml",
+        "Acabado cerámico que no retiene olores ni se decolora"
+      ],
+      "cons": [
+        "Precio muy elevado frente a difusores plásticos convencionales",
+        "Autonomía limitada si necesitas cubrir un salón entero todo el día"
+      ],
+      "analysis": "Muchos cercos en mesas se deben a chimeneas anchas con caudal excesivo. El Vitruvi Stone Diffuser combina depósito contenido y salida cerámica vertical estrecha que eleva la bruma para disiparse antes de caer. Su modo intermitente de 8 horas reduce a la mitad la humedad emitida por minuto.",
+      "queryES": "vitruvi stone diffuser difusor ceramica",
+      "queryUS": "vitruvi stone diffuser ceramic ultrasonic"
+    },
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Alternativa Sin Agua (Cero Condensación)",
+      "bestFor": "Zonas húmedas (> 65 % HR) y muebles delicados de madera maciza",
+      "technology": "Nebulización en seco por aire frío (efecto Venturi, sin agua)",
+      "coverageArea": "30 - 60 m²",
+      "priceRange": "45 - 65 €/$",
+      "keySpecs": [
+        "Funciona únicamente con aceite esencial puro sin agua",
+        "Cero emisión de vapor ni humedad ambiental",
+        "Base de madera de haya y cuerpo de vidrio soplado",
+        "Regulador de intensidad de flujo de aire"
+      ],
+      "pros": [
+        "Imposible que moje la mesa o genere condensación",
+        "Preserva íntegras las propiedades del aceite esencial",
+        "Cobertura real muy superior en salones amplios"
+      ],
+      "cons": [
+        "Consume más gotas de aceite esencial puro que un ultrasónico",
+        "Ligero zumbido de la bomba de aire (~36-40 dB)"
+      ],
+      "analysis": "En climas húmedos por encima del 65 % HR cualquier difusor con agua tiende a condensar sobre la mesa. El Puressentiel I'conic resuelve el problema mediante nebulización fría por efecto Venturi directamente sobre vidrio, sin añadir agua ni generar humedad superficial en maderas delicadas.",
+      "queryES": "puressentiel iconic difusor nebulizador",
+      "queryUS": "puressentiel iconic nebulizer diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-niebla-ultrasonica-y-punto-rocio",
+      "heading": "Qué ocurre físicamente cuando un difusor ultrasónico forma charcos",
+      "level": 2,
+      "paragraphs": [
+        "El transductor piezoeléctrico vibra a 2,4 MHz rompiendo el agua en microgotas líquidas de 3 a 5 micras, no en vapor caliente.",
+        "Para desaparecer en suspensión necesitan evaporarse al subir; si el aire no absorbe esa agua con rapidez, las gotas chocan entre sí y caen alrededor del equipo."
+      ]
+    },
+    {
+      "id": "humedad-relativa-alta-y-temperatura-agua",
+      "heading": "Humedad relativa mayor del 60 % y agua demasiado fría",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad del aire para aceptar más vapor tiene un límite físico. En días lluviosos, ciudades costeras o cuartos con humedad relativa superior al 60-65 %, la niebla sale del difusor, encuentra un ambiente casi saturado y cae directamente sobre la mesa como rocío.",
+        "La temperatura del agua y de la sala también influye: llenar el depósito con agua fría de nevera o de grifo invernal dificulta la evaporación inmediata, haciendo la pluma más densa y pesada. Usar agua a temperatura ambiente (20-24 °C) ayuda a que la niebla ascienda antes de condensar."
+      ],
+      "callout": {
+        "label": "Prueba Rápida de 10 Segundos",
+        "text": "Si ves la niebla caer en cascada por los lados del difusor nada más salir de la boquilla en lugar de subir al menos 25-30 cm, la humedad de la habitación es demasiado alta o el ventilador interno está fallando."
+      }
+    },
+    {
+      "id": "ubicacion-pegada-pared-estantes-y-flujo-aire",
+      "heading": "Salida obstruida, ventilador débil o colocación pegada a la pared",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la base existe un pequeño ventilador que empuja la neblina hacia arriba a través de la chimenea. Si colocas el difusor sobre un mantel de tela, una alfombrilla gruesa o un paño blando, bloqueas la toma de aire inferior y la bruma queda atrapada cayendo por el borde.",
+        "Lo mismo ocurre cuando lo arrinconas pegado a la pared, debajo de una balda baja o justo bajo la corriente descendente del aire acondicionado: la columna de niebla rebota contra el obstáculo, se condensa en gotas gruesas y escurre hacia la superficie."
+      ],
+      "bullets": [
+        "Apoya siempre el equipo sobre superficie rígida y lisa para despejar las patas inferiores.",
+        "Deja al menos 35 cm libres respecto a paredes y 60 cm libres por encima de la boquilla."
+      ]
+    },
+    {
+      "id": "llenado-por-encima-max-y-residuos-chimenea",
+      "heading": "Llenado excesivo por encima de MAX y restos aceitosos en la boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Superar la línea MAX altera la columna de agua sobre el disco piezoeléctrico, frenando la cavitación limpia y expulsando gotas pesadas en lugar de bruma fina.",
+        "Además, los residuos aceitosos dentro de la tapa reducen la boquilla y provocan goteo por la junta superior."
+      ]
+    },
+    {
+      "id": "como-proteger-madera-y-corregir-condensacion",
+      "heading": "Soluciones prácticas para proteger muebles y corregir el problema hoy mismo",
+      "level": 2,
+      "paragraphs": [
+        "Aplica cuatro ajustes hoy mismo: eleva el difusor a más de 70 cm del suelo, llena un centímetro por debajo de MAX, limpia disco y chimenea, y activa el modo intermitente (30 s ON / 30 s OFF).",
+        "Protege maderas barnizadas con una bandeja rígida de silicona o pizarra y, en casas muy húmedas (> 65 % HR), valora cambiar a un nebulizador en seco sin agua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso que el difusor ultrasónico moje la mesa?",
+      "answer": "Además de estropear madera barnizada o libros cercanos, el riesgo real aparece si el agua derramada entra por la rejilla inferior hacia la placa electrónica o si contiene aceites esenciales concentrados que puedan lamer mascotas. Desenchúfalo y sécalo bien si notas líquido bajo la base."
+    },
+    {
+      "question": "¿Por qué antes no mojaba y ahora sí deja un charco alrededor?",
+      "answer": "Suele deberse a dos cambios: o ha subido la humedad ambiental por lluvia o invierno sin ventilación, o se ha acumulado suciedad y pelusa en el mini ventilador inferior perdiendo empuje vertical. Limpia las rejillas inferiores y descalcifica el disco."
+    },
+    {
+      "question": "¿Sirve poner un paño debajo del difusor para absorber el agua?",
+      "answer": "Nunca pongas un trapo blando o toalla directamente bajo la base porque tapona la entrada de aire del ventilador interno, reduciendo el chorro de niebla y empeorando la condensación. Usa una bandeja rígida de vidrio, silicona fina o cerámica con borde plano."
+    },
+    {
+      "question": "¿Qué hago si un difusor pierde agua por abajo aunque no haya niebla fuera?",
+      "answer": "Si gotea desde las patas con el equipo recién llenado, puede existir una fisura en la cubeta o haber entrado agua en el conducto de aire al vaciarlo por el lado equivocado. Desenchúfalo al instante y déjalo secar boca abajo 24 horas antes de revisarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "cecotec-purearoma-300-yang",
+    "air-wick-essential-mist"
+  ]
+}

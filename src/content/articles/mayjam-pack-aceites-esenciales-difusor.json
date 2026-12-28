@@ -1,0 +1,242 @@
+{
+  "id": 125,
+  "slug": "mayjam-pack-aceites-esenciales-difusor",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "aceites-y-fragancias",
+  "title": "Mayjam Pack de Aceites Aromáticos para Difusor: Análisis Real",
+  "metaDescription": "Evaluamos los sets Mayjam de 10, 20 y 30 frascos en Amazon: cuáles huelen mejor en difusores ultrasónicos, duración y puntos débiles.",
+  "primaryKeyword": "mayjam aceites esenciales",
+  "secondaryKeywords": [
+    "mayjam opiniones",
+    "mayjam aceites difusor",
+    "pack fragancias baratas amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir mayjam aceites esenciales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Mayjam Pack 20",
+    "Lagunamoon Set 20",
+    "Esslux Set Aceites"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aceites esenciales simples y fragancias aromáticas para difusor con agua",
+    "coverage": "15 - 35 m² (según potencia del difusor)",
+    "estimatedMonthlyCost": "2 - 4 €/$ al mes por su bajísimo coste por ml",
+    "petSafety": "Precaución alta: mantener alejado de gatos (cítricos, eucalipto, menta, árbol de té)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1309,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pack Mayjam de 20 aceites de 5 o 10 ml es una solución económica pensada para rotar aromas en difusores ultrasónicos con agua o quemadores cerámicos, no para aromaterapia clínica ni nebulizadores en frío sin agua. Destaca por su bajo precio por mililitro y buen resultado en notas simples (lavanda, menta, eucalipto, naranja), aunque varias referencias dulces o florales son aceites de fragancia sintética sin quimiotipo AEQT.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Mayjam Pack 20 frente a sets económicos en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Fórmula",
+      "Formato",
+      "Compatibilidad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Mayjam Pack 20",
+        "Mix de esenciales simples y fragancias aromáticas",
+        "20 frascos de 5 ml o 10 ml",
+        "Difusor ultrasónico con agua",
+        "Máxima variedad al menor precio"
+      ],
+      [
+        "Lagunamoon Set 20",
+        "Aceites aromáticos ligeros y básicos",
+        "20 frascos de 5 ml en caja rígida",
+        "Ultrasónico, velas y jabones",
+        "Regalar con un primer difusor"
+      ],
+      [
+        "Esslux Set Aceites",
+        "Fragancias concentradas ambientales",
+        "6 a 18 frascos de 10 ml",
+        "Ultrasónicos y popurrí",
+        "Notas dulces y gourmand potentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mayjam Pack 20",
+      "badge": "Ganador Variedad y Precio",
+      "bestFor": "Usuarios de difusor ultrasónico que quieren probar 20 aromas cotidianos gastando poco",
+      "technology": "Frascos de vidrio ámbar con gotero para dilución en agua",
+      "coverageArea": "15 - 35 m² (vía difusor ultrasónico)",
+      "priceRange": "14 - 24 €/$",
+      "keySpecs": [
+        "100 o 200 ml totales en 20 frascos",
+        "Vidrio topacio anti-UV",
+        "Incluye hierbas, cítricos y notas exóticas",
+        "Tapón cuentagotas integrado"
+      ],
+      "pros": [
+        "Coste mínimo por sesión frente a frascos sueltos",
+        "Permite descubrir qué familias te gustan antes de invertir más",
+        "Eucalipto, menta, citronela y naranja responden con claridad"
+      ],
+      "cons": [
+        "Sin certificado AEQT ni quimiotipo botánico",
+        "Vainilla, rosa o sándalo saben a fragancia sintética",
+        "No apto para nebulizadores en seco sin agua"
+      ],
+      "analysis": "Mayjam Pack 20 encabeza las ventas de Amazon porque resuelve la duda inicial de quien estrena un difusor ultrasónico: veinte frascos de cristal ámbar listos para cambiar de olor cada tarde por menos de un euro la botella. Para valorarlo con justicia conviene saber qué hay dentro: las plantas baratas de destilar (naranja dulce, limón, eucalipto, menta piperita, limoncillo y lavandín) ofrecen una salida limpia y fresca en cubetas de 300 a 500 ml; en cambio, referencias caras en la naturaleza como rosa, jazmín, sándalo o vainilla están formuladas como aceites aromáticos sintéticos que recuerdan a perfumería ambiental sencilla. Para perfumar el salón en agua filtrada cumple de sobra, pero nunca debe usarse con fines terapéuticos, cutáneos ni en nebulizadores Venturi.",
+      "queryES": "mayjam aceites esenciales pack 20",
+      "queryUS": "mayjam essential oils set 20"
+    },
+    {
+      "name": "Lagunamoon Set 20",
+      "badge": "Mejor Para Regalo",
+      "bestFor": "Quienes buscan un estuche suave de 5 ml para regalar junto a un difusor",
+      "technology": "Aceites aromáticos ligeros en goteros de 5 ml",
+      "coverageArea": "12 - 28 m² (vía difusor ultrasónico)",
+      "priceRange": "13 - 22 €/$",
+      "keySpecs": [
+        "20 frascos de 5 ml (100 ml)",
+        "Caja compartimentada cuidada",
+        "Baja viscosidad en notas frescas",
+        "Uso ambiental y artesanal"
+      ],
+      "pros": [
+        "Presentación más vistosa para regalo",
+        "Fórmulas ligeras que manchan poco el depósito",
+        "Aroma suave apto para dormitorios pequeños"
+      ],
+      "cons": [
+        "Pide 8-10 gotas en salones grandes",
+        "Los frascos de 5 ml duran poco en favoritos",
+        "Sin trazabilidad agrícola ni lote AEQT"
+      ],
+      "analysis": "Lagunamoon Set 20 compite directamente con Mayjam en catálogo y franja de precio, pero con un enfoque ligeramente más suave en intensidad olfativa. Mientras Mayjam suele proyectar algo más rápido en las notas herbales dentro de un salón amplio, Lagunamoon resulta menos invasivo en dormitorios pequeños y ensucia un poco menos la cubeta plástica al llevar formulaciones menos densas. Su caja rígida compartimentada lo convierte en la opción favorita para acompañar como regalo a un difusor Asakuki o Cecotec junto con su guía básica de mezclas. En pureza real comparten exactamente el mismo escalón: son aceites pensados para ambientar estancias con agua, sin respaldo quimiotipado ni trazabilidad botánica para aromaterapia clínica.",
+      "queryES": "lagunamoon aceites esenciales set 20",
+      "queryUS": "lagunamoon essential oils set 20"
+    },
+    {
+      "name": "Esslux Set Aceites",
+      "badge": "Mejor en Aromas Dulces",
+      "bestFor": "Amantes de fragancias cálidas tipo vainilla, café o lino limpio",
+      "technology": "Aceites de fragancia concentrada para ambientación",
+      "coverageArea": "15 - 35 m² (vía difusor ultrasónico)",
+      "priceRange": "15 - 25 €/$",
+      "keySpecs": [
+        "Frascos de 10 ml",
+        "Fuerte en notas gourmand",
+        "Alta persistencia ambiental",
+        "Uso exclusivo ambiental"
+      ],
+      "pros": [
+        "Proyección superior en notas dulces e invernales",
+        "Frascos de 10 ml de buen rendimiento",
+        "Muy útil en invierno y manualidades"
+      ],
+      "cons": [
+        "Es puramente fragancia sintética ambiental",
+        "Exige limpiar el disco ultrasónico más a menudo",
+        "Puede resultar empalagoso si te pasas de gotas"
+      ],
+      "analysis": "Esslux apunta con claridad a otro público: en lugar de intentar imitar un herbolario completo, se especializa en fragancias ambientales cálidas, dulces y de hogar como vainilla intensa, algodón fresco, canela o café. Frente al pack de 20 de Mayjam, Esslux pierde en variedad herbal pero gana por goleada en todas las notas golosas donde los sets multiproducto suelen oler débiles o artificiales, además de entregar frascos de 10 ml que rinden bastante bien por unidad. Si buscas que el salón huela a hogar acogedor en otoño o invierno dentro de un difusor ultrasónico, Esslux rinde más; si prefieres eucalipto, naranja y menta diarios al menor coste posible, Mayjam sigue siendo la compra más equilibrada.",
+      "queryES": "esslux aceites esenciales fragancia difusor",
+      "queryUS": "esslux fragrance oils set diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-contienen-realmente-frascos-mayjam",
+      "heading": "Qué contienen los frascos Mayjam: aceites simples frente a fragancias",
+      "level": 2,
+      "paragraphs": [
+        "Destilar 5 ml de rosa damascena o jazmín auténticos requiere decenas de kilos de pétalos y cuesta decenas de euros por botella; es físicamente imposible incluirlos puros en un pack de 20 unidades por 18 €/$. Mayjam combina aceites económicos fáciles de destilar (naranja, eucalipto, menta, limoncillo, lavandín) con aceites de fragancia sintética para recrear vainilla, océano o sándalo.",
+        "Para perfumar el hogar en agua cumplen bien y permiten experimentar sin miedo a gastar, pero no tienen trazabilidad agrícola ni equivalen a un aceite esencial quimiotipado."
+      ],
+      "callout": {
+        "label": "Cómo Reconocer un AEQT",
+        "text": "Un aceite esencial quimiotipado real indica siempre nombre botánico en latín, parte destilada, quimiotipo principal, lote y origen en la etiqueta."
+      }
+    },
+    {
+      "id": "mejores-y-peores-aromas-pack-20",
+      "heading": "Qué aromas del pack Mayjam rinden mejor en difusor y cuáles evitar",
+      "level": 2,
+      "paragraphs": [
+        "En difusores ultrasónicos de 2.4 MHz, los cítricos y herbales se dispersan con frescura, mientras las referencias dulces densas dependen más del gusto personal."
+      ],
+      "bullets": [
+        "Aciertos claros: eucalipto, menta piperita, naranja dulce, limoncillo, lavanda y árbol de té.",
+        "Ideales para mezclar: romero, bergamota y pino junto con dos gotas de naranja.",
+        "Más artificiales: vainilla, coco, jazmín y brisa marina si se sobredosifican."
+      ]
+    },
+    {
+      "id": "dosificacion-y-cuidado-disco-ultrasonico",
+      "heading": "Dosis ideal y limpieza del transductor piezoeléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Usar quince o veinte gotas no perfuma más tiempo: el exceso de vehículos oleosos forma una película grasa sobre el disco piezoeléctrico de 2.4 MHz que frena la cavitación y reduce el caudal de niebla.",
+        "Dosifica 3 a 5 gotas por cada 100 ml de agua filtrada o mineral muy débil y limpia el disco con un bastoncillo humedecido en alcohol isopropílico cada pocas sesiones, sobre todo tras usar notas dulces o amaderadas."
+      ]
+    },
+    {
+      "id": "errores-prohibidos-nebulizador-piel-ingestion",
+      "heading": "Dónde NO usar Mayjam: nebulizadores sin agua, piel e ingestión",
+      "level": 2,
+      "paragraphs": [
+        "Los nebulizadores por aire frío (efecto Venturi) trabajan con líquido puro por capilares finísimos; estas mezclas económicas pueden obstruir las boquillas y anular la garantía.",
+        "Tampoco deben ingerirse ni aplicarse puros en piel, ni verterse en humidificadores de plástico ABS sin cubeta de polipropileno (PP) resistente."
+      ]
+    },
+    {
+      "id": "seguridad-gatos-perros-y-embarazo",
+      "heading": "Seguridad con gatos, perros y bebés en casa",
+      "level": 2,
+      "paragraphs": [
+        "Los gatos carecen de glucuronil transferasa hepática suficiente para procesar ciertos terpenos y fenoles presentes en eucalipto, menta, árbol de té o cítricos.",
+        "No difundas en habitaciones cerradas con felinos dentro, deja siempre la puerta abierta para perros y limita las sesiones a 20-30 minutos si hay embarazadas o lactantes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo elegir Mayjam Pack 20 y cuándo invertir en aceites AEQT",
+    "paragraphs": [
+      "Elige Mayjam Pack 20 si estrenas difusor ultrasónico y quieres descubrir qué familias aromáticas disfrutas por unos céntimos al día.",
+      "Si ya usas solo dos o tres aceites fijos diarios, tienes nebulizador sin agua o buscas aromaterapia rigurosa, compra frascos individuales quimiotipados de marcas como Pranarôm."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los aceites Mayjam son 100 % puros y naturales?",
+      "answer": "En un estuche económico de veinte botellas conviven esenciales simples económicos (naranja, eucalipto, menta) con fragancias sintéticas (vainilla, océano, jazmín). No cuentan con certificación AEQT ni uso interno."
+    },
+    {
+      "question": "¿Sirven para hacer velas de cera de soja?",
+      "answer": "Pueden emplearse en piezas artesanales pequeñas, pero en velas calientes suelen tener punto de inflamación bajo y evaporarse rápido frente a esencias formuladas para cerería."
+    },
+    {
+      "question": "¿Por qué algunos frascos parecen traer distinto nivel?",
+      "answer": "La densidad varía según la fórmula y existe tolerancia industrial de llenado en lotes baratos. Si alguno viene derramado o medio vacío, pide reemplazo en Amazon."
+    },
+    {
+      "question": "¿Cuánto duran abiertos?",
+      "answer": "Bien cerrados lejos del calor, los cítricos conservan su frescor entre 9 y 12 meses y las notas herbales o sintéticas entre 18 y 24 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "aceites-esenciales-para-resfriados-y-congestion-difusor",
+    "air-wick-essential-mist"
+  ]
+}

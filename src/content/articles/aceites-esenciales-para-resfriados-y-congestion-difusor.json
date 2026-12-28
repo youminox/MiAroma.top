@@ -1,0 +1,212 @@
+{
+  "id": 102,
+  "slug": "aceites-esenciales-para-resfriados-y-congestion-difusor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Aceites Esenciales para Respirar Mejor en Invierno: Ravintsara y Eucalipto",
+  "metaDescription": "Cómo utilizar eucalipto radiata, ravintsara y pino silvestre en difusión corta para aportar frescor respiratorio, respetando contraindicaciones.",
+  "primaryKeyword": "aceites esenciales congestion nasal difusor",
+  "secondaryKeywords": [
+    "eucalipto difusor resfriado",
+    "ravintsara difusion invierno",
+    "aroma descongestionante casa"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites esenciales congestion nasal difusor\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Ravintsara",
+    "Puressentiel Purificante 41"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión en frío (ultrasónica 2,4 MHz o nebulización) en ciclos cortos",
+    "coverage": "12 - 25 m² por habitación ventilada",
+    "estimatedMonthlyCost": "8 - 14 €/$ en aceites esenciales AEQT de invierno",
+    "petSafety": "Precaución alta: mantener gatos y aves fuera de la estancia"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aportar frescor ambiental durante los meses fríos mediante un difusor, los aceites esenciales quimiotipados más recomendables son la ravintsara (Cinnamomum camphora qt. 1,8-cineol), el eucalipto radiata y el pino silvestre. Basta difundir de 4 a 6 gotas en sesiones cortas de 20 a 30 minutos con el difusor en frío, evitando el uso continuo nocturno y respetando las contraindicaciones en bebés, personas asmáticas y mascotas.",
+  "comparisonTable": {
+    "caption": "Perfil químico y parámetros de difusión segura de aceites de invierno",
+    "headers": [
+      "Aceite Esencial (AEQT)",
+      "Molécula Principal",
+      "Dosis en Difusor (15-20 m²)",
+      "Tolerancia / Perfil",
+      "Restricción Clave"
+    ],
+    "rows": [
+      [
+        "Ravintsara (Cinnamomum camphora)",
+        "1,8-cineol (50-60 %) y sabineno",
+        "4 - 6 gotas / 20-30 min",
+        "Muy suave; aroma fresco alcanforado ligero",
+        "No difundir junto a bebés < 3 meses ni gatos"
+      ],
+      [
+        "Eucalipto Radiata (Eucalyptus radiata)",
+        "1,8-cineol (60-75 %) y alfa-terpineol",
+        "4 - 5 gotas / 20 min",
+        "Más dulce y llevadero que el E. globulus",
+        "Evitar en personas con asma o broncoespasmo"
+      ],
+      [
+        "Pino Silvestre (Pinus sylvestris)",
+        "Alfa y beta-pineno, limoneno",
+        "3 - 5 gotas / 20-30 min",
+        "Nota balsámica de bosque seco",
+        "Dosificar bajo para no resecar mucosas"
+      ],
+      [
+        "Eucalipto Globulus (E. globulus)",
+        "1,8-cineol (>70 %) y alfa-pineno",
+        "2 - 3 gotas (mejor mezclado)",
+        "Muy intenso y penetrante en sala",
+        "No apto en menores de 6 años ni asmáticos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Ravintsara",
+      "badge": "Estándar Quimiotipado AEQT",
+      "bestFor": "Difusión invernal equilibrada en dormitorios y despachos con buena tolerancia",
+      "technology": "Aceite esencial puro 100 % quimiotipado (1,8-cineol)",
+      "coverageArea": "15 - 30 m² (según difusor)",
+      "priceRange": "8 - 14 €/$ (10 ml / 30 ml)",
+      "keySpecs": [
+        "Quimiotipo garantizado 1,8-cineol",
+        "Origen Madagascar destilado al vapor",
+        "Apto para difusor ultrasónico y nebulizador",
+        "Frasco vidrio ámbar con cuentagotas"
+      ],
+      "pros": [
+        "Perfil aromático mucho menos agresivo que el eucalipto globulus",
+        "Trazabilidad botánica exacta (AEQT) sin diluyentes sintéticos",
+        "Combina bien con limón o pino silvestre para limpiar el ambiente"
+      ],
+      "cons": [
+        "No es un medicamento ni sustituye tratamientos descongestivos",
+        "Exige respetar dosis bajas si hay niños o personas sensibles"
+      ],
+      "analysis": "La ravintsara de Pranarôm ofrece alto contenido en 1,8-cineol junto a sabineno y alfa-terpineol, suavizando su impacto frente a aceites más punzantes. La certificación AEQT garantiza pureza botánica sin diluyentes sintéticos. En un difusor de 2,4 MHz bastan 5 gotas para refrescar 15-20 m² durante media hora.",
+      "queryES": "pranarom ravintsara aceite esencial 10ml",
+      "queryUS": "pranarom ravintsara essential oil"
+    },
+    {
+      "name": "Puressentiel Purificante 41",
+      "badge": "Sinergia Lista para Difundir",
+      "bestFor": "Quienes prefieren una mezcla ya dosificada para airear salas de estar",
+      "technology": "Complejo de 41 aceites esenciales AEBBD en frasco gotero",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "15 - 24 €/$ (30 ml)",
+      "keySpecs": [
+        "41 aceites esenciales (eucalipto, pino, menta, árbol de té)",
+        "Sin propelentes en versión gotero de 30 ml",
+        "Aceites botánica y bioquímicamente definidos",
+        "Perfil herbal fresco de efecto aire limpio"
+      ],
+      "pros": [
+        "Evita tener que comprar cuatro o cinco frascos distintos por separado",
+        "Gran rendimiento: bastan 4 o 5 gotas por ciclo de difusión",
+        "Buena sensación de aire renovado en salas cerradas durante el invierno"
+      ],
+      "cons": [
+        "Al incluir menta piperita y clavo, resulta demasiado fuerte para niños pequeños",
+        "Olor intenso a hierbas medicinales que puede saturar espacios diminutos"
+      ],
+      "analysis": "El complejo Purificante 41 de Puressentiel en versión gotero reúne eucalipto globulus, pino silvestre, niaulí, árbol de té, limón y menta piperita. Es práctico para ventilar olfativamente salas cerradas en invierno, aunque al incluir mentol y fenoles especiados debe usarse solo con ventilación posterior y evitarse en habitaciones infantiles o con asmáticos.",
+      "queryES": "puressentiel purificante 41 aceites esenciales difusor",
+      "queryUS": "puressentiel purifying 41 essential oils diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-difusion-fria-en-lugar-de-quemadores",
+      "heading": "Por qué usar difusión en frío y qué papel cumple el 1,8-cineol en el confort ambiental",
+      "level": 2,
+      "paragraphs": [
+        "La difusión ambiental aporta sensación de frescor respiratorio y bienestar en casa, pero no cura infecciones víricas ni sustituye la atención médica ni un humidificador cuando el aire está seco.",
+        "Para liberar compuestos como el 1,8-cineol o el alfa-pineno, usa un difusor ultrasónico a 2,4 MHz o un nebulizador en frío. Los quemadores con vela oxidan los terpenos por calor (>70 °C) y generan irritantes."
+      ],
+      "callout": {
+        "label": "Aviso de Seguridad Sanitaria",
+        "text": "Si presentas fiebre alta, dificultad respiratoria real o congestión persistente, consulta a un profesional sanitario. La aromaterapia en difusor actúa únicamente como apoyo de confort ambiental."
+      }
+    },
+    {
+      "id": "ravintsara-vs-eucalipto-radiata-vs-globulus",
+      "heading": "Ravintsara frente a eucalipto radiata y globulus: diferencias prácticas en casa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque suelen venderse como equivalentes bajo la etiqueta de «eucalipto», la diferencia botánica marca el nivel de tolerancia en las vías respiratorias. El Eucalyptus globulus supera a menudo el 70 % de 1,8-cineol junto a cetonas y pinenos más secos, por lo que una sobredosis mínima puede provocar tos seca en personas sensibles.",
+        "La ravintsara (Cinnamomum camphora qt. 1,8-cineol) y el eucalipto radiata ofrecen una proporción más equilibrada con alcoholes terpénicos como el alfa-terpineol. El resultado en difusión es un frescor mentolado suave, mucho más agradable para despejar el ambiente del salón o del despacho sin irritar la garganta."
+      ],
+      "bullets": [
+        "Sinergia básica equilibrada para 20 m²: 3 gotas de ravintsara + 2 gotas de esencia de limón + 1 gota de pino silvestre.",
+        "Evita confundir «ravintsara» (Cinnamomum camphora) con «ravensara» (Ravensara aromatica), cuya composición química es muy distinta."
+      ]
+    },
+    {
+      "id": "protocolo-sesiones-cortas-dosificacion-ventilacion",
+      "heading": "Protocolo de sesiones cortas: cuántas gotas usar y por qué no dejarlo toda la noche",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en invierno es llenar un difusor de 500 ml con 15 gotas de eucalipto y dejarlo encendido 8 horas mientras duermes. A partir de los 30-40 minutos, el bulbo olfativo se satura y la exposición prolongada a monoterpenos en un cuarto cerrado puede resecar la mucosa nasal en lugar de aliviarla.",
+        "La pauta técnica más eficaz consiste en programar ciclos intermitentes o sesiones de 20 a 30 minutos antes de acostarte o al trabajar, usando entre 4 y 6 gotas en un depósito de 100 a 200 ml. Pasada la sesión, apaga el equipo y abre la ventana de 5 a 10 minutos para renovar el oxígeno de la estancia."
+      ]
+    },
+    {
+      "id": "contraindicaciones-asma-ninos-mascotas",
+      "heading": "Contraindicaciones estrictas: asma, bebés, embarazo y toxicidad en gatos",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites ricos en óxidos terpénicos y cetonas (1,8-cineol, mentol, alcanfor) exigen precaución estricta en grupos vulnerables. En personas con asma bronquial o hiperreactividad aérea, una nube densa de eucalipto o menta piperita puede desencadenar un broncoespasmo reflejo; en esos casos es preferible prescindir de la difusión aromática.",
+        "Tampoco deben difundirse cerca de bebés menores de 3 meses ni aplicarse aceites de menta o eucalipto globulus en habitaciones de niños pequeños. En hogares con gatos, recuerda que estos animales carecen de la enzima hepática glucuronil transferasa para metabolizar muchos terpenos y fenoles: difunde solo en estancias cerradas para ellos y ventila por completo antes de dejarlos entrar."
+      ]
+    },
+    {
+      "id": "limpieza-difusor-invierno-humedad",
+      "heading": "Humedad relativa en invierno y limpieza del difusor para evitar biopelículas",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico aporta apenas 15 a 40 ml/h, insuficiente para subir la humedad del dormitorio (si buscas pasar del 30 % al 45-50 %, usa un humidificador de 2-4 litros sin aceites).",
+        "Limpia el depósito cada 48 horas vaciando el agua y pasando un algodón con vinagre blanco diluido por el disco piezoeléctrico para evitar residuos de resinas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas de eucalipto o ravintsara debo poner en el difusor?",
+      "answer": "Para una habitación estándar de 15 a 20 m², bastan entre 4 y 6 gotas totales en un depósito de 100 a 250 ml. No superes esa cantidad ni encadenes más de 20 o 30 minutos seguidos por sesión para no saturar el ambiente ni irritar la garganta."
+    },
+    {
+      "question": "¿Puedo dormir toda la noche con el difusor de eucalipto encendido?",
+      "answer": "No es recomendable. Dejar aceites ricos en 1,8-cineol o mentol difundiendo durante 7 u 8 horas en un dormitorio cerrado puede provocar dolor de cabeza, sequedad nasal y saturación olfativa. Enciéndelo 30 minutos antes de dormir con temporizador de apagado automático."
+    },
+    {
+      "question": "¿Es seguro difundir ravintsara si tengo perro o gato en casa?",
+      "answer": "Con perros sanos suele tolerarse en estancias amplias y ventiladas con dosis bajas (3-4 gotas en ciclos de 20 minutos) y puerta abierta para que puedan salir si lo desean. Con gatos o aves es mucho más delicado debido a su incapacidad hepática para procesar ciertos terpenos: evita difundir en la misma habitación donde descansan."
+    },
+    {
+      "question": "¿Sirven los vahos de vapor caliente igual que un difusor ultrasónico?",
+      "answer": "Son técnicas distintas. El difusor ultrasónico dispersa microgotas frías por toda la sala para aromatizar el ambiente sin quemar los compuestos. Las inhalaciones de vapor caliente concentran humedad sobre el rostro, pero requieren mucha precaución para no quemar las mucosas ni excederse con una o dos gotas como máximo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "puressentiel-complejo-purificante-41",
+    "air-wick-essential-mist"
+  ]
+}

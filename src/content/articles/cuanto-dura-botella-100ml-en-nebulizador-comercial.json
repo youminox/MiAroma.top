@@ -1,0 +1,233 @@
+{
+  "id": 112,
+  "slug": "cuanto-dura-botella-100ml-en-nebulizador-comercial",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Cuánto Dura una Botella de 100 ml o 500 ml en un Nebulizador",
+  "metaDescription": "Cálculo real de horas y días según tasa de consumo (0.2 a 1.5 ml/h) y horarios comerciales de lunes a sábado.",
+  "primaryKeyword": "cuanto dura aceite 100ml nebulizador",
+  "secondaryKeywords": [
+    "consumo mensual nebulizador",
+    "duracion recambio difusor hotel",
+    "ml por hora difusor aire frio"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuanto dura aceite 100ml nebulizador\" en español.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "JCloud HVAC Commercial"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en aire frío por efecto Venturi (sin agua)",
+    "coverage": "40 - 300 m² según modelo doméstico o HVAC",
+    "estimatedMonthlyCost": "12 - 45 €/$ al mes según ml/h y ciclo de trabajo",
+    "petSafety": "Ajustar concentración baja (<15 % ciclo activo) en locales pet-friendly"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1222,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella de 100 ml dura entre 6 y 10 semanas en tiendas o despachos medianos programada a 0.2-0.35 ml/h en jornada comercial de 10 horas, lunes a sábado. En locales amplios o lobbys de hotel con consumos de 1.0 a 1.5 ml/h, esos 100 ml se agotan en apenas 7 a 10 días, por lo que conviene usar depósitos de 500 ml que alcanzan de 35 a 50 días.",
+  "comparisonTable": {
+    "caption": "Autonomía real de 100 ml y 500 ml según tasa horaria y jornada comercial (10 h/día, 6 días/semana)",
+    "headers": [
+      "Nivel / Espacio",
+      "Consumo neto (ml/h)",
+      "Gasto diario (10 h)",
+      "Duración 100 ml",
+      "Duración 500 ml"
+    ],
+    "rows": [
+      [
+        "Suave (20-40 m², despacho)",
+        "0.15 - 0.25 ml/h",
+        "1.5 - 2.5 ml/día",
+        "40 - 66 días",
+        "200 - 333 días"
+      ],
+      [
+        "Medio (50-100 m², boutique)",
+        "0.40 - 0.60 ml/h",
+        "4.0 - 6.0 ml/día",
+        "16 - 25 días",
+        "83 - 125 días"
+      ],
+      [
+        "Alto (120-250 m², gimnasio)",
+        "0.80 - 1.10 ml/h",
+        "8.0 - 11.0 ml/día",
+        "9 - 12 días",
+        "45 - 62 días"
+      ],
+      [
+        "Intensivo HVAC (300+ m², lobby)",
+        "1.20 - 1.50 ml/h",
+        "12.0 - 15.0 ml/día",
+        "6 - 8 días",
+        "33 - 41 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air",
+      "badge": "Referencia Doméstica / Boutique",
+      "bestFor": "Locales pequeños, oficinas y salones de 30 a 80 m² con botellas de 100-120 ml",
+      "technology": "Difusor de aire frío sin agua con control por aplicación",
+      "coverageArea": "30 - 80 m²",
+      "priceRange": "110 - 160 €/$",
+      "keySpecs": [
+        "Depósito estándar de 100-120 ml",
+        "Ciclos programables en segundos ON/OFF",
+        "Microgotas secas < 5 micras",
+        "Apto para mesa o pared"
+      ],
+      "pros": [
+        "Permite ajustar el consumo exacto entre 0.15 y 0.60 ml/h desde el móvil",
+        "La botella de 100 ml supera el mes en jornada comercial moderada"
+      ],
+      "cons": [
+        "Insuficiente para plantas diáfanas de más de 100 m² sin HVAC",
+        "Recambios oficiales de la marca con precio por ml elevado"
+      ],
+      "analysis": "Equipos compactos como el Scentiment Air están calibrados para exprimir al máximo botellas de 100 a 120 ml mediante pulsos intermitentes de trabajo y pausa, manteniendo una nube seca suspendida sin desperdiciar fragancia cuando el negocio cierra.",
+      "queryES": "difusor nebulizador aire frio 100ml oficina",
+      "queryUS": "scentiment air cold air diffuser"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Alta Autonomía 500 ml",
+      "bestFor": "Hoteles, clínicas y comercios de 150 a 500 m² conectados a conductos",
+      "technology": "Nebulizador comercial Venturi con conexión HVAC",
+      "coverageArea": "150 - 500 m²",
+      "priceRange": "160 - 240 €/$",
+      "keySpecs": [
+        "Botella de 500 ml a 800 ml",
+        "Programación semanal multi-tramo",
+        "Caudal hasta 1.5 - 2.0 ml/h",
+        "Llave de seguridad"
+      ],
+      "pros": [
+        "Autonomía de 4 a 8 semanas sin recargar",
+        "Dispersión homogénea mediante conductos de aire"
+      ],
+      "cons": [
+        "Compresor audible (~42 dB) si no se oculta en cuarto técnico",
+        "Exige aceites específicos de baja viscosidad para aire frío"
+      ],
+      "analysis": "Por encima de 150 m², una botella de 100 ml exige recargar cada semana. El JCloud HVAC Commercial integra depósitos de 500 ml o más y un compresor regulable por tramos horarios para lograr tasas de 0.8 a 1.5 ml/h con mínimo mantenimiento.",
+      "queryES": "jcloud difusor comercial hvac 500ml",
+      "queryUS": "jcloud commercial hvac scent diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-exacta-para-calcular-consumo-mensual",
+      "heading": "La fórmula exacta para calcular cuántos días dura tu botella de aceite",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes anuncian consumos máximos en continuo que asustan, pero ningún nebulizador comercial trabaja el 100 % del tiempo seguido. Todos los equipos Venturi alternan segundos activos (ON) y de pausa (OFF) dentro de un horario semanal.",
+        "Calcula tu gasto real así: Consumo diario (ml) = Tasa continua (ml/h) × Fracción activa × Horas diarias. Si la boquilla emite 1.8 ml/h y la programas a 15 s ON / 75 s OFF (16.6 % activo), el consumo neto baja a 0.30 ml/h. En una tienda abierta 10 horas de lunes a sábado, gastarás 3.0 ml diarios (78 ml al mes): una botella de 100 ml durará 33 días laborales."
+      ],
+      "bullets": [
+        "Porcentaje activo = segundos ON ÷ (segundos ON + segundos OFF).",
+        "Días reales = Volumen del frasco (ml) ÷ Consumo diario neto (ml/día)."
+      ],
+      "callout": {
+        "label": "Dato Clave",
+        "text": "Limitar el programa al horario comercial (ej. 09:30 a 20:30 de lunes a sábado) ahorra más del 62 % de aceite al año frente a dejarlo 24/7."
+      }
+    },
+    {
+      "id": "factores-que-disparan-el-consumo-ml-hora",
+      "heading": "Factores físicos que alteran el gasto en ml/h sin tocar la programación",
+      "level": 2,
+      "paragraphs": [
+        "Dos locales con igual programación pueden variar hasta un 35 % en duración. Primero influye la viscosidad: cítricos ligeros se atomizan más rápido que fragancias amaderadas con sándalo o vainilla densa.",
+        "Segundo influyen la temperatura y la renovación de aire. En accesos con puertas automáticas abiertas o extracción de aire fuerte, las microgotas menores de 5 micras escapan en minutos y obligan a subir el ciclo ON."
+      ],
+      "bullets": [
+        "Temperatura superior a 26 °C: reduce viscosidad y acelera el consumo.",
+        "Conexión HVAC: reparte mejor la bruma y permite bajar la potencia."
+      ]
+    },
+    {
+      "id": "como-programar-horarios-lunes-a-sabado-sin-fatiga-olfativa",
+      "heading": "Cómo programar ciclos ON/OFF de lunes a sábado sin fatiga olfativa",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que empleados y clientes se acostumbren al olor, evita intervalos largos (como 60 s ON / 60 s OFF) que saturan los primeros metros. Usa ráfagas breves de 10 a 20 segundos con pausas de 80 a 120 segundos.",
+        "Programa el arranque 20 minutos antes de abrir y el apagado 30 minutos antes del cierre para no perfumar un local vacío."
+      ],
+      "bullets": [
+        "Mañana (09:30 - 13:30): intensidad media-baja.",
+        "Mediodía cerrado: bloque en pausa total.",
+        "Tarde (16:30 - 20:00): ligero refuerzo en horas punta."
+      ]
+    },
+    {
+      "id": "cuando-elegir-100ml-vs-500ml",
+      "heading": "Cuándo elegir recambios de 100 ml y cuándo saltar a garrafas de 500 ml",
+      "level": 2,
+      "paragraphs": [
+        "El formato de 100 ml encaja en despachos, consultas o tiendas de menos de 60 m² que rotan fragancia por temporada y consumen el frasco en 1-2 meses antes de que se oxide.",
+        "Desde 100 m² o en hoteles y gimnasios abiertos seis o siete días semanales, saltar a 500 ml reduce el precio por mililitro entre un 35 % y un 50 %."
+      ],
+      "callout": {
+        "label": "Regla de Compra",
+        "text": "Si superas 120 ml al mes, compra garrafas de 500 ml y guarda el sobrante cerrado en un armario fresco."
+      }
+    },
+    {
+      "id": "mantenimiento-boquilla-para-consumo-estable",
+      "heading": "Mantenimiento de la boquilla para evitar pérdidas y consumo irregular",
+      "level": 2,
+      "paragraphs": [
+        "Cada dos meses conviene limpiar el cabezal Venturi haciendo funcionar el nebulizador 10 minutos con un poco de alcohol isopropílico en un frasco de pruebas. Las resinas acumuladas en el microorificio disparan la presión interna y provocan goteo sin nebulizar correctamente.",
+        "Comprueba también que la junta tórica de goma de la tapa cierre hermética tras cada rellenado: una fuga de aire en la rosca impide aspirar aceite y falsea el rendimiento real."
+      ],
+      "bullets": [
+        "Usa solo fragancias formuladas para aire frío sin agua ni aceites vegetales portadores.",
+        "Coloca el equipo lejos de rejillas de extracción o puertas abiertas al exterior."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para optimizar cada recambio",
+    "paragraphs": [
+      "Sitúa el difusor en una corriente de aire entrante limpia (nunca junto a un extractor de aire ni tras un mostrador cerrado) y anota la fecha de cada recarga durante el primer mes para ajustar los segundos ON/OFF al consumo exacto de tu local."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede añadir agua al aceite en un nebulizador de 100 ml o 500 ml?",
+      "answer": "Rotundamente no. Los equipos Venturi de aire frío trabajan solo con aceite puro formulado para nebulización sin agua. Añadir agua bloquea el capilar, oxida la bomba y favorece bacterias en el frasco."
+    },
+    {
+      "question": "¿Cuánto cuesta al mes mantener un nebulizador en una tienda de 80 m²?",
+      "answer": "A 0.45 ml/h durante 10 horas y 26 días al mes consumirás unos 117 ml mensuales, lo que supone entre 18 y 35 €/$ según el formato de botella comprado."
+    },
+    {
+      "question": "¿Por qué mi botella de 100 ml se gastó en una semana?",
+      "answer": "Suele ocurrir por dejar el equipo encendido 24 horas en lugar de solo el horario comercial, usar ciclos ON superiores al 40 % o ubicar la boquilla junto a una puerta abierta con corriente constante."
+    },
+    {
+      "question": "¿Se estropea el aceite dentro de una botella de 500 ml?",
+      "answer": "Las fragancias específicas para aire frío mantienen su estabilidad entre 18 y 24 meses cerradas y a la sombra. Con aceites esenciales naturales puros, conviene llenar solo 100 ml cada vez para frenar la oxidación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "jcloud-difusor-comercial-hvac",
+    "air-wick-essential-mist"
+  ]
+}

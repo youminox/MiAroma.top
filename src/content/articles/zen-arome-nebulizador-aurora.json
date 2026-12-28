@@ -1,0 +1,250 @@
+{
+  "id": 63,
+  "slug": "zen-arome-nebulizador-aurora",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nebulizadores-profesionales",
+  "title": "Zen'Arôme Aurora: Análisis del Nebulizador de Madera y Cristal",
+  "metaDescription": "Evaluamos el Zen'Arôme Aurora por nebulización directa en frío: caudal regulable, cobertura en salones grandes y duelo frente a Puressentiel.",
+  "primaryKeyword": "zen arome nebulizador aurora",
+  "secondaryKeywords": [
+    "zen arome aurora opiniones",
+    "nebulizador zen arome",
+    "difusor cristal sin agua"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir zen arome nebulizador aurora en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Zen'Arôme Aurora",
+    "Puressentiel I'conic",
+    "Zen'Arôme Nomad"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío sin agua (efecto Venturi)",
+    "coverage": "50 - 80 m²",
+    "estimatedMonthlyCost": "18 - 34 €/$ en aceites puros",
+    "petSafety": "Precaución alta: micropartículas concentradas sin diluir"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1697,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Zen'Arôme Aurora es un nebulizador de aceites esenciales sin agua que combina base de madera certificada FSC y cámara de vidrio soplado artesanal. Gracias a su bomba de aire por efecto Venturi y su potenciómetro giratorio, cubre salones y despachos de entre 50 y 80 m² con ciclos alternos de 5 minutos de difusión y 3 de pausa, apagado automático a las 3 horas e iluminación LED integrada.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Zen'Arôme Aurora frente a sus rivales directos de nebulización en frío",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Zen'Arôme Aurora",
+        "Nebulización Venturi (vidrio + madera FSC)",
+        "50 - 80 m²",
+        "Depósito 25 ml; 5 min ON / 3 min OFF; corte 3 h",
+        "Salones amplios y uso con caudal regulable"
+      ],
+      [
+        "Puressentiel I'conic",
+        "Nebulización Venturi (vidrio + madera Hevea)",
+        "60 - 120 m²",
+        "2 niveles fijos; 2 min ON / 1 min OFF; corte 1 h",
+        "Espacios muy diáfanos y sesiones breves"
+      ],
+      [
+        "Zen'Arôme Nomad",
+        "Micro-nebulización directa al frasco (USB)",
+        "40 - 80 m²",
+        "Frascos 5-20 ml directos; batería recargable",
+        "Cambio rápido de aroma y uso sin cables"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zen'Arôme Aurora",
+      "badge": "Ganador en Control y Diseño",
+      "bestFor": "Salones de 50-80 m² y usuarios que ajustan el caudal con precisión",
+      "technology": "Nebulización en frío por efecto Venturi",
+      "coverageArea": "50 - 80 m²",
+      "priceRange": "45 - 65 €/$",
+      "keySpecs": [
+        "Vidrio soplado + madera FSC",
+        "Depósito hasta 25 ml puro",
+        "Variador continuo + LED",
+        "Ciclo 5/3 min (corte 3 h)"
+      ],
+      "pros": [
+        "Potenciómetro giratorio para graduar la densidad de niebla",
+        "Conserva terpenos y ésteres sin calor ni humedad",
+        "Apagado a las 3 horas apto para sesiones largas"
+      ],
+      "cons": [
+        "Zumbido mecánico audible de la bomba (35-42 dB)",
+        "El capilar de cristal exige limpieza con alcohol",
+        "Requiere toma eléctrica fija sin batería"
+      ],
+      "analysis": "El Zen'Arôme Aurora une estética orgánica y potencia olfativa de nivel semi-profesional. Frente a los difusores ultrasónicos de 2,4 MHz que diluyen la esencia en agua, su bomba de membrana genera una depresión por efecto Venturi y proyecta micropartículas puras de 1 a 5 micras contra el vidrio soplado para atomizarlas en frío. Con 10,5 cm de diámetro, 22 cm de altura y un bulbo capaz de alojar hasta 25 ml de aceite puro, su ventaja clave es el dial regulador continuo: permite bajar el flujo en despachos de 20 m² o abrirlo al máximo en salones de 60 a 80 m². Sus ciclos de 5 minutos activos y 3 en reposo, con corte automático a las 3 horas, optimizan intensidad y gasto.",
+      "queryES": "zen arome aurora difusor nebulizador",
+      "queryUS": "zen arome aurora nebulizing essential oil diffuser"
+    },
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Alternativa de Gran Cobertura",
+      "bestFor": "Lofts y salas de hasta 120 m² con ciclos cortos de 1 hora",
+      "technology": "Nebulización en frío por efecto Venturi",
+      "coverageArea": "60 - 120 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Madera de Hevea + vidrio soplado",
+        "Selector 2 potencias (60 / 120 m²)",
+        "Ciclo 2 min ON / 1 min OFF",
+        "Apagado automático tras 1 hora"
+      ],
+      "pros": [
+        "Mayor alcance volumétrico en posición II (120 m²)",
+        "Acabado sobrio con respaldo de laboratorio francés",
+        "Corte automático a los 60 minutos por seguridad"
+      ],
+      "cons": [
+        "Solo dos intensidades fijas sin rueda progresiva",
+        "Obliga a rearmar el encendido en jornadas largas",
+        "Precio habitual superior al Zen'Arôme Aurora"
+      ],
+      "analysis": "El Puressentiel I'conic es el rival directo del Aurora dentro de los nebulizadores clásicos de madera y cristal soplado. Emplea la misma física Venturi sin agua ni calentamiento, pero sustituye el potenciómetro continuo por un interruptor de tres posiciones (0, I y II): el nivel I rinde hasta 60 m² y el II alcanza entre 100 y 120 m² en estancias abiertas. Sus intervalos cortos de 2 minutos de difusión por 1 de pausa mantienen la presencia aromática estable, aunque su desconexión automática tras una hora resulta menos cómoda que las 3 horas del Aurora si deseas ambientar una sala de espera o una tarde entera. Sigue siendo una compra sobresaliente si priorizas madera de Hevea y máxima proyección espacial.",
+      "queryES": "puressentiel difusor nebulizador iconic",
+      "queryUS": "puressentiel iconic nebulizer diffuser"
+    },
+    {
+      "name": "Zen'Arôme Nomad",
+      "badge": "Mejor Opción Portátil Sin Derrames",
+      "bestFor": "Cambiar de fragancia sin limpiar vidrio y oficinas sin enchufe",
+      "technology": "Micro-nebulización directa al frasco",
+      "coverageArea": "40 - 80 m²",
+      "priceRange": "40 - 60 €/$",
+      "keySpecs": [
+        "Frascos directos de 5 a 20 ml",
+        "Batería de litio recargable USB",
+        "Sin campana de vidrio expuesta",
+        "Programas intermitentes ajustables"
+      ],
+      "pros": [
+        "Cero trasvases y cambio de esencia en segundos",
+        "Autonomía sin cables entre despachos o viajes",
+        "Mayor resistencia física frente a golpes accidentales"
+      ],
+      "cons": [
+        "Pierde la luz LED ambiental y estética artesanal",
+        "Conviene purgar el tubo al cambiar a notas densas",
+        "Vibración ligera perceptible en superficies huecas"
+      ],
+      "analysis": "Dentro de la misma marca, la gama Zen'Arôme Nomad apuesta por la practicidad operativa frente al carácter ornamental del Aurora. En lugar de verter gotas dentro de un bulbo de cristal soplado, el cabezal enrosca directamente el frasco comercial de aceite esencial (de 5 a 20 ml) y opera sin cables mediante batería recargable por puerto USB. A pesar de su tamaño compacto, cubre hasta 80 m² mediante ráfagas intermitentes programables y evita riesgos de rotura del vidrio o derrames al moverlo entre habitaciones. Aunque sacrifica la presencia decorativa de la madera FSC y el halo LED multicolor ambiental, resulta imbatible si alternas varias fragancias durante el día o buscas un aromatizador móvil fiable para oficina y viaje.",
+      "queryES": "zen arome nomad difusor nebulizador sin agua",
+      "queryUS": "zen arome cordless waterless essential oil nebulizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-madera-fsc-cristal-venturi",
+      "heading": "Arquitectura del Zen'Arôme Aurora: madera FSC, vidrio soplado y efecto Venturi",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los equipos ultrasónicos que mezclan esencia y agua mediante un transductor a 2,4 MHz, el Zen'Arôme Aurora difunde en seco al 100 %. Su base de madera certificada FSC aloja una bomba neumática de membrana conectada a una verrería artesanal soplada a mano de 10,5 cm de diámetro y 22 cm de alto.",
+        "El aire comprimido atraviesa un microinyector inferior y genera una depresión por efecto Venturi que succiona el aceite puro (hasta 25 ml) y lo proyecta contra las paredes del vidrio. Solo las micropartículas ultrafinas de 1 a 5 micras salen por el capuchón silenciador orientable, sin calor ni humedad añadida."
+      ],
+      "bullets": [
+        "Cero humedad ambiental: no condensa agua sobre madera, libros ni equipos electrónicos.",
+        "Integridad química: conserva intactos ésteres y terpenos termosensibles de aceites AEQT."
+      ],
+      "callout": {
+        "label": "Dato Físico Clave",
+        "text": "El capuchón superior de cristal reduce la turbulencia del chorro de aire y frena las gotas gruesas para que retornen al depósito sin manchar muebles cercanos."
+      }
+    },
+    {
+      "id": "cobertura-real-caudal-temporizador",
+      "heading": "Cobertura real de 50 a 80 m², potenciómetro regulable y ciclos 5/3",
+      "level": 2,
+      "paragraphs": [
+        "Su alcance declarado de 50 a 80 m² resulta realista en salones con techos de 2,5 metros usando aceites volátiles como eucalipto radiata, lavanda fina o naranja dulce. En estancias de 20 a 35 m², basta situar el potenciómetro al 35 % para perfumar el ambiente en menos de diez minutos.",
+        "El temporizador alterna 5 minutos de nebulización activa y 3 minutos de pausa, con desconexión automática a las 3 horas. Esta cadencia equivale a unos 112 minutos reales de bombeo por ciclo completo, evitando la fatiga olfativa frente a bombas continuas."
+      ],
+      "bullets": [
+        "Salones de 20-35 m²: dial al 30-45 % con 15 a 20 gotas por sesión vespertina.",
+        "Espacios abiertos de 50-80 m²: dial al 75-100 % para vencer corrientes de aire."
+      ]
+    },
+    {
+      "id": "ruido-db-iluminacion-uso-diario",
+      "heading": "Nivel de ruido real en dB, iluminación LED y uso diario",
+      "level": 2,
+      "paragraphs": [
+        "Al atomizar sin agua mediante bomba neumática, el Zen'Arôme Aurora es más audible que un ultrasónico (22-26 dB) o un mikado de fibra: mide entre 35 dB al mínimo y 42 dB al máximo a un metro.",
+        "Apoyarlo sobre corcho o fieltro amortigua la vibración en mesas huecas. Su LED multicolor aporta luz ambiental cálida en salones, aunque en dormitorios conviene usarlo 20 minutos antes de acostarse."
+      ]
+    },
+    {
+      "id": "consumo-mensual-aceites-esenciales",
+      "heading": "Consumo en ml/h y coste mensual real en aceites esenciales puros",
+      "level": 2,
+      "paragraphs": [
+        "Al atomizar esencia pura, consume entre 0,8 y 1,8 ml por hora efectiva de bombeo según el dial y la viscosidad. Con una hora diaria efectiva, gastarás entre 25 y 45 ml al mes.",
+        "Con aceites esenciales quimiotipados (AEQT) en frascos de 30 o 50 ml, el gasto doméstico ronda 18-34 €/$ mensuales; en oficinas de uso intensivo conviene comprar envases de 100 ml."
+      ]
+    },
+    {
+      "id": "mantenimiento-verreria-seguridad-mascotas",
+      "heading": "Limpieza de inyectores de cristal y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar atascos en el capilar Venturi, descarta aceites vegetales portadores o resinas densas sin diluir. Al cambiar de aroma o perder caudal, vacía el depósito, añade 5-10 ml de alcohol de 70° o isopropílico y enciéndelo 4 minutos ventilando la sala.",
+        "Con gatos hay riesgo alto: carecen de la enzima glucuronil transferasa para metabolizar fenoles y terpenos. Nunca nebulices en habitaciones cerradas con felinos y respeta la ventilación IFRA con perros o niños."
+      ],
+      "callout": {
+        "label": "Mantenimiento Seguro",
+        "text": "Nunca metas agujas ni cepillos en el microinyector de vidrio; un lavado en marcha con alcohol isopropílico disuelve resinas sin fracturar el cristal."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Mide tus metros reales antes de comprar: entre 35 y 80 m², el Zen'Arôme Aurora supera a cualquier ultrasónico gracias a su dial continuo y cero humedad. En dormitorios menores de 15 m², úsalo solo al mínimo y en ráfagas breves.",
+      "Calcula el coste en aceites puros: si buscas pieza de vidrio para el salón con ciclos de 3 horas, el Aurora supera al Puressentiel I'conic en precio; si priorizas portabilidad sin cables ni limpieza de cristal, elige el Nomad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Zen'Arôme Aurora funciona con agua o solo con aceites esenciales puros?",
+      "answer": "Funciona exclusivamente sin agua ni diluciones previas. Su tecnología por efecto Venturi atomiza directamente aceites esenciales puros o sinergias aptas para difusión atmosférica vertidos en el depósito de cristal (hasta 25 ml). Añadir agua del grifo, hidrolatos o aceites vegetales portadores obstruye los microcapilares internos e impide por completo la nebulización en frío."
+    },
+    {
+      "question": "¿Qué nivel de ruido hace realmente el nebulizador Zen'Arôme Aurora?",
+      "answer": "Genera un zumbido mecánico moderado procedente de la bomba de membrana, situado entre 35 dB al mínimo y 42 dB a máxima potencia medidos a un metro. Es más perceptible que un difusor ultrasónico de 24 dB, pero colocar una base de fieltro o corcho bajo la madera reduce notablemente cualquier vibración en la mesa."
+    },
+    {
+      "question": "¿Cómo se limpia el cristal del Zen'Arôme Aurora sin romper los inyectores?",
+      "answer": "Retira el aceite restante de la campana de vidrio, vierte entre 5 y 10 ml de alcohol de farmacia (70° o 96°) o alcohol isopropílico y enciende el difusor de 3 a 5 minutos junto a una ventana abierta. El alcohol disuelve los restos oxidados del inyector Venturi sin tocar el cristal con objetos rígidos."
+    },
+    {
+      "question": "¿Cuál es mejor compra: Zen'Arôme Aurora o Puressentiel I'conic?",
+      "answer": "El Zen'Arôme Aurora conviene más si buscas graduar la intensidad con precisión mediante rueda continua y disponer de un ciclo largo de 3 horas (5 minutos activo y 3 en pausa) a menor precio. El Puressentiel I'conic destaca en lofts diáfanos de hasta 120 m² cuando basta una sesión automática de una hora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "como-limpiar-y-destapar-nebulizador-sin-agua",
+    "air-wick-essential-mist"
+  ]
+}

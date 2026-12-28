@@ -1,0 +1,228 @@
+{
+  "id": 186,
+  "slug": "scent-zoning-decoracion-aromatica-por-estancias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Scent Zoning: Cómo Combinar Aromas Distintos en Cada Habitación",
+  "metaDescription": "Guía de diseño de interiores olfativo para crear transiciones armónicas entre recibidor, salón, cocina, baño y dormitorio sin choques de olor.",
+  "primaryKeyword": "scent zoning decoracion aromatica hogar",
+  "secondaryKeywords": [
+    "decoracion aromatica casa",
+    "que aroma poner en cada habitacion",
+    "mapa olfativo hogar"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"scent zoning decoracion aromatica hogar\" en español.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "Rituals The Ritual of Sakura"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Estrategia mixta: difusor ultrasónico, mikado y bruma textil",
+    "coverage": "Vivienda completa (50 - 150 m² por zonas)",
+    "estimatedMonthlyCost": "12 - 22 €/$ repartidos entre 3 o 4 estancias",
+    "petSafety": "Adaptable por estancia manteniendo zonas libres de aceites si hay gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1249,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El scent zoning consiste en asignar una familia olfativa y un sistema de difusión específico a cada estancia según su función y ventilación, compartiendo siempre una nota puente (como bergamota o cedro) para evitar choques entre habitaciones. Lo óptimo es usar mikados suaves en recibidor y baño, un difusor ultrasónico programable en el salón y aceites relajantes breves antes de dormir en el dormitorio.",
+  "comparisonTable": {
+    "caption": "Mapa olfativo recomendado por estancia, intensidad y soporte",
+    "headers": [
+      "Estancia",
+      "Familia olfativa",
+      "Sistema ideal",
+      "Intensidad / Horario"
+    ],
+    "rows": [
+      [
+        "Recibidor",
+        "Cítrica fresca o té blanco",
+        "Mikado de varillas de fibra (100 ml)",
+        "Media continua"
+      ],
+      [
+        "Salón",
+        "Amaderada suave, higo o ámbar ligero",
+        "Difusor ultrasónico cerámico (2.4 MHz)",
+        "Ciclos de 1-2 h al atardecer"
+      ],
+      [
+        "Cocina abierta",
+        "Herbácea seca (albahaca, limón, romero)",
+        "Vela de soja o spray neutralizador",
+        "Puntual tras cocinar"
+      ],
+      [
+        "Baño",
+        "Eucalipto, verbena o notas marinas",
+        "Mikado compacto con 3-4 varillas",
+        "Media constante"
+      ],
+      [
+        "Dormitorio",
+        "Lavanda AEQT, manzanilla o cedro",
+        "Difusor 30 min antes de dormir o bruma",
+        "Baja y discontinua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Estética y Control por Zonas",
+      "bestFor": "Salones y dormitorios de 20-35 m² integrados en la decoración",
+      "technology": "Ultrasónico 2.4 MHz con carcasa de porcelana mate",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Depósito de 90 ml",
+        "Modo continuo 4 h e intermitente 8 h",
+        "Porcelana mate sin luces LED invasivas"
+      ],
+      "pros": [
+        "Modo intermitente (30 s ON / 30 s OFF) ideal para evitar saturación",
+        "Permite cambiar de aceite cada día aclarando la cubeta"
+      ],
+      "cons": [
+        "Precio superior a difusores plásticos estándar",
+        "Depósito de 90 ml con rellenado diario"
+      ],
+      "analysis": "En un salón principal, el Vitruvi Stone Diffuser destaca por su funda cerámica que pasa por una pieza decorativa y por su ciclo intermitente de 8 horas. Libera ráfagas controladas de aceites esenciales AEQT sin invadir el pasillo y permite pasar de notas cítricas matutinas a maderas nocturnas con solo cambiar el agua.",
+      "queryES": "vitruvi stone diffuser difusor ceramica",
+      "queryUS": "vitruvi stone diffuser ceramic"
+    },
+    {
+      "name": "Rituals The Ritual of Sakura",
+      "badge": "Mikado Puente Para Recibidor",
+      "bestFor": "Recibidores y aseos de 8-18 m² sin enchufe libre",
+      "technology": "Difusión pasiva por capilaridad con varillas",
+      "coverageArea": "8 - 18 m²",
+      "priceRange": "25 - 35 €/$",
+      "keySpecs": [
+        "Frasco de vidrio de 250 ml",
+        "Autonomía de 2 a 3 meses",
+        "Notas de flor de cerezo y leche de arroz"
+      ],
+      "pros": [
+        "Intensidad regulable añadiendo o retirando varillas",
+        "Cero consumo eléctrico ni ruido en zonas de paso"
+      ],
+      "cons": [
+        "Fragancia fija hasta terminar el frasco",
+        "Evapora más rápido junto a puertas con corriente"
+      ],
+      "analysis": "Los recibidores funcionan mejor con evaporación pasiva constante que con máquinas encendidas todo el día. El mikado Rituals The Ritual of Sakura ofrece un aroma limpio y ligeramente empolvado que da la bienvenida sin pelear con el salón, ajustando su radio de acción según el número de varillas sumergidas.",
+      "queryES": "rituals sakura barritas aromaticas 250ml",
+      "queryUS": "rituals sakura fragrance sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-olfativa-principio-hilo-conductor",
+      "heading": "El principio del hilo conductor: cómo evitar el efecto perfumería",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al aromatizar varias estancias es mezclar fragancias incompatibles a pocos metros: vainilla intensa en el salón junto a pino en el pasillo y mango en el baño. Como los compuestos volátiles viajan por corrientes de aire y convección térmica, las moléculas colisionan creando un ambiente confuso que fatiga el bulbo olfativo.",
+        "En marketing olfativo residencial se aplica la regla de la nota puente: escoger una nota discreta —como cedro, bergamota o almizcle blanco— presente en segundo plano en varias estancias conectadas. Así percibes identidad distinta en cada cuarto manteniendo armonía al caminar por la casa."
+      ],
+      "bullets": [
+        "Limita la vivienda a un máximo de 3 perfiles olfativos activos simultáneamente.",
+        "Deja una zona neutra de descanso nasal (pasillo interior o cocina ventilada)."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si tu salón y tu cocina son diáfanos, trátalos como una sola zona olfativa con notas cítricas o herbáceas secas; reserva los acordes dulces o amaderados para habitaciones con puerta."
+      }
+    },
+    {
+      "id": "recibidor-y-salon-firma-social-de-la-casa",
+      "heading": "Recibidor y salón: bienvenida sutil y control horario",
+      "level": 2,
+      "paragraphs": [
+        "El recibidor define la primera impresión en 10 segundos. En 4 a 12 m², un mikado con 4 varillas de fibra sintética ofrece difusión estable en notas limpias de té blanco, lino o neroli. Colócalo protegido de corrientes directas de la puerta para que la base no se consuma antes de tiempo.",
+        "En el salón conviene evitar difusión ininterrumpida para prevenir la adaptación olfativa. Un difusor ultrasónico a 2.4 MHz en modo intermitente (30 segundos activo y 30 en pausa) durante 60-90 minutos al llegar a casa mantiene el carácter acogedor con cedro del Atlas, higo o incienso usando 3-4 gotas por cada 100 ml."
+      ],
+      "bullets": [
+        "No excedas 4 gotas por 100 ml en salones habituales; más dosis solo satura mucosas.",
+        "Apaga difusores si enciendes velas aromáticas en la misma estancia."
+      ]
+    },
+    {
+      "id": "cocina-y-comedor-neutralizar-sin-enmascarar",
+      "heading": "Cocina y comedor: neutralizar antes de perfumar",
+      "level": 2,
+      "paragraphs": [
+        "Tapar olor a fritura o pescado con vainilla o flores pesadas resulta desagradable porque las moléculas grasas siguen suspendidas en el aire. En cocina no debe haber ambientador continuo: primero ventila, usa la campana extractora o recurre a carbón activo y sprays enzimáticos.",
+        "Con el aire limpio, funcionan notas secas compatibles con alimentos: limón prensado en frío, romero, albahaca o menta. Si hay comedor integrado, apaga cualquier emisor 20 minutos antes de servir para no interferir con el gusto."
+      ],
+      "bullets": [
+        "Evita mikados permanentes sobre la encimera: las varillas absorben grasa y se enrancian.",
+        "Usa una vela de soja cítrica solo 30 minutos tras recoger la cocina."
+      ]
+    },
+    {
+      "id": "bano-y-despacho-frescor-y-enfoque",
+      "heading": "Baño y despacho: higiene visual frente a concentración",
+      "level": 2,
+      "paragraphs": [
+        "En baños pequeños de 3 a 8 m², un ultrasónico prolongado añade humedad innecesaria; rinde mejor un mikado compacto con 3 varillas o un brumizador puntual con eucalipto radiata o verbena.",
+        "En el despacho, los aceites ricos en 1,8-cineol y alfa-pineno (romero, menta piperita y limón) estimulan la alerta sin resultar pesados. Un difusor de escritorio de 100 ml activo 45 minutos al empezar la mañana marca el ritmo laboral."
+      ],
+      "bullets": [
+        "En baños sin ventana gira las varillas solo cada dos semanas para no saturar.",
+        "En teletrabajo compartido con dormitorio usa nebulizador portátil para aislar horarios."
+      ]
+    },
+    {
+      "id": "dormitorio-y-convivencia-con-mascotas",
+      "heading": "Dormitorio y seguridad con mascotas: transiciones nocturnas",
+      "level": 2,
+      "paragraphs": [
+        "Dormir con un difusor funcionando 8 horas sobrecarga las vías respiratorias. Enciende la difusión 30 minutos antes de acostarte con lavanda verdadera o manzanilla romana y deja que se apague al dormir, o aplica bruma textil ligera sobre cortinas.",
+        "Si convives con gatos o perros, el scent zoning protege su salud: los gatos carecen de la enzima hepática glucuronil transferasa para metabolizar terpenos y fenoles concentrados. Deja siempre una estancia libre de aromas con puerta abierta y evita árbol de té, clavo o eucalipto en áreas accesibles."
+      ],
+      "bullets": [
+        "Prioriza fragancias certificadas IFRA y aceites esenciales quimiotipados (AEQT).",
+        "Ventila 10 minutos cada mañana antes de reiniciar ciclos aromáticos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para diseñar tu mapa olfativo",
+    "paragraphs": [
+      "Empieza aromatizando solo dos puntos (recibidor y salón) y observa durante una semana cómo circulan las corrientes al abrir ventanas. Solo cuando convivan en equilibrio añade el baño o el dormitorio.",
+      "Combina formatos según el uso: varillas para zonas de paso, difusores ultrasónicos o nebulizadores programables en estancias vividas, y brumas textiles para el descanso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos aromas distintos conviene usar en un piso de 90 m²?",
+      "answer": "Lo recomendable es usar un máximo de dos o tres perfiles aromáticos distintos. Mezclar cuatro o cinco fragancias intensas en menos de 100 m² provoca que las corrientes de aire las superpongan en pasillos y saturen el olfato. Usar una nota puente compartida mantiene la coherencia."
+    },
+    {
+      "question": "¿Qué hago si salón y cocina comparten un mismo espacio abierto?",
+      "answer": "Trata ambos ambientes como una sola zona olfativa. Descarta notas dulces o avainilladas y opta por cítricos y hierbas frescas como limón, bergamota o albahaca. Enciende el difusor únicamente cuando la campana haya terminado y no estés cocinando."
+    },
+    {
+      "question": "¿Es mejor usar el mismo tipo de ambientador en toda la casa?",
+      "answer": "No es lo óptimo, ya que cada cuarto tiene distinto horario de uso. Los mikados destacan en recibidores y baños por su emisión pasiva constante sin cables, mientras que los difusores ultrasónicos permiten apagarlos, cambiar de aceite y ajustar la intensidad en salón y despacho."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromatizacion-gimnasios-spas-y-centros-yoga",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": 265,
+  "slug": "pranarom-difusor-joy",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Pranarôm Joy: Análisis del Difusor Ultrasónico de Farmacia",
+  "metaDescription": "Review del Pranarôm Joy con cúpula de vidrio esmerilado y luz ambiental: calidad de materiales, modos de difusión y opiniones reales.",
+  "primaryKeyword": "pranarom difusor joy",
+  "secondaryKeywords": [
+    "pranarom joy opiniones",
+    "difusor pranarom vidrio",
+    "pranarom ultrasonico"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir pranarom difusor joy en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pranarôm Joy",
+    "Pranarôm Astria",
+    "Pranarôm Pop"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz con cúpula de vidrio esmerilado",
+    "coverage": "20 - 30 m²",
+    "estimatedMonthlyCost": "6 - 12 €/$ en aceites esenciales AEQT",
+    "petSafety": "Apto con dilución baja (3-5 gotas/120 ml) y puerta abierta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1277,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pranarôm Joy es un difusor ultrasónico de farmacia que destaca por su cúpula de vidrio esmerilado, capaz de proyectar una luz ambiental cálida muy superior a las carcasas plásticas. Integra depósito de ~120 ml libre de BPA, transductor piezoeléctrico de 2,4 MHz silencioso (~24 dB), difusión continua o intermitente y apagado automático, cubriendo salas de 20 a 30 m² por unos 45-60 €/$ con garantía de laboratorio.",
+  "comparisonTable": {
+    "caption": "Comparativa de difusores ultrasónicos Pranarôm: Joy vs Astria vs Pop",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pranarôm Joy",
+        "Ultrasónico 2,4 MHz (vidrio esmerilado)",
+        "20 - 30 m²",
+        "~120 ml; modo continuo e intermitente",
+        "Dormitorios, luz cálida y salones medianos"
+      ],
+      [
+        "Pranarôm Astria",
+        "Ultrasónico 2,4 MHz (madera + mate)",
+        "20 - 35 m²",
+        "~180 ml; temporizador 1 / 3 / 7 h",
+        "Mayor autonomía y diseño orgánico"
+      ],
+      [
+        "Pranarôm Pop",
+        "Ultrasónico 2,4 MHz compacto (PP)",
+        "15 - 25 m²",
+        "~100 ml; cuerpo ligero resistente",
+        "Presupuesto ajustado y despachos pequeños"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Joy",
+      "badge": "Ganador Estética Farmacia",
+      "bestFor": "Dormitorios y salas de 20-30 m² que valoran vidrio esmerilado y luz tenue",
+      "technology": "Ultrasónico 2,4 MHz con campana de vidrio traslúcido",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Cúpula de vidrio esmerilado",
+        "Depósito ~120 ml sin BPA",
+        "Modos continuo e intermitente",
+        "Luz LED cálida o multicolor regulable"
+      ],
+      "pros": [
+        "El cristal esmerilado difumina la luz de forma elegante sin reflejos plásticos",
+        "Cubeta diseñada para resistir aceites esenciales quimiotipados AEQT",
+        "Muy silencioso (~24 dB) y estable sobre mesillas"
+      ],
+      "cons": [
+        "Depósito de ~120 ml más corto que modelos genéricos de 500 ml",
+        "La campana de cristal requiere cuidado al limpiarla",
+        "Precio superior frente a difusores plásticos de Amazon"
+      ],
+      "analysis": "El Pranarôm Joy sobresale en parafarmacias porque transforma un difusor ultrasónico tradicional en una lámpara ambiental de cristal esmerilado. Su transductor de 2,4 MHz atomiza agua y aceites AEQT dentro de una cubeta resistente libre de BPA en bruma fría de 3 a 6 micras sin degradar los principios activos. Permite alternar difusión continua (unas 3,5-4 horas) y modo intermitente (hasta 6-7 horas), cortando la electricidad al vaciarse. Mide unos 23-26 dB a un metro y ofrece iluminación blanca cálida o cromática suave.",
+      "queryES": "pranarom difusor joy vidrio",
+      "queryUS": "pranarom ultrasonic diffuser glass"
+    },
+    {
+      "name": "Pranarôm Astria",
+      "badge": "Alternativa Mayor Autonomía",
+      "bestFor": "Salones hasta 35 m² donde prima temporizador largo de 7 horas",
+      "technology": "Ultrasónico 2,4 MHz con madera de caucho y carcasa mate",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "55 - 70 €/$",
+      "keySpecs": [
+        "Base de madera de caucho",
+        "Temporizadores 1, 3 y 7 h",
+        "Cobertura hasta 35 m²",
+        "Luz ambiental en franja inferior"
+      ],
+      "pros": [
+        "Mayor autonomía y materiales cálidos resistentes a golpes",
+        "Temporizador claro de 1h, 3h y 7h muy práctico",
+        "Alcance algo superior en salones amplios"
+      ],
+      "cons": [
+        "Precio unos 10-15 €/$ superior al Joy",
+        "Luz ambiental menos protagonista"
+      ],
+      "analysis": "El Pranarôm Astria es la alternativa interna para quienes priorizan la autonomía continua de tarde sin rellenar agua. Cambia la cúpula luminosa de vidrio por una base de madera de caucho y carcasa calada mate, añadiendo temporizadores exactos de 1, 3 y 7 horas. Cubre hasta 35 m² con igual suavidad acústica de 2,4 MHz, mientras el Joy gana claramente en calidez lumínica como lámpara de noche o lectura.",
+      "queryES": "pranarom astria difusor ultrasonico madera",
+      "queryUS": "pranarom astria ultrasonic wood diffuser"
+    },
+    {
+      "name": "Pranarôm Pop",
+      "badge": "Opción Económica Marca",
+      "bestFor": "Despachos pequeños, habitaciones infantiles o primer difusor AEQT",
+      "technology": "Ultrasónico 2,4 MHz en polipropileno compacto",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Cuerpo ligero irrompible",
+        "Depósito ~100 ml",
+        "Modos continuo e intermitente",
+        "Bajo consumo eléctrico"
+      ],
+      "pros": [
+        "Precio muy accesible con garantía de laboratorio Pranarôm",
+        "Sin vidrio frágil cerca de niños pequeños",
+        "Tamaño reducido apto para viajes o escritorios"
+      ],
+      "cons": [
+        "Acabado plástico más sencillo",
+        "Justo para salones mayores de 25 m²"
+      ],
+      "analysis": "El Pranarôm Pop es la opción de entrada económica dentro de la marca belga. Sustituye el cristal esmerilado del Joy por polipropileno ligero resistente a caídas, bajando el precio casi a la mitad. Su depósito cercano a 100 ml rinde muy bien en despachos de 15 a 25 m² con 3 a 5 gotas de aceite puro, aunque en decoración de salón el acabado en vidrio del Joy resulta claramente superior.",
+      "queryES": "pranarom difusor pop ultrasonico",
+      "queryUS": "pranarom pop compact aroma diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-vidrio-esmerilado-y-materiales",
+      "heading": "Cúpula de vidrio esmerilado y materiales de grado farmacéutico del Pranarôm Joy",
+      "level": 2,
+      "paragraphs": [
+        "Frente a los superventas plásticos de Amazon, el Pranarôm Joy destaca por su campana de vidrio esmerilado real. El cristal no amarillea con el sol ni se resiente con vapores cítricos, y difumina la luz LED de forma homogénea sin puntos brillantes.",
+        "La cámara interior emplea polipropileno técnico libre de BPA preparado para resistir aceites esenciales quimiotipados (AEQT) sin ceder ante moléculas corrosivas como el limoneno."
+      ],
+      "bullets": [
+        "Estabilidad firme sobre mesillas gracias a sus pies antideslizantes.",
+        "Estética atemporal apta para dormitorios, salones o consultas."
+      ]
+    },
+    {
+      "id": "modos-difusion-y-transductor-2-4-mhz",
+      "heading": "Modos continuo e intermitente y disco piezoeléctrico de 2,4 MHz",
+      "level": 2,
+      "paragraphs": [
+        "Su pastilla cerámica oscila a 2,4 MHz generando microgotas frías de 3 a 6 micras sin aplicar calor, preservando intactos los ésteres y monoterpenos de aceites como ravintsara o lavanda.",
+        "Permite elegir difusión continua (~3,5-4 horas) o intermitente (hasta 6-7 horas con pausas periódicas), desconectándose automáticamente al agotarse el agua."
+      ],
+      "callout": {
+        "label": "Dosificación Exacta",
+        "text": "En su cubeta de ~120 ml usa entre 3 y 6 gotas de aceite AEQT; superar esa dosis ensucia antes la tapa interna sin aumentar el perfume."
+      }
+    },
+    {
+      "id": "cobertura-acustica-y-luz-nocturna",
+      "heading": "Cobertura real en m², nivel sonoro en dB y luz nocturna",
+      "level": 2,
+      "paragraphs": [
+        "El caudal equilibrado del Joy rinde óptimo entre 20 y 30 m² (dormitorios o salas de estar cerradas). Para salones abiertos de más de 40 m² conviene saltar a tanques de 500 ml o nebulizadores de aire frío por efecto Venturi.",
+        "A nivel acústico ronda los 23-26 dB con un suave murmullo de agua que no interfiere con el descanso. La luz LED puede fijarse en blanco cálido tenue, rotar suavemente entre colores o apagarse por completo manteniendo activa la bruma."
+      ]
+    },
+    {
+      "id": "gasto-mensual-aeqt-y-electricidad",
+      "heading": "Consumo eléctrico y gasto mensual real en aceites esenciales",
+      "level": 2,
+      "paragraphs": [
+        "Al admitir cualquier aceite puro sin cápsulas propietarias, el gasto operativo es muy contenido. Consume unos 12 W (~0,35 €/$ al mes en electricidad).",
+        "Con una sesión diaria de 4 gotas (~0,20 ml), gastarás 6 ml al mes: un frasco de 10 ml de ravintsara o lavanda Pranarôm (8-12 €/$) cubre casi siete semanas, dejando el coste mensual en 6-9 €/$."
+      ]
+    },
+    {
+      "id": "limpieza-vidrio-antical-y-mascotas",
+      "heading": "Mantenimiento de la campana de cristal, limpieza antical y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Usa agua filtrada o de mineralización débil en zonas duras y limpia el transductor cada diez usos con bastoncillo y vinagre blanco, vaciando siempre el depósito por el lado opuesto a la salida de aire para proteger la placa electrónica.",
+        "Con gatos o perros, mantén la puerta abierta hacia otra estancia sin aroma, limita la dosis a 2-3 gotas en modo intermitente y evita aceites ricos en fenoles o cetonas como árbol del té, clavo, menta o canela."
+      ],
+      "callout": {
+        "label": "Cuidado con el Vidrio",
+        "text": "La cúpula apoya por gravedad sobre la base; agarra siempre el cuerpo inferior al trasladar el difusor."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "El Pranarôm Joy es la opción ideal si buscas materiales nobles (vidrio esmerilado), luz cálida de mesilla y un depósito de ~120 ml cómodo para cambiar de aceite a diario en estancias de 20 a 30 m².",
+      "Elige el Pranarôm Astria si deseas temporizadores largos de hasta 7 horas y estética de madera, o el Pranarôm Pop si priorizas economía y resistencia frente a golpes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Pranarôm Joy solo funciona con aceites Pranarôm?",
+      "answer": "No. Es un difusor ultrasónico abierto compatible con cualquier aceite esencial puro quimiotipado (AEQT) o sinergia para difusión, evitando siempre aceites vegetales densos o perfumes sintéticos con alcohol."
+    },
+    {
+      "question": "¿Cuánto dura encendido con el depósito lleno?",
+      "answer": "Su cubeta de ~120 ml ofrece entre 3,5 y 4 horas en modo continuo y unas 6 a 7 horas en modo intermitente, con apagado automático de seguridad al quedarse sin agua."
+    },
+    {
+      "question": "¿Es delicada la cúpula de vidrio esmerilado?",
+      "answer": "El cristal es grueso y resiste bien el uso doméstico sobre mesa firme, aunque conviene apoyarlo lejos de bordes de paso y sujetar el difusor siempre desde la base inferior."
+    },
+    {
+      "question": "¿Sirve el Pranarôm Joy para un salón abierto de 45 m²?",
+      "answer": "Se queda corto para esa superficie. Su rendimiento óptimo es de 20 a 30 m²; para 45 m² conviene un difusor ultrasónico de 500 ml o un nebulizador sin agua de aire frío."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "innogear-500ml-mando-distancia",
+    "air-wick-essential-mist"
+  ]
+}

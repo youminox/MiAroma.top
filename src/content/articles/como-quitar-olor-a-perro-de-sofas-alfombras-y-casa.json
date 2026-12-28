@@ -1,0 +1,225 @@
+{
+  "id": 76,
+  "slug": "como-quitar-olor-a-perro-de-sofas-alfombras-y-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neutralizadores-y-espacios",
+  "title": "Cómo Quitar el Olor a Perro del Sofá, Alfombras y Salón sin Dañar su Olfato",
+  "metaDescription": "Ácidos grasos del pelaje en textiles: lavado enzimático, bicarbonato aspirado y neutralización segura sin perfumes agresivos.",
+  "primaryKeyword": "quitar olor a perro de casa y sofa",
+  "secondaryKeywords": [
+    "eliminar olor perro mojado casa",
+    "quitar olor mascota sofa",
+    "trucos casa con perros huela bien"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"quitar olor a perro de casa y sofa\" en español.",
+  "amazonBrandsModels": [
+    "Bactador Spray Enzimático",
+    "PowAir Gel & Block"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Limpieza enzimática textil + gel neutralizador pasivo",
+    "coverage": "Sofás, alfombras y salones de 15 - 40 m²",
+    "estimatedMonthlyCost": "8 - 18 €/$ entre limpiador enzimático y neutralizador",
+    "petSafety": "Apto con perros: sin fenoles, lejía ni aerosoles irritantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "5 min de lectura",
+  "wordCount": 1193,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el olor a perro del sofá, las alfombras y el salón debes degradar primero los ácidos grasos, el sebo y las levaduras impregnadas en las fibras usando un limpiador enzimático específico, nunca ambientadores que solo tapan el olor. Complementa con bicarbonato aspirado en seco con filtro HEPA, lava fundas a 40-60 °C con oxígeno activo y mantén un neutralizador pasivo en altura para no saturar el olfato canino.",
+  "comparisonTable": {
+    "caption": "Eficacia real de los métodos para eliminar el olor a perro en textiles y ambiente",
+    "headers": [
+      "Método / Producto",
+      "Mecanismo de Acción",
+      "Superficie Ideal",
+      "Seguridad Canina",
+      "Frecuencia Recomendada"
+    ],
+    "rows": [
+      [
+        "Spray enzimático (Bactador)",
+        "Proteasas y lipasas rompen sebo y saliva",
+        "Sofás fijos, cojines y alfombras",
+        "Muy alta tras secado",
+        "Cada 15-30 días"
+      ],
+      [
+        "Bicarbonato + filtro HEPA",
+        "Adsorbe humedad y ácidos grasos",
+        "Alfombras de pelo corto y colchones",
+        "Alta tras aspirado total",
+        "Semanal"
+      ],
+      [
+        "Gel neutralizador (PowAir)",
+        "Unión molecular en fase gaseosa",
+        "Salones y recibidores 15-30 m²",
+        "Muy alta en estante alto",
+        "Cada 4-6 semanas"
+      ],
+      [
+        "Lavado con oxígeno activo",
+        "Oxida lípidos y bacterias textiles",
+        "Fundas, mantas y camas",
+        "Alta sin suavizante",
+        "Cada 7-14 días"
+      ],
+      [
+        "Spray convencional o vela",
+        "Enmascara con terpenos o parafina",
+        "No limpia la tapicería",
+        "Baja: irrita vías aéreas",
+        "No recomendado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bactador Spray Enzimático",
+      "badge": "Mejor Eliminador Textil",
+      "bestFor": "Sofás tapizados, alfombras y camas con olor persistente a sebo o pelo húmedo",
+      "technology": "Complejo biológico de enzimas y microorganismos no patógenos",
+      "coverageArea": "Tapicerías y textiles por aplicación directa",
+      "priceRange": "12 - 20 €/$ (envase 750 ml - 1 L)",
+      "keySpecs": [
+        "Fórmula con bacterias probióticas",
+        "Sin cloro, amoniaco ni fenoles",
+        "Biodegradable y seguro tras secar",
+        "Boquilla pulverizadora fina"
+      ],
+      "pros": [
+        "Digiere los lípidos del sebo en lugar de taparlos con perfume",
+        "Sirve para olor crónico a perro mojado y manchas orgánicas",
+        "No destiñe tapicerías de microfibra ni poliéster"
+      ],
+      "cons": [
+        "Requiere de 12 a 24 horas de secado para completar la acción",
+        "Aroma inicial ligero que pide ventilar el primer par de horas"
+      ],
+      "analysis": "Cuando el olor a perro persiste en el sofá tras pasar el aspirador, la causa es el sebo oxidado adherido a la fibra. Bactador emplea microorganismos que secretan lipasas y proteasas al humedecer la tela, descomponiendo grasa y saliva hasta convertirlas en agua y CO₂. A diferencia de la lejía o el amoniaco, actúa en profundidad sin dañar el olfato canino ni dejar residuos pegajosos.",
+      "queryES": "Bactador spray enzimatico eliminador olores mascotas",
+      "queryUS": "enzymatic odor eliminator dog upholstery spray"
+    },
+    {
+      "name": "PowAir Gel & Block",
+      "badge": "Neutralizador Ambiental Seguro",
+      "bestFor": "Salones y pasillos donde se acumula olor ambiental en días de lluvia",
+      "technology": "Evaporación pasiva de aceites esenciales encapsulados en gel",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "15 - 28 €/$ (tarro 400 g)",
+      "keySpecs": [
+        "Evaporación continua sin electricidad",
+        "Sin propulsores ni siliconas",
+        "Duración de 4 a 6 semanas",
+        "Apto para hogares con mascotas"
+      ],
+      "pros": [
+        "Neutraliza moléculas olorosas en el aire por unión molecular",
+        "No deposita microgotas húmedas sobre el pelaje ni el suelo",
+        "Silencioso y sin resistencias térmicas"
+      ],
+      "cons": [
+        "No sustituye la limpieza física de alfombras sucias",
+        "Debe colocarse en alto fuera del alcance del perro"
+      ],
+      "analysis": "Una vez limpios los textiles, el aire del salón recibe compuestos volátiles cada vez que tu perro vuelve húmedo de la calle. PowAir en gel libera de forma pasiva aceites encapsulados que se acoplan químicamente a las partículas de olor en suspensión, anulando su volatilidad. Al prescindir de aerosoles o brumas, protege los 200 millones de receptores olfativos de tu mascota y rinde unas cinco semanas.",
+      "queryES": "PowAir Gel neutralizador olores mascotas 400g",
+      "queryUS": "PowAir Gel odor neutralizer pet odor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-huele-sofa-y-alfombras-a-perro",
+      "heading": "Por qué el olor a perro se incrusta en sofás y alfombras",
+      "level": 2,
+      "paragraphs": [
+        "Las glándulas sebáceas de la piel canina secretan ácidos grasos, colesterol y ceramidas que protegen el manto. Cuando bacterias cutáneas y levaduras como Malassezia metabolizan esos lípidos en presencia de humedad, generan compuestos volátiles de olor agrio.",
+        "Al tumbarse sobre tejidos de algodón, lana o chenilla, el perro transfiere esa película lipídica hacia las fibras y la espuma interior. Por afinidad hidrófoba, los limpiadores acuosos comunes resbalan sobre la grasa sin arrancarla."
+      ],
+      "bullets": [
+        "Efecto esponja: la espuma de poliuretano bajo el tapizado retiene humedad corporal durante meses.",
+        "Error frecuente: pulverizar perfumes textiles encima solo suma fragancia sobre el mismo sebo."
+      ]
+    },
+    {
+      "id": "limpieza-enzimatica-sofas-tapiceria",
+      "heading": "Protocolo enzimático en sofás no desenfundables",
+      "level": 2,
+      "paragraphs": [
+        "Aspira primero a conciencia con boquilla de tapicería para retirar pelo y caspa seca. Pulveriza el spray enzimático de forma homogénea sin empapar las costuras y cubre la zona con un paño ligeramente húmedo durante 2-3 horas para frenar la evaporación mientras actúan las enzimas.",
+        "Después retira el paño y deja ventilar 8-12 horas hasta el secado completo. Jamás apliques vinagre, lejía o agua muy caliente junto a productos enzimáticos, ya que desnaturalizan sus proteínas activas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si el olor está muy arraigado en reposabrazos, realiza dos aplicaciones espaciadas 48 horas para alcanzar la capa superficial de la espuma sin encharcar la tela."
+      }
+    },
+    {
+      "id": "bicarbonato-y-aspirado-hepa-alfombras",
+      "heading": "Bicarbonato en alfombras y aspirado con filtro HEPA",
+      "level": 2,
+      "paragraphs": [
+        "El bicarbonato sódico actúa como tampón alcalino que neutraliza ácidos grasos volátiles y absorbe humedad en alfombras secas. Espolvorea unos 30-40 g por m², deja actuar 4-6 horas y aspira lentamente en pasadas cruzadas.",
+        "Utiliza un aspirador con filtro HEPA lavable o bolsa sellada para evitar que el polvo fino sature motores ciclónicos baratos. Limita este método en alfombras de lana natural, ya que el pH alcalino reseca la fibra animal."
+      ]
+    },
+    {
+      "id": "lavado-fundas-oxigeno-activo-y-cuidado-pelaje",
+      "heading": "Lavado de fundas con oxígeno activo y prevención en el pelaje",
+      "level": 2,
+      "paragraphs": [
+        "Lava las fundas extraíbles y mantas cada 10-14 días a 40-60 °C añadiendo una cucharada de percarbonato sódico (oxígeno activo) junto a un detergente sin perfume. A partir de 40 °C oxida grasas y bacterias sin dejar residuos olorosos.",
+        "Prescinde de suavizantes convencionales: recubren la tela con ceras catiónicas que atrapan más sebo y pueden irritar la piel del animal. Seca siempre bien patas y subpelo al volver de paseos húmedos."
+      ]
+    },
+    {
+      "id": "aromatizacion-segura-sin-danar-olfato-perro",
+      "heading": "Aromatización segura tras neutralizar sin saturar el olfato canino",
+      "level": 2,
+      "paragraphs": [
+        "Con 150-300 millones de receptores olfativos, un perro detecta compuestos miles de veces más diluidos que nosotros. Los aerosoles propulsados, velas de parafina y enchufables bajos a la altura de su hocico resultan invasivos.",
+        "Una vez limpio el foco textil, usa un gel neutralizador en estanterías por encima de 1,5 metros o sesiones de 20 minutos en difusor ultrasónico con 1 gota de lavanda verdadera o cedro del Atlas en 300 ml de agua y puerta abierta. Excluye siempre árbol del té, gaulteria, clavo y canela."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas semanales para hogares con perro",
+    "paragraphs": [
+      "Protege su rincón favorito del sofá con una manta lavable, aspira con filtro HEPA dos veces por semana y aplica spray enzimático mensual sobre la tapicería fija. En días de lluvia, combina ventilación cruzada de 10 minutos con un neutralizador pasivo en gel ubicado en altura."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El vinagre blanco quita el olor a perro del sofá?",
+      "answer": "Neutraliza olores superficiales al evaporarse, pero no digiere las grasas del sebo canino y su olor ácido inicial molesta al perro. Además, nunca debe mezclarse con limpiadores enzimáticos porque inactiva las enzimas."
+    },
+    {
+      "question": "¿Es seguro que mi perro suba al sofá tras usar spray enzimático?",
+      "answer": "Conviene esperar entre 6 y 12 horas hasta que la tela esté completamente seca. Una vez seco, los complejos enzimáticos certificados para mascotas no irritan la piel ni resultan tóxicos."
+    },
+    {
+      "question": "¿Sirve una vaporeta para quitar el olor a perro de las alfombras?",
+      "answer": "El vapor desinfecta bacterias superficiales, pero si existen restos proteicos u orina sin tratar, el calor por encima de 65 °C fija el olor permanentemente. Úsala solo después de una limpieza enzimática."
+    },
+    {
+      "question": "¿Cómo evitar el olor a perro mojado en el salón los días de lluvia?",
+      "answer": "Seca el subpelo con toalla de microfibra en el recibidor antes de entrar al salón, ventila 10 minutos y coloca un gel neutralizador en un estante alto para capturar los compuestos volátiles."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neutralizadores-de-olores-mascotas-hogar",
+    "mejores-ambientadores-coche-larga-duracion",
+    "mejores-sprays-textiles-brumas-almohada",
+    "como-eliminar-olor-a-humedad-y-cerrado-en-casa",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": 140,
+  "slug": "aromatizacion-gimnasios-spas-y-centros-yoga",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Cómo Aromatizar Gimnasios, Spas y Salas de Yoga Correctamente",
+  "metaDescription": "Separación olfativa por zonas: neutralización activa en vestuarios, notas vigorizantes en sala fitness y eucalipto/lavanda en zona wellness.",
+  "primaryKeyword": "aromatizacion gimnasios y spas",
+  "secondaryKeywords": [
+    "quitar olor sudor gimnasio",
+    "aroma spa relajante",
+    "difusor centro yoga"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizacion gimnasios y spas\" en español.",
+  "amazonBrandsModels": [
+    "Ona Gel Pro",
+    "JCloud HVAC Commercial"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío HVAC (Venturi) + neutralizadores moleculares en vestuarios",
+    "coverage": "50 - 300 m² según zona y acoplamiento a climatización",
+    "estimatedMonthlyCost": "18 - 65 €/$ según caudal y horario",
+    "petSafety": "No aplica en centros; cuidar alérgenos IFRA y ventilación en cardio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aromatizar bien un gimnasio, spa o estudio de yoga requiere separar el centro en zonas olfativas y nunca tapar el sudor con perfume dulce. Los vestuarios necesitan neutralización química y extracción de aire; la sala fitness admite dosis mínimas de cítricos mediante nebulización seca HVAC; y los espacios de yoga o spa funcionan mejor con difusores silenciosos de lavanda, cedro o eucalipto radiata a baja intensidad.",
+  "comparisonTable": {
+    "caption": "Zonificación olfativa recomendada para centros deportivos y wellness",
+    "headers": [
+      "Zona del centro",
+      "Objetivo técnico",
+      "Sistema recomendado",
+      "Perfil aromático",
+      "Intensidad"
+    ],
+    "rows": [
+      [
+        "Vestuarios y taquillas",
+        "Neutralizar amoníaco y ácidos",
+        "Gel de terpenos + extractor",
+        "Neutro fresco / menta limpia",
+        "Media constante"
+      ],
+      [
+        "Sala de cardio y pesas",
+        "Aire limpio sin irritar pulmones",
+        "Nebulizador HVAC (< 5 micras)",
+        "Pomelo, limón o té blanco",
+        "Muy baja (15 s / 120 s)"
+      ],
+      [
+        "Recepción y pasillos",
+        "Identidad olfativa limpia",
+        "Nebulizador mural aire frío",
+        "Té blanco, bergamota, cedro",
+        "Media-baja horaria"
+      ],
+      [
+        "Sala de yoga, pilates y spa",
+        "Calma y respiración cómoda",
+        "Ultrasónico < 25 dB",
+        "Lavanda, sándalo, eucalipto radiata",
+        "Suave pre-sesión"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ona Gel Pro",
+      "badge": "Neutralizador Molecular de Vestuarios",
+      "bestFor": "Vestuarios, taquillas, cuartos de esterillas y zonas húmedas",
+      "technology": "Gel con terpenos neutralizadores de olores orgánicos",
+      "coverageArea": "30 - 60 m² por cubo",
+      "priceRange": "20 - 32 €/$ (cubo 1 L)",
+      "keySpecs": [
+        "Se une molecularmente a compuestos volátiles malolientes",
+        "Fórmula con aceites esenciales sin perfume pesado",
+        "Evaporación pasiva continua sin electricidad",
+        "Autonomía de 4 a 8 semanas según flujo de aire"
+      ],
+      "pros": [
+        "Elimina olor ácido de vestuarios sin crear mezcla pesada",
+        "Sin enchufes en zonas húmedas de duchas",
+        "Seguro en espacios con tránsito constante"
+      ],
+      "cons": [
+        "Envase técnico para ocultar sobre taquillas",
+        "Se agota antes frente a extractores fuertes"
+      ],
+      "analysis": "Ona Gel Pro libera compuestos terpénicos que se adhieren químicamente al ácido isovalérico, sulfuros y aminas propios del sudor fermentado, neutralizando su volatilidad en lugar de cubrirlos con perfume dulce. Colocado sobre taquillas altas o junto a retornos de aire, mantiene los vestuarios neutros sin provocar rechazo.",
+      "queryES": "ona gel pro neutralizador olores 1 litro",
+      "queryUS": "ona gel pro odor neutralizer"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Nebulizador Aire Frío para Salas Grandes",
+      "bestFor": "Recepciones amplias, salas fitness de 100-300 m² y spas",
+      "technology": "Atomización seca por efecto Venturi sin agua ni calor",
+      "coverageArea": "100 - 300 m²",
+      "priceRange": "95 - 160 €/$",
+      "keySpecs": [
+        "Microgotas secas inferiores a 5 micras",
+        "Acoplable a conducto HVAC o uso mural autónomo",
+        "Temporizador semanal por franjas y segundos",
+        "Depósito de 300-500 ml de larga autonomía"
+      ],
+      "pros": [
+        "Cubre grandes salas sin añadir humedad ni condensación",
+        "Ajuste exacto al segundo para evitar saturar en horas pico",
+        "Consumo eficiente con suspensión seca prolongada"
+      ],
+      "cons": [
+        "Leve zumbido de compresor si no va en cuarto técnico",
+        "Requiere aceites sin agua y limpieza mensual con alcohol"
+      ],
+      "analysis": "El difusor comercial JCloud por nebulización seca Venturi cubre hasta 300 m² con partículas microscópicas que flotan horas sin humedecer colchonetas ni dañar pantallas de máquinas cardio. Su programador por segundos permite lanzar ciclos cortos en horario de apertura y parar de noche.",
+      "queryES": "difusor hvac comercial aire frio nebulizador 300m2",
+      "queryUS": "commercial hvac scent diffuser cold air 3000 sq ft"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-enmascarar-sudor-en-vestuarios",
+      "heading": "El error clásico: tapar el sudor y la humedad con perfume intenso",
+      "level": 2,
+      "paragraphs": [
+        "El olor de un vestuario no nace del sudor fresco, sino de la descomposición bacteriana de aminoácidos en ácido isovalérico y amoníaco bajo humedades superiores al 65 %.",
+        "Inyectar vainilla o flores dulces encima crea una mezcla agria muy desagradable. En zonas húmedas manda la extracción mecánica (6-8 renovaciones/hora) combinada con neutralizadores moleculares."
+      ]
+    },
+    {
+      "id": "zonificacion-olfativa-fitness-recepcion-wellness",
+      "heading": "Zonificación olfativa: tres climas distintos bajo un mismo techo",
+      "level": 2,
+      "paragraphs": [
+        "Un centro deportivo combina esfuerzos de cardio intenso con relajación en yoga o masaje, por lo que no puede compartir el mismo aroma ni intensidad en todo el local.",
+        "La recepción proyecta la firma limpia de marca, la zona fitness mantiene aire casi neutro con notas cítricas fugaces y el área wellness usa perfiles calmantes independientes."
+      ],
+      "bullets": [
+        "Vestuarios: gel neutralizador pasivo y limpieza enzimática de desagües.",
+        "Recepción: intensidad media para recordar marca al entrar.",
+        "Yoga y Spa: difusión silenciosa (< 25 dB) antes de cada sesión."
+      ]
+    },
+    {
+      "id": "nebulizacion-hvac-vs-ultrasonicos-humedad",
+      "heading": "Nebulización seca HVAC vs ultrasónicos en centros comerciales",
+      "level": 2,
+      "paragraphs": [
+        "Los ultrasónicos de agua sirven en cabinas de masaje o salas de yoga pequeñas (< 35 m²), pero en gimnasios grandes añaden vapor húmedo y exigen rellenado diario.",
+        "Para salas amplias se impone la nebulización en frío Venturi (< 5 micras), que mantiene el aroma en suspensión seca sin mojar suelos ni exigir mantenimiento diario."
+      ],
+      "callout": {
+        "label": "Seguridad en Cardio",
+        "text": "Durante ejercicio intenso un socio multiplica por 6 o 10 su ventilación pulmonar. Mantén la dosis en sala fitness muy baja para evitar irritación en personas sensibles o asmáticas."
+      }
+    },
+    {
+      "id": "perfiles-olfativos-segun-actividad-deportiva",
+      "heading": "Familias olfativas recomendadas para fitness, yoga y zona termal",
+      "level": 2,
+      "paragraphs": [
+        "En musculación y cardio funcionan notas ligeras de frescor térmico como limón, pomelo, té verde y hierbabuena suave, evitando fragancias dulces o especiadas pesadas.",
+        "En yoga, pilates y circuito termal triunfan lavanda verdadera, cedro del Atlas, sándalo y eucalipto radiata (más suave que el globulus para saunas y baños de vapor)."
+      ]
+    },
+    {
+      "id": "higiene-esterillas-alergenos-y-protocolo-limpieza",
+      "heading": "Protocolo en salas de yoga: esterillas, alergias y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "En estudios de suelo, gran parte del mal olor viene de esterillas porosas de PVC o caucho. Pulverízalas tras cada clase con limpiador hidroalcohólico suave con lavanda y árbol de té antes de enrollarlas.",
+        "Usa siempre esencias certificadas IFRA sin ftalatos y apaga el difusor 10 minutos antes de ejercicios de respiración intensa o clases prenatales."
+      ],
+      "bullets": [
+        "Limpia inyectores Venturi mensualmente con alcohol isopropílico.",
+        "Renueva el aire exterior antes de iniciar ciclos aromáticos.",
+        "Informa en recepción si utilizas aceites esenciales puros."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor aroma para la recepción de un gimnasio?",
+      "answer": "Funcionan muy bien mezclas limpias de té blanco con bergamota, pomelo o hierba limón, porque transmiten higiene al instante sin resultar pesadas para quien sale de entrenar."
+    },
+    {
+      "question": "¿Puedo usar ambientadores automáticos de aerosol en los vestuarios?",
+      "answer": "No es buena idea: lanzan ráfagas húmedas con propelentes que caen rápido al suelo y empeoran el olor al mezclarse con vapor de duchas. Rinden mucho más los geles neutralizadores y buena extracción."
+    },
+    {
+      "question": "¿Es seguro difundir eucalipto durante una clase intensa de yoga o spinning?",
+      "answer": "El eucalipto radiata va bien en saunas o antes de empezar yoga suave, pero en clases de esfuerzo intenso o con usuarios asmáticos conviene apagar la difusión."
+    },
+    {
+      "question": "¿Cuánto consume al mes un difusor comercial HVAC en 150 m²?",
+      "answer": "En ciclos cortos (10-15 segundos cada 2 minutos durante 12 horas diarias), consume entre 150 y 250 ml al mes, unos 20 a 45 €/$ mensuales."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "marketing-olfativo-tiendas-ropa-y-retail",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "id": 218,
+  "slug": "certificacion-ifra-ftalatos-cov-ambientadores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Certificación IFRA, Ftalatos y COV: Cómo Leer Etiquetas de Fragancias",
+  "metaDescription": "Guía técnica para identificar ingredientes seguros en aceites, mikados y velas y entender qué significan los estándares IFRA y sin ftalatos.",
+  "primaryKeyword": "certificacion ifra ambientadores sin ftalatos",
+  "secondaryKeywords": [
+    "que son los ftalatos ambientadores",
+    "compuestos organicos volatiles hogar",
+    "fragancias limpias seguras"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"certificacion ifra ambientadores sin ftalatos\" en español.",
+  "amazonBrandsModels": [
+    "Pura 4 Smart",
+    "Botanica by Air Wick"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Estándares IFRA 51.ª Enmienda, etiquetado CLP y control de COV",
+    "coverage": "Aplicable a difusores, mikados, sprays y velas",
+    "estimatedMonthlyCost": "Sin sobrecoste oculto al leer fichas SDS",
+    "petSafety": "Imprescindible revisar alérgenos, disolventes y ftalatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1028,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La certificación IFRA garantiza que una fragancia cumple los límites toxicológicos de la 51.ª Enmienda (categorías 10A/10B para mikados y 12 para difusores o velas), pero no certifica origen natural ni ausencia total de COV. Para comprar ambientadores más seguros verifica la exclusión expresa de ftalatos (DEP, DEHP), el tipo de disolvente base, los alérgenos declarables del etiquetado CLP y la ficha de seguridad SDS.",
+  "comparisonTable": {
+    "caption": "Guía rápida para interpretar estándares y reclamos en etiquetas",
+    "headers": [
+      "Término / Sigla",
+      "Qué regula realmente",
+      "Qué NO garantiza",
+      "Dónde verificarlo"
+    ],
+    "rows": [
+      [
+        "IFRA (Cat. 10A / 12)",
+        "Concentración máxima segura por uso",
+        "No implica 100 % natural ni cero alergias",
+        "Certificado de conformidad IFRA"
+      ],
+      [
+        "Sin ftalatos",
+        "Ausencia de ésteres fijadores (DEP, DEHP)",
+        "No descarta otros disolventes pesados",
+        "Etiqueta frontal o ficha SDS"
+      ],
+      [
+        "COV (Volátiles)",
+        "Moléculas que evaporan a temperatura ambiente",
+        "Los aceites naturales también emiten COV",
+        "Control de benceno y formaldehído"
+      ],
+      [
+        "CLP / UFI (UE)",
+        "Pictogramas y alérgenos sensibilizantes",
+        "Un aviso no equivale a toxicidad grave",
+        "Dorso del envase y código UFI"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura 4 Smart",
+      "badge": "Transparencia Total de Ingredientes",
+      "bestFor": "Familias con niños o mascotas que exigen fichas limpias y horarios",
+      "technology": "Difusor Wi-Fi con viales RFID por calor controlado",
+      "coverageArea": "25 - 50 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Viales libres de ftalatos y parabenos",
+        "Estándares IFRA públicos",
+        "Intensidad regulable del 1 al 10",
+        "Programación horaria por app"
+      ],
+      "pros": [
+        "Excluye formaldehído, ftalatos, benceno y parabenos de forma declarada",
+        "Limita la emisión únicamente a las horas en que hay gente en casa"
+      ],
+      "cons": [
+        "Coste mensual elevado en viales propietarios",
+        "Mayor catálogo disponible en Amazon US que en Europa"
+      ],
+      "analysis": "Pura 4 Smart combina control digital por Wi-Fi con una política transparente de formulación limpia. Cada vial integra un chip RFID que regula la temperatura exacta en la aplicación móvil sin degradar ingredientes ni generar hollín. Sus fórmulas excluyen ftalatos, parabenos y formaldehído cumpliendo normativa IFRA, y programar apagados nocturnos evita sobrecargar dormitorios de COV.",
+      "queryES": "pura 4 smart difusor fragancias",
+      "queryUS": "pura 4 smart fragrance diffuser"
+    },
+    {
+      "name": "Botanica by Air Wick",
+      "badge": "Opción Accesible Sin Ftalatos",
+      "bestFor": "Compradores de Amazon que evitan ftalatos y colorantes a bajo precio",
+      "technology": "Evaporación eléctrica regulable o spray sin propelentes",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "8 - 14 €/$",
+      "keySpecs": [
+        "Sin ftalatos añadidos ni acetona",
+        "Sin colorantes artificiales",
+        "Aceites de origen trazable",
+        "5 niveles de intensidad"
+      ],
+      "pros": [
+        "Fácil de conseguir en España y Latinoamérica",
+        "Lista clara de alérgenos declarables bajo normativa CLP"
+      ],
+      "cons": [
+        "No es un aceite esencial puro AEQT para ultrasónicos",
+        "Requiere ventilación básica si convives con gatos"
+      ],
+      "analysis": "Botanica by Air Wick ofrece una alternativa comercial asequible con mejor higiene de etiqueta frente a ambientadores clásicos. Elimina ftalatos añadidos, acetona y colorantes sintéticos, cumpliendo estándares IFRA con un selector de cinco intensidades para dosificar el aroma al mínimo en estancias medianas.",
+      "queryES": "botanica by air wick ambientador sin ftalatos",
+      "queryUS": "botanica by air wick diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-certificacion-ifra-enmienda-51",
+      "heading": "Qué regula la certificación IFRA y por qué importa la categoría 10A o 12",
+      "level": 2,
+      "paragraphs": [
+        "La International Fragrance Association (IFRA) establece junto al instituto RIFM límites seguros para miles de sustancias aromáticas naturales y sintéticas según su vía de exposición.",
+        "Bajo la 51.ª Enmienda, mikados y sprays textiles pertenecen a la Categoría 10A/10B, mientras que velas y difusores ambientales entran en Categoría 12. Cumplir IFRA asegura respeto a esos topes toxicológicos, aunque no convierte la mezcla en hipoalergénica."
+      ],
+      "bullets": [
+        "Detalle técnico: aceites 100 % naturales como canela o clavo tienen topes IFRA estrictos por su potencial irritante.",
+        "En compra profesional pide el certificado IFRA especificando la Categoría 12."
+      ]
+    },
+    {
+      "id": "ftalatos-ambientadores-dep-dehp",
+      "heading": "Qué son los ftalatos en ambientadores y por qué evitarlos",
+      "level": 2,
+      "paragraphs": [
+        "Los ftalatos son ésteres empleados históricamente como fijadores y disolventes baratos para frenar la evaporación del perfume, siendo el dietilftalato (DEP) el más común en fragancias y el DEHP en plásticos.",
+        "Diversas agencias vigilan ciertos ftalatos por su posible disrupción endocrina y acumulación en el polvo doméstico. Priorizar etiquetas sin ftalatos te protege especialmente frente a velas e importaciones sin control."
+      ]
+    },
+    {
+      "id": "mitos-compuestos-organicos-volatiles-cov",
+      "heading": "COV (Compuestos Orgánicos Volátiles): terpenos naturales frente a disolventes tóxicos",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier sustancia orgánica que se evapora a temperatura ambiente para llegar a tu olfato es un COV, incluido el d-limoneno de una naranja o el linalol de la lavanda.",
+        "Por eso ningún ambientador con olor real tiene cero COV. La clave sanitaria consiste en evitar COV nocivos —como formaldehído, benceno o tolueno de velas de parafina sucia— y dosificar la intensidad."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Incluso un aceite esencial 100 % puro libera terpenos (COV naturales). Programa difusores en bloques de 30 a 60 minutos y ventila 10 minutos cada día."
+      }
+    },
+    {
+      "id": "como-leer-etiqueta-clp-alergenos-sds",
+      "heading": "Cómo leer el dorso de un mikado o aceite en 30 segundos (CLP y alérgenos)",
+      "level": 2,
+      "paragraphs": [
+        "En Europa la normativa CLP exige detallar alérgenos sensibilizantes como Linalool, Limonene, Citral o Eugenol, presentes de forma natural en casi todos los extractos vegetales.",
+        "Desconfía de envases sin fabricante responsable, sin código UFI europeo ni nombre botánico en latín cuando compres aceites puros."
+      ],
+      "bullets": [
+        "En mikados prioriza bases vegetales modernas (como Augeo o alcohol vegetal) frente a glicoles sin identificar.",
+        "En velas busca cera de soja, coco o abeja con mecha de algodón trenzado sin núcleo metálico."
+      ]
+    },
+    {
+      "id": "fichas-seguridad-sds-cuando-pedirlas",
+      "heading": "Cuándo revisar la ficha de seguridad (SDS) en hogar, oficina o comercio",
+      "level": 2,
+      "paragraphs": [
+        "La ficha de datos de seguridad (SDS o FDS) detalla en su sección 3 los ingredientes peligrosos reales y el porcentaje aproximado de disolventes portadores, datos que nunca caben en una etiqueta comercial.",
+        "Si aromatizas una clínica, oficina o tienes alergias respiratorias en casa, consulta siempre la SDS pública del fabricante antes de elegir máquina o recambio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir fragancias de hogar más limpias",
+    "paragraphs": [
+      "Exige fabricante identificable, mención expresa sin ftalatos, cumplimiento IFRA en categoría ambiental y disolventes vegetales o ceras de soja en velas. Dosifica siempre en ciclos cortos acompañados de ventilación diaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Un aceite esencial 100 % puro cumple automáticamente con IFRA?",
+      "answer": "Pureza significa ausencia de adulteración, pero ciertos aceites naturales contienen moléculas con límites IFRA estrictos (como bergapteno o metil eugenol). La seguridad depende de respetar la dilución y dosis recomendadas."
+    },
+    {
+      "question": "¿Qué disolvente es más seguro en un mikado de varillas?",
+      "answer": "Las bases de origen vegetal modernas (como derivados de glicerina tipo Augeo o alcohol vegetal) evaporan de forma limpia sin olores picantes ni residuos petroquímicos."
+    },
+    {
+      "question": "¿Las velas sin ftalatos siguen emitiendo COV al quemarse?",
+      "answer": "Sí, toda combustión con perfume libera compuestos volátiles. Sin embargo, la cera vegetal con mecha de algodón recortada a 5 mm reduce drásticamente el hollín y el tolueno frente a la parafina barata."
+    },
+    {
+      "question": "¿Dónde conseguir la ficha de seguridad (SDS) de un ambientador?",
+      "answer": "Los fabricantes serios publican sus fichas SDS en el apartado normativo de su web oficial y están obligados a entregarlas ante cualquier petición para uso laboral o comercial."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "fatiga-olfativa-por-que-dejas-de-oler-tu-ambientador",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "id": 284,
+  "slug": "marketing-olfativo-peluquerias-barberias-y-estetica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromatización en Peluquerías, Barberías y Centros de Estética",
+  "metaDescription": "Cómo neutralizar tintes y amoníaco en cabina y elegir notas botánicas frescas o amaderadas que eleven el ticket medio del salón.",
+  "primaryKeyword": "aromatizacion peluquerias y centros estetica",
+  "secondaryKeywords": [
+    "quitar olor tinte peluqueria",
+    "aroma barberia elegante",
+    "difusor centro estetica"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizacion peluquerias y centros estetica\" en español.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "Ona Gel Pro"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío Venturi + gel neutralizador de COV",
+    "coverage": "40 a 150 m² zonificados por cabina y zona técnica",
+    "estimatedMonthlyCost": "25 € - 60 €/mes en recambios profesionales",
+    "petSafety": "Uso comercial; mantener renovación mínima de aire exterior"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1012,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aromatizar peluquerías, barberías y centros de estética hay que dividir la estrategia en dos pasos: primero neutralizar los vapores de tintes, amoníaco y ácido tioglicólico en la zona técnica mediante extracción mecánica y geles neutralizadores de COV; segundo proyectar una fragancia limpia en recepción y cabinas usando nebulización de aire frío por efecto Venturi (micras secas de 1-3 µm que no añaden humedad).",
+  "comparisonTable": {
+    "caption": "Zonificación olfativa recomendada para salones de belleza y barberías",
+    "headers": [
+      "Zona del negocio",
+      "Problema olfativo",
+      "Solución técnica",
+      "Familia olfativa ideal",
+      "Intensidad"
+    ],
+    "rows": [
+      [
+        "Recepción y tienda",
+        "Primera impresión e impulso",
+        "Nebulizador aire frío Venturi",
+        "Té blanco, bergamota, higo",
+        "Media"
+      ],
+      [
+        "Laboratorio color",
+        "Amoníaco, peróxido, tintes",
+        "Extractor + gel neutralizador COV",
+        "Sin perfume invasivo",
+        "Neutralización"
+      ],
+      [
+        "Barbería clásica",
+        "Fijadores, toallas, humedad",
+        "Nebulizador Venturi programado",
+        "Sándalo, cuero, cedro",
+        "Media-alta"
+      ],
+      [
+        "Cabina estética",
+        "Estrés y cercanía nasal",
+        "Ultrasónico (< 25 dB) o pasivo",
+        "Lavanda verdadera, neroli",
+        "Baja (45 min)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air (Nebulizador Venturi)",
+      "badge": "Estándar Recepción y Salón",
+      "bestFor": "Salones de 40 a 140 m² con aroma constante",
+      "technology": "Nebulización en frío por efecto Venturi",
+      "coverageArea": "40 - 140 m²",
+      "priceRange": "120 - 190 € / 130 - 195 $",
+      "keySpecs": [
+        "Partículas secas 1 a 3 micras",
+        "Programador horario semanal",
+        "Botella aceite puro 120-200 ml",
+        "Sin humedad ni residuos"
+      ],
+      "pros": [
+        "No humedece espejos ni genera frizz",
+        "Ciclos exactos (15 s ON / 90 s OFF)",
+        "Cobertura real para locales comerciales"
+      ],
+      "cons": [
+        "Exige aceites sin agua para la boquilla",
+        "Ligero zumbido de bomba en salas mudas"
+      ],
+      "analysis": "Un difusor doméstico con agua se disipa en segundos cuando la puerta de la peluquería abre treinta veces al día y los secadores mueven aire caliente. El nebulizador tipo Scentiment Air atomiza aceite puro en gotículas secas de 1 a 3 micras mediante efecto Venturi, permaneciendo horas en suspensión sin empañar espejos. Su programador semanal permite ajustar un gasto estable de 40-80 ml al mes.",
+      "queryES": "nebulizador profesional aire frio marketing olfativo Scentiment",
+      "queryUS": "Scentiment cold air diffuser salon"
+    },
+    {
+      "name": "Ona Gel Pro (Neutralizador de Olores)",
+      "badge": "Control Químico Zona Color",
+      "bestFor": "Cuarto de tintes, papeleras y lavacabezas",
+      "technology": "Emulsión terpénica neutralizadora en gel",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "20 - 30 € / 22 - 32 $",
+      "keySpecs": [
+        "Envase 732 g o cubo 4 L",
+        "Base aceites esenciales técnicos",
+        "Sin enmascaramiento dulce",
+        "Acción continua por evaporación"
+      ],
+      "pros": [
+        "Neutraliza amoníaco y restos químicos",
+        "No necesita enchufe ni mantenimiento",
+        "Ideal para zonas de mezcla cerradas"
+      ],
+      "cons": [
+        "Olor técnico si se acerca mucho al cliente",
+        "Remover superficie si se seca el gel"
+      ],
+      "analysis": "Rociar ambientador dulce sobre decolorante crea un aire pesado que provoca cefalea. Ona Gel Pro libera compuestos terpénicos que se unen a las moléculas volátiles del amoníaco y acrilatos para neutralizarlas antes de que avancen hacia la recepción. Colocar un tarro abierto en el laboratorio de color y usar cubos herméticos de pedal reduce drásticamente el olor de fondo.",
+      "queryES": "Ona Gel Pro neutralizador olores 732g",
+      "queryUS": "Ona Gel Pro odor neutralizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-enmascarar-tintes-es-un-error",
+      "heading": "Por qué intentar tapar el olor a amoníaco y tinte empeora la experiencia",
+      "level": 2,
+      "paragraphs": [
+        "En peluquerías y centros de uñas coexisten vapores de amoníaco, peróxido de hidrógeno, acrilatos y tioglicolatos. Cubrirlos con sprays dulces genera una mezcla irritante para mucosas y vías respiratorias.",
+        "La norma técnica exige extraer y neutralizar primero; cuando la carga química de fondo cae, basta la mitad de fragancia en recepción para transmitir limpieza."
+      ],
+      "bullets": [
+        "Papeleras con tapa estanca de pedal para algodones con acetona y restos de tinte.",
+        "Extracción localizada en el mueble de mezclas y apoyo con gel neutralizador COV."
+      ]
+    },
+    {
+      "id": "nebulizacion-aire-frio-vs-ultrasonicos-en-salones",
+      "heading": "Nebulización en frío por efecto Venturi frente a difusores ultrasónicos en comercio",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico añade vapor de agua en un entorno que ya genera humedad en el lavacabezas, favoreciendo el encrespamiento (frizz) del cabello recién peinado. Por eso la zona principal requiere nebulización seca Venturi, reservando los ultrasónicos silenciosos (< 25 dB) solo para cabinas cerradas."
+      ],
+      "bullets": [
+        "Aire frío Venturi (1-3 µm): dispersión seca, cobertura hasta 150 m².",
+        "Velas y quemadores: prohibidos por seguridad junto a lacas inflamables con alcohol."
+      ],
+      "callout": {
+        "label": "Seguridad PRL",
+        "text": "Nunca utilices velas ni difusores térmicos cerca de aerosoles, lacas o protectores capilares inflamables."
+      }
+    },
+    {
+      "id": "paletas-olfativas-peluqueria-barberia-estetica",
+      "heading": "Paletas olfativas ganadoras según tipo de negocio y ticket medio",
+      "level": 2,
+      "paragraphs": [
+        "Alinea la pirámide olfativa con tus servicios de mayor margen (rituales capilares, tratamientos faciales o venta de cosmética) para prolongar la sensación de bienestar durante la espera."
+      ],
+      "bullets": [
+        "Peluquería orgánica / spa capilar: té verde, verbena, romero limpio y cedro blanco.",
+        "Barbería: bergamota italiana, sándalo, cuero suave y vetiver.",
+        "Centro médico-estético: algodón limpio, té blanco e iris suave (higiene sin olor clínico)."
+      ]
+    },
+    {
+      "id": "protocolo-programacion-y-renovacion-aire",
+      "heading": "Protocolo de programación horaria y tasas de ventilación",
+      "level": 2,
+      "paragraphs": [
+        "El equipo del salón desarrolla fatiga olfativa a los 30 minutos de empezar la jornada. Fija el ciclo con temporizador y jamás subas la potencia a ojo a mediodía sin salir cinco minutos a la calle para calibrar el olfato."
+      ],
+      "bullets": [
+        "Salón de 70 m²: 15 segundos de nebulización cada 90-120 segundos en horario comercial.",
+        "Renovación mecánica: mantén el caudal reglamentario para conservar el CO₂ por debajo de 800 ppm."
+      ]
+    },
+    {
+      "id": "cumplimiento-ifra-alergenos-y-venta-cruzada",
+      "heading": "Cumplimiento IFRA, prevención de alergias y venta de fragancia propia",
+      "level": 2,
+      "paragraphs": [
+        "En locales abiertos al público exige siempre certificados IFRA vigentes y fichas de datos de seguridad (FDS) para proteger a clientas embarazadas o con sensibilidad respiratoria."
+      ],
+      "bullets": [
+        "Evita mezclas pesadas de canela o vainilla intensa en cabinas faciales pequeñas.",
+        "Ofrece un formato retail (spray o vela vegetal) con tu aroma firma junto al mostrador."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para implementar marketing olfativo en tu salón",
+    "paragraphs": [
+      "Resuelve primero la extracción y neutralización de la zona de color antes de perfumar la entrada. Instala después un nebulizador de aire frío en recepción y evalúa dos fragancias distintas durante una semana cada una recogiendo opinión directa de clientes habituales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta al mes aromatizar una peluquería de 60-80 m²?",
+      "answer": "Con ciclos intermitentes (15 s ON / 90 s OFF durante 10 horas), el consumo oscila entre 50 ml y 90 ml mensuales de aceite puro, lo que equivale a unos 25 € - 50 € al mes en recambios."
+    },
+    {
+      "question": "¿Puedo usar un difusor ultrasónico barato de Amazon en mi peluquería?",
+      "answer": "Solo funciona bien dentro de una cabina estética cerrada de 12-18 m². En la zona principal de corte y secado, el flujo de aire disipa la niebla y la humedad añadida favorece el frizz."
+    },
+    {
+      "question": "¿Qué aroma ayuda a vender más tratamientos relajantes en cabina?",
+      "answer": "Las notas de té blanco con sándalo suave o lavanda verdadera con bergamota reducen la percepción de estrés y predisponen mejor al cliente hacia rituales de mayor valor."
+    },
+    {
+      "question": "¿Cómo evito que los clientes se mareen en cabina con los aceites?",
+      "answer": "Usa intensidad mínima, descarta aromas sintéticos dulces intensos y difunde aceites esenciales quimiotipados durante 15 minutos antes de iniciar el masaje o tratamiento."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "guia-aromatizar-terrazas-jardines-antimosquitos",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": 86,
+  "slug": "mejores-sinergias-y-mezclas-de-aceites-para-difusor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "15 Recetas de Mezclas de Aceites Esenciales para Difusor (por Estancia)",
+  "metaDescription": "Combinaciones equilibradas gota a gota para despertar con energía, limpiar el aire, estudiar, recibir visitas o relajarse antes de dormir.",
+  "primaryKeyword": "mezclas de aceites esenciales para difusor",
+  "secondaryKeywords": [
+    "recetas difusor aromaterapia",
+    "combinaciones aceites esenciales",
+    "mezcla olor a spa"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"mezclas de aceites esenciales para difusor\" en español.",
+  "amazonBrandsModels": [
+    "Lagunamoon Set 20",
+    "Pranarôm Lavanda AEQT"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz o nebulizador de aire frío",
+    "coverage": "15 - 35 m² según dosis (6-10 gotas)",
+    "estimatedMonthlyCost": "5 - 12 €/$ en aceites esenciales AEQT",
+    "petSafety": "Adaptar gotas y evitar fenoles si hay perros o gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1225,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una mezcla equilibrada para difusor ultrasónico de 300 ml combina de 6 a 10 gotas totales repartidas según la pirámide olfativa: alrededor de un 30 % de notas de salida (cítricos o menta), un 50 % de notas de corazón (lavanda, romero, geranio) y un 20 % de notas de fondo (cedro, incienso, sándalo). Así el aroma evoluciona sin saturar en diez minutos.",
+  "comparisonTable": {
+    "caption": "Proporciones recomendadas por estancia y momento (depósito 300 ml)",
+    "headers": [
+      "Objetivo / Estancia",
+      "Gotas Totales",
+      "Notas Dominantes",
+      "Sesión",
+      "Perfil Olfativo"
+    ],
+    "rows": [
+      [
+        "Despertar y energía",
+        "6 - 8 gotas",
+        "Pomelo, naranja dulce, menta",
+        "30 - 45 min",
+        "Cítrico chispeante"
+      ],
+      [
+        "Oficina y estudio",
+        "6 - 8 gotas",
+        "Romero cineol, limón, cedro",
+        "45 - 60 min",
+        "Herbal estimulante"
+      ],
+      [
+        "Cocina y aire cargado",
+        "8 - 10 gotas",
+        "Limón, árbol del té, eucalipto",
+        "30 min",
+        "Purificante balsámico"
+      ],
+      [
+        "Salón (efecto spa)",
+        "8 - 10 gotas",
+        "Bergamota, lemongrass, sándalo",
+        "60 min",
+        "Elegante y envolvente"
+      ],
+      [
+        "Dormitorio y descanso",
+        "5 - 7 gotas",
+        "Lavanda AEQT, manzanilla, incienso",
+        "30 min previos",
+        "Floral suave y cálido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lagunamoon Set 20",
+      "badge": "Mejor Estuche Inicial",
+      "bestFor": "Probar las 15 combinaciones con un solo lote económico de 20 aromas base",
+      "technology": "Aceites en frascos ámbar de 5 ml con gotero",
+      "coverageArea": "Depósitos de 100 a 500 ml",
+      "priceRange": "18 - 26 €/$",
+      "keySpecs": [
+        "20 frascos de 5 ml (lavanda, limón, menta, cedro)",
+        "Vidrio ámbar con protección UV",
+        "Cuentagotas calibrado"
+      ],
+      "pros": [
+        "Permite formular mezclas de salida, corazón y fondo por poco dinero",
+        "Gotero cómodo sin derrames"
+      ],
+      "cons": [
+        "Sin certificado quimiotipo AEQT en toda la gama",
+        "Frascos de 5 ml pequeños para uso intensivo"
+      ],
+      "analysis": "El Lagunamoon Set 20 funciona como banco de pruebas doméstico para aprender a equilibrar cítricos, herbales y maderas sin comprar veinte botes sueltos. Incluye lavanda, limón, menta, eucalipto, árbol del té, romero, bergamota, naranja dulce, cedro e incienso en vidrio ámbar. Para difusión ambiental en difusor ultrasónico rinde bien, aunque conviene reponer tus favoritos con grado AEQT.",
+      "queryES": "lagunamoon set 20 aceites esenciales difusor",
+      "queryUS": "lagunamoon essential oils set 20 pack"
+    },
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Referencia AEQT",
+      "bestFor": "Sinergias nocturnas y hogares que exigen quimiotipo botánico puro",
+      "technology": "Aceite esencial 100 % puro Lavandula angustifolia AEQT",
+      "coverageArea": "Salas de 15 a 40 m²",
+      "priceRange": "9 - 14 €/$",
+      "keySpecs": [
+        "Quimiotipo verificado (linalol y acetato de linalilo)",
+        "Destilación al vapor sin solventes",
+        "Frasco de 10 ml (~250 gotas)"
+      ],
+      "pros": [
+        "Aroma floral limpio sin el alcanfor picante del lavandín",
+        "Seguridad y pureza para el disco piezoeléctrico de 2,4 MHz"
+      ],
+      "cons": [
+        "Mayor coste por mililitro que lotes multipack genéricos",
+        "Venta individual por frasco"
+      ],
+      "analysis": "En recetas de dormitorio, la diferencia entre un lavandín comercial y Lavandula angustifolia quimiotipado AEQT es inmediata. Pranarôm certifica especie, órgano destilado y ausencia de ftalatos o rellenos grasos que engrasan el transductor ultrasónico, convirtiéndolo en base fiable para sinergias de descanso.",
+      "queryES": "pranarom aceite esencial lavanda aeqt",
+      "queryUS": "pranarom organic lavender essential oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-piramide-olfativa-proporcion-gotas",
+      "heading": "La regla 30-50-20: por qué fallan las mezclas al azar en el difusor",
+      "level": 2,
+      "paragraphs": [
+        "Verter cinco aceites sin criterio produce un olor confuso que desaparece en veinte minutos o satura la nariz. Cada sinergia debe ordenarse por velocidad de evaporación: notas de salida (cítricos y menta, muy volátiles), notas de corazón (florales y herbales) y notas de fondo (maderas y resinas que fijan la estela).",
+        "En un depósito estándar de 300 ml con disco de 2,4 MHz bastan entre 6 y 10 gotas totales. En equipos compactos de 100-150 ml reduce la dosis a la mitad."
+      ],
+      "bullets": [
+        "Salida (30 %): limón, pomelo, naranja dulce, bergamota, menta piperita.",
+        "Corazón (50 %): lavanda AEQT, romero cineol, geranio, eucalipto radiata, lemongrass.",
+        "Fondo (20 %): cedro del Atlas, incienso, pachulí, sándalo, vetiver."
+      ],
+      "callout": {
+        "label": "Regla de Dosificación",
+        "text": "En nebulizadores de aire frío sin agua (efecto Venturi), premezcla la receta multiplicada por tres en un frasco ámbar de 10 ml antes de enroscarlo al cabezal."
+      }
+    },
+    {
+      "id": "tabla-15-recetas-gota-a-gota-por-estancia",
+      "heading": "Las 15 recetas exactas gota a gota (base depósito de 300 ml)",
+      "level": 2,
+      "paragraphs": [
+        "Cada mezcla de esta tabla suma de 5 a 10 gotas calibradas para estancias de 15 a 30 m². Si tu salón supera 35 m², aumenta dos gotas sin duplicar especias ni resinas intensas como clavo o pachulí."
+      ],
+      "table": {
+        "caption": "15 sinergias equilibradas por estancia (base 300 ml)",
+        "headers": [
+          "Mezcla",
+          "Estancia",
+          "Gotas Exactas"
+        ],
+        "rows": [
+          [
+            "1. Mañana Cítrica",
+            "Despertar",
+            "4 naranja dulce + 3 pomelo + 1 menta"
+          ],
+          [
+            "2. Ducha de Bosque",
+            "Baño",
+            "3 pino silvestre + 3 eucalipto radiata + 2 limón"
+          ],
+          [
+            "3. Sol de Invierno",
+            "Mañana fría",
+            "4 mandarina + 2 incienso + 1 jengibre"
+          ],
+          [
+            "4. Enfoque Profundo",
+            "Oficina",
+            "3 romero cineol + 3 limón + 2 cedro"
+          ],
+          [
+            "5. Lectura Serena",
+            "Despacho",
+            "3 bergamota + 3 lavanda + 2 incienso"
+          ],
+          [
+            "6. Mente Despejada",
+            "Estudio",
+            "3 albahaca + 3 pomelo + 2 menta"
+          ],
+          [
+            "7. Cocina Neutra",
+            "Post-fritura",
+            "4 limón + 2 lemongrass + 2 árbol del té"
+          ],
+          [
+            "8. Aire Puro",
+            "Invierno",
+            "3 eucalipto radiata + 3 ravintsara + 2 limón"
+          ],
+          [
+            "9. Anti-Humedad",
+            "Recibidor",
+            "3 árbol del té + 3 cedro + 2 naranja"
+          ],
+          [
+            "10. Spa Balinés",
+            "Salón",
+            "3 lemongrass + 3 bergamota + 2 cedro + 1 ylang-ylang"
+          ],
+          [
+            "11. Hotel Boutique",
+            "Visitas",
+            "3 bergamota + 3 salvia + 2 sándalo"
+          ],
+          [
+            "12. Tarde de Lluvia",
+            "Salón cálido",
+            "4 naranja + 2 cedro + 1 canela hoja + 1 clavo"
+          ],
+          [
+            "13. Sueño Profundo",
+            "Dormitorio",
+            "4 lavanda AEQT + 2 manzanilla + 2 cedro"
+          ],
+          [
+            "14. Calma Nocturna",
+            "Descanso",
+            "3 petitgrain + 3 lavanda AEQT + 2 incienso"
+          ],
+          [
+            "15. Cuna Suave (+3 años)",
+            "Infantil",
+            "3 mandarina + 2 lavanda AEQT"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mezclas-energia-y-concentracion",
+      "heading": "Sinergias para despertar, trabajar y evitar la fatiga olfativa",
+      "level": 2,
+      "paragraphs": [
+        "Los monoterpenos cítricos (d-limoneno) combinados con 1,8-cineol (romero o eucalipto radiata) activan la atención matinal. Limita la menta a 1-2 gotas para no irritar los ojos.",
+        "Durante jornadas de teletrabajo, añadir cedro del Atlas o incienso estabiliza el limón y evita tener que rellenar el tanque cada hora."
+      ],
+      "bullets": [
+        "Evita romero o menta después de las 18:00 si tienes sueño ligero.",
+        "En despachos menores de 12 m², baja de 8 a 5 gotas totales."
+      ]
+    },
+    {
+      "id": "mezclas-efecto-spa-y-purificacion",
+      "heading": "Cómo lograr olor a spa, hotel boutique y neutralizar cocina",
+      "level": 2,
+      "paragraphs": [
+        "El clásico olor a spa combina lemongrass con bergamota y madera de cedro; basta una sola gota de ylang-ylang para redondear sin empalagar. En la cocina tras freír pescado, usa limón, lemongrass y árbol del té con diez minutos de ventana abierta en lugar de flores dulces."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-embarazo-mantenimiento",
+      "heading": "Precauciones IFRA con mascotas, asma y limpieza del transductor",
+      "level": 2,
+      "paragraphs": [
+        "Los gatos carecen de la enzima hepática glucuronil transferasa para procesar fenoles, cetonas y cítricos concentrados: nunca difundas árbol del té, clavo, canela ni menta en estancias cerradas con ellos. En perros, mantén siempre puerta abierta y dosis bajas.",
+        "Limpia el depósito semanalmente con agua tibia y vinagre blanco para retirar residuos de resinas espesas sobre la pastilla cerámica."
+      ],
+      "callout": {
+        "label": "Seguridad Respiratoria",
+        "text": "Con asma, migrañas olfativas o embarazo, limita la difusión a ciclos de 15-20 minutos bien ventilados."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas de dosificación y conservación",
+    "paragraphs": [
+      "Guarda los frascos ámbar cerrados lejos del sol y el calor: los cítricos se oxidan a los 12-18 meses. Si repites mucho una sinergia, prepara 30 gotas juntas en un gotero vacío de 5 ml."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas pongo si mi difusor es de 100 ml o 500 ml?",
+      "answer": "La tabla está calibrada para 300 ml. En depósitos de 100-150 ml usa la mitad (3-5 gotas); en tanques de 500 ml para salones de 35-45 m², sube a 10-12 gotas manteniendo proporciones."
+    },
+    {
+      "question": "¿Sirven estas mezclas para mikado de varillas o velas?",
+      "answer": "Para un mikado debes diluir un 15-20 % de la mezcla en solvente base vegetal neutra. Nunca añadas aceites esenciales sobre velas encendidas por riesgo de inflamación."
+    },
+    {
+      "question": "¿Por qué desaparece el aroma en treinta minutos?",
+      "answer": "Ocurre cuando solo usas notas de salida volátiles como naranja o limón. Añadir 1-2 gotas de fondo (cedro, incienso o sándalo) fija la mezcla."
+    },
+    {
+      "question": "¿Son seguras estas recetas si tengo perros o gatos?",
+      "answer": "Evita árbol del té, menta, clavo y canela con mascotas. Con perros puedes usar Sueño Profundo muy diluida (2-3 gotas) con puerta abierta; con gatos evita difundir cítricos o fenoles en su estancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "pranarom-mezcla-difusion-zen",
+    "air-wick-essential-mist"
+  ]
+}

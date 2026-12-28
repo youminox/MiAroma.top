@@ -1,0 +1,274 @@
+{
+  "id": 163,
+  "slug": "recambios-air-wick-essential-mist-packs",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "ambientadores-electricos",
+  "title": "Recambios Air Wick Essential Mist: Mejores Aromas y Packs Ahorro",
+  "metaDescription": "Comparamos todas las fragancias y packs de recambios Air Wick Essential Mist en Amazon (Lavanda, Lino, Canela, Peonía) y precio por mes.",
+  "primaryKeyword": "recambios air wick essential mist",
+  "secondaryKeywords": [
+    "repuestos air wick essential mist",
+    "mejor aroma essential mist",
+    "recambio air wick barato"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir recambios air wick essential mist en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Air Wick Essential Mist Lavanda",
+    "Air Wick Essential Mist Lino",
+    "Air Wick Essential Mist Pack 6",
+    "Botanica Essential Mist"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Frasco 20 ml con mecha por capilaridad para micro-nebulizador frío",
+    "coverage": "10 - 25 m² por difusor",
+    "estimatedMonthlyCost": "3,40 - 5,50 €/$ al mes comprando en packs ahorro",
+    "petSafety": "Precaución media: evitar espacios cerrados sin ventilación con gatos o aves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1417,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los recambios Air Wick Essential Mist (20 ml) cuestan entre 5,50 y 7 €/$ sueltos, bajando a 3,30-4,20 €/$ por botella al comprar el Pack de 6 en Amazon. Cada frasco dura hasta 45 días en nivel mínimo (ciclo 8h/16h). Los aromas más equilibrados son Brisa de Lino Blanco para baños y recibidores, Lavanda para dormitorios y Botanica Vetiver o Canela para salones pequeños.",
+  "comparisonTable": {
+    "caption": "Comparativa de aromas y packs ahorro de recambios Air Wick Essential Mist en Amazon",
+    "headers": [
+      "Recambio / Pack",
+      "Perfil olfativo",
+      "Duración (20 ml)",
+      "Precio por unidad",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Air Wick Essential Mist Lavanda",
+        "Floral herbal relajante",
+        "30 - 45 días",
+        "4,50 - 5,80 €/$",
+        "Dormitorios y vestidores"
+      ],
+      [
+        "Air Wick Essential Mist Lino",
+        "Algodón limpio y ozónico",
+        "28 - 45 días",
+        "4,40 - 5,50 €/$",
+        "Baños, aseos y entradas"
+      ],
+      [
+        "Air Wick Essential Mist Pack 6",
+        "Surtido (Peonía, Lavanda, Canela, Lino)",
+        "180 - 270 días",
+        "3,30 - 4,10 €/$",
+        "Máximo ahorro anual"
+      ],
+      [
+        "Botanica Essential Mist",
+        "Vetiver, piña, vainilla natural",
+        "28 - 42 días",
+        "4,80 - 6,20 €/$",
+        "Salones y despachos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Air Wick Essential Mist Lavanda",
+      "badge": "Favorito para Dormitorios",
+      "bestFor": "Dormitorios de 12-20 m², salas de lectura y baños de noche",
+      "technology": "Cartucho líquido 20 ml con mecha de fibra",
+      "coverageArea": "10 - 22 m²",
+      "priceRange": "9 - 13 €/$ (pack 2x 20 ml)",
+      "keySpecs": [
+        "Formato 20 ml universal",
+        "Lavanda silvestre suave",
+        "Hasta 45 días en nivel 1",
+        "Sin ftalatos ni propulsores"
+      ],
+      "pros": [
+        "Perfil floral equilibrado que no empalaga en cuartos cerrados",
+        "Buena persistencia incluso en el nivel más bajo",
+        "Fácil reposición en Amazon en dúos o tríos"
+      ],
+      "cons": [
+        "En nivel 3 dentro de baños mínimos resulta intenso",
+        "Menos eficaz frente a olores fuertes de cocina"
+      ],
+      "analysis": "El recambio Air Wick Essential Mist Lavanda y Relajación es uno de los más equilibrados para zonas de descanso. Evita las notas alcanforadas agresivas y mezcla un tono herbal suave con un matiz ligeramente atalcado que se dispersa ligero sin humedecer sábanas. En un dormitorio de 15 m² al nivel 1, cada frasco de 20 ml supera los 40 días gracias a la pausa nocturna de 16 horas, manteniendo un coste mensual próximo a 4 €/$ en packs dobles. También funciona muy bien en baños de cortesía donde se prefiere un ambiente sereno frente a los cítricos intensos.",
+      "queryES": "air wick essential mist recambio lavanda",
+      "queryUS": "air wick essential mist refill lavender"
+    },
+    {
+      "name": "Air Wick Essential Mist Lino",
+      "badge": "Mejor Para Baños y Entradas",
+      "bestFor": "Cuartos de baño, pasillos y recibidores con poca ventilación",
+      "technology": "Cartucho líquido 20 ml de bruma fría sin agua",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "9 - 12 €/$ (pack 2x 20 ml)",
+      "keySpecs": [
+        "Aroma Brisa de Lino Blanco",
+        "Sensación inmediata a limpio",
+        "Duración 28-45 días",
+        "Sin residuos en espejos"
+      ],
+      "pros": [
+        "Enmascara con naturalidad el olor a humedad de baño",
+        "No compite con perfumes personales al salir",
+        "Descuentos habituales en compra recurrente"
+      ],
+      "cons": [
+        "Acorde lineal al que la nariz se adapta antes",
+        "Discreto en salas mayores de 25 m² en nivel 1"
+      ],
+      "analysis": "Brisa de Lino Blanco (Fresh Linen) es la referencia más vendida de Essential Mist para zonas húmedas y entradas. Combina notas ozónicas, algodón limpio y un fondo floral blanco que transmite pulcritud al instante sin resultar dulzón ni artificial. En baños interiores sin ventana, donde los aerosoles clásicos dejan olor denso y los mikados pierden fuerza por el vapor de la ducha, una ráfaga fría cada 12 minutos en nivel 2 mantiene el aire fresco cuatro semanas reales. Comprado en packs múltiples ronda los 4,40 €/$ al mes, siendo la opción más práctica para uso diario.",
+      "queryES": "air wick essential mist recambio lino blanco",
+      "queryUS": "air wick essential mist refill linen"
+    },
+    {
+      "name": "Air Wick Essential Mist Pack 6",
+      "badge": "Ganador Ahorro por Mililitro",
+      "bestFor": "Casas con varios difusores o compra semestral inteligente",
+      "technology": "Multipack de 6 recambios originales de 20 ml (120 ml)",
+      "coverageArea": "10 - 25 m² por unidad",
+      "priceRange": "20 - 25 €/$ (pack de 6)",
+      "keySpecs": [
+        "6 frascos sellados de 20 ml",
+        "Variedades surtidas de temporada",
+        "Hasta 35 % de ahorro unitario",
+        "Larga conservación cerrado"
+      ],
+      "pros": [
+        "Reduce el gasto mensual por debajo de 3,50 €/$",
+        "Permite rotar fragancias y evitar fatiga olfativa",
+        "Menor embalaje y envío único"
+      ],
+      "cons": [
+        "Algún lote incluye aroma dulce (Canela) que no gusta a todos",
+        "Desembolso inicial de unos 22 €/$"
+      ],
+      "analysis": "Comprar recambios sueltos en supermercado es la vía más cara (hasta 7 €/$ por frasco). El Pack de 6 en Amazon baja cada botella a 3,30-4,10 €/$, cubriendo de 6 a 9 meses de aromatización en nivel bajo por poco más de 20 €/$. Además del ahorro, alternar un frasco floral (Peonía), uno limpio (Lino) y uno cálido (Manzana y Canela en invierno) evita que el olfato deje de percibir siempre la misma nota. Guarda los frascos cerrados en vertical dentro de un cajón fresco para mantener intactos sus aceites.",
+      "queryES": "air wick essential mist pack 6 recambios",
+      "queryUS": "air wick essential mist refill 6 pack"
+    },
+    {
+      "name": "Botanica Essential Mist",
+      "badge": "Mejor Gama Sofisticada",
+      "bestFor": "Salones pequeños, despachos y quienes evitan aromas sintéticos",
+      "technology": "Recambio 20 ml con ingredientes trazables sin colorantes",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "10 - 13 €/$ (pack 2x 20 ml)",
+      "keySpecs": [
+        "Vetiver, Vainilla o Piña natural",
+        "Sin ftalatos ni colorantes",
+        "100 % compatible con Essential Mist",
+        "Envase reciclable"
+      ],
+      "pros": [
+        "Composiciones cercanas a perfumería de hogar",
+        "Vetiver Caribeño aporta calidez elegante sin empalagar",
+        "Misma autonomía real de 30-42 días"
+      ],
+      "cons": [
+        "Entre 15 % y 25 % más caro que la línea clásica",
+        "Poca oferta en multipacks grandes de 6"
+      ],
+      "analysis": "La línea Botanica by Air Wick aporta un salto cualitativo claro frente a los olores convencionales. Sus botellas conservan exactamente el formato de 20 ml, mecha y anclaje mecánico, encajando en cualquier difusor Essential Mist. Destacan Vetiver Caribeño y Sándalo para despachos o salones acogedores, y Piña y Romero si prefieres un perfil fresco frutal poco artificial. Al evitar colorantes y utilizar aceites esenciales de origen trazable, ofrecen una estela más natural donde pasas muchas horas, manteniendo el gasto mensual en torno a 5 €/$ en intensidad media.",
+      "queryES": "botanica air wick essential mist recambio",
+      "queryUS": "air wick essential mist botanica refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "coste-real-por-frasco-y-mes",
+      "heading": "Precio real por mes: cuánto ahorras según el formato de pack",
+      "level": 2,
+      "paragraphs": [
+        "El coste por mililitro varía hasta un 45 % entre un frasco individual en tienda física y un multipack en Amazon. En nivel 1 (cada 17 min) rinde ~45 días; en nivel 2 (cada 12 min) ~30 días; en nivel 3 (cada 10 min) ~20 días."
+      ],
+      "bullets": [
+        "Frasco individual (6,50 €/$): 4,30 €/$ al mes en nivel 1 hasta 9,75 €/$ en nivel 3.",
+        "Pack de 3 (~13,50 €/$): baja a 3,00 - 4,50 €/$ mensuales.",
+        "Pack de 6 (~22,00 €/$): reduce el gasto a 2,45 - 3,65 €/$ al mes en nivel bajo-medio."
+      ]
+    },
+    {
+      "id": "guia-aromas-segun-estancia-hogar",
+      "heading": "Qué fragancia elegir según cada habitación (Lavanda, Lino, Canela, Peonía)",
+      "level": 2,
+      "paragraphs": [
+        "Las notas ozónicas y cítricas limpian rápido olores cerrados, mientras que las especiadas y amaderadas fijan mejor el ambiente:"
+      ],
+      "bullets": [
+        "Baños y aseos: Brisa de Lino Blanco, Eucalipto o Mandarina.",
+        "Dormitorios: Lavanda y Relajación o Vainilla y Flor de Cerezo en nivel 1.",
+        "Salones y recibidores: Peonía y Jazmín en verano; Canela y Manzana o Botanica Vetiver en invierno."
+      ]
+    },
+    {
+      "id": "por-que-no-rellenar-recambios-aceites-puros",
+      "heading": "Por qué no debes rellenar los frascos vacíos con agua ni aceites caseros",
+      "level": 2,
+      "paragraphs": [
+        "El cabezal del Essential Mist usa una placa metálica microperforada que vibra en contacto directo con la mecha. El agua del grifo deposita cal en los microorificios en 48 horas y los aceites esenciales puros resultan demasiado espesos, obstruyendo la mecha hasta recalentar el disco piezoeléctrico."
+      ],
+      "callout": {
+        "label": "Compatibilidad Cruzada",
+        "text": "Los recambios de enchufe líquido térmico (Air Wick Plug-in o Ambi Pur 3Volution) NO sirven en el Essential Mist: ni encaja el cuello ni su fórmula atomiza en frío."
+      }
+    },
+    {
+      "id": "trucos-conservacion-mantenimiento-mecha",
+      "heading": "Cómo conservar los packs ahorro y evitar obstrucciones al cambiar frasco",
+      "level": 2,
+      "paragraphs": [
+        "Guarda los frascos sin abrir en vertical dentro de un armario fresco bajo 25 °C para proteger las notas cítricas. Al cambiar de botella, pasa un bastoncillo seco por la salida superior del difusor para limpiar restos oleosos antes de encajar el nuevo recambio."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-ifra-ventilacion",
+      "heading": "Seguridad con perros, gatos y personas sensibles en habitaciones pequeñas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cumplen los estándares IFRA domésticos, en aseos diminutos bajo 5 m² sin ventana usa siempre el nivel 1. Si hay gatos o aves en casa, evita usarlos en cuartos cerrados sin salida libre, ya que los felinos metabolizan mal ciertos terpenos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Para estrenar el equipo o cubrir una sola estancia, empieza con un pack de 2 unidades de Lino Blanco (baño) o Lavanda (dormitorio) en nivel 1 o 2.",
+      "Si ya usas el difusor todo el año, el Pack de 6 es la compra más rentable en Amazon (< 4 €/$ al mes) y permite rotar aromas; elige Botanica cuando busques matices naturales más refinados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los recambios Botanica by Air Wick sirven en el difusor Essential Mist normal?",
+      "answer": "Sí, son 100 % compatibles. Ambas gamas usan el mismo frasco de vidrio de 20 ml, la misma mecha vertical y idéntico encaje en la base del aparato."
+    },
+    {
+      "question": "¿Por qué noto menos olor con un recambio a partir de la tercera semana?",
+      "answer": "Suele deberse a fatiga olfativa por acostumbrarse al mismo perfume o polvo acumulado en la rejilla superior. Limpia la boquilla en seco y alterna aromas cada mes."
+    },
+    {
+      "question": "¿Caducan los recambios Air Wick si compro un pack de 6 unidades?",
+      "answer": "Bien cerrados en su caja, en vertical y lejos de luz solar o radiadores, mantienen intacta su estabilidad aromática entre 2 y 3 años."
+    },
+    {
+      "question": "¿Qué aroma de Essential Mist proyecta más fuerza en 20 m²?",
+      "answer": "Las referencias especiadas y florales intensas como Canela y Manzana Crujiente o Peonía y Jazmín se perciben con mayor potencia que Lino Blanco o Lavanda."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "compatibilidad-recambios-entre-marcas-ambientadores",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": 209,
+  "slug": "packs-regalo-aceites-esenciales-aromaterapia",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "aceites-y-fragancias",
+  "title": "Mejores Packs Regalo de Aceites Esenciales y Aromaterapia",
+  "metaDescription": "Comparamos cofres y sets de 6 a 30 aceites en Amazon (Lagunamoon, Mayjam, Esslux, Plant Therapy y Pranarôm) para regalar con acierto.",
+  "primaryKeyword": "packs regalo aceites esenciales",
+  "secondaryKeywords": [
+    "kit aceites esenciales regalo",
+    "set aromaterapia amazon",
+    "caja aceites esenciales"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir packs regalo aceites esenciales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Lagunamoon Set 20",
+    "Esslux Set 10",
+    "Plant Therapy Top 6",
+    "Pranarôm Cofre Difusión"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aceites aromáticos de regalo vs Aceites esenciales AEQT / GC-MS",
+    "coverage": "15 - 50 m² según difusor compatible",
+    "estimatedMonthlyCost": "3 - 12 €/$ prorrateado según tamaño del estuche",
+    "petSafety": "Separar mezclas sintéticas y vigilar fenoles/cetonas cerca de gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1570,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al regalar un pack de aceites esenciales conviene distinguir entre cofres decorativos económicos (como Lagunamoon, Mayjam o Esslux), pensados para aromatizar en difusores ultrasónicos con agua, y estuches botánicos 100 % puros verificados por cromatografía GC-MS (como Plant Therapy Top 6 o Pranarôm Cofre Difusión), aptos también para nebulizadores sin agua. Acierta eligiendo la pureza real según el equipo y las expectativas del destinatario.",
+  "comparisonTable": {
+    "caption": "Comparativa de packs regalo de aceites esenciales en Amazon",
+    "headers": [
+      "Pack / Cofre",
+      "Contenido",
+      "Grado / Pureza",
+      "Equipos Aptos",
+      "Perfil de Regalo"
+    ],
+    "rows": [
+      [
+        "Lagunamoon Set 20",
+        "20 x 5 ml (100 ml)",
+        "Aromático decorativo",
+        "Ultrasónico con agua",
+        "Regalo vistoso económico"
+      ],
+      [
+        "Esslux Set 10",
+        "10 x 10 ml (100 ml)",
+        "Perfumería de hogar",
+        "Ultrasónico / quemador",
+        "Equilibrio formato 10 ml"
+      ],
+      [
+        "Plant Therapy Top 6",
+        "6 x 10 ml (60 ml)",
+        "100 % puro GC-MS",
+        "Ultrasónico y Venturi",
+        "Aromaterapia auténtica"
+      ],
+      [
+        "Pranarôm Cofre Difusión",
+        "3–6 x 10 ml BIO",
+        "AEQT quimiotipado",
+        "Nebulizador y ultrasónico",
+        "Regalo farmacia premium"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lagunamoon Set 20",
+      "badge": "Más Vendido Económico",
+      "bestFor": "Quien estrena un difusor ultrasónico básico y quiere probar 20 aromas",
+      "technology": "Aceites aromáticos para difusión en agua",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "15 - 24 €/$",
+      "keySpecs": [
+        "20 frascos ámbar de 5 ml",
+        "Notas clásicas y dulces (jazmín, vainilla)",
+        "Caja regalo con guía de aromas",
+        "Coste muy bajo por botella"
+      ],
+      "pros": [
+        "Presentación vistosa para regalar",
+        "Gran variedad para descubrir gustos",
+        "Apto para ultrasónicos con buena limpieza"
+      ],
+      "cons": [
+        "Sin analíticas GC-MS ni quimiotipo",
+        "Notas florales caras son reconstruidas"
+      ],
+      "analysis": "El Lagunamoon Set 20 lidera las listas de regalos en Amazon por su caja compartimentada y su precio contenido: 20 botellitas de vidrio ámbar de 5 ml que abarcan lavanda, menta, sándalo, jazmín o té verde. Igual que su competidor directo Mayjam, cumple bien en difusores ultrasónicos domésticos con agua, cerámica fría o fabricación de velas artesanales, pero conviene ser transparente sobre su categoría técnica. Extraer aceite esencial puro de jazmín o rosa cuesta decenas de euros por apenas dos mililitros, de manera que en un cofre de 20 euros esas notas responden a reconstrucciones aromáticas sintéticas o diluidas en portadores. Por ese motivo recomendamos usarlo únicamente en cubetas con agua que se limpien cada semana con alcohol isopropílico o vinagre diluido, evitando introducirlo en nebulizadores de cristal Venturi donde los residuos densos podrían obstruir el capilar.",
+      "queryES": "lagunamoon set 20 aceites esenciales regalo",
+      "queryUS": "lagunamoon essential oils set 20 pack gift"
+    },
+    {
+      "name": "Esslux Set 10",
+      "badge": "Mejor Formato 10 ml",
+      "bestFor": "Regalos prácticos que priorizan botellas de 10 ml con mayor duración",
+      "technology": "Aceites y fragancias de ambiente en 10 ml",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "14 - 22 €/$",
+      "keySpecs": [
+        "10 botellas ámbar de 10 ml (100 ml)",
+        "Selección básica sin rellenos raros",
+        "Goteros integrados precisos",
+        "Caja rígida de presentación"
+      ],
+      "pros": [
+        "Frascos de 10 ml mucho más duraderos",
+        "Buena intensidad con 5 a 7 gotas",
+        "Gran relación volumen-precio"
+      ],
+      "cons": [
+        "Falta trazabilidad de lote GC-MS",
+        "Mayor residuo si se usa en Venturi"
+      ],
+      "analysis": "Esslux Set 10 ofrece una propuesta más práctica que los estuches masivos de 20 o 30 botellitas diminutas: mantiene los mismos 100 ml totales, pero repartidos en 10 frascos estándar de 10 ml que no se agotan tras un par de semanas de pruebas. La selección incluye los aromas de mayor rotación doméstica —lavanda, naranja dulce, eucalipto, limoncillo, menta e incienso— evitando mezclas excéntricas que terminan olvidadas al fondo del cajón. En difusores ultrasónicos de 300 a 500 ml ofrece una proyección notable en salones de hasta 30 m², aunque exige lavar periódicamente el transductor piezoeléctrico de 2.4 MHz para retirar restos cítricos o resinosos adheridos. Frente a Mayjam o Lagunamoon, resulta más cómodo y rentable para el uso cotidiano en casa, manteniendo su límite claro en la ambientación decorativa de interiores y nunca para aplicación cutánea directa ni usos terapéuticos.",
+      "queryES": "esslux set 10 aceites esenciales 10ml",
+      "queryUS": "esslux essential oils gift set 10 pack 10ml"
+    },
+    {
+      "name": "Plant Therapy Top 6",
+      "badge": "Ganador Calidad-Precio Puro",
+      "bestFor": "Hogares exigentes, familias y usuarios de nebulizadores sin agua",
+      "technology": "Aceites esenciales 100 % puros con reporte GC-MS",
+      "coverageArea": "20 - 50 m²",
+      "priceRange": "28 - 42 €/$",
+      "keySpecs": [
+        "6 frascos de 10 ml esenciales básicos",
+        "Informes GC-MS públicos por lote",
+        "Nombre botánico y origen declarados",
+        "Apto para nebulización en frío sin agua"
+      ],
+      "pros": [
+        "Pureza real auditada sin adulterantes",
+        "Aroma botánico nítido sin rastro sintético",
+        "Etiquetado transparente de seguridad"
+      ],
+      "cons": [
+        "Menos vistoso en número de botes",
+        "Coste por ml acorde a destilación real"
+      ],
+      "analysis": "El Plant Therapy Top 6 marca la diferencia real entre un set de ambientación económico y la aromaterapia botánica verificada. Cada una de sus seis botellas de 10 ml lleva un código de lote vinculado a análisis independientes de cromatografía de gases y espectrometría de masas (GC-MS), confirmando la ausencia de alcoholes añadidos, aceites portadores baratos o fragancias sintéticas ocultas. Reúne los seis pilares imprescindibles del hogar: lavanda verdadera, limón prensado en frío, naranja dulce, eucalipto globulus, menta piperita y árbol del té. Esa pureza íntegra permite emplearlo sin restricciones tanto en difusores ultrasónicos como en nebulizadores Venturi de vidrio sin miedo a taponar inyectores, ofreciendo además información fiable y transparente sobre edades seguras de difusión en familia. Es el regalo más honesto y versátil cuando buscas calidad botánica real, aroma natural nítido y tranquilidad técnica.",
+      "queryES": "plant therapy top 6 aceites esenciales puros",
+      "queryUS": "plant therapy top 6 organic essential oil set"
+    },
+    {
+      "name": "Pranarôm Cofre Difusión",
+      "badge": "Referencia Botánica Europea",
+      "bestFor": "Amantes de la farmacia natural y sinergias listas para nebulizar",
+      "technology": "Aceites esenciales quimiotipados AEQT y BIO",
+      "coverageArea": "20 - 60 m²",
+      "priceRange": "22 - 36 €/$",
+      "keySpecs": [
+        "3 a 6 frascos de 10 ml en sinergia",
+        "Certificación AEQT y agricultura ecológica",
+        "Fórmulas Zen, Citronela o Eucaliptus",
+        "Compatible con todo difusor de frío"
+      ],
+      "pros": [
+        "Estándar farmacéutico líder en Europa",
+        "Sinergias equilibradas listas para gotear",
+        "Presentación cuidada sin plásticos excesivos"
+      ],
+      "cons": [
+        "Menor volumen total frente a sets baratos",
+        "Ediciones especiales sujetas a temporada"
+      ],
+      "analysis": "El Cofre de Difusión de Pranarôm es la elección más segura cuando regalas a alguien que compra aromaterapia de farmacia o utiliza un nebulizador profesional sin agua. Lejos de los paquetes genéricos con nombres ambiguos, Pranarôm diseña sinergias certificadas AEQT y ecológicas —como Zen, Citrus o Fuerza— combinando notas de salida, corazón y fondo para que el aroma evolucione de forma natural y equilibrada en la sala. Al carecer por completo de dipropilenglicol, solubilizantes sintéticos y aceites grasos, vaporiza limpio tanto en ultrasonidos de 2.4 MHz como en nebulizadores de cristal soplado por efecto Venturi sin dejar residuos pegajosos. Aunque incluye menos botellitas que un set económico de 20 piezas, la riqueza aromática y la persistencia limpia de apenas tres o cuatro gotas puras superan con creces el rendimiento real de cualquier mezcla de bajo coste.",
+      "queryES": "pranarom cofre difusion aceites esenciales bio",
+      "queryUS": "pranarom essential oil diffusion gift box"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-packs-baratos-vs-puros",
+      "heading": "Por qué un pack de 20 aceites vale 18 € y uno de 6 supera los 30 €",
+      "level": 2,
+      "paragraphs": [
+        "Destilar 10 ml de lavanda verdadera exige unos 1,5 kg de flor; en plantas como rosa o jazmín, 5 ml puros superan los 50 €. Cuando un estuche de Amazon (Lagunamoon, Mayjam, Esslux) incluye 20 aromas florales y dulces por menos de 20 €, ofrece fragancias reconstruidas o diluidas para perfumar en agua, no aceites puros AEQT."
+      ],
+      "callout": {
+        "label": "Regla del Precio",
+        "text": "Si todos los frascos de un cofre gigante de 18 € cuestan lo mismo sin importar si son naranja o jazmín, estás ante perfumería decorativa para agua o velas."
+      }
+    },
+    {
+      "id": "que-aromas-debe-incluir-un-buen-kit",
+      "heading": "Los 5 aromas esenciales de un buen kit de regalo",
+      "level": 2,
+      "paragraphs": [
+        "Conviene priorizar 6 aceites versátiles frente a 20 frascos dulces artificiales:"
+      ],
+      "bullets": [
+        "Lavanda (Lavandula angustifolia) para descanso nocturno.",
+        "Naranja dulce o limón prensado para refrescar cocinas.",
+        "Eucalipto o menta para despejar despachos.",
+        "Árbol del té para baños húmedos y limpieza ambiental.",
+        "Cedro o incienso como nota de fondo cálida."
+      ]
+    },
+    {
+      "id": "compatibilidad-segun-el-difusor-del-destinatario",
+      "heading": "Compatibilidad según el difusor de quien recibe el regalo",
+      "level": 2,
+      "paragraphs": [
+        "Los difusores ultrasónicos con agua toleran tanto cofres económicos como aceites puros limpiando la cubeta cada semana. En cambio, para nebulizadores sin agua de vidrio (efecto Venturi) o portátiles USB-C, regala exclusivamente aceites puros verificados como Plant Therapy o Pranarôm para evitar atascos."
+      ]
+    },
+    {
+      "id": "caducidad-vidrio-ambar-y-conservacion",
+      "heading": "Vidrio ámbar y conservación real del estuche",
+      "level": 2,
+      "paragraphs": [
+        "Exige siempre frascos de vidrio oscuro (ámbar o azul cobalto) frente a botellas transparentes o plásticas que degradan los terpenos. Los cítricos prensados duran 12 a 18 meses abiertos; lavanda, maderas y mentas aguantan entre 3 y 5 años bien cerrados."
+      ]
+    },
+    {
+      "id": "seguridad-ninos-y-mascotas-al-regalar",
+      "heading": "Seguridad con gatos, perros y niños pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Los gatos carecen de glucuronil transferasa hepática para metabolizar fenoles y terpenos presentes en árbol del té, eucalipto, clavo o menta. Tanto con packs puros como económicos, evita difundir en cuartos cerrados con gatos y mantén los frascos lejos de niños."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Para presupuestos de 15-22 €/$ y usuarios de difusores ultrasónicos cotidianos, Esslux Set 10 (por el tamaño útil de 10 ml) o Lagunamoon Set 20 (por su surtido colorido) brindan buen rendimiento decorativo por pocos céntimos al día.",
+      "Si el destinatario valora la pureza botánica certificada, tiene sensibilidad a perfumes sintéticos o posee un nebulizador sin agua de 20 a 60 m², apuesta sin dudar por Plant Therapy Top 6 o Pranarôm Cofre Difusión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué diferencia hay entre Lagunamoon, Mayjam y Esslux?",
+      "answer": "Los tres compiten en el segmento de sets decorativos económicos. Lagunamoon destaca por cofres muy variados de 5 ml, Esslux prioriza frascos más prácticos de 10 ml y Mayjam ofrece formatos intermedios centrados en aromas populares de hogar."
+    },
+    {
+      "question": "¿Sirven los aceites de un pack económico para aplicar en la piel?",
+      "answer": "No es recomendable sin analítica GC-MS ni quimiotipo AEQT, ya que pueden contener solventes o fragancias sintéticas no testadas para uso tópico. Limítalos a difusión ambiental en agua."
+    },
+    {
+      "question": "¿Cuánto dura un set de 6 frascos de 10 ml?",
+      "answer": "Un bote de 10 ml contiene unas 200-250 gotas. Aplicando 6 gotas diarias en un difusor ultrasónico, cada frasco supera el mes y un set de 60 ml cubre de 6 a 8 meses."
+    },
+    {
+      "question": "¿Qué pack regalar a alguien sensible a olores artificiales?",
+      "answer": "Evita los mega-packs económicos con notas florales sintéticas y elige un estuche 100 % puro con trazabilidad como Plant Therapy Top 6 o Pranarôm Bio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "aceite-esencial-de-arbol-de-te-usos-en-difusor",
+    "air-wick-essential-mist"
+  ]
+}

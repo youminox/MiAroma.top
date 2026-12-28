@@ -1,0 +1,223 @@
+{
+  "id": 270,
+  "slug": "como-aromatizar-recibidor-primera-impresion-hogar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Cómo Aromatizar el Recibidor: La Primera Impresión Olfativa de Tu Casa",
+  "metaDescription": "Qué tecnologías funcionan en entradas sin enchufe, qué notas transmiten limpieza al abrir la puerta y cómo evitar que se escape el aroma.",
+  "primaryKeyword": "aromatizar recibidor entrada casa",
+  "secondaryKeywords": [
+    "mejor olor entrada casa",
+    "ambientador recibidor sin enchufe",
+    "aroma bienvenida hogar"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizar recibidor entrada casa\" en español.",
+  "amazonBrandsModels": [
+    "Air Wick Essential Mist",
+    "Rituals The Ritual of Mehr"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Mikado de fibra, micro-nebulización a pilas o cerámica pasiva",
+    "coverage": "4 - 15 m² con alta renovación de aire",
+    "estimatedMonthlyCost": "4 - 12 €/$ según ventilación y apertura de puerta",
+    "petSafety": "Colocar a altura media-alta lejos del zapatero y paso de mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-12",
+  "publishedAt": "2027-04-12",
+  "updatedAt": "2027-04-12",
+  "readTime": "5 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El recibidor carece casi siempre de enchufes libres y sufre corrientes al abrir la puerta. Las soluciones más eficaces son un mikado con varillas de fibra sintética (150-250 ml) o un difusor autónomo a pilas de micro-nebulización en frío. Colócalo entre 1.10 y 1.50 metros de altura —separado de la puerta y del zapatero— y prioriza notas limpias de té blanco, bergamota, flor de naranjo o cedro ligero.",
+  "comparisonTable": {
+    "caption": "Sistemas recomendados para aromatizar la entrada según enchufe y corrientes",
+    "headers": [
+      "Sistema",
+      "Enchufe",
+      "Resistencia a corrientes",
+      "Duración típica",
+      "Mejor ubicación"
+    ],
+    "rows": [
+      [
+        "Mikado varillas de fibra",
+        "No",
+        "Media (el tiro acelera el gasto)",
+        "200 ml: 6-10 semanas",
+        "Consola a 1.5-2 m de la puerta"
+      ],
+      [
+        "Micro-nebulizador a pilas",
+        "No (3x AA)",
+        "Alta (ráfagas programadas)",
+        "20 ml: 30-45 días",
+        "Balda alta (1.2-1.6 m)"
+      ],
+      [
+        "Eléctrico de enchufe",
+        "Sí (220V)",
+        "Alta (evaporación continua)",
+        "20 ml: 30-60 días",
+        "Toma baja protegida"
+      ],
+      [
+        "Ultrasónico con agua",
+        "Sí (220V/USB)",
+        "Baja (la corriente desvía bruma)",
+        "Rellenado diario",
+        "Solo entradas amplias"
+      ],
+      [
+        "Carbón activo / Cedro",
+        "No",
+        "Estático",
+        "60 días",
+        "Interior del zapatero"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Air Wick Essential Mist",
+      "badge": "Mejor Sin Enchufe con Ráfagas",
+      "bestFor": "Recibidores de 5-18 m² sin enchufe donde un mikado se diluye",
+      "technology": "Micro-nebulización fría a pilas (ciclo 8h ON / 16h OFF)",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "3 pilas AA sin cables",
+        "Recambios de 20 ml sin agua",
+        "3 niveles de frecuencia",
+        "Ciclo diario automático"
+      ],
+      "pros": [
+        "Sin enchufe ni rellenado diario de agua",
+        "Al descansar 16 horas, el frasco rinde hasta 45 días sin gastarse de noche",
+        "La ráfaga fría mantiene presencia pese a abrir la puerta"
+      ],
+      "cons": [
+        "Exige recambios propietarios de la marca",
+        "Estética sencilla conviene ocultarla tras decoración"
+      ],
+      "analysis": "El Air Wick Essential Mist resuelve entradas sin toma de corriente ni espacio para cables. Su ciclo de 8 horas activas y 16 de reposo permite encenderlo a la hora en que suele llegar la familia, evitando malgastar recambio de madrugada y manteniendo ráfagas limpias.",
+      "queryES": "air wick essential mist difusor recambio",
+      "queryUS": "air wick essential mist diffuser starter kit"
+    },
+    {
+      "name": "Rituals The Ritual of Mehr",
+      "badge": "Mejor Mikado Decorativo de Bienvenida",
+      "bestFor": "Consolas de entrada buscando aroma cítrico amaderado constante",
+      "technology": "Evaporación pasiva con varillas de fibra (250 ml)",
+      "coverageArea": "8 - 18 m²",
+      "priceRange": "26 - 35 €/$",
+      "keySpecs": [
+        "Frasco de vidrio 250 ml",
+        "Varillas de fibra alta capilaridad",
+        "Naranja dulce y madera de cedro",
+        "Recargas eco-refill disponibles"
+      ],
+      "pros": [
+        "Diseño elegante para quedar a la vista sobre la consola",
+        "Acorde de naranja dulce y cedro que transmite limpieza inmediata",
+        "Frasco recargable con botellas de ahorro"
+      ],
+      "cons": [
+        "El sol directo o tiro del rellano acelera su evaporación",
+        "Inversión inicial mayor que opciones de supermercado"
+      ],
+      "analysis": "The Ritual of Mehr ofrece uno de los perfiles olfativos más acertados para el umbral del hogar: une la luminosidad limpia de la naranja dulce con un fondo seco de cedro que evita empalagar. En formato de 250 ml con varillas de fibra alcanza dos a tres meses sin voltear a diario.",
+      "queryES": "rituals the ritual of mehr barritas aromaticas 250 ml",
+      "queryUS": "rituals the ritual of mehr fragrance sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-recibidor-tiro-y-zapateros",
+      "heading": "Por qué falla el aroma en el recibidor: corrientes de tiro y zapateros",
+      "level": 2,
+      "paragraphs": [
+        "Un recibidor de 5 a 12 m² renueva su aire cada vez que se abre la puerta principal. Si colocas el difusor pegado al marco, el tiro barre la fragancia en segundos hacia el pasillo o el rellano.",
+        "Además, el calzado húmedo en el zapatero y los abrigos compiten con el perfume. Neutraliza primero el interior del mueble zapatero con carbón activo o bloques de cedro antes de aromatizar el aire exterior."
+      ]
+    },
+    {
+      "id": "altura-y-ubicacion-sin-enchufes",
+      "heading": "Altura ideal de colocación y soluciones reales cuando no hay enchufe",
+      "level": 2,
+      "paragraphs": [
+        "La altura óptima en una entrada está entre 1.10 y 1.50 metros (consola, balda flotante o repisa), justo en la zona respiratoria al llegar a casa y lejos del suelo o de los techos altos.",
+        "Sin enchufes disponibles, elige un mikado con varillas de fibra sintética (capilaridad superior al ratán y menos atascos) o un micro-nebulizador a pilas que dispare ráfagas solo en tus horas activas."
+      ],
+      "callout": {
+        "label": "Regla de Varillas",
+        "text": "En recibidores menores de 6 m², empieza poniendo solo 4 o 5 varillas de fibra en el mikado; añade más tras 48 horas únicamente si necesitas mayor proyección, ahorrando hasta un 35 % de líquido."
+      }
+    },
+    {
+      "id": "familias-olfativas-para-primera-impresion",
+      "heading": "Familias olfativas que transmiten limpieza y acogida al abrir la puerta",
+      "level": 2,
+      "paragraphs": [
+        "El umbral pide notas frescas de transición y no perfumes dulces densos como vainilla o pachulí. Un visitante tarda tres segundos en asociar el primer aroma con el orden y la limpieza de la vivienda."
+      ],
+      "bullets": [
+        "Cítrico-limpio (bergamota, té blanco, verbena): ideal para pisos luminosos.",
+        "Floral-jabonoso suave (flor de naranjo, algodón, lino): sensación de ropa limpia.",
+        "Amaderado seco (cedro, higuera, vetiver): encaja en entradas con maderas oscuras."
+      ]
+    },
+    {
+      "id": "como-evitar-que-el-aroma-choque-con-el-salon",
+      "heading": "Coherencia olfativa entre el recibidor, el pasillo y el salón",
+      "level": 2,
+      "paragraphs": [
+        "Si la entrada abre directamente hacia el salón sin puertas, evita oponer un aroma marino punzante frente a canela o ámbar a pocos metros. Usa notas puente compatibles —por ejemplo té blanco y bergamota en la entrada junto a cedro y lavanda en el salón— para lograr una transición suave."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-control-de-gasto-en-la-entrada",
+      "heading": "Mantenimiento del aroma sin saturar ni malgastar recambios",
+      "level": 2,
+      "paragraphs": [
+        "No voltees las varillas del mikado cada dos días o reducirás su vida de 10 semanas a 3: gíralas cada 10 o 14 días, o antes de recibir visitas. Si usas piedras cerámicas porosas en un recibidor diminuto, añade 3-4 gotas cada 4 días y limpia el polvo superficial mensualmente."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para elegir tu sistema de bienvenida",
+    "paragraphs": [
+      "Para recibidores con consola sin enchufe, un mikado de fibra de 200-250 ml en notas limpias ofrece estética y cero cables. Si la puerta tiene mucho tránsito o hay mascotas, un micro-nebulizador a pilas en balda alta dosifica mejor sin malgastar de noche, siempre apoyado con carbón activo dentro del zapatero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura realmente un mikado en el recibidor?",
+      "answer": "Un frasco de 200 a 250 ml con varillas de fibra dura entre 6 y 10 semanas. Si recibe corrientes frecuentes de la puerta o sol directo, puede consumirse en 4 o 5 semanas."
+    },
+    {
+      "question": "¿Qué aroma da mejor impresión al entrar en una casa?",
+      "answer": "Notas luminosas y limpias como té blanco, bergamota, flor de naranjo, lino fresco o naranja dulce con cedro transmiten higiene y amplitud sin saturar."
+    },
+    {
+      "question": "¿Conviene poner un difusor ultrasónico con agua en la entrada?",
+      "answer": "Suele ser poco práctico porque exige enchufe libre, rellenado frecuente y encendido manual. Salvo recibidores amplios con toma junto a la consola, funcionan mejor los mikados de fibra o nebulizadores a pilas."
+    },
+    {
+      "question": "¿Cómo evitar que la entrada huela a zapatos antes de perfumar?",
+      "answer": "Coloca bolsitas de carbón activo o bloques de cedro rojo dentro del zapatero y deja airear unos minutos el calzado húmedo antes de guardarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromatizar-pisos-pequenos-y-estudios-sin-mezclar-olores",
+    "air-wick-essential-mist"
+  ]
+}

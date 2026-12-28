@@ -1,0 +1,240 @@
+{
+  "id": 225,
+  "slug": "asakuki-smart-wifi-500ml",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Asakuki Smart Wi-Fi 500 ml: Análisis con Alexa y Google Home",
+  "metaDescription": "Review completa del Asakuki Smart Wi-Fi compatible con app Tuya y comandos de voz. Programación horaria, estabilidad Wi-Fi y comparativa.",
+  "primaryKeyword": "asakuki smart wifi 500ml",
+  "secondaryKeywords": [
+    "asakuki wifi opiniones",
+    "difusor compatible alexa",
+    "asakuki smart app"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir asakuki smart wifi 500ml en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Asakuki Smart WiFi 500ml",
+    "Cecotec PureAroma 550 Connected",
+    "Pura 4 Smart"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz con Wi-Fi 2,4 GHz (Tuya / Alexa / Google)",
+    "coverage": "20 - 40 m²",
+    "estimatedMonthlyCost": "8 - 15 €/$ en aceites esenciales puros",
+    "petSafety": "Apto con aceites seguros y horarios ventilados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1368,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Asakuki Smart Wi-Fi 500 ml es un difusor ultrasónico (2,4 MHz) sin BPA controlable desde la app Tuya Smart / Smart Life y por voz con Amazon Alexa y Google Home. Cubre estancias de 20 a 40 m² con 10 a 16 horas de bruma fría silenciosa (~24 dB) y programación horaria semanal sin depender de cartuchos propietarios, siempre que cuentes con red Wi-Fi de 2,4 GHz.",
+  "comparisonTable": {
+    "caption": "Comparativa de difusores Wi-Fi: Asakuki Smart WiFi 500ml frente a sus rivales",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Asakuki Smart WiFi 500ml",
+        "Ultrasónico 2,4 MHz + Tuya/Alexa",
+        "20 - 40 m²",
+        "500 ml; 10-16 h; aceites libres",
+        "Domótica por voz sin recambios"
+      ],
+      [
+        "Cecotec PureAroma 550 Connected",
+        "Ultrasónico 2,4 MHz + App Cecotec",
+        "20 - 30 m²",
+        "500 ml; hasta 12 h; timer 1/3/6 h",
+        "Estética madera o piedra mate"
+      ],
+      [
+        "Pura 4 Smart",
+        "Calor controlado + App Pura RFID",
+        "25 - 50 m²",
+        "2 viales cerrados; 3-6 semanas",
+        "Cero rellenado diario de agua"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki Smart WiFi 500ml",
+      "badge": "Ganador Calidad-Precio Domótica",
+      "bestFor": "Salones, dormitorios y despachos de 20-40 m² con Alexa o Google Home",
+      "technology": "Transductor ultrasónico 2,4 MHz con Wi-Fi 2,4 GHz",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "32 - 46 €/$",
+      "keySpecs": [
+        "Depósito PP libre de BPA de 500 ml",
+        "App Tuya / Smart Life + Alexa y Google",
+        "2 niveles de niebla + 7 colores LED",
+        "Ruido ~24 dB y corte sin agua"
+      ],
+      "pros": [
+        "Integra rutinas abiertas con Smart Life, Alexa y Google",
+        "Usa cualquier aceite esencial puro sin cartuchos cerrados",
+        "Hasta 16 h de autonomía en caudal bajo y fácil limpieza"
+      ],
+      "cons": [
+        "Solo empareja en redes Wi-Fi de 2,4 GHz",
+        "Exige rellenar agua y gotas manualmente cada 1-2 días",
+        "Pitido breve al cambiar modos desde la app"
+      ],
+      "analysis": "El Asakuki Smart WiFi 500ml lleva el clásico depósito fiable de medio litro al ecosistema abierto Tuya / Smart Life. En lugar de quedar encerrado en una aplicación aislada, permite enlazar el difusor en rutinas de Amazon Alexa o Google Home para encender la bruma 30 minutos antes de llegar a casa o apagar niebla y LED con el comando «buenas noches». Su transductor piezoeléctrico de 2,4 MHz trabaja a unos 23-25 dB y proyecta bien en salas de 20 a 40 m² gracias a su chimenea superior recta. La cubeta ancha en polipropileno sin BPA facilita quitar la cal en segundos y mantiene el gasto mensual entre 8 y 15 €/$ en aceites esenciales puros sin depender de cartuchos propietarios.",
+      "queryES": "asakuki smart wifi 500ml difusor alexa",
+      "queryUS": "asakuki smart wifi essential oil diffuser 500ml"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Alternativa Estética en España",
+      "bestFor": "Salones de 20-30 m² que buscan acabados madera o piedra",
+      "technology": "Ultrasónico 2,4 MHz con app móvil propia Wi-Fi 2,4 GHz",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "29 - 42 €/$",
+      "keySpecs": [
+        "Depósito de 500 ml hasta 12 h",
+        "Temporizador 1, 3 y 6 horas",
+        "7 colores LED independientes",
+        "Acabados blanco, negro y madera"
+      ],
+      "pros": [
+        "Diseño algo más estilizado para salones modernos",
+        "Precio habitualmente 3-5 € menor en Amazon ES",
+        "Botones táctiles locales cómodos"
+      ],
+      "cons": [
+        "App menos flexible que Smart Life para escenas complejas",
+        "Cobertura más ajustada sobre 30 m²"
+      ],
+      "analysis": "El Cecotec PureAroma 550 Connected es el competidor directo del Asakuki en el mercado español. Comparte capacidad real de 500 ml (pese al 550 comercial), frecuencia piezoeléctrica de 2,4 MHz y restricción a redes Wi-Fi de 2,4 GHz, sumando acabados exteriores en madera clara, piedra mate o negro muy fáciles de integrar en estanterías modernas. Su temporizador de 1, 3 y 6 horas y sus 7 luces LED cubren bien salas de 20 a 30 m². No obstante, su aplicación propia ofrece menos versatilidad domótica que el estándar Tuya/Smart Life de Asakuki a la hora de coordinar escenas avanzadas con sensores de puerta, bombillas inteligentes o rutinas multiplataforma de voz.",
+      "queryES": "cecotec purearoma 550 connected difusor wifi",
+      "queryUS": "cecotec purearoma 550 connected smart diffuser"
+    },
+    {
+      "name": "Pura 4 Smart",
+      "badge": "Mejor Smart sin Agua",
+      "bestFor": "Hogares domóticos que evitan rellenar agua cada día",
+      "technology": "Difusor de enchufe por calor controlado y chip RFID",
+      "coverageArea": "25 - 50 m²",
+      "priceRange": "50 - 65 €/$",
+      "keySpecs": [
+        "Doble ranura para viales RFID",
+        "Intensidad 1-10 y geolocalización",
+        "Sin agua ni condensación",
+        "Compatible con Alexa"
+      ],
+      "pros": [
+        "Cero rellenado de agua ni limpieza de cal",
+        "Alterna dos aromas desde la app",
+        "Buena cobertura hasta 50 m²"
+      ],
+      "cons": [
+        "Atado a cartuchos propietarios (14-20 €/$ cada uno)",
+        "No usa aceites esenciales puros en frío"
+      ],
+      "analysis": "El Pura 4 Smart juega en una liga distinta al prescindir por completo de cubeta de agua. Se enchufa directo a la pared, identifica automáticamente dos frascos mediante chip RFID y dosifica calor controlado desde el móvil según los metros de la estancia (hasta 50 m²) o mediante geolocalización al salir de casa. Frente al Asakuki Smart WiFi 500ml gana claramente en comodidad porque olvidas rellenar agua y limpiar cal cada semana, pero multiplica por tres o cuatro el coste recurrente mensual al quedar atado a viales propietarios (14-20 €/$ por recambio) e impedir el uso de aceites esenciales puros en frío.",
+      "queryES": "pura 4 difusor inteligente smart",
+      "queryUS": "pura 4 smart home fragrance diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "configuracion-app-tuya-alexa-google-24ghz",
+      "heading": "Configuración Wi-Fi del Asakuki Smart 500 ml: Tuya, Alexa y Google sin errores",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los fallos iniciales al vincular el Asakuki Smart WiFi 500ml suceden porque su módulo Wi-Fi solo admite redes de 2,4 GHz.",
+        "Si tu router unifica 2,4 GHz y 5 GHz bajo un mismo nombre, conecta primero el teléfono a la banda de 2,4 GHz (o usa modo AP lento tras pulsar 5 segundos el botón Wi-Fi/MIST) para enlazarlo en Smart Life y luego activar la Skill de Alexa o Google Home."
+      ],
+      "bullets": [
+        "Permite control por voz de encendido, nivel de niebla y color LED independiente.",
+        "En viviendas amplias, ayuda asignar IP fija en el router."
+      ],
+      "callout": {
+        "label": "Truco de Conexión",
+        "text": "Si falla el modo rápido EZ, mantén pulsado el botón Wi-Fi otros 5 segundos para pasar a parpadeo lento (modo AP) y vincular en 20 segundos."
+      }
+    },
+    {
+      "id": "rendimiento-real-caudal-cobertura-ruido",
+      "heading": "Cobertura real en m², caudal de niebla y ruido en dB",
+      "level": 2,
+      "paragraphs": [
+        "Con su transductor de 2,4 MHz ofrece dos caudales regulables en la app: en modo alto vaporiza unos 45-50 ml/h durante unas 10 horas cubriendo salones diáfanos de 30 a 40 m²; en modo bajo consume ~30 ml/h y alcanza 14-16 horas reales en dormitorios o despachos de 20-25 m².",
+        "El ventilador inferior registra entre 23 y 25 dB a un metro, un susurro discreto para estudiar o dormir, acompañado solo de un leve gorgoteo ocasional."
+      ]
+    },
+    {
+      "id": "rutinas-inteligentes-y-limitacion-agua",
+      "heading": "Rutinas útiles en la app y la limitación física del depósito",
+      "level": 2,
+      "paragraphs": [
+        "Programar franjas de 60 minutos (por ejemplo a las 8:00 y a las 21:30) aprovecha mejor los aceites que dejar el equipo continuo hasta vaciarse.",
+        "Recuerda que el difusor no rellena agua ni dosifica aceite solo: si preparas la mezcla más de 10 horas antes del disparo, las notas cítricas pierden parte de su frescor."
+      ]
+    },
+    {
+      "id": "materiales-seguridad-bpa-y-limpieza-cal",
+      "heading": "Depósito libre de BPA y mantenimiento frente a la cal",
+      "level": 2,
+      "paragraphs": [
+        "Su cubeta en polipropileno sin BPA tolera bien aceites diluidos en agua, pero conviene vaciarla si queda agua estancada más de dos días.",
+        "Su boca ancha de casi 16 cm permite limpiar el disco cerámico en segundos con agua filtrada y vinagre blanco al 50 % cada quince días."
+      ]
+    },
+    {
+      "id": "costo-mensual-real-electricidad-y-aceites",
+      "heading": "Consumo eléctrico (12 W) y gasto mensual en aceites",
+      "level": 2,
+      "paragraphs": [
+        "El adaptador de 24 V consume unos 12 W (< 0,40 €/$ al mes con 4 horas diarias). En aceites esenciales puros AEQT el gasto ronda 8 a 15 €/$ mensuales.",
+        "En casas con gatos, usa la app para evitar encendidos remotos si el animal queda en una habitación cerrada sin ventilar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "El Asakuki Smart WiFi 500ml es la opción más racional para salas de 20 a 40 m² si quieres voz con Alexa/Google Home y libertad total de aceites ahorrando 15-25 €/$ al mes frente a cartuchos cerrados.",
+      "Elige el Cecotec PureAroma 550 Connected si priorizas acabado en madera para menos de 30 m², o el Pura 4 Smart solo si prefieres pagar viales RFID para olvidar el agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funciona el Asakuki Smart WiFi 500ml con routers de 5 GHz?",
+      "answer": "Su chip solo conecta en 2,4 GHz. Si tu router mezcla ambas bandas bajo un único nombre, separa o desactiva temporalmente los 5 GHz durante los 2 minutos de vinculación en Smart Life."
+    },
+    {
+      "question": "¿Se puede apagar la luz LED desde Alexa o la app?",
+      "answer": "Sí. Tanto la aplicación como los comandos de voz controlan el aro LED por separado de la bruma, permitiendo dormir a oscuras."
+    },
+    {
+      "question": "¿Qué diferencia hay frente al Asakuki 500 ml estándar con mando?",
+      "answer": "Comparten depósito de 500 ml sin BPA y transductor de 2,4 MHz, pero el Smart Wi-Fi sustituye el mando infrarrojo por programación horaria semanal y control por voz desde cualquier lugar."
+    },
+    {
+      "question": "¿Qué ocurre si se activa desde fuera de casa sin agua?",
+      "answer": "El sensor de nivel corta automáticamente el transductor piezoeléctrico en segundos para proteger el equipo y notifica depósito vacío en la app."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "difusor-ultrasonico-en-climas-humedos-conviene",
+    "air-wick-essential-mist"
+  ]
+}

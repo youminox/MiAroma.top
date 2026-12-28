@@ -1,0 +1,243 @@
+{
+  "id": 153,
+  "slug": "now-foods-aceites-esenciales-lavanda-eucalipto",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "aceites-y-fragancias",
+  "title": "Now Foods Aceites Esenciales (30 ml y 118 ml): Análisis Ahorro",
+  "metaDescription": "Review de los aceites puros Now Foods en formatos ahorro de 30 ml y 118 ml: precio por mililitro, calidad aromática y mejores referencias.",
+  "primaryKeyword": "now foods aceites esenciales",
+  "secondaryKeywords": [
+    "now foods aceites opiniones",
+    "aceite esencial formato grande barato",
+    "now essential oils amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir now foods aceites esenciales en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Now Foods Lavanda 118ml",
+    "Pranarôm Lavanda AEQT",
+    "Plant Therapy Essential Oils"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aceite esencial 100 % puro para difusores ultrasónicos y nebulizadores",
+    "coverage": "15 - 50 m² según equipo utilizado",
+    "estimatedMonthlyCost": "1,50 - 4 €/$ en formato ahorro de 118 ml",
+    "petSafety": "Precaución estricta con eucalipto, menta y cítricos cerca de gatos y perros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los aceites esenciales de Now Foods en formatos de 30 ml y 118 ml ofrecen la mejor relación volumen-precio de Amazon para aromatizar la casa a diario con aceites 100 % puros. Aunque no buscan el grado clínico quimiotipado AEQT de farmacias europeas como Pranarôm, cuentan con pruebas internas de cromatografía GC/MS, cero diluyentes sintéticos y un ahorro superior al 60 % frente a botes pequeños de 10 ml.",
+  "comparisonTable": {
+    "caption": "Now Foods 118 ml frente a referentes de farmacia (Pranarôm) y aromaterapia especializada",
+    "headers": [
+      "Marca / Modelo",
+      "Formato y Pureza",
+      "Coste por 10 ml",
+      "Uso Recomendado",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Now Foods Lavanda (118 ml)",
+        "100 % puro, GC/MS interno",
+        "1,70 - 2,30 €/$",
+        "Difusión diaria y limpieza hogar",
+        "Uso intensivo y ahorro máximo"
+      ],
+      [
+        "Pranarôm Lavanda AEQT (10 ml)",
+        "100 % puro quimiotipado AEQT",
+        "8,00 - 11,50 €/$",
+        "Aromaterapia clínica y piel diluida",
+        "Exigencia botánica por lote"
+      ],
+      [
+        "Plant Therapy Lavanda (30 ml)",
+        "100 % puro, GC/MS público",
+        "4,50 - 6,50 €/$",
+        "Difusión familiar y mezclas KidSafe",
+        "Equilibrio trazabilidad y precio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Now Foods Lavanda 118ml",
+      "badge": "Rey del Ahorro en Difusión",
+      "bestFor": "Difusores ultrasónicos diarios, casas grandes, oficinas y limpieza natural",
+      "technology": "Aceite esencial 100 % puro destilado al vapor",
+      "coverageArea": "15 - 50 m² según equipo",
+      "priceRange": "18 - 27 €/$ (118 ml) | 8 - 12 €/$ (30 ml)",
+      "keySpecs": [
+        "Frasco ámbar de 118 ml con gotero",
+        "Especie botánica declarada en etiqueta",
+        "Control interno por cromatografía GC/MS",
+        "Sin DPG ni aceites portadores"
+      ],
+      "pros": [
+        "Precio por mililitro imbatible para difusión diaria",
+        "Apto para equipos ultrasónicos 2.4 MHz y nebulizadores Venturi",
+        "Amplia oferta de 30 y 118 ml en lavanda, eucalipto, menta y naranja"
+      ],
+      "cons": [
+        "Perfil aromático menos refinado que una lavanda fina alpina",
+        "Los botes de 118 ml exigen buena conservación frente a la oxidación"
+      ],
+      "analysis": "Now Foods triunfa en Amazon con sus frascos de 30 ml y 118 ml porque resuelve un gasto real: usar un bote de 10 ml cada dos semanas en el difusor sale caro. Su Lavanda de 118 ml (al igual que su Eucalipto globulus) contiene aceite esencial destilado al vapor sin dipropilenglicol ni rellenos sintéticos, auditado internamente mediante cromatografía de gases. En un difusor ultrasónico rinde cerca de 2.300 gotas por botella y no deja película grasa en el transductor. Su perfil olfativo es franco y herbal —algo más verde que una lavanda nicho francesa—, superando con claridad en naturalidad a los packs multipieza baratos de origen dudoso.",
+      "queryES": "now foods aceite esencial lavanda 118ml",
+      "queryUS": "now essential oils lavender 4 oz"
+    },
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Estándar Clínico AEQT",
+      "bestFor": "Aromaterapia rigurosa, nebulización en frío y trazabilidad bioquímica",
+      "technology": "Aceite esencial quimiotipado (AEQT)",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "8 - 12 €/$ (10 ml)",
+      "keySpecs": [
+        "Certificación botánica AEQT",
+        "Quimiotipo linalol y acetato de linalilo",
+        "Frasco farmacéutico de 10 ml",
+        "Apto para difusión y uso cosmético"
+      ],
+      "pros": [
+        "Aroma más floral, redondo y delicado al nebulizar",
+        "Control riguroso de quimiotipo y cultivo",
+        "Perfecto para dosis puntuales en dormitorio"
+      ],
+      "cons": [
+        "Cuesta hasta cinco veces más por mililitro que Now Foods",
+        "Poco rentable para pulverizadores caseros o uso intensivo"
+      ],
+      "analysis": "Pranarôm es el referente europeo en farmacia cuando buscas trazabilidad clínica. Su Lavanda Verdadera AEQT detalla la especie exacta (Lavandula angustifolia) y su quimiotipo mayoritario (linalol y acetato de linalilo), asegurando regularidad en cada cosecha. Al difundirla frente a Now Foods, entrega un aroma ligeramente más suave y floral, sin aristas alcanforadas. No obstante, usar un bote de 10 ml durante seis horas diarias en un salón de 35 m² resulta costoso. Lo más sensato es reservar Pranarôm para usos terapéuticos concretos o dormitorio y dejar Now Foods de 30 o 118 ml para aromatización ambiental frecuente.",
+      "queryES": "pranarom lavanda aeqt 10ml",
+      "queryUS": "pranarom organic lavender essential oil"
+    },
+    {
+      "name": "Plant Therapy Essential Oils",
+      "badge": "Mejor Trazabilidad Intermedia",
+      "bestFor": "Compradores que desean informes GC/MS públicos de terceros por cada lote",
+      "technology": "Aceite esencial 100 % puro verificado",
+      "coverageArea": "15 - 40 m²",
+      "priceRange": "12 - 20 €/$ (30 ml) | 25 - 38 €/$ (100 ml)",
+      "keySpecs": [
+        "Informes GC/MS externos descargables",
+        "Formatos de 10 ml, 30 ml y 100 ml",
+        "Línea segura infantil KidSafe",
+        "Vidrio oscuro con gotero preciso"
+      ],
+      "pros": [
+        "Máxima transparencia con análisis independientes",
+        "Muy buena fidelidad aromática en cítricos y lavanda",
+        "Equilibrio sólido entre calidad y precio en Amazon US"
+      ],
+      "cons": [
+        "Más caro y con menor stock en Amazon España",
+        "Precio por mililitro superior a Now Foods"
+      ],
+      "analysis": "Plant Therapy se sitúa justo entre la economía de Now Foods y el enfoque clínico de Pranarôm. Su gran diferencial está en publicar informes de cromatografía de gases y espectrometría de masas firmados por laboratorios externos para cada lote, junto a mezclas formuladas para hogares con niños pequeños. En formato de 30 ml ofrece un aroma algo más pulido que Now Foods en referencias florales y cítricas, aunque en España suele resultar bastante más caro por importación. En Estados Unidos y Latinoamérica representa una alternativa excelente si valoras consultar el certificado analítico exacto de tu frasco.",
+      "queryES": "plant therapy aceite esencial lavanda 30ml",
+      "queryUS": "plant therapy lavender essential oil 30ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formato-30ml-vs-118ml-coste-real",
+      "heading": "Formato de 30 ml frente a 118 ml: cálculo real del coste por gota",
+      "level": 2,
+      "paragraphs": [
+        "Un frasco pequeño de 10 ml contiene unas 200 gotas. Con dos cargas diarias de 6 gotas en el difusor se agota en apenas 16 días, elevando el gasto mensual por encima de 15 o 20 €/$ en marcas de farmacia.",
+        "En Now Foods, pasar del envase de 30 ml (600 gotas) al bote ahorro de 118 ml (unas 2.360 gotas) cuadruplica la cantidad por apenas un 50 % más de precio, bajando el gasto diario a 1,50-3,50 €/$ al mes."
+      ],
+      "bullets": [
+        "Compra 30 ml en aceites de uso ocasional como árbol del té, romero o clavo.",
+        "Compra 118 ml solo en básicos diarios: lavanda, eucalipto, naranja dulce o menta piperita."
+      ]
+    },
+    {
+      "id": "calidad-now-foods-gcms-frente-packs-baratos",
+      "heading": "Calidad de Now Foods frente a estuches económicos de marcas desconocidas",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon proliferan packs de 6 o 12 aceites muy baratos que presumen de «100 % puro» pero diluyen fragancias sintéticas en aceites portadores. Al probarlos sobre papel dejan cerco graso y huelen artificial.",
+        "Now Foods opera bajo estándares GMP y verifica cada lote con pruebas GC/MS, índice de refracción y rotación óptica. Sin sustituir a un AEQT médico, garantiza aceite vegetal auténtico que protege los difusores."
+      ]
+    },
+    {
+      "id": "mejores-referencias-now-foods-lavanda-eucalipto",
+      "heading": "Mejores referencias Now Foods para difusor: Lavanda, Eucalipto y Menta",
+      "level": 2,
+      "paragraphs": [
+        "Dentro del amplio catálogo de Now Foods, tres referencias destacan por rendimiento y fidelidad olfativa en el hogar:"
+      ],
+      "bullets": [
+        "Lavanda (Lavandula officinalis): fresca y herbal, idónea para dormitorios y relajación vespertina.",
+        "Eucalipto (Eucalyptus globulus): alto contenido en 1,8-cineol para despejar ambientes cargados.",
+        "Menta piperita (Mentha piperita): altísima potencia con 2 o 3 gotas; excelente en despachos y cocinas."
+      ]
+    },
+    {
+      "id": "compatibilidad-difusores-ultrasonicos-y-nebulizadores",
+      "heading": "Rendimiento en difusores ultrasónicos 2.4 MHz y nebulizadores Venturi",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de espesantes sintéticos o bases acuosas, tanto la lavanda como el eucalipto y la menta de Now Foods funcionan bien en difusores ultrasónicos con agua y en nebulizadores de aire frío sin agua.",
+        "Usa de 5 a 8 gotas cada 250 ml en ultrasónicos. En nebulizadores Venturi de vidrio fluyen con facilidad, bastando una limpieza quincenal con alcohol isopropílico si alternas con cítricos prensados."
+      ]
+    },
+    {
+      "id": "conservacion-frascos-118ml-y-seguridad-mascotas",
+      "heading": "Conservación del bote de 118 ml contra la oxidación y seguridad animal",
+      "level": 2,
+      "paragraphs": [
+        "Abrir un bote grande cada día introduce oxígeno que oxida los terpenos (especialmente el limoneno de cítricos), alterando el olor tras un año.",
+        "Con mascotas, evita difundir eucalipto, menta o árbol del té en cuartos cerrados con gatos debido a su déficit de glucuronil transferasa, y asegura siempre ventilación y salida libre."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Trasvasa 15 ml del bote grande de 118 ml a un gotero pequeño para el día a día y guarda la botella principal bien cerrada en un lugar fresco o en el frigorífico para duplicar su vida útil."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Now Foods 30 ml, 118 ml o marcas de farmacia",
+    "paragraphs": [
+      "Elige Now Foods en 118 ml si enciendes difusores ultrasónicos a diario, tienes varias estancias que aromatizar o preparas brumas textiles y limpiadores caseros con aceites esenciales.",
+      "Quédate con el bote de 30 ml para probar fragancias nuevas, o elige Pranarôm y Plant Therapy si buscas trazabilidad quimiotipada exacta para uso cutáneo diluido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los aceites esenciales Now Foods son 100 % puros o están diluidos?",
+      "answer": "Las referencias estándar (Lavanda, Eucalipto, Menta, Naranja o Limón en 30 y 118 ml) son 100 % puras sin aceite portador. Solo unas pocas esencias muy caras como jazmín o rosa vienen pre-diluidas en jojoba, y siempre lo especifica el frontal."
+    },
+    {
+      "question": "¿Puedo usar aceites Now Foods en un nebulizador de aire frío sin agua?",
+      "answer": "Sí. Los aceites fluidos como lavanda, eucalipto, menta y cítricos funcionan sin problema en nebulizadores Venturi. Evita únicamente resinas muy espesas como mirra o vetiver sin diluir."
+    },
+    {
+      "question": "¿Cuánto dura abierto un bote de 118 ml antes de oxidarse?",
+      "answer": "Bien cerrado y lejos de la luz solar, la lavanda, el eucalipto y la menta aguantan entre 2 y 3 años. Los cítricos prensados en frío conviene gastarlos en 12 a 18 meses."
+    },
+    {
+      "question": "¿Sirve el eucalipto o lavanda de Now Foods para ingerir?",
+      "answer": "No. Están destinados exclusivamente a difusión ambiental y uso tópico muy diluido en aceite vegetal según ficha técnica, nunca para ingestión ni uso interno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "por-que-los-aceites-citricos-duran-menos-en-difusor",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 42,
+  "slug": "cada-cuanto-dar-la-vuelta-varillas-mikado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "¿Cada Cuánto Hay que Dar la Vuelta a las Varillas del Mikado?",
+  "metaDescription": "La frecuencia exacta según el tipo de base (con alcohol vs 0% alcohol), por qué girarlas todos los días desperdicia el líquido y cómo hacerlo sin manchar.",
+  "primaryKeyword": "cada cuanto girar varillas mikado",
+  "secondaryKeywords": [
+    "voltear palitos mikado",
+    "como usar mikado correctamente",
+    "hacer durar mas mikado"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cada cuanto girar varillas mikado\" en español.",
+  "amazonBrandsModels": [
+    "Rituals The Ritual of Sakura",
+    "Cristalinas Cerezo en Flor"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión pasiva por capilaridad (ratán o fibra)",
+    "coverage": "10 - 25 m² según número de varillas",
+    "estimatedMonthlyCost": "5 - 15 €/$ por frasco según duración",
+    "petSafety": "Mantener en estantes altos fuera del alcance de mascotas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1100,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las varillas de un mikado deben girarse cada 7 a 10 días en fórmulas con base hidroalcohólica (como Rituals), o cada 10 a 14 días en bases 0 % alcohol más densas (como Cristalinas) y varillas de fibra sintética. Voltear los palitos a diario acelera la evaporación hasta un 60 % y acorta la vida del frasco sin mejorar el aroma a medio plazo.",
+  "comparisonTable": {
+    "caption": "Frecuencia óptima de giro según varillas y base líquida",
+    "headers": [
+      "Combinación de Mikado",
+      "Frecuencia de giro",
+      "Capilaridad",
+      "Duración (100 ml)",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Ratán natural + Base alcohol",
+        "Cada 7 - 10 días",
+        "Rápida",
+        "5 - 7 semanas",
+        "Usar 4-5 varillas en baños"
+      ],
+      [
+        "Ratán natural + Base 0 % alcohol",
+        "Cada 10 - 14 días",
+        "Lenta y densa",
+        "8 - 12 semanas",
+        "Esperar 48 h antes del primer giro"
+      ],
+      [
+        "Fibra comprimida + Alcohol",
+        "Cada 14 - 21 días",
+        "Uniforme sin tapones",
+        "6 - 9 semanas",
+        "Cambiar varillas al rellenar"
+      ],
+      [
+        "Fibra sintética + Base 0 % alcohol",
+        "Cada 15 días o al bajar estela",
+        "Media constante",
+        "10 - 14 semanas",
+        "Ideal para pasillos y salones"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rituals The Ritual of Sakura (250 ml)",
+      "badge": "Ratán + Base Hidroalcohólica",
+      "bestFor": "Salones de 18-25 m² con proyección rápida",
+      "technology": "Capilaridad en varillas de ratán natural",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "28 - 35 €/$",
+      "keySpecs": [
+        "Frasco vidrio 250 ml",
+        "Varillas largas de ratán",
+        "Base alcohólica volátil",
+        "Duración 10-12 semanas"
+      ],
+      "pros": [
+        "Proyección olfativa inmediata",
+        "Recambios oficiales disponibles",
+        "Aroma floral limpio estable"
+      ],
+      "cons": [
+        "Se consume rápido si se gira a diario",
+        "Sensible a fuentes de calor"
+      ],
+      "analysis": "Rituals formula sus mikados con alcohol desnaturalizado y aceites aromáticos de alta volatilidad junto a varillas de ratán natural. Girarlas una vez por semana (cada 7-10 días) destapa sus canales sin derrochar líquido; en aseos pequeños conviene colocar solo la mitad de los palitos.",
+      "queryES": "Rituals The Ritual of Sakura mikado 250ml",
+      "queryUS": "Rituals The Ritual of Sakura fragrance sticks"
+    },
+    {
+      "name": "Cristalinas Cerezo en Flor (0% Alcohol)",
+      "badge": "Larga Duración Sin Alcohol",
+      "bestFor": "Pasillos y dormitorios con bajo mantenimiento",
+      "technology": "Base vegetal 0 % alcohol con varillas de fibra",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "6 - 10 €/$",
+      "keySpecs": [
+        "Fórmula 0 % alcohol lenta",
+        "Varillas de fibra negra",
+        "Formatos de 45 a 200 ml",
+        "Evaporación uniforme"
+      ],
+      "pros": [
+        "Dura hasta el doble que un alcohólico",
+        "Fibra resistente al taponamiento",
+        "Coste mensual muy bajo"
+      ],
+      "cons": [
+        "Menor alcance en salones > 25 m²",
+        "Tarda unas horas en cebarse"
+      ],
+      "analysis": "Sin alcohol, la viscosidad aumenta y la presión de vapor baja, ofreciendo una evaporación lineal. Las varillas de fibra de Cristalinas mantienen abierta la capilaridad, por lo que basta girarlas cada dos semanas cuando notas la punta superior seca al tacto.",
+      "queryES": "Cristalinas Cerezo en Flor mikado 0 alcohol",
+      "queryUS": "Cristalinas reed diffuser zero alcohol"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-capilaridad-ratan-vs-fibra",
+      "heading": "Cómo funciona la capilaridad y diferencia entre ratán y fibra",
+      "level": 2,
+      "paragraphs": [
+        "Un mikado opera por acción capilar: los microconductos de cada varilla succionan el perfume desde el frasco hasta el extremo superior para evaporarlo al aire.",
+        "El ratán natural posee unos veinte canales vasculares que se obstruyen con polvo y resinas densas tras varios días. Las varillas de fibra sintética prensada mantienen poros uniformes que casi nunca se colapsan."
+      ],
+      "bullets": [
+        "Ratán natural: girar cada 7-10 días para renovar los poros superiores.",
+        "Fibra sintética: capilaridad continua; basta voltear cada 14-21 días.",
+        "Recambios: estrena varillas nuevas al rellenar el bote, pues las antiguas quedan selladas."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "Varillas más gruesas y cortas suben mayor caudal por hora; no reutilices varillas viejas en recambios nuevos."
+      }
+    },
+    {
+      "id": "por-que-no-girar-varillas-todos-los-dias",
+      "heading": "Por qué voltear los palitos a diario desperdicia el perfume",
+      "level": 2,
+      "paragraphs": [
+        "Girar las varillas cada mañana genera un pico intenso breve porque expones toda la madera empapada, pero duplica la evaporación y consume el frasco antes de tiempo.",
+        "En fórmulas con alcohol, voltear a diario evapora el disolvente primero, dejando un residuo oleoso espeso en el fondo incapaz de ascender."
+      ],
+      "bullets": [
+        "Consumo acelerado: girar cada 24 h reduce un frasco de 8 semanas a 3-4 semanas.",
+        "Fatiga olfativa: tu olfato se adapta en 15 minutos aunque el gasto siga alto.",
+        "Regla práctica: voltea solo cuando dejes de percibir la estela al entrar."
+      ]
+    },
+    {
+      "id": "primer-uso-y-regulacion-por-metros",
+      "heading": "Estreno correcto y número de varillas según metros cuadrados",
+      "level": 2,
+      "paragraphs": [
+        "Al estrenar el mikado, sumerge las varillas 2-3 horas para que se impregnen y gíralas una única vez para activar ambos extremos.",
+        "Después ajusta la potencia retirando o añadiendo palitos según el tamaño de la sala."
+      ],
+      "bullets": [
+        "Aseo pequeño (4-8 m²): 3 a 4 varillas.",
+        "Dormitorio o estudio (10-16 m²): 5 a 6 varillas, giro cada 10 días.",
+        "Salón o recibidor (18-25 m²): 7 a 10 varillas completas."
+      ]
+    },
+    {
+      "id": "como-dar-la-vuelta-sin-manchar-muebles",
+      "heading": "Cómo voltear las varillas sin manchar madera ni barniz",
+      "level": 2,
+      "paragraphs": [
+        "Los glicoles, esencias puras y alcoholes disuelven barnices, lacados y plásticos. Una sola gota puede levantar el acabado de una cómoda.",
+        "Realiza el giro sobre el fregadero o sujetando el manojo con papel absorbente."
+      ],
+      "bullets": [
+        "Usa siempre un posavasos de cerámica o cristal bajo el bote.",
+        "Saca las varillas en vertical con papel de cocina, inviértelas e introdúcelas despacio.",
+        "Lávate las manos al terminar para evitar irritar ojos o piel."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si cae líquido sobre madera barnizada, seca presionando con un paño limpio sin frotar para no arrastrar el barniz."
+      }
+    },
+    {
+      "id": "ubicacion-temperatura-y-corrientes-aire",
+      "heading": "Ubicación óptima para duplicar la duración del mikado",
+      "level": 2,
+      "paragraphs": [
+        "La evaporación se dispara con el calor y las corrientes de aire. Colocar el frasco junto a un radiador o ventana soleada triplica el gasto.",
+        "Sitúalo en zonas de paso natural a media altura para repartir el aroma suavemente."
+      ],
+      "bullets": [
+        "Altura ideal: 80 a 120 cm del suelo (consola o mesa auxiliar).",
+        "Aléjalo al menos 1,5 metros de radiadores y chorros de aire acondicionado.",
+        "En verano puedes retirar una varilla o espaciar el giro a 14 días."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas al comprar recambios y varillas",
+    "paragraphs": [
+      "Si adquieres recambios de 500 ml o 1 L, compra paquetes de varillas de fibra de 3-4 mm aparte. Lava y seca el frasco antes de rellenarlo hasta tres cuartos de altura y mantenlo lejos de mascotas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi mikado deja de oler aunque queda líquido?",
+      "answer": "O las varillas de ratán se taponaron de polvo y resinas, o la base alcohólica se evaporó dejando solo aceite pesado. Prueba varillas nuevas; si en 48 horas no proyecta aroma, toca renovar el líquido."
+    },
+    {
+      "question": "¿Conviene girar todas las varillas o solo la mitad?",
+      "answer": "Girar todas cada 7-14 días renueva el aroma de golpe; voltear solo la mitad cada 5 días mantiene una estela más constante sin picos intensos."
+    },
+    {
+      "question": "¿Las varillas de fibra se giran igual que las de ratán?",
+      "answer": "Con menos frecuencia: sus poros sintéticos no se colapsan tan rápido, por lo que basta voltearlas cada 2 o 3 semanas cuando baje la intensidad."
+    },
+    {
+      "question": "¿Puedo reutilizar las varillas al cambiar de fragancia?",
+      "answer": "No es recomendable, porque retienen el perfume anterior y sus poros están saturados. Lava el frasco con agua caliente y alcohol y coloca varillas limpias."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "rituals-sakura-vs-boles-dolor-mikado",
+    "air-wick-essential-mist"
+  ]
+}

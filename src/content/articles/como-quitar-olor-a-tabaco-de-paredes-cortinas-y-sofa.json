@@ -1,0 +1,218 @@
+{
+  "id": 51,
+  "slug": "como-quitar-olor-a-tabaco-de-paredes-cortinas-y-sofa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neutralizadores-y-espacios",
+  "title": "Cómo Quitar el Olor a Tabaco (Humo de Tercera Mano) de Tu Piso",
+  "metaDescription": "Por qué los alquitranes adheridos siguen oliendo meses después y cómo neutralizarlos en paredes, tapicerías y aire con carbón activo y catálisis.",
+  "primaryKeyword": "quitar olor a tabaco de casa",
+  "secondaryKeywords": [
+    "eliminar olor cigarro piso",
+    "quitar olor humo cortinas sofa",
+    "neutralizador tabaco hogar"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"quitar olor a tabaco de casa\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Ona Gel Pro"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión catalítica sin llama + adsorción (carbón activo / terpenos)",
+    "coverage": "20 - 60 m² por estancia tratada",
+    "estimatedMonthlyCost": "15 - 30 € en tratamiento de choque (limpieza + recambios)",
+    "petSafety": "Ventilar bien tras limpieza química; mantener geles fuera del alcance"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el olor a tabaco incrustado en casa no basta con enmascarar el aire con ambientadores: el humo de tercera mano deja nicotina y alquitranes adheridos a superficies porosas. Debes lavar cortinas y fundas con bicarbonato, desengrasar paredes con fosfato trisódico (TSP) o vinagre templado, aspirar tapicerías tras espolvorear bicarbonato y tratar el aire con lámpara catalítica, carbón activo o gel neutralizador.",
+  "comparisonTable": {
+    "caption": "Qué tratamiento aplicar según el soporte contaminado por tabaco",
+    "headers": [
+      "Superficie / Medio",
+      "Por qué retiene el olor",
+      "Limpieza física previa",
+      "Neutralización recomendada",
+      "Error habitual"
+    ],
+    "rows": [
+      [
+        "Aire ambiente en suspensión",
+        "Compuestos orgánicos volátiles (COV)",
+        "Ventilación cruzada 30 min/día",
+        "Lámpara catalítica o purificador HEPA + carbón",
+        "Usar sprays dulces o incienso"
+      ],
+      [
+        "Paredes pintadas y techos",
+        "Película grasa de alquitrán y nicotina",
+        "Lavado con TSP diluido o detergente alcalino",
+        "Pintura imprimación selladora antimanchas",
+        "Pintar encima sin lavar antes"
+      ],
+      [
+        "Sofás, colchones y alfombras",
+        "Fibras textiles y espuma interior",
+        "Bicarbonato 12 h + aspirado HEPA / vapor",
+        "Inyección-extracción enzimática",
+        "Empapar de perfume textil"
+      ],
+      [
+        "Armarios, pasillos y zonas cerradas",
+        "Desgasificación lenta de madera",
+        "Vinagre blanco + secado completo",
+        "Gel neutralizador de terpenos o carbón activo",
+        "Cerrar puertas sin adsorción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Catálisis Anti-Humo",
+      "bestFor": "Salones, despachos o viviendas de recién mudanza con olor persistente a cigarro",
+      "technology": "Combustión catalítica sin llama (quemador de platino)",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Quemador catalítico Air Pur 3P",
+        "Frasco de vidrio con capuchón apagador",
+        "Incluye recarga neutra purificante",
+        "Ciclos breves de 20 a 30 minutos"
+      ],
+      "pros": [
+        "Oxida moléculas malolientes por catálisis a ~200 °C en lugar de taparlas",
+        "La recarga neutra elimina olor a tabaco sin añadir perfume empalagoso",
+        "Sin electricidad ni filtros desechables"
+      ],
+      "cons": [
+        "Requiere alcohol isopropílico específico de la marca",
+        "Manejo cuidadoso de la piedra caliente tras apagar la mecha"
+      ],
+      "analysis": "La lámpara catalítica Maison Berger Cofre Essential es uno de los pocos sistemas domésticos diseñados originalmente para purificar aire viciado. Al encender el quemador dos minutos, apagar la llama y dejar la piedra porosa trabajando por catálisis sin fuego durante 25 minutos, rompe las cadenas volátiles del humo y reduce la carga bacteriana del ambiente. Usada con su líquido neutro después de ventilar y limpiar superficies, elimina ese tufo ácido a cenicero frío sin mezclar aromas dulces desagradables.",
+      "queryES": "Maison Berger Cofre Essential lampara catalitica",
+      "queryUS": "Maison Berger Essential catalytic lamp"
+    },
+    {
+      "name": "Ona Gel Pro",
+      "badge": "Neutralizador Pasivo Continuo",
+      "bestFor": "Armarios, recibidores, cuartos cerrados o puntos críticos junto a sofás",
+      "technology": "Evaporación pasiva de gel con aceites esenciales y terpenos",
+      "coverageArea": "15 - 30 m² (por bote de 1 L)",
+      "priceRange": "20 - 30 €/$",
+      "keySpecs": [
+        "Envase de 1 litro / 732 g",
+        "Fórmula Pro casi inodora",
+        "Duración de 4 a 8 semanas abierto",
+        "No requiere enchufe ni llama"
+      ],
+      "pros": [
+        "Capta moléculas de humo liberadas lentamente por muebles",
+        "Funciona 24 horas en habitaciones sin supervisión",
+        "Puede dosificarse en tarros pequeños repartidos"
+      ],
+      "cons": [
+        "No elimina el alquitrán ya pegado en paredes o telas",
+        "Aroma ligeramente jabonoso si se abre en espacios muy pequeños"
+      ],
+      "analysis": "El Ona Gel Pro utiliza una matriz de polímero cargada con compuestos orgánicos de origen vegetal que reaccionan con los gases olorosos suspendidos y los neutralizan por adsorción y emparejamiento molecular. Mientras la limpieza física retira la suciedad visible, colocar un bote semiabierto dentro de un armario o detrás del sofá ayuda a capturar la desgasificación residual que los tejidos siguen soltando durante semanas tras haber fumado en la estancia.",
+      "queryES": "Ona Gel Pro neutralizador olores",
+      "queryUS": "Ona Gel Pro odor neutralizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-humo-de-tercera-mano-alquitranes",
+      "heading": "Por qué vuelve el olor a tabaco meses después: el humo de tercera mano",
+      "level": 2,
+      "paragraphs": [
+        "Cuando abres las ventanas o enciendes un ambientador de supermercado, solo desplazas las partículas que flotan en ese instante. El problema real de una casa donde se ha fumado es el humo de tercera mano: nicotina, alquitranes y más de 4.000 compuestos químicos que forman una película pegajosa sobre pintura, yeso, madera y tejidos.",
+        "Cada vez que sube la humedad o la calefacción supera los 22 °C, esa capa química vuelve a liberar compuestos orgánicos volátiles al aire. Por eso un piso recién limpiado por encima vuelve a oler a tabaco cerrado en cuanto pasa un fin de semana con las ventanas cerradas."
+      ]
+    },
+    {
+      "id": "limpiar-paredes-techos-y-carpinteria",
+      "heading": "Paso 1: Desengrasar paredes, techos y carpintería antes de pintar",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave al entrar en un piso de antiguos fumadores es pintar directamente encima. La pintura acrílica al agua no bloquea la nicotina soluble: en pocas semanas amarillea la pared nueva y el olor traspasa la capa.",
+        "Limpia techos, paredes y marcos de puertas de arriba abajo con una solución de fosfato trisódico (TSP) o un desengrasante alcalino suave diluido en agua tibia. En zonas delicadas o madera barnizada, pasa un paño de microfibra humedecido en partes iguales de agua tibia y vinagre blanco de limpieza."
+      ],
+      "bullets": [
+        "Cambia el agua del cubo con frecuencia cuando veas que se torna marrón.",
+        "No olvides limpiar aspas de ventiladores, lamas de persianas y filtros de aire acondicionado.",
+        "Si vas a repintar, aplica antes una imprimación bloqueadora de olores y manchas a base de goma laca o resinas sintéticas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Un filtro de split de aire acondicionado impregnado de nicotina reinyecta olor a tabaco en toda la sala cada vez que arranca. Lávalo con jabón neutro y coloca láminas de carbón activo detrás si el modelo lo admite."
+      }
+    },
+    {
+      "id": "desodorizar-cortinas-sofa-y-colchones",
+      "heading": "Paso 2: Cómo sacar el humo de cortinas, sofás y tapicerías",
+      "level": 2,
+      "paragraphs": [
+        "Las cortinas y los cojines desenfundables son las esponjas principales del salón. Desmóntalos todos y lávalos en la lavadora añadiendo media taza de bicarbonato sódico o percarbonato (en prendas compatibles) junto al detergente habitual, evitando suavizantes muy perfumados que fijan residuos.",
+        "En sofás no desenfundables, butacas y colchones, espolvorea una capa generosa de bicarbonato seco por toda la superficie, frota ligeramente con un cepillo de cerdas suaves y déjalo actuar entre 8 y 12 horas antes de aspirar con un equipo equipado con filtro HEPA."
+      ],
+      "bullets": [
+        "Si el tejido admite agua, alquila o usa una máquina de inyección-extracción tras el aspirado en seco.",
+        "Las fundas de lino o algodón grueso pueden requerir dos lavados completos para perder el matiz ácido.",
+        "Evita pulverizar brumas textiles azucaradas antes de limpiar: solo fijan el mal olor al secar."
+      ]
+    },
+    {
+      "id": "neutralizar-aire-catalisis-carbon-activo",
+      "heading": "Paso 3: Neutralizar el aire con catálisis, carbón activo y geles",
+      "level": 2,
+      "paragraphs": [
+        "Una vez eliminadas las fuentes sólidas, ataca la fracción gaseosa que sigue saliendo de juntas y muebles porosos. Aquí conviene combinar ventilación cruzada diaria con tecnología de adsorción o destrucción molecular, no con velas de parafina ni sprays convencionales.",
+        "Un purificador con lecho grueso de carbón activo granular (no una fina espuma pintada de negro) atrapa los gases residuales de forma continua, mientras que ciclos puntuales de 25 minutos con lámpara catalítica de platino oxidan los compuestos volátiles en estancias cerradas."
+      ]
+    },
+    {
+      "id": "cuidado-con-el-ozono-y-mascotas",
+      "heading": "Precauciones con cañones de ozono y convivencia con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Los generadores de ozono industriales se promocionan mucho frente al tabaco, pero su uso doméstico exige evacuar por completo la vivienda, sacar plantas, perros y gatos, y ventilar a fondo tras el tratamiento porque el ozono irrita las vías respiratorias y reacciona con terpenos generando subproductos nocivos.",
+        "Si prefieres soluciones seguras para convivir en casa, apóyate en carbón activo, limpieza alcalina y ciclos breves de neutralizadores certificados IFRA o lámpara catalítica en habitaciones ventiladas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El vinagre en un cuenco quita el olor a tabaco de una habitación?",
+      "answer": "Un cuenco con vinagre apenas capta olor ambiental por evaporación pasiva y deja la estancia oliendo a ácido acético. Sin embargo, aplicar vinagre diluido en agua tibia con bayeta sobre cristales, radiadores y madera sí ayuda a despegar residuos alcalinos de nicotina."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en irse del todo el olor a cigarro de un piso?",
+      "answer": "Con limpieza profunda de paredes, lavado de cortinas, aspirado con bicarbonato en sofás y apoyo de carbón activo o catálisis, el olor desaparece en un 85-95 % en 3 a 7 días. Sin lavar superficies pintadas, la desgasificación puede durar varios meses."
+    },
+    {
+      "question": "¿Sirve un difusor ultrasónico con eucalipto o limón para quitar el olor a humo?",
+      "answer": "Un difusor ultrasónico refresca momentáneamente la sensación olfativa, pero no destruye la nicotina ni los alquitranes adheridos a la pintura o la tapicería. Úsalo solo como toque final agradable después de haber limpiado las superficies y neutralizado el aire."
+    },
+    {
+      "question": "¿Puedo usar un ambientador en spray textil sobre el sofá antes de limpiarlo?",
+      "answer": "No es recomendable. Muchos sprays comerciales recubren la fibra con ciclodextrinas y perfume sin retirar la película grasa del humo; cuando el perfume se evapora a los dos días, vuelve a emerger una mezcla aún más pesada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neutralizadores-de-olores-mascotas-hogar",
+    "mejores-ambientadores-coche-larga-duracion",
+    "mejores-sprays-textiles-brumas-almohada",
+    "ona-gel-vs-powair-neutralizador",
+    "air-wick-essential-mist"
+  ]
+}

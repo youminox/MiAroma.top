@@ -1,0 +1,221 @@
+{
+  "id": 254,
+  "slug": "puedo-usar-perfume-o-colonia-en-difusor-ultrasonico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "¿Se Puede Poner Perfume, Colonia o Suavizante en un Difusor?",
+  "metaDescription": "Riesgos reales para tus vías respiratorias y para la membrana ultrasónica al vaporizar alcohol desnaturalizado, fijadores o detergentes.",
+  "primaryKeyword": "usar perfume o colonia en difusor",
+  "secondaryKeywords": [
+    "echar suavizante en difusor",
+    "poner colonia en humidificador",
+    "liquidos prohibidos difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"usar perfume o colonia en difusor\" en español.",
+  "amazonBrandsModels": [
+    "Boles d'Olor Bruma Cotonet",
+    "Pranarôm Lavanda AEQT"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusor ultrasónico piezoeléctrico (2,4 MHz)",
+    "coverage": "15 - 35 m² con líquidos formulados para inhalación ambiental",
+    "estimatedMonthlyCost": "4 - 10 €/$ con brumas hidrosolubles o aceites AEQT",
+    "petSafety": "Peligro alto al aerosolizar alcohol, fijadores cosméticos o suavizantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "5 min de lectura",
+  "wordCount": 1214,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes poner perfume, agua de colonia ni suavizante de ropa en un difusor ultrasónico o humidificador. Estos productos contienen alcohol desnaturalizado, fijadores sintéticos, ftalatos o tensioactivos catiónicos pensados para la piel o las fibras textiles, no para ser aerosolizados en microgotas respirables; además de irritar bronquios y mucosas, corroen el plástico de la cubeta y obstruyen el disco piezoeléctrico.",
+  "comparisonTable": {
+    "caption": "Compatibilidad real de líquidos en un difusor ultrasónico con agua",
+    "headers": [
+      "Líquido añadido al depósito",
+      "Seguridad respiratoria",
+      "Impacto en el difusor",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Aceite esencial puro (AEQT)",
+        "Seguro siguiendo dosis IFRA y ventilación",
+        "Compatible con cubetas PP (requiere limpieza semanal)",
+        "Apto"
+      ],
+      [
+        "Bruma / esencia hidrosoluble específica",
+        "Formulada para difusión ambiental en agua",
+        "Se disuelve sin dejar cerco graso en la membrana",
+        "Apto"
+      ],
+      [
+        "Perfume o agua de colonia",
+        "Irrita garganta, ojos y vías aéreas por alcohol y fijadores",
+        "Ataca juntas de silicona y agrieta plásticos ABS/PP",
+        "Prohibido"
+      ],
+      [
+        "Suavizante textil concentrado",
+        "Riesgo alto: tensioactivos y conservantes no inhalables",
+        "Espuma la cubeta y quema el transductor cerámico",
+        "Prohibido"
+      ],
+      [
+        "Aceite vegetal portador (almendras, coco)",
+        "No tóxico, pero bloquea el paso de vapor",
+        "Forma película espesa que tapona el disco al instante",
+        "Prohibido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Boles d'Olor Bruma Cotonet",
+      "badge": "Alternativa Segura Olor a Ropa Limpia",
+      "bestFor": "Quienes buscan aroma tipo colonia fresca o ropa recién lavada sin riesgos",
+      "technology": "Bruma hidrosoluble concentrada formulada para difusor ultrasónico",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "8 - 12 €/$ (50 ml)",
+      "keySpecs": [
+        "100 % soluble en agua (sin cerco graso)",
+        "Sin alcohol inflamable ni tensioactivos textiles",
+        "Basta 1 o 2 tapones en 300 ml de agua",
+        "Aroma limpio tipo algodón y jabón suave"
+      ],
+      "pros": [
+        "Reproduce el olor a ropa limpia que mucha gente busca erróneamente con suavizante",
+        "Se mezcla de manera uniforme y mantiene la intensidad hasta agotar el depósito",
+        "Protege la membrana ultrasónica al no dejar resinas ni espesantes"
+      ],
+      "cons": [
+        "No posee propiedades aromaterapéuticas de un aceite esencial botánico",
+        "Puede resultar intenso si se excede la dosis recomendada de tapón"
+      ],
+      "analysis": "El truco viral de añadir suavizante al difusor introduce sustancias textiles dentro de tus pulmones. La alternativa segura es una bruma hidrosoluble para ultrasonidos como Boles d'Olor Cotonet. Este concentrado de 50 ml se disuelve por completo sin generar espuma ni dañar el polipropileno, proyectando olor a ropa limpia de forma segura.",
+      "queryES": "boles dolor bruma de ambiente cotonet",
+      "queryUS": "water soluble fragrance oil clean linen ultrasonic diffuser"
+    },
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Alternativa Natural Botánica Pura",
+      "bestFor": "Dormitorios y relajación diaria con química vegetal quimiotipada",
+      "technology": "Aceite esencial 100 % puro y natural quimiotipado (AEQT)",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "7 - 11 €/$ (10 ml)",
+      "keySpecs": [
+        "Lavandula angustifolia quimiotipo linalol",
+        "Cero alcohol, cero ftalatos y cero sintéticos",
+        "Dosis: 5 a 10 gotas en agua filtrada",
+        "Frasco ámbar con gotero calibrado"
+      ],
+      "pros": [
+        "Trazabilidad botánica completa segura para difusión ambiental en hogar",
+        "Aroma natural limpio muy distinto a la estela química de las colonias",
+        "Cunde para más de 25-30 sesiones completas con un solo bote de 10 ml"
+      ],
+      "cons": [
+        "Requiere limpieza semanal del depósito para retirar restos oleosos naturales",
+        "Mayor coste por mililitro que una bruma sintética hidrosoluble"
+      ],
+      "analysis": "Si quieres sustituir la colonia por una fragancia natural sin solventes alcohólicos, un aceite esencial quimiotipado (AEQT) como la Lavanda de Pranarôm garantiza pureza botánica. Al carecer de fijadores sintéticos o aceites minerales, 5-10 gotas en agua filtrada se dispersan limpiamente sin cargar el ambiente ni dañar las juntas del difusor.",
+      "queryES": "pranarom lavanda aceite esencial puro",
+      "queryUS": "organic lavender essential oil pure therapeutic grade"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-perfume-y-colonia-son-peligrosos-difusor",
+      "heading": "Qué ocurre al vaporizar perfume o agua de colonia con ultrasonidos",
+      "level": 2,
+      "paragraphs": [
+        "Un perfume comercial contiene 70-85 % de alcohol etílico desnaturalizado con agentes amargantes, estabilizadores UV y fijadores pensados para la piel.",
+        "Al vibrar a 2,4 MHz, el disco convierte esa mezcla en microgotas de 3-5 micras que llegan a las vías respiratorias bajas, provocando irritación de garganta, tos o cefalea."
+      ],
+      "callout": {
+        "label": "Riesgo Eléctrico Adicional",
+        "text": "El etanol es inflamable y un potente disolvente: dentro de un equipo eléctrico plástico puede resecar la junta de silicona del transductor, provocar microfisuras en el depósito y permitir filtraciones de líquido hacia la placa electrónica."
+      }
+    },
+    {
+      "id": "peligro-suavizante-ropa-en-humidificador",
+      "heading": "El peligro real de echar suavizante de ropa en el difusor",
+      "level": 2,
+      "paragraphs": [
+        "Diluir suavizante de lavadora en agua es otro error extendido. Incorpora tensioactivos catiónicos (amonio cuaternario), siliconas textiles y conservantes biocidas como la metilisotiazolinona.",
+        "Al atomizarlos en frío generan espuma en la cubeta, obstruyen los microporos de la cerámica y dejan un film pegajoso que acaba quemando el transductor."
+      ]
+    },
+    {
+      "id": "otros-liquidos-prohibidos-aceites-portadores",
+      "heading": "Otros líquidos que nunca debes verter en la cubeta de agua",
+      "level": 2,
+      "paragraphs": [
+        "Aparte de colonias y detergentes, existen otros productos domésticos que estropean cualquier difusor ultrasónico desde la primera semana de uso:",
+        "Identificarlos a tiempo evita tener que tirar el aparato antes de seis meses."
+      ],
+      "bullets": [
+        "Aceites de masaje o vegetales (almendras, jojoba, coco): son triglicéridos demasiado pesados que no cavitan en frío y forman una nata impermeable sobre el disco.",
+        "Recambios de ambientadores de enchufe o coche: usan portadores glicólicos densos diseñados para evaporación por calor a 60 °C.",
+        "Agua caliente o infusiones caseras de hierbas: los sedimentos orgánicos fermentan en 24 horas y dispersan bacterias y moho en el ambiente."
+      ]
+    },
+    {
+      "id": "alternativas-seguras-para-tu-difusor",
+      "heading": "Alternativas seguras si buscas olor a colonia o ropa limpia",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres notas de jabón blanco, colonia infantil o algodón limpio, opta por brumas de ambiente hidrosolubles formuladas para difusores ultrasónicos.",
+        "Se disuelven al 100 % en base acuosa sin alcohol inflamable ni tensioactivos textiles, cuidando tanto el equipo como el aire interior."
+      ]
+    },
+    {
+      "id": "como-limpiar-difusor-si-ya-echaste-colonia",
+      "heading": "Protocolo de rescate si ya usaste colonia o suavizante por error",
+      "level": 2,
+      "paragraphs": [
+        "Si solo lo hiciste una o dos veces y el aparato todavía funciona, desenchúfalo y vacía por completo el depósito. Lava la cubeta con agua tibia y una gota mínima de jabón neutro suave, aclarando tres veces hasta que desaparezca cualquier resto de espuma o fragancia.",
+        "Después pasa un bastoncillo con alcohol isopropílico suavemente sobre el disco cerámico blanco del fondo, seca al aire durante dos horas y realiza un primer ciclo de prueba con agua filtrada sola antes de volver a añadir un aceite esencial o bruma apta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas al comprar líquidos para tu difusor",
+    "paragraphs": [
+      "Lee siempre la etiqueta trasera antes de verter cualquier líquido en un ultrasónico: busca explícitamente «100 % aceite esencial puro (AEQT)» o «bruma hidrosoluble para difusor ultrasónico» y rechaza envases sin lista de ingredientes o marcados solo para quemadores de vela.",
+      "Combina siempre agua destilada o filtrada de baja mineralización con dosis moderadas (5-10 gotas en aceites puros o 1 tapón en brumas hidrosolubles) y renueva el agua sobrante cada 24 horas para evitar biofilm bacteriano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner colonia de bebé sin alcohol en un difusor?",
+      "answer": "Tampoco es recomendable. Incluso las colonias etiquetadas «sin alcohol» incorporan solubilizantes cosméticos (como aceite de ricino hidrogenado PEG-40), conservantes dermatológicos y fijadores diseñados para aplicarse sobre la piel, no para ser inhalados de forma continua en forma de microaerosol."
+    },
+    {
+      "question": "¿Sirve el alcohol con aceites esenciales para que el difusor huela más fuerte?",
+      "answer": "No deberías añadir alcohol al depósito de un difusor ultrasónico de plástico. Aunque en perfumería el etanol ayuda a disolver aceites en agua para sprays textiles, en un equipo eléctrico atomiza alcohol respirable de golpe y deteriora las juntas de goma y el polipropileno interno."
+    },
+    {
+      "question": "¿Qué líquido usar si quiero que la casa huela a suavizante o sábanas limpias?",
+      "answer": "Elige brumas hidrosolubles específicas para difusores de marcas especializadas (aromas como Cotonet, Lino Blanco o Jabón de Marsella) o mezcla aceites esenciales puros de lavanda, bergamota y cedro blanco, que ofrecen una sensación fresca y limpia totalmente segura."
+    },
+    {
+      "question": "¿Puedo usar un perfume en un difusor de varillas mikado en vez de en el eléctrico?",
+      "answer": "En un mikado sin electricidad no dañas ningún motor ni atomizas gotas a presión, pero el alto contenido en alcohol de un perfume personal hace que se evapore por completo en pocos días sin apenas dejar estela duradera, resultando mucho menos rentable que un recambio específico de mikado con base glicólica."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "como-usar-difusor-ultrasonico-primera-vez",
+    "air-wick-essential-mist"
+  ]
+}

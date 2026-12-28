@@ -1,0 +1,250 @@
+{
+  "id": 40,
+  "slug": "aceites-esenciales-toxicos-y-seguros-para-gatos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aceites Esenciales Tóxicos y Seguros para Gatos: Guía Veterinaria",
+  "metaDescription": "Por qué el hígado felino no metaboliza fenoles ni terpenos, lista de aceites prohibidos y normas seguras si usas difusor con gatos.",
+  "primaryKeyword": "aceites esenciales toxicos para gatos",
+  "secondaryKeywords": [
+    "difusor aceites esenciales gatos",
+    "aromas prohibidos gatos",
+    "ambientador seguro gatos"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites esenciales toxicos para gatos\" en español.",
+  "amazonBrandsModels": [
+    "Plant Therapy Pet-Safe",
+    "PowAir Gel & Block"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación pasiva o difusión aislada sin acceso felino",
+    "coverage": "15 - 30 m² (estancia cerrada al gato)",
+    "estimatedMonthlyCost": "8 - 22 €/$ en neutralizadores pasivos",
+    "petSafety": "Estricto: el hígado felino carece de glucuronil transferasa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los gatos carecen de la enzima hepática UDP-glucuronosiltransferasa, por lo que no metabolizan fenoles, cetonas ni monoterpenos presentes en casi todos los aceites esenciales. Árbol del té, eucalipto, menta, cítricos, canela, clavo y pino resultan tóxicos inhalados en bruma o ingeridos al acicalarse. Con gatos en casa, evita difusores en sus estancias y prioriza neutralizadores en gel pasivo o filtración con carbón activo.",
+  "comparisonTable": {
+    "caption": "Toxicidad felina de aceites esenciales y sistemas ambientales",
+    "headers": [
+      "Compuesto / Sistema",
+      "Riesgo en gatos",
+      "Molécula clave",
+      "Vía de exposición",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Árbol del té (Melaleuca)",
+        "Crítico (letal)",
+        "Terpinen-4-ol",
+        "Inhalación y acicalado",
+        "Prohibición absoluta"
+      ],
+      [
+        "Cítricos (Limón, Naranja, Bergamota)",
+        "Alto",
+        "d-Limoneno",
+        "Microgotas en pelaje",
+        "No difundir con acceso"
+      ],
+      [
+        "Eucalipto / Menta / Pino",
+        "Alto",
+        "1,8-Cineol, mentol, pineno",
+        "Irritación bronquial",
+        "Excluir de difusores"
+      ],
+      [
+        "Clavo / Canela / Orégano / Gaulteria",
+        "Crítico",
+        "Eugenol, salicilatos",
+        "Fallo hepático",
+        "Exclusión total"
+      ],
+      [
+        "Gel neutralizador sin aerosol (PowAir)",
+        "Muy Bajo",
+        "Complejo encapsulado",
+        "Evaporación gaseosa",
+        "Colocar en balda alta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plant Therapy KidSafe / Pet-Safe",
+      "badge": "Pureza Verificada GC/MS",
+      "bestFor": "Salas cerradas al gato donde se exige pureza química certificada",
+      "technology": "Aceites esenciales puros con informe GC/MS",
+      "coverageArea": "15 - 25 m² (estancia aislada)",
+      "priceRange": "12 - 22 €/$",
+      "keySpecs": [
+        "Cromatografía GC/MS pública",
+        "Sin rellenos ni sintéticos",
+        "Etiquetado botánico exacto",
+        "Tapón reductor de goteo"
+      ],
+      "pros": [
+        "Permite comprobar ausencia de fenoles",
+        "Pureza constante por lote",
+        "Gotero preciso para dosis mínimas"
+      ],
+      "cons": [
+        "Exige puerta cerrada y ventilación",
+        "Nunca aplicar sobre el animal"
+      ],
+      "analysis": "La adulteración con trementina o disolventes agrava el riesgo felino. Plant Therapy publica análisis GC/MS por lote para verificar la composición exacta y descartar salicilato de metilo o terpinen-4-ol ocultos. Aun así, su uso en casas con gatos requiere limitarse a un despacho cerrado y ventilar antes de permitir el paso.",
+      "queryES": "Plant Therapy aceites esenciales puros",
+      "queryUS": "Plant Therapy essential oils pet safe"
+    },
+    {
+      "name": "PowAir Gel & Block",
+      "badge": "Neutralizador Pasivo Sin Bruma",
+      "bestFor": "Reducir olor de arenero sin depositar gotas en el pelaje",
+      "technology": "Evaporación pasiva en gel sólido",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "15 - 28 €/$",
+      "keySpecs": [
+        "Envase 400 g o bloque",
+        "Sin propelentes ni calor",
+        "Unión molecular contra olores",
+        "Duración 30-60 días"
+      ],
+      "pros": [
+        "Cero microgotas oleosas sobre el manto",
+        "Neutraliza amoniaco del arenero",
+        "Sin consumo eléctrico ni ruido"
+      ],
+      "cons": [
+        "Debe ubicarse fuera del alcance felino",
+        "Aroma muy discreto"
+      ],
+      "analysis": "Un difusor frente al arenero deposita microgotas sobre el pelo que el gato ingiere al lamerse. PowAir Gel actúa por evaporación pasiva en fase gaseosa, capturando compuestos olorosos sin formar aerosol húmedo. Colocado en un estante elevado y ventilado, controla el olor durante semanas sin irritar al felino.",
+      "queryES": "PowAir Gel neutralizador olores gatos",
+      "queryUS": "PowAir Gel odor neutralizer pet safe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "metabolismo-hepatico-felino-glucuronil",
+      "heading": "Por qué el hígado del gato no procesa los aceites esenciales",
+      "level": 2,
+      "paragraphs": [
+        "El hígado felino presenta una deficiencia genética de la enzima UDP-glucuronosiltransferasa (UGT1A6 y UGT1A9), encargada de conjugar fenoles, cetonas y terpenos para eliminarlos por la orina.",
+        "Al carecer de esta ruta metabólica, compuestos inocuos para humanos se acumulan en su organismo hasta alcanzar niveles hepatotóxicos o neurológicos. Además, un gato de 4 kg absorbe toxinas por doble vía: inhalación y lamido de gotitas depositadas en patas y pelaje."
+      ],
+      "bullets": [
+        "Toxicidad acumulativa: dosis mínimas diarias saturan su capacidad hepática.",
+        "Acicalado constante: toda partícula en suspensión que cae al suelo termina ingerida.",
+        "Bajo peso corporal: fracciones de mililitro bastan para provocar intoxicación."
+      ],
+      "callout": {
+        "label": "Dato Veterinario",
+        "text": "Jamás apliques aceites esenciales sobre el pelaje o el arenero como antiparasitario casero; la absorción dérmica desencadena urgencias graves."
+      }
+    },
+    {
+      "id": "lista-negra-aceites-toxicos-gatos",
+      "heading": "Aceites prohibidos y fragancias domésticas peligrosas",
+      "level": 2,
+      "paragraphs": [
+        "Cualquier aceite concentrado rico en fenoles, monoterpenos cíclicos o salicilatos resulta peligroso para los gatos, aunque lleve etiqueta ecológica.",
+        "También suponen riesgo los espráis presurizados, los líquidos de lámparas catalíticas con perfume concentrado y los frascos de mikado destapados si el gato los vuelca y pisa o lame el disolvente."
+      ],
+      "bullets": [
+        "Toxicidad severa: árbol del té (Melaleuca alternifolia), gaulteria, abedul, clavo, canela, tomillo rojo y orégano.",
+        "Riesgo alto en difusión: todos los cítricos (d-limoneno), menta piperita, eucalipto, pino, abeto, romero y ylang-ylang.",
+        "Limpiadores domésticos: evita fregar el suelo con aceites esenciales de pino o árbol del té si camina encima."
+      ]
+    },
+    {
+      "id": "sistemas-ambientacion-mas-seguros",
+      "heading": "Nebulizador, ultrasónico, velas y alternativas pasivas",
+      "level": 2,
+      "paragraphs": [
+        "Un nebulizador de aire frío sin agua (efecto Venturi) atomiza aceite puro en partículas de 1 a 3 micras que caen sobre sofás y pelo; debe evitarse por completo. El ultrasónico diluye 1 gota en 300 ml de agua, pero emite bruma húmeda.",
+        "Las velas de parafina y los inciensos liberan hollín y partículas PM2.5 a baja altura, agravando el asma felino."
+      ],
+      "bullets": [
+        "Nebulizador puro: prohibido en hogares con gatos.",
+        "Hidrolatos (aguas florales): contienen menos del 0,1 % de aceite esencial y son mucho más suaves.",
+        "Purificador HEPA + carbón activo: riesgo cero para eliminar olores sin añadir químicos."
+      ]
+    },
+    {
+      "id": "normas-estrictas-si-usas-difusor",
+      "heading": "Normas si decides difundir en una habitación cerrada",
+      "level": 2,
+      "paragraphs": [
+        "Los veterinarios recomiendan prescindir de aceites esenciales en pisos pequeños sin ventilación cruzada. Si aromatizas un despacho aislado, aplica barreras físicas estrictas.",
+        "Extrema la cautela con gatitos menores de un año y razas braquicéfalas como el Persa o el Exótico, muy propensos al broncoespasmo."
+      ],
+      "bullets": [
+        "Puerta cerrada: difunde 15 minutos con 1 gota en 300 ml de agua y ventila 30 minutos antes de abrir.",
+        "Opciones de menor riesgo (siempre aisladas): hidrolato de manzanilla romana o cedro libre de fenoles en dilución mínima.",
+        "Almacenaje: guarda los frascos en armarios cerrados en altura."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Para el arenero, combina arena aglomerante sin perfume, limpieza diaria y un purificador con filtro de carbón activado."
+      }
+    },
+    {
+      "id": "sintomas-intoxicacion-que-hacer",
+      "heading": "Síntomas de intoxicación felina y actuación urgente",
+      "level": 2,
+      "paragraphs": [
+        "Los signos tempranos aparecen entre 30 minutos y varias horas tras la exposición: hipersalivación, lagrimeo, estornudos, sacudidas de cabeza o respiración con boca abierta.",
+        "En cuadros avanzados surgen letargo, ataxia (marcha tambaleante), vómitos, temblores e hipotermia."
+      ],
+      "bullets": [
+        "Apaga el equipo, abre ventanas y traslada al gato a aire fresco.",
+        "Lava el pelo manchado con agua tibia y jabón neutro suave antes de que se lama.",
+        "Acude al veterinario con el envase exacto y nunca provoques el vómito."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para mantener la casa fresca sin riesgos",
+    "paragraphs": [
+      "Prioriza eliminar el olor en origen limpiando el arenero a diario y usando carbón activo o geles pasivos sin aerosol en estantes altos. Si difundes en una sala aislada, exige modelos con apagado automático y aceites con cromatografía GC/MS."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La lavanda es segura para los gatos en difusor?",
+      "answer": "La lavanda verdadera (Lavandula angustifolia) es menos agresiva que los fenoles, pero tampoco es inocua en exposición continua. Úsala solo en una sala cerrada sin acceso felino, 1 gota en 300 ml durante 15 minutos y ventilando después."
+    },
+    {
+      "question": "¿Son seguros los ambientadores de enchufe o mikados con gatos?",
+      "answer": "Los enchufables emiten compuestos continuos justo a la altura del suelo donde respira el gato, y los mikados pueden volcarse y lamerse. Es preferible usar geles pasivos en altura o purificadores de carbón."
+    },
+    {
+      "question": "¿Qué pasa si mi gato solo huele un frasco abierto?",
+      "answer": "Olerlo un segundo sin lamer no suele dañar el hígado, aunque menta, eucalipto o árbol del té irritan la mucosa nasal causando estornudos o babeo reflejo. Retira el bote y vigila su respiración."
+    },
+    {
+      "question": "¿Cómo quito el olor a arenero de forma inocua?",
+      "answer": "Retira los residuos dos veces al día, emplea arena sin perfume con zeolita o bicarbonato y coloca un filtro de carbón activado o un bloque neutralizador pasivo fuera de su alcance."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aromatizacion-para-personas-con-asma-alergias-migranas",
+    "como-hacer-que-tu-casa-huela-a-hotel-cinco-estrellas",
+    "air-wick-essential-mist"
+  ]
+}

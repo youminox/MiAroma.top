@@ -1,0 +1,233 @@
+{
+  "id": 156,
+  "slug": "aromatizacion-hoteles-boutique-recepcion-habitaciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromatización de Hoteles Boutique: Lobby, Pasillos y Habitaciones",
+  "metaDescription": "Arquitectura olfativa hotelera paso a paso: caudal en recepción HVAC, neutralización entre check-outs y sprays textiles de bienvenida.",
+  "primaryKeyword": "aromatizacion hoteles boutique",
+  "secondaryKeywords": [
+    "como aromatizar un hotel",
+    "perfume lobby hotel",
+    "limpieza olfativa habitaciones"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizacion hoteles boutique\" en español.",
+  "amazonBrandsModels": [
+    "JCloud HVAC Commercial",
+    "Rituals Parfum d'Intérieur"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización Venturi HVAC + Bruma textil en frío",
+    "coverage": "Lobby 80 - 400 m² / Habitaciones 18 - 40 m²",
+    "estimatedMonthlyCost": "45 - 120 €/$ en aceites profesionales (por zona)",
+    "petSafety": "Hoteles pet-friendly: limitar difusión continua en habitaciones"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1190,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La aromatización de hoteles boutique requiere dividir el edificio en tres zonas con intensidades distintas: un nebulizador en frío Venturi conectado al sistema HVAC o autónomo en el lobby para crear el odotipo de marca (1 a 3 micras, sin residuo húmedo), una difusión muy sutil en pasillos de tránsito y neutralización enzimática más bruma textil tras cada check-out en habitaciones.",
+  "comparisonTable": {
+    "caption": "Zonificación olfativa recomendada para hoteles boutique de 10 a 45 habitaciones",
+    "headers": [
+      "Zona del hotel",
+      "Sistema recomendado",
+      "Intensidad / Ciclo",
+      "Notas ideales",
+      "Objetivo"
+    ],
+    "rows": [
+      [
+        "Lobby (60-300 m²)",
+        "Nebulizador aire frío HVAC",
+        "Media (45s ON / 120s OFF)",
+        "Té blanco, cedro, bergamota, higo",
+        "Firma olfativa memorable"
+      ],
+      [
+        "Pasillos y ascensores",
+        "Difusión residual o microdosis",
+        "Baja (15s ON / 240s OFF)",
+        "Misma familia diluida del lobby",
+        "Continuidad sin saturar"
+      ],
+      [
+        "Habitaciones (18-40 m²)",
+        "Spray textil en lencería",
+        "Puntual en limpieza diaria",
+        "Lavanda fina, algodón, neroli",
+        "Higiene limpia y descanso"
+      ],
+      [
+        "Baños comunes y spa",
+        "Nebulizador autónomo o mikado",
+        "Media-alta con extracción",
+        "Eucalipto radiata, verbena, sándalo",
+        "Frescura inmediata"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Estándar para Lobbies",
+      "bestFor": "Recepciones y áreas comunes hoteleras de 100 a 500 m²",
+      "technology": "Nebulización en frío Venturi conectable a HVAC",
+      "coverageArea": "100 - 500 m²",
+      "priceRange": "130 - 190 €/$",
+      "keySpecs": [
+        "Depósito aluminio 500-1000 ml",
+        "Conexión directa a conductos",
+        "Temporizador Bluetooth por franjas",
+        "Microgota seca de 1 a 4 micras"
+      ],
+      "pros": [
+        "Programable para reducir caudal de madrugada",
+        "Partícula seca que no humedece mármol ni tapicerías",
+        "Recarga cada 4 a 6 semanas según horario"
+      ],
+      "cons": [
+        "Exige aceites formulados para nebulización sin agua",
+        "Genera unos 38 dB si no se oculta en falso techo"
+      ],
+      "analysis": "Para hoteles boutique sin contratos anuales de renting olfativo, el nebulizador JCloud cubre el salto hacia equipos profesionales. Su bomba pulveriza fragancias puras en micropartículas secas dentro del retorno de climatización del lobby, logrando reparto homogéneo junto a la puerta de entrada sin dejar humedad.",
+      "queryES": "jcloud difusor aromas comercial hvac",
+      "queryUS": "jcloud commercial hvac scent diffuser"
+    },
+    {
+      "name": "Rituals Parfum d'Intérieur",
+      "badge": "Bienvenida en Habitaciones",
+      "bestFor": "Camareras de piso tras check-out y servicio de cobertura",
+      "technology": "Spray ambiental y textil manual sin aerosol",
+      "coverageArea": "15 - 30 m² (aplicación puntual)",
+      "priceRange": "25 - 35 €/$ (500 ml)",
+      "keySpecs": [
+        "Envase de 500 ml de alto rendimiento",
+        "Boquilla de bruma fina antigoteo",
+        "Apto para cortinas y pies de cama",
+        "Perfiles como Jing o Sakura"
+      ],
+      "pros": [
+        "Impacto refinado nada más abrir la puerta del cuarto",
+        "Cero ruido eléctrico ni cables en la mesilla",
+        "Dosificación adaptable a cada habitación"
+      ],
+      "cons": [
+        "Persistencia corta (2 a 4 horas)",
+        "Mayor coste por litro frente a granel técnico"
+      ],
+      "analysis": "Las habitaciones no deben tener difusores enchufados en continuo para respetar el sueño y la sensibilidad del viajero. Dos pulverizaciones de Rituals Parfum d'Intérieur sobre cortinas o pies de cama tras ventilar ofrecen un golpe de bienvenida elegante sin invadir la almohada.",
+      "queryES": "rituals parfum d interieur 500ml",
+      "queryUS": "rituals home perfume spray 500ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-olfativa-hotelera",
+      "heading": "Arquitectura olfativa hotelera: por qué no perfumar todo el edificio igual",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo frecuente al aromatizar un hotel boutique es repetir la misma intensidad en recepción, pasillos y habitaciones. El olfato humano sufre adaptación sensorial en menos de diez minutos: si el huésped percibe un acorde intenso de madera o vainilla en el lobby y lo vuelve a encontrar al mismo volumen dentro del dormitorio, la sensación pasa de acogedora a cargante.",
+        "La estrategia profesional trabaja en gradiente decreciente. El lobby establece el odotipo con presencia nítida al entrar; los pasillos mantienen un rastro suave de continuidad; y la habitación prioriza aire limpio y neutro, reservando el aroma para textiles puntuales."
+      ],
+      "bullets": [
+        "Lobby: umbral perceptible en los primeros 3 metros desde la puerta.",
+        "Recepción: nunca situar la boquilla justo sobre el mostrador del personal.",
+        "Pasillos: concentración entre el 30 % y el 40 % respecto al vestíbulo."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "El consumo óptimo en un lobby oscila entre 0,5 y 1,2 ml/h cada 100 m², ajustando el ciclo según la apertura de puertas."
+      }
+    },
+    {
+      "id": "caudal-recepcion-hvac",
+      "heading": "Caudal en recepción y conexión al sistema HVAC sin humedecer muebles",
+      "level": 2,
+      "paragraphs": [
+        "Los difusores ultrasónicos con agua no sirven para recepciones hoteleras: exigen rellenado diario, dejan restos de cal y apenas cubren 30 m² cuando hay corrientes. En hostelería se emplean nebulizadores en frío por efecto Venturi que atomizan el aceite puro en gotas secas de 1 a 5 micras.",
+        "Si el hotel cuenta con climatización por conductos, el tubo de teflón se inserta en la impulsión, siempre después del ventilador y los filtros para no desperdiciar esencia. En edificios históricos sin conductos, se oculta una columna de aluminio junto al flujo de retorno."
+      ],
+      "bullets": [
+        "Programa potencia media de 08:00 a 22:00 y reposo nocturno.",
+        "Aleja la boquilla al menos 1,5 m de obras de arte y detectores de humo.",
+        "Exige fichas IFRA y hojas de seguridad SDS al proveedor."
+      ]
+    },
+    {
+      "id": "neutralizacion-entre-check-outs",
+      "heading": "Limpieza olfativa entre check-outs: neutralizar antes de perfumar",
+      "level": 2,
+      "paragraphs": [
+        "Tapar olor a tabaco, humedad o comida con perfume dulce crea una mezcla turbia que delata falta de limpieza. Entre salidas de huéspedes, el protocolo de pisos debe separar la eliminación molecular del olor de la posterior aromatización.",
+        "Tras ventilar al menos 15 minutos con ventanas abiertas, aplica neutralizadores enzimáticos o de ricinoleato de zinc en cortinas, alfombras y cabeceros tapizados. Para tabaco persistente o cuartos pet-friendly, utiliza purificadores con filtro de carbón activado durante la limpieza, evitando el ozono con personal dentro."
+      ],
+      "bullets": [
+        "Ventilación cruzada mínima de 15 minutos antes de usar brumas.",
+        "Limpia filtros de splits mensualmente para prevenir olor a humedad."
+      ]
+    },
+    {
+      "id": "sprays-textiles-bienvenida",
+      "heading": "Sprays textiles de bienvenida y brumas de almohada en habitaciones",
+      "level": 2,
+      "paragraphs": [
+        "Un spray textil ligero al cerrar la limpieza asocia la apertura de la puerta con frescura recién hecha. Pulveriza a unos 40 cm sobre cortinas o plaids decorativos, nunca directamente sobre sábanas blancas de algodón si la fórmula incluye aceites pesados sin emulsionar.",
+        "Para el servicio nocturno, dejar un frasco opcional de 30 ml con bruma de lavanda verdadera (Lavandula angustifolia) en la mesilla permite que el viajero elija si quiere aromatizar su almohada sin molestar a huéspedes sensibles."
+      ],
+      "callout": {
+        "label": "Consejo Operativo",
+        "text": "Elige sprays hidroalcohólicos ligeros sin aceites grasos pesados: se evaporan rápido sin dejar cercos en lino ni terciopelo."
+      }
+    },
+    {
+      "id": "firma-olfativa-y-pet-friendly",
+      "heading": "Elección de la firma olfativa y seguridad en hoteles pet-friendly",
+      "level": 2,
+      "paragraphs": [
+        "Los perfiles que mejor funcionan en hoteles boutique combinan frescura limpia y maderas suaves: té blanco con bergamota, higo mediterráneo o cedro con cardamomo. Conviene descartar aromas muy azucarados o florales densos que fatigan en interiores.",
+        "En hoteles que admiten perros o gatos, evita difusores continuos dentro de las habitaciones y prescinde de aceites ricos en fenoles o cetonas donde duermen animales pequeños. Concentra el odotipo en el lobby y prioriza ventilación más bruma textil suave en suites."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Plan rápido para implantar el aroma en tu hotel",
+    "paragraphs": [
+      "Empieza instalando un nebulizador en frío programable en el lobby ajustado a los metros cúbicos reales y evalúa el impacto entrando desde la calle tras pasar 10 minutos fuera para evitar el sesgo de habituación del equipo.",
+      "En habitaciones y pasillos apuesta por la contención: garantiza neutralidad olfativa tras cada check-out con ventilación y carbón activado, y añade dos toques de spray textil solo en cortinas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre un perfume de lobby y uno de habitación?",
+      "answer": "El del lobby busca impacto y recuerdo de marca con maderas suaves, té blanco o cítricos elegantes nebulizados en micropartículas. En la habitación debe primar la sensación de aire limpio y descanso mediante brumas textiles suaves de algodón o lavanda aplicadas puntualmente."
+    },
+    {
+      "question": "¿Cuánto cuesta al mes aromatizar un hotel boutique de 25 habitaciones?",
+      "answer": "Un nebulizador comercial para un lobby de 120 a 180 m² consume entre 250 y 400 ml mensuales de fragancia pura (unos 45 a 90 €/$ al mes). Sumando unos 25 €/$ en sprays textiles para habitaciones, el coste total ronda 70 a 115 €/$ mensuales."
+    },
+    {
+      "question": "¿Conviene usar ozono para quitar el olor a tabaco en habitaciones?",
+      "answer": "El ozono requiere evacuar la estancia y ventilar a fondo porque resulta irritante, además de poder dañar gomas o dejar olor metálico. Para rotaciones rápidas es más seguro ventilar 15 minutos, aplicar neutralizadores enzimáticos y usar purificadores de carbón activado."
+    },
+    {
+      "question": "¿Es mejor un mikado de varillas o un nebulizador en recepción?",
+      "answer": "En recepción rinde mucho más un nebulizador en frío, ya que un mikado apenas cubre 15 m² sin corrientes de aire y pierde fuerza al abrirse la puerta principal. Los mikados quedan reservados para aseos comunes pequeños."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "home-staging-olfativo-vender-o-alquilar-piso",
+    "air-wick-essential-mist"
+  ]
+}

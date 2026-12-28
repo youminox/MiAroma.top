@@ -1,0 +1,259 @@
+{
+  "id": 75,
+  "slug": "cecotec-purearoma-500-smart",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Cecotec PureAroma 500 Smart: Análisis Completo y Veredicto",
+  "metaDescription": "Evaluamos el Cecotec PureAroma 500 Smart (Garnet, Sand, Stone): pantalla LED, temporizador de 12 h, consumo de aceite y comparativa directa.",
+  "primaryKeyword": "cecotec purearoma 500 smart",
+  "secondaryKeywords": [
+    "purearoma 500 smart opiniones",
+    "cecotec 500 smart difusor",
+    "purearoma 500 colores"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir cecotec purearoma 500 smart en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 500 Smart",
+    "Cecotec PureAroma 550 Connected",
+    "Asakuki 500ml Premium"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz + altavoz Bluetooth y reloj LED",
+    "coverage": "20 - 30 m²",
+    "estimatedMonthlyCost": "8 - 15 €/$ en aceites esenciales AEQT",
+    "petSafety": "Apto con aceites seguros diluidos y puerta abierta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1509,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cecotec PureAroma 500 Smart (acabados Garnet, Sand y Stone) es un difusor ultrasónico de 500 ml con altavoz Bluetooth, pantalla LED con reloj y función despertador. Trabaja a 2,4 MHz hasta 12 horas seguidas con temporizador de 1, 3 y 6 horas para salas de 20 a 30 m². Pese al nombre «Smart», no incluye Wi-Fi: destaca por reunir reloj, música suave y aroma en la mesilla sin depender de apps.",
+  "comparisonTable": {
+    "caption": "PureAroma 500 Smart frente a PureAroma 550 Connected y Asakuki 500 ml",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Autonomía / Timer",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Cecotec PureAroma 500 Smart",
+        "Ultrasónico 2,4 MHz + Bluetooth + Reloj LED",
+        "20 - 30 m²",
+        "500 ml; hasta 12 h; timer 1/3/6 h",
+        "Mesillas con despertador y audio ambiental"
+      ],
+      [
+        "Cecotec PureAroma 550 Connected",
+        "Ultrasónico 2,4 MHz + App Wi-Fi (2,4 GHz)",
+        "20 - 30 m²",
+        "500 ml; hasta 12 h; timer 1/3/6 h",
+        "Programar encendidos remotos desde el móvil"
+      ],
+      [
+        "Asakuki 500ml Premium",
+        "Ultrasónico 2,4 MHz clásico (2 botones)",
+        "20 - 40 m²",
+        "500 ml; 10-18 h; timer 1/2/3 h",
+        "Máxima simplicidad y salones medianos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec PureAroma 500 Smart",
+      "badge": "Ganador Multifunción de Mesilla",
+      "bestFor": "Dormitorios y despachos de 20-30 m² que buscan reloj, alarma y audio Bluetooth",
+      "technology": "Transductor ultrasónico de 2,4 MHz en frío con módulo Bluetooth",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "28 - 40 €/$",
+      "keySpecs": [
+        "Depósito 500 ml libre de BPA (hasta 12 h)",
+        "Acabados mate Garnet, Sand y Stone",
+        "Pantalla LED frontal con hora y alarma",
+        "Temporizador 1 h / 3 h / 6 h + 7 colores LED"
+      ],
+      "pros": [
+        "Integra difusor, despertador y altavoz Bluetooth en un enchufe",
+        "Temporizador de 6 horas muy útil para dormir sin vaciar la cubeta",
+        "Colores Garnet, Sand y Stone más actuales que la imitación madera"
+      ],
+      "cons": [
+        "Sin Wi-Fi ni aplicación de control remoto pese a llamarse Smart",
+        "Altavoz válido para sonido suave, pero limitado a volumen alto",
+        "El reloj LED frontal mantiene luz fija si duermes a oscuras totales"
+      ],
+      "analysis": "El Cecotec PureAroma 500 Smart exige aclarar un detalle clave antes de comprar: su etiqueta «Smart» alude a la integración de reloj despertador y altavoz Bluetooth, no a conectividad Wi-Fi doméstica. En aromatización cumple con solvencia mediante un depósito de 500 ml sin BPA y disco piezoeléctrico de 2,4 MHz con hasta 12 horas de niebla fría (~40 ml/h) y corte automático al vaciarse. Sus acabados mate en granate Garnet, arena Sand y gris Stone encajan con elegancia en mesillas modernas ahorrando cables frente a tener reloj, altavoz y difusor separados.",
+      "queryES": "cecotec purearoma 500 smart difusor",
+      "queryUS": "ultrasonic aroma diffuser bluetooth clock 500ml"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Alternativa Con Wi-Fi Real",
+      "bestFor": "Quien prefiere programar rutinas semanales desde el móvil fuera de casa",
+      "technology": "Ultrasónico 2,4 MHz con Wi-Fi de 2,4 GHz y app móvil",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "29 - 42 €/$",
+      "keySpecs": [
+        "Capacidad real de 500 ml y hasta 12 h",
+        "Control remoto por aplicación Cecotec",
+        "7 luces LED sin pantalla horaria frontal",
+        "Temporizador 1 h / 3 h / 6 h programable"
+      ],
+      "pros": [
+        "Permite encender el difusor antes de llegar a casa",
+        "Sin dígitos LED iluminados por la noche en el dormitorio",
+        "Precio prácticamente equivalente al 500 Smart"
+      ],
+      "cons": [
+        "No incorpora altavoz Bluetooth ni despertador",
+        "Exige banda Wi-Fi de 2,4 GHz para emparejar",
+        "Requiere registro de cuenta en la app móvil"
+      ],
+      "analysis": "El PureAroma 550 Connected es el hermano orientado a domótica dentro de la misma marca. Comparte depósito de 500 ml, frecuencia de 2,4 MHz y cobertura de hasta 30 m², sustituyendo el reloj Bluetooth del 500 Smart por conexión Wi-Fi de 2,4 GHz. Si deseas automatizar horarios semanales desde el trabajo, elige el 550 Connected; si prefieres simplicidad local con despertador y música sin tocar el router, el 500 Smart es mejor compra.",
+      "queryES": "cecotec purearoma 550 connected difusor wifi",
+      "queryUS": "cecotec purearoma 550 connected smart diffuser"
+    },
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Ganador en Caudal y Simplicidad",
+      "bestFor": "Salones de 20-40 m² que priorizan durabilidad mecánica y mayor bruma",
+      "technology": "Ultrasónico 2,4 MHz clásico de dos botones",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "22 - 32 €/$",
+      "keySpecs": [
+        "Depósito XL de 500 ml sin BPA",
+        "Niebla fuerte (~50 ml/h) y suave (~30 ml/h)",
+        "Temporizador 60 / 120 / 180 min o continuo",
+        "Hasta 16-18 h de autonomía en modo bajo"
+      ],
+      "pros": [
+        "Mayor proyección de vapor para salones abiertos de hasta 40 m²",
+        "Menos componentes electrónicos susceptibles de fallo",
+        "Precio habitualmente entre 6 y 10 €/$ inferior"
+      ],
+      "cons": [
+        "Temporizador máximo de 3 h frente a 6 h del Cecotec",
+        "Sin altavoz Bluetooth ni pantalla de reloj",
+        "Estética clásica imitación madera más vista"
+      ],
+      "analysis": "El Asakuki 500 ml Premium sigue siendo la alternativa más práctica si no necesitas reloj ni altavoz. Frente al PureAroma 500 Smart, aporta doble selector de caudal de vapor alcanzando hasta 18 horas en modo suave y cubriendo salones algo más amplios hasta 40 m². A cambio, su temporizador termina a las 3 horas en vez de 6 y ofrece un diseño más convencional, pero su sencillez de dos botones resulta difícil de batir por precio.",
+      "queryES": "asakuki difusor 500ml premium aceites esenciales",
+      "queryUS": "asakuki 500ml premium essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-colores-y-pantalla-led",
+      "heading": "Acabados Garnet, Sand y Stone y ergonomía nocturna del reloj LED",
+      "level": 2,
+      "paragraphs": [
+        "El PureAroma 500 Smart destaca visualmente gracias a sus tres colores mates: Garnet (granate), Sand (arena) y Stone (gris piedra). Su textura discreta evita brillos plásticos y encaja mejor en dormitorios actuales que los acabados madera genéricos.",
+        "La pantalla LED frontal muestra la hora de manera fija mientras recibe corriente. Resulta muy práctica como despertador, aunque permanece encendida incluso al apagar los 7 LED ambientales decorativos."
+      ],
+      "bullets": [
+        "Sand y Stone: tonos neutros fáciles de integrar en mesillas claras.",
+        "Garnet: contraste cálido para maderas oscuras o cabezales tapizados.",
+        "Botones físicos frontales: control total de alarma, hora y niebla sin móvil."
+      ]
+    },
+    {
+      "id": "rendimiento-ultrasonico-cobertura-y-ruido",
+      "heading": "Cobertura en m², autonomía real de 12 h y nivel de ruido",
+      "level": 2,
+      "paragraphs": [
+        "Su transductor piezoeléctrico de 2,4 MHz atomiza agua y aceite esencial en niebla fría sin calentar las moléculas aromáticas. Con 500 ml alcanza hasta 12 horas continuas (~40 ml/h) y corta la corriente automáticamente al vaciarse.",
+        "Rinde al máximo en estancias de 20 a 30 m² con un nivel sonoro de 24 a 28 dB, lo bastante discreto para dormir junto al leve murmullo del agua."
+      ],
+      "bullets": [
+        "Temporizador de 1, 3 y 6 horas: ideal para cubrir media noche automáticamente.",
+        "Sensor de seguridad por nivel mínimo: protege el disco ante olvidos."
+      ]
+    },
+    {
+      "id": "altavoz-bluetooth-y-funcion-despertador",
+      "heading": "Altavoz Bluetooth y despertador: qué esperar en uso real",
+      "level": 2,
+      "paragraphs": [
+        "El enlace Bluetooth permite reproducir ruido blanco, lluvia o meditaciones guiadas desde el teléfono mientras aromatizas. Funciona bien a volumen bajo o medio antes de dormir.",
+        "No sustituye a un altavoz musical dedicado a volumen alto, pues la carcasa hueca vibra ligeramente si fuerzas graves, pero la alarma combinada con luz suave resulta muy agradable por la mañana."
+      ],
+      "bullets": [
+        "Uso óptimo: podcasts tranquilos, sonido ambiental y despertador diario.",
+        "Independencia total: funciona sin red Wi-Fi en segundas residencias."
+      ]
+    },
+    {
+      "id": "consumo-mensual-y-dosis-de-aceite",
+      "heading": "Consumo eléctrico, gasto en aceites y tipo de agua recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Con un consumo de unos 12-14 W, el gasto eléctrico mensual ronda menos de 0,50 €/$. El coste real recae en los aceites esenciales: bastan 6-10 gotas por cada depósito completo de 500 ml.",
+        "Un frasco de 10 ml (~200 gotas) de aceite puro AEQT rinde 20-30 cargas, manteniendo el gasto mensual en torno a 8-15 €/$. Usa agua filtrada o mezcla al 50 % con destilada en zonas de cal dura."
+      ],
+      "bullets": [
+        "Dosis equilibrada: 1 gota por cada 50-75 ml de agua evita saturar.",
+        "Cero recambios propietarios: libertad para elegir cualquier aceite esencial puro."
+      ],
+      "callout": {
+        "label": "Mantenimiento Preventivo",
+        "text": "Vacía el agua sobrante cada mañana por el lado opuesto a la rejilla de ventilación y limpia el disco ultrasónico cada semana con un bastoncillo y vinagre blanco para evitar costras de cal."
+      }
+    },
+    {
+      "id": "seguridad-con-mascotas-y-errores-de-uso",
+      "heading": "Seguridad con mascotas y solución rápida si deja de echar niebla",
+      "level": 2,
+      "paragraphs": [
+        "Es apto en hogares con perros usando aceites seguros diluidos (1-2 gotas) y dejando la puerta entreabierta. Con gatos, evita difundir aceites ricos en fenoles o terpenos como árbol del té o eucalipto.",
+        "Si tras semanas de uso reduce el vapor, casi siempre basta descalcificar la pastilla cerámica del fondo y retirar pelusas de la toma de aire inferior."
+      ],
+      "bullets": [
+        "Nunca sumerjas la base: el altavoz y el reloj llevan electrónica debajo.",
+        "Respeta la marca MAX de 500 ml para no ahogar el transductor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: PureAroma 500 Smart, 550 Connected o Asakuki",
+    "paragraphs": [
+      "Compra el Cecotec PureAroma 500 Smart (Garnet, Sand o Stone) si buscas un equipo bonito para mesilla o despacho donde aproveches el reloj despertador, el temporizador de 6 horas y audio suave por Bluetooth sin complicaciones Wi-Fi.",
+      "Elige el PureAroma 550 Connected si quieres encenderlo desde el móvil antes de llegar a casa, o el Asakuki 500 ml Premium si prefieres mayor caudal para 35-40 m² al menor precio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cecotec PureAroma 500 Smart tiene Wi-Fi o app móvil?",
+      "answer": "No. Aunque se llama Smart, solo cuenta con Bluetooth para reproducir audio desde el móvil y botones físicos para temporizador, luces y despertador. Para control remoto por Wi-Fi de 2,4 GHz y app móvil debes optar por el Cecotec PureAroma 550 Connected."
+    },
+    {
+      "question": "¿Se puede apagar la pantalla LED de la hora para dormir?",
+      "answer": "Puedes apagar completamente los 7 colores decorativos del aro de luz, pero el visor digital de la hora permanece encendido mientras el difusor está enchufado. Si duermes a oscuras totales, conviene girarlo ligeramente."
+    },
+    {
+      "question": "¿Cuántas gotas de aceite esencial admite el depósito de 500 ml?",
+      "answer": "Entre 5 y 8 gotas de aceite esencial puro bastan para llenar de aroma un dormitorio de 15 a 25 m² con el depósito lleno, o 3-4 gotas si lo llenas a la mitad."
+    },
+    {
+      "question": "¿Qué diferencia hay entre los modelos Garnet, Sand y Stone?",
+      "answer": "Solo cambia el color mate exterior de la carcasa (granate, beige arena o gris piedra). Las prestaciones técnicas —500 ml, 12 h, reloj despertador, Bluetooth y timer 1/3/6 h— son idénticas."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "por-que-mi-difusor-no-echa-vapor-soluciones",
+    "air-wick-essential-mist"
+  ]
+}

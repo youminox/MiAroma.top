@@ -1,0 +1,218 @@
+{
+  "id": 52,
+  "slug": "como-saber-si-un-aceite-esencial-es-100-puro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Cómo Saber si un Aceite Esencial Es 100% Puro: 7 Pruebas Clave",
+  "metaDescription": "Lectura de nombre botánico en latín, quimiotipo, parte destilada, frasco ámbar, precio realista y la prueba rápida del papel secante.",
+  "primaryKeyword": "como saber si un aceite esencial es puro",
+  "secondaryKeywords": [
+    "detectar aceite esencial falso",
+    "prueba papel aceite puro",
+    "etiqueta aceite esencial aeqt"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como saber si un aceite esencial es puro\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Lavanda AEQT",
+    "Plant Therapy KidSafe"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Control de pureza AEQT / GC-MS para difusión ultrasónica y Venturi",
+    "coverage": "Apto para todo tipo de difusores sin obstruir boquillas",
+    "estimatedMonthlyCost": "8 - 22 €/mes en aceites botánicos auténticos",
+    "petSafety": "Exigir trazabilidad botánica y evitar aceites adulterados cerca de mascotas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1125,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si un aceite esencial es 100 % puro, revisa primero que la etiqueta indique el nombre botánico en latín (por ejemplo, Lavandula angustifolia), la parte destilada, el origen geográfico, el número de lote y el quimiotipo (AEQT) o análisis GC-MS. Además, desconfía de frascos transparentes, precios idénticos entre rosa y limón, y comprueba en papel blanco que se evapore sin dejar cerco graso persistente.",
+  "comparisonTable": {
+    "caption": "Diferencias verificables entre un aceite esencial 100 % puro y una imitación o mezcla adulterada",
+    "headers": [
+      "Criterio de verificación",
+      "Aceite esencial 100 % puro",
+      "Aceite adulterado o sintético",
+      "Cómo comprobarlo en 1 minuto"
+    ],
+    "rows": [
+      [
+        "Nombre en etiqueta",
+        "Latín completo (ej. Eucalyptus radiata)",
+        "Solo nombre comercial ('Eucalipto puro')",
+        "Leer frontal y reverso del frasco"
+      ],
+      [
+        "Parte y método",
+        "Destilación vapor de hoja/flor o presión en frío",
+        "Omitido o 'esencia aromática / perfume'",
+        "Buscar órgano productor y extracción"
+      ],
+      [
+        "Envase protector",
+        "Vidrio opaco ámbar, azul cobalto o violeta",
+        "Plástico o cristal transparente",
+        "Comprobar opacidad frente a luz UV"
+      ],
+      [
+        "Precio por especie",
+        "Variable según rendimiento botánico",
+        "Lotes de 12 botes todos al mismo precio",
+        "Comparar lavanda frente a neroli o rosa"
+      ],
+      [
+        "Prueba del papel secante",
+        "Se evapora limpio (salvo resinas/cítricos con color)",
+        "Deja mancha aceitosa fija tras 24 h",
+        "Aplicar 1 gota en folio blanco y esperar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Lavanda AEQT",
+      "badge": "Estándar Quimiotipado",
+      "bestFor": "Difusión doméstica nocturna y usuarios que exigen trazabilidad de farmacia",
+      "technology": "Destilación por arrastre de vapor (Aceite Esencial Quimiotipado)",
+      "coverageArea": "Compatible con cualquier difusor",
+      "priceRange": "9 - 14 €/$ (10 ml)",
+      "keySpecs": [
+        "Especie Lavandula angustifolia",
+        "Quimiotipo linalol y acetato de linalilo",
+        "Frasco ámbar con cuentagotas DIN18",
+        "Lote y análisis cromatográfico trazable"
+      ],
+      "pros": [
+        "Etiquetado completo con órgano destilado y origen",
+        "Sin diluyentes portadores que atasquen nebulizadores Venturi",
+        "Perfil olfativo fiel a la planta sin notas químicas"
+      ],
+      "cons": [
+        "Precio superior al de packs económicos multipack",
+        "Frasco pequeño de 10 ml si se difunde a diario en salones grandes"
+      ],
+      "analysis": "La lavanda verdadera de Pranarôm representa la referencia clínica habitual en Europa para reconocer un etiquetado bien construido. En el propio envase aparecen el binomio latino, el quimiotipo bioquímico predominante, la parte de la planta empleada y el código de lote verificado mediante cromatografía de gases. En difusores ultrasónicos con transductor piezoeléctrico de 2,4 MHz y en nebulizadores sin agua funciona sin dejar película aceitosa ni residuos pegajosos en el depósito.",
+      "queryES": "Pranarom Lavanda verdadera AEQT aceite esencial",
+      "queryUS": "Pranarom organic lavender essential oil"
+    },
+    {
+      "name": "Plant Therapy KidSafe",
+      "badge": "Informes GC-MS Públicos",
+      "bestFor": "Hogares con niños que buscan transparencia de laboratorio lote a lote",
+      "technology": "Aceites esenciales y sinergias verificadas por cromatografía",
+      "coverageArea": "Compatible con difusores ultrasónicos y nebulizadores",
+      "priceRange": "10 - 18 €/$ (10-30 ml)",
+      "keySpecs": [
+        "Informes GC-MS descargables por lote",
+        "Formulación supervisada por aromaterapeutas",
+        "Frasco vidrio ámbar con tapón precintado",
+        "Sin fragancias sintéticas ni ftalatos"
+      ],
+      "pros": [
+        "Permite consultar en línea el cromatograma exacto del bote comprado",
+        "Rango específico orientado a difusión suave en casa",
+        "Excelente relación calidad-trazabilidad en formatos de 30 ml"
+      ],
+      "cons": [
+        "Menor disponibilidad en farmacias físicas de España",
+        "No sustituye la precaución específica si convives con gatos"
+      ],
+      "analysis": "Plant Therapy destaca por publicar abiertamente los análisis de cromatografía de gases y espectrometría de masas (GC-MS) de cada lote en su web, permitiendo comprobar que el contenido real coincide con la especie declarada. Sus sinergias KidSafe están formuladas para evitar aceites ricos en eucaliptol o mentol en habitaciones infantiles, manteniendo una pureza botánica comprobable que protege tanto las vías respiratorias como los inyectores de cualquier difusor.",
+      "queryES": "Plant Therapy KidSafe aceite esencial puro",
+      "queryUS": "Plant Therapy KidSafe essential oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-1-y-2-etiqueta-latin-y-quimiotipo",
+      "heading": "Pruebas 1 y 2: Nombre botánico en latín, órgano destilado y quimiotipo",
+      "level": 2,
+      "paragraphs": [
+        "Un fabricante serio nunca se limita a escribir 'Aceite de lavanda' o 'Eucalipto 100 % natural'. Existen decenas de especies con efectos y composiciones radicalmente distintas: el Eucalyptus globulus contiene mucho 1,8-cineol y resulta fuerte, mientras el Eucalyptus citriodora huele a citronela.",
+        "Exige siempre el nombre completo en latín (género y especie), la parte de la planta destilada (sumidad florida, hoja, corteza, cáscara) y, siempre que aplique, el quimiotipo (AEQT / CT), que identifica la molécula mayoritaria según el suelo y clima de cosecha."
+      ],
+      "bullets": [
+        "Desconfía de etiquetas que digan 'Aceite aromático', 'Esencia para quemador' o 'Fragrance oil'.",
+        "El origen geográfico y el método de extracción (arrastre de vapor o presión en frío) deben figurar impresos.",
+        "Busca el número de lote impreso para poder reclamar la ficha técnica si hace falta."
+      ]
+    },
+    {
+      "id": "prueba-3-frasco-ambar-y-cuentagotas",
+      "heading": "Prueba 3: Envase de vidrio oscuro, gotero calibrado y cierre hermético",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales auténticos degradan el plástico con rapidez y se oxidan bajo la luz ultravioleta. Por ese motivo, siempre se envasan en frascos de vidrio ámbar, azul cobalto o violeta Miron de entre 5 y 100 ml con tapón de seguridad.",
+        "Si ves un aceite vendido en botella de plástico PET transparente o sin gotero vertical que regule la caída por gotas, casi con seguridad contiene una base alta de aceite vegetal portador o disolvente sintético."
+      ]
+    },
+    {
+      "id": "prueba-4-coherencia-de-precios-segun-planta",
+      "heading": "Prueba 4: El filtro del precio realista según el rendimiento vegetal",
+      "level": 2,
+      "paragraphs": [
+        "Cada especie botánica exige una cantidad muy distinta de materia prima para obtener un litro de esencia. Para destilar un kilo de aceite esencial de naranja dulce bastan unos 200 kg de cáscara, pero para un kilo de rosa damascena hacen falta cerca de 4.000 kg de pétalos recolectados al alba.",
+        "Cuando encuentres estuches de 10 o 12 botes donde la lavanda, la rosa, el sándalo y el jazmín cuestan exactamente lo mismo (por ejemplo, 15 euros todo el pack), estás ante fragancias reconstruidas en laboratorio o diluciones al 3 % en aceite portador."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Un aceite de rosa damascena, neroli o melisa puro difícilmente baja de 30-60 euros por apenas 2 a 5 ml; si cuesta 6 euros en formato de 30 ml, está diluido o es sintético."
+      }
+    },
+    {
+      "id": "prueba-5-el-test-del-papel-secante",
+      "heading": "Prueba 5: Cómo hacer la prueba del papel blanco en casa",
+      "level": 2,
+      "paragraphs": [
+        "Coloca una sola gota del aceite sobre un folio blanco limpio o un papel de filtro de café y deja que se evapore a temperatura ambiente entre 12 y 24 horas en un lugar ventilado.",
+        "La mayoría de los aceites esenciales puros son volátiles y se evaporan casi sin rastro o dejando únicamente un ligero tono natural en cítricos y resinas (mandarina, vetiver, mirra). En cambio, si aparece un halo traslúcido aceitoso que mancha el papel al tacto igual que el aceite de cocina, el producto ha sido alargado con aceite vegetal o parafina líquida."
+      ]
+    },
+    {
+      "id": "pruebas-6-y-7-cromatografia-gc-ms-y-densidad",
+      "heading": "Pruebas 6 y 7: Cromatografía GC-MS, tacto y comportamiento en difusor",
+      "level": 2,
+      "paragraphs": [
+        "El único certificado científico definitivo frente a adulteraciones sofisticadas con moléculas sintéticas idénticas es el análisis por cromatografía de gases y espectrometría de masas (GC-MS). Las marcas de prestigio facilitan este informe por lote mediante código QR o soporte técnico.",
+        "Por último, observa cómo se comporta el líquido entre tus dedos y en el difusor: salvo resinas densas, un aceite puro se siente seco y ligero al frotarlo, nunca resbaladizo como un aceite corporal, y no deja una capa grasienta blanquecina flotando ni atasca al instante un cabezal Venturi limpio."
+      ],
+      "bullets": [
+        "En agua, las gotas puras forman glóbulos separados en superficie o se hunden ligeramente según su densidad, sin volverse lechosas.",
+        "Evita aceites adulterados si convives con mascotas: los disolventes ocultos y ciertos terpenos sintéticos agravan la toxicidad hepática en gatos por su baja glucuronil transferasa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La prueba del papel funciona con todos los aceites esenciales puros?",
+      "answer": "Funciona muy bien con lavanda, eucalipto, menta, árbol del té o romero, que se evaporan sin cerco graso. Sin embargo, los cítricos prensados en frío dejan un ligero pigmento amarillo o naranja, y las resinas densas como mirra o vetiver tardan días en evaporar por su peso molecular."
+    },
+    {
+      "question": "¿Qué significa exactamente AEQT en la etiqueta de un aceite esencial?",
+      "answer": "Son las siglas de Aceite Esencial Quimiotipado. Garantiza que el producto es botánicamente definido (nombre latino y parte usada) y que su perfil químico mayoritario ha sido analizado para asegurar constancia, eficacia y seguridad en difusión o uso aromático."
+    },
+    {
+      "question": "¿Puedo usar aceites esenciales diluidos o fragancias en un difusor ultrasónico?",
+      "answer": "En un difusor ultrasónico de agua, las fragancias sintéticas solubles o con poco aceite vegetal funcionan sin dañar el disco al instante, aunque exigen limpiar el depósito a menudo. En cambio, en un nebulizador sin agua por efecto Venturi, los aceites portadores obstruyen la boquilla en pocos usos."
+    },
+    {
+      "question": "¿Por qué algunos aceites esenciales puros tienen olor diferente de un año a otro?",
+      "answer": "Al ser extractos agrícolas 100 % naturales sin estandarización sintética, factores como la lluvia, las horas de sol y la época de cosecha modifican ligeramente los matices olfativos entre lotes, manteniendo intacta su calidad botánica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "mejores-fragancias-aroma-hotel-lujo",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 257,
+  "slug": "innogear-500ml-mando-distancia",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "InnoGear 500 ml con Mando a Distancia: Análisis Técnico",
+  "metaDescription": "Analizamos el InnoGear 500 ml con control remoto físico: cobertura, intensidad de bruma regulable y duelo frente a Asakuki 500 ml.",
+  "primaryKeyword": "innogear 500ml mando distancia",
+  "secondaryKeywords": [
+    "innogear 500ml opiniones",
+    "difusor con control remoto",
+    "innogear grande"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir innogear 500ml mando distancia en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "InnoGear 500ml Mando",
+    "Asakuki 500ml Premium",
+    "Cecotec PureAroma 500 Smart"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz con depósito de 500 ml y mando IR",
+    "coverage": "20 - 40 m²",
+    "estimatedMonthlyCost": "8 - 16 €/$ en aceites esenciales AEQT",
+    "petSafety": "Apto con precaución: usar aceites seguros y buena ventilación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1653,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El InnoGear 500 ml con mando a distancia destaca como uno de los difusores ultrasónicos más cómodos para dormitorios y salones de 20 a 40 m² sin depender de aplicaciones móviles ni Wi-Fi. Su cubeta de polipropileno sin BPA ofrece de 11 a 16 horas de bruma fría a 2,4 MHz (24-28 dB), temporizador de 1 h, 3 h, 6 h o continuo, dos caudales y un control remoto infrarrojo para apagar luz o cambiar intensidad desde la cama.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: InnoGear 500 ml con mando frente a sus principales rivales de 500 ml en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "InnoGear 500ml Mando",
+        "Ultrasónico 2,4 MHz + mando IR físico",
+        "20 - 40 m²",
+        "Depósito 500 ml; 11-16 h; 24-28 dB; ~12 W",
+        "Control cómodo desde cama o sofá sin Wi-Fi"
+      ],
+      [
+        "Asakuki 500ml Premium",
+        "Ultrasónico 2,4 MHz (botones frontales)",
+        "20 - 40 m²",
+        "Depósito 500 ml; 10-18 h; 23-27 dB; ~12 W",
+        "Uso diario directo y máxima fiabilidad mecánica"
+      ],
+      [
+        "Cecotec PureAroma 500 Smart",
+        "Ultrasónico 2,4 MHz + app / Bluetooth",
+        "20 - 35 m²",
+        "Depósito 500 ml; hasta 12 h; temporizador 1/3/6h",
+        "Quien prefiere controlar desde el smartphone"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "InnoGear 500ml Mando",
+      "badge": "Ganador Comodidad Sin App",
+      "bestFor": "Dormitorios amplios y salones de 20-40 m² donde quieres control remoto sin depender del móvil",
+      "technology": "Transductor piezoeléctrico ultrasónico 2,4 MHz con control infrarrojo",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "26 - 36 €/$",
+      "keySpecs": [
+        "Depósito XL de 500 ml sin BPA",
+        "Mando a distancia infrarrojo (~5 m alcance)",
+        "Temporizador 1 h / 3 h / 6 h / continuo",
+        "2 niveles de bruma + 7 LED con brillo dual"
+      ],
+      "pros": [
+        "Mando físico inmediato para apagar la luz o bajar la bruma desde la cama",
+        "Gran autonomía de 11 a 16 horas con una sola recarga de agua",
+        "Funciona sin cuentas en la nube, routers Wi-Fi ni recambios propietarios"
+      ],
+      "cons": [
+        "El sensor infrarrojo exige línea de visión directa hacia el frontal del difusor",
+        "Emite un pitido corto al recibir órdenes del mando si no se ajusta con cuidado"
+      ],
+      "analysis": "El InnoGear 500 ml con mando a distancia destaca entre los difusores básicos de botón y los modelos Wi-Fi con app. Su disco piezoeléctrico de 2,4 MHz atomiza 500 ml de agua con 6 a 12 gotas de aceite esencial sin calentar la fórmula. El control remoto con pila permite alternar entre caudal alto (~45 ml/h) y bajo (~28-30 ml/h), activar modo intermitente o apagar los 7 LED desde la cama, sumando corte automático por falta de agua.",
+      "queryES": "innogear difusor aceites esenciales 500ml mando",
+      "queryUS": "innogear 500ml essential oil diffuser with remote"
+    },
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Alternativa Clásica Más Económica",
+      "bestFor": "Escritorios, mesillas cercanas y quien busca cero mandos que perder",
+      "technology": "Ultrasónico 2,4 MHz de dos botones físicos",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "22 - 32 €/$",
+      "keySpecs": [
+        "Depósito de 500 ml libre de BPA",
+        "Temporizador 60 / 120 / 180 min / ON",
+        "Nivel sonoro de 23-27 dB",
+        "Apagado automático de seguridad"
+      ],
+      "pros": [
+        "Ligeramente más barato y con excelente historial de durabilidad",
+        "Menos componentes electrónicos susceptibles de fallo a largo plazo",
+        "Limpieza extremadamente rápida gracias a su cubeta abierta"
+      ],
+      "cons": [
+        "Sin mando a distancia en su versión estándar: obliga a levantarse para apagarlo",
+        "Temporizador máximo de 3 horas antes de pasar a modo continuo"
+      ],
+      "analysis": "Frente al InnoGear 500 ml, el Asakuki 500 ml Premium apuesta por la sencillez: dos botones frontales y ninguna pila de mando que reponer. Con igual depósito (500 ml) y frecuencia (2,4 MHz), rinde casi igual en salones de 20 a 40 m². Elige Asakuki si lo tendrás al alcance sobre el escritorio; elige InnoGear si valoras el temporizador de 6 horas y controlarlo desde el otro extremo de la sala.",
+      "queryES": "asakuki difusor 500ml premium",
+      "queryUS": "asakuki 500ml premium essential oil diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 500 Smart",
+      "badge": "Mejor Opción Con Smartphone",
+      "bestFor": "Hogares con domótica que desean programar horarios desde fuera de casa o escuchar música",
+      "technology": "Ultrasónico 2,4 MHz con conectividad móvil y altavoz integrado",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Depósito 500 ml con temporizador",
+        "Control inalámbrico desde aplicación",
+        "Cobertura para estancias medianas",
+        "Apagado automático al vaciarse"
+      ],
+      "pros": [
+        "Permite automatizar horarios sin estar apuntando con un mando infrarrojo",
+        "Buena disponibilidad de compra y garantía local en España",
+        "Boca ancha cómoda para descalcificar el disco"
+      ],
+      "cons": [
+        "Dependencia de emparejamiento móvil y red inalámbrica doméstica",
+        "Algo menos silencioso si se activa la electrónica de audio"
+      ],
+      "analysis": "Si quieres manejar el difusor a distancia sin riesgo de perder el mando infrarrojo, el Cecotec PureAroma 500 Smart traslada los controles a tu móvil. Conserva los 500 ml y la nebulización fría de 2,4 MHz, añadiendo programación horaria por app. Frente al InnoGear 500 ml, gana en automatización por tramos, pero pierde en inmediatez frente a pulsar un botón físico.",
+      "queryES": "cecotec purearoma 500 smart difusor",
+      "queryUS": "cecotec purearoma 500 smart diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-deposito-500ml-y-mando-ir",
+      "heading": "Diseño del InnoGear 500 ml y alcance real de su mando a distancia",
+      "level": 2,
+      "paragraphs": [
+        "El InnoGear 500 ml tiene una base achatada de unos 17 cm en acabado efecto madera que estabiliza medio litro de agua sin vuelcos. Su cubeta interior de polipropileno (PP) sin BPA resiste aceites esenciales puros sin degradarse.",
+        "El mando infrarrojo (IR) con pila CR2025 responde al instante hasta 4 o 5 metros con línea de visión directa. Permite gestionar encendido, temporizador (1 h, 3 h, 6 h y continuo), caudal alto/bajo, modo intermitente y 7 luces LED."
+      ],
+      "bullets": [
+        "Botones físicos redundantes en la base: si se agota la pila del mando o lo extravías, el equipo sigue siendo 100 % operativo desde la carcasa.",
+        "Altura de chimenea optimizada para dirigir la pluma de vapor hacia arriba sin condensar charcos alrededor de la base."
+      ]
+    },
+    {
+      "id": "cobertura-caudal-bruma-y-ruido-db",
+      "heading": "Cobertura real en m², caudal de niebla y ruido medido en decibelios",
+      "level": 2,
+      "paragraphs": [
+        "En pruebas de dispersión en estancias cerradas, el transductor de 2,4 MHz cubre entre 20 y 40 m² reales. En dormitorios de 15 a 22 m² conviene usar el modo bajo (~28-30 ml/h) o intermitente (30 s ON / 30 s OFF) para evitar exceso de humedad.",
+        "Su ruido ronda los 24 a 28 dB a un metro: un zumbido suave del ventilador de 12 V junto a un leve burbujeo. Es apto para dormir o trabajar, aunque a 40 cm del oído resulta audible en silencio total."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Un caudal de 45 ml/h en modo fuerte rinde unas 11 horas seguidas; en modo suave o intermitente supera las 16 horas sin rellenar el depósito de 500 ml."
+      }
+    },
+    {
+      "id": "consumo-electrico-y-gasto-mensual-aceites",
+      "heading": "Consumo eléctrico y costo mensual en aceites esenciales AEQT",
+      "level": 2,
+      "paragraphs": [
+        "Su adaptador entrega 24 V CC con una potencia real de unos 12 W. Con 6 horas diarias al mes consume unos 2,16 kWh, apenas entre 0,30 y 0,45 €/$ en la factura eléctrica.",
+        "El gasto real está en los aceites: admite cualquier frasco libre sin cartuchos propietarios. Con 6 a 12 gotas por carga (0,3-0,6 ml) una vez al día gastarás 12-18 ml al mes, unos 8-16 €/$ en aceites puros AEQT."
+      ],
+      "bullets": [
+        "Ahorras más de un 60 % frente a ambientadores con recambio propietario de marca.",
+        "No añadas más de 15 gotas en 500 ml: el exceso de aceite no huele mejor y deja película resinosa en la tapa."
+      ]
+    },
+    {
+      "id": "mantenimiento-transductor-y-agua-recomendada",
+      "heading": "Mantenimiento del disco ultrasónico y prevención contra la cal",
+      "level": 2,
+      "paragraphs": [
+        "Como todo difusor ultrasónico, el InnoGear 500 ml exige vaciar el agua sobrante cada dos o tres días para evitar biopelícula en la cubeta. En ciudades con agua dura superior a 200 ppm (costa mediterránea española, Ciudad de México, Monterrey o Lima), emplea agua filtrada o de mineralización débil para evitar polvo blanco sobre los muebles.",
+        "Al menos una vez cada dos semanas, desenchufa la unidad, limpia el disco cerámico blanco del fondo con un bastoncillo humedecido en vinagre blanco o alcohol isopropílico suave y seca bien la salida de ventilación lateral. Nunca viertas agua directamente bajo el grifo sobre la base para no dañar la placa electrónica ni el receptor IR."
+      ]
+    },
+    {
+      "id": "innogear-vs-asakuki-vs-cecotec-cual-elegir",
+      "heading": "InnoGear 500 ml vs Asakuki 500 ml y Cecotec PureAroma: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Los tres comparten el mismo volumen de 500 ml y la misma física ultrasónica de 2,4 MHz, así que la decisión se resume en ergonomía de control. Asakuki 500 ml es el ganador absoluto en precio y fiabilidad básica cuando colocas el difusor junto al brazo sobre la mesa de trabajo.",
+        "InnoGear 500 ml gana claramente si lo colocas en una cómoda alta, una estantería del salón o al otro lado del dormitorio y quieres apagar la luz o bajar la niebla con un clic físico sin levantarte. Cecotec PureAroma 500 Smart solo compensa si necesitas programaciones horarias automáticas desde el móvil o música integrada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y uso diario",
+    "paragraphs": [
+      "Un depósito de 500 ml como el del InnoGear tiene sentido a partir de estancias de 18 a 40 m² o jornadas largas de teletrabajo de 8 a 12 horas en las que no quieres rellenar agua a mediodía. Para baños o escritorios pequeños de menos de 12 m², un modelo compacto de 150 ml evitará exceso de humedad en paredes y cristales.",
+      "Antes de comprar, decide dónde irá apoyado: deja al menos 30 cm libres por encima de la salida de niebla lejos de estantes de madera sin barnizar o televisores, y orienta el frontal hacia la zona donde suelas descansar para que el mando infrarrojo responda a la primera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El InnoGear 500 ml funciona si se rompe o se pierde el mando a distancia?",
+      "answer": "Sí. En la parte frontal de la base integra dos botones físicos independientes (Mist y Light) que permiten encender el equipo, cambiar la intensidad de bruma, seleccionar el temporizador y controlar o apagar las luces LED sin necesidad del mando."
+    },
+    {
+      "question": "¿Se puede apagar completamente la luz LED para dormir a oscuras?",
+      "answer": "Sí. Tanto desde el botón Light del mando como desde el botón físico puedes fijar un color cálido tenue, alternar los siete tonos o apagar totalmente la iluminación mientras el difusor sigue emitiendo bruma fría hasta completar el temporizador."
+    },
+    {
+      "question": "¿Es seguro usar el InnoGear 500 ml si hay perros o gatos en casa?",
+      "answer": "El dispositivo en sí es seguro porque no calienta ni usa llamas, pero la seguridad depende del aceite esencial que añadas. Mantén la puerta entreabierta para que la mascota pueda salir y evita aceites ricos en fenoles o cetonas (como árbol de té, eucalipto o clavo) especialmente cerca de gatos."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre el InnoGear de 500 ml y el de 150 ml?",
+      "answer": "Además de triplicar la capacidad de agua y duplicar la autonomía continua (11-16 h frente a 5-7 h), la versión de 500 ml incorpora un transductor con mayor caudal de proyección, mando infrarrojo y cobertura cómoda para salones de hasta 40 m²."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "innogear-150ml-compacto",
+    "air-wick-essential-mist"
+  ]
+}

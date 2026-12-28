@@ -1,0 +1,221 @@
+{
+  "id": 226,
+  "slug": "cuanto-dura-botella-500ml-lampara-catalitica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cuánto Dura un Recambio de 500 ml en una Lámpara Catalítica",
+  "metaDescription": "Cálculo real de 20 horas de funcionamiento activo (= 40 sesiones de 30 minutos = 80 horas de ambiente perfumado) y costo por sesión.",
+  "primaryKeyword": "cuanto dura recambio 500ml lampara catalitica",
+  "secondaryKeywords": [
+    "rendimiento liquido lampe berger",
+    "gasto mensual lampara catalitica",
+    "cuanto liquido poner lampara"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuanto dura recambio 500ml lampara catalitica\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Neutro Air Pur",
+    "Ashleigh & Burwood Moroccan Spice"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión catalítica sin llama (piedra cerámica con platino)",
+    "coverage": "20 - 45 m² por sesión de 30 minutos",
+    "estimatedMonthlyCost": "8 - 16 €/$ según frecuencia de encendido",
+    "petSafety": "Ventilar durante la catálisis; no tocar la piedra (400-500 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una botella de 500 ml para lámpara catalítica rinde unas 20 horas de funcionamiento activo, equivalentes a 40 sesiones de 30 minutos y hasta 80 horas de ambiente perfumado. En una vivienda estándar de 25 a 30 m², con un encendido diario de 20 a 30 minutos, cada recambio dura entre 5 y 7 semanas, con un coste aproximado de 0,35 a 0,50 €/$ por sesión.",
+  "comparisonTable": {
+    "caption": "Rendimiento real de 500 ml según frecuencia y tamaño de estancia",
+    "headers": [
+      "Uso semanal",
+      "Sesión",
+      "Sesiones / 500 ml",
+      "Duración",
+      "Coste mensual"
+    ],
+    "rows": [
+      [
+        "Diario (1 vez/día)",
+        "30 min",
+        "40 sesiones",
+        "40 - 45 días",
+        "11 - 14 €/$"
+      ],
+      [
+        "Moderado (3-4/sem)",
+        "30 min",
+        "40 sesiones",
+        "70 - 90 días",
+        "5 - 8 €/$"
+      ],
+      [
+        "Cuarto 15 m²",
+        "15-20 min",
+        "55 - 60 sesiones",
+        "60 - 110 días",
+        "4 - 7 €/$"
+      ],
+      [
+        "Intensivo (2/día)",
+        "30 min",
+        "35 - 40 sesiones",
+        "18 - 22 días",
+        "22 - 28 €/$"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Neutro Air Pur",
+      "badge": "Esencial para Alargar el Recambio",
+      "bestFor": "Diluir fragancias intensas al 50 % y limpiar la piedra catalítica",
+      "technology": "Alcohol isopropílico purificado sin fragancia",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "14 - 18 €/$ (500 ml / 1 L)",
+      "keySpecs": [
+        "Fórmula neutra sin perfume",
+        "Desobstruye microporos de la piedra",
+        "Compatible con cualquier lámpara catalítica"
+      ],
+      "pros": [
+        "Duplica el rendimiento de esencias intensas al mezclarlo 50/50",
+        "Elimina olores de cocina o tabaco sin añadir perfume",
+        "Alarga la vida útil del quemador cerámico"
+      ],
+      "cons": [
+        "Sin aroma decorativo si se usa solo",
+        "Se evapora rápido si falta el tapón apagador"
+      ],
+      "analysis": "El Neutro Air Pur de Maison Berger reduce el gasto mensual al mezclarlo al 50 % con fragancias intensas. Mantiene la oxidación catalítica frente a olores de fritura o mascotas, suaviza perfumes densos y limpia residuos carbónicos acumulados en los microporos de platino.",
+      "queryES": "maison berger liquido neutro air pur 500ml",
+      "queryUS": "maison berger neutral essential fluid 500ml"
+    },
+    {
+      "name": "Ashleigh & Burwood Moroccan Spice",
+      "badge": "Alta Persistencia",
+      "bestFor": "Salones amplios que buscan aroma cálido con sesiones cortas",
+      "technology": "Base alcohólica catalítica especiada",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "15 - 19 €/$ (500 ml)",
+      "keySpecs": [
+        "Botella de 500 ml con tapón seguro",
+        "20 horas de catálisis activa",
+        "Notas de miel, sándalo y oud"
+      ],
+      "pros": [
+        "Proyección rápida que permite apagar a los 20 minutos",
+        "Buena fijación ambiental hasta 3-4 horas tras apagar",
+        "Compatible con quemadores Maison Berger"
+      ],
+      "cons": [
+        "Puede saturar dormitorios pequeños",
+        "Requiere alternar con neutro cada varios llenados"
+      ],
+      "analysis": "Ashleigh & Burwood formula recambios de 500 ml ricos en maderas y especias. Esa densidad permite acortar la catálisis a 20 minutos en lugar de 30, alcanzando hasta 50 encendidos por botella mientras deja estela perfumada durante horas tras colocar el apagador.",
+      "queryES": "ashleigh burwood moroccan spice 500ml lampara",
+      "queryUS": "ashleigh burwood lamp fragrance 500ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-real-20-horas-40-sesiones",
+      "heading": "La matemática real: 20 horas activas, 40 sesiones y 80 de perfume",
+      "level": 2,
+      "paragraphs": [
+        "Fabricantes como Maison Berger y Ashleigh & Burwood coinciden en una cifra contrastada: una botella de 500 ml ofrece unas 20 horas de combustión catalítica activa. Esto supone un consumo medio de 25 ml por hora mientras la piedra cerámica trabaja a 400-500 °C oxidando los vapores de alcohol isopropílico.",
+        "Como la lámpara funciona por ciclos cortos de 20 a 30 minutos (12,5 ml por sesión), el frasco rinde 40 sesiones completas. Tras colocar el tapón apagador, la convección térmica mantiene el aroma suspendido entre 2 y 3 horas más, sumando alrededor de 80 horas reales de ambiente perfumado."
+      ],
+      "bullets": [
+        "Consumo activo medio: 20 a 25 ml por hora de catálisis.",
+        "Regla práctica: 1 minuto de encendido por cada m² (25 min en 25 m²).",
+        "Coste por sesión: entre 0,37 €/$ y 0,48 €/$ con botellas de 500 ml."
+      ],
+      "callout": {
+        "label": "Regla de Tiempo",
+        "text": "Superar los 40 minutos por encendido en un salón doméstico no mejora la purificación, pero duplica el gasto de recambio y fatiga el olfato."
+      }
+    },
+    {
+      "id": "factores-acortan-duracion-recambio",
+      "heading": "Por qué a veces el frasco dura menos de lo esperado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un recambio de 500 ml se agota en tres semanas con pocos encendidos, el problema suele ser la evaporación pasiva en reposo. El alcohol isopropílico tiene una presión de vapor alta: si solo pones la corona calada y olvidas el tapón hermético, la mecha evapora entre 5 y 10 ml al día.",
+        "También acorta la duración mantener la llama inicial encendida más de dos minutos, ya que sobrecalienta el soporte y dispara el consumo durante el primer cuarto de hora."
+      ],
+      "bullets": [
+        "Tapón apagador mal ajustado: causa número uno de merma en reposo.",
+        "Corrientes de aire directas: dispersan el perfume y obligan a alargar sesiones.",
+        "Quemadores XL: consumen hasta un 15 % más por minuto que los estándar o Mini."
+      ]
+    },
+    {
+      "id": "cuanto-liquido-poner-en-el-deposito",
+      "heading": "Cuánto líquido poner en la lámpara y nivel mínimo seguro",
+      "level": 2,
+      "paragraphs": [
+        "Nunca llenes el depósito hasta arriba. La norma segura es rellenar máximo hasta dos tercios (2/3) de la botella de cristal, dejando cámara libre para que los vapores asciendan sin desbordar.",
+        "Evita tampoco apurar el fondo: si el nivel baja del último centímetro, la mecha de algodón pierde capilaridad y se carboniza la punta, provocando olor a quemado y ensuciando la piedra."
+      ],
+      "bullets": [
+        "Tope máximo: 2/3 del frasco (200-250 ml en lámpara estándar).",
+        "Nivel mínimo: mantén al menos 2 cm de líquido sobre el fondo.",
+        "Usa embudo y seca el cuello exterior antes de acercar el mechero."
+      ]
+    },
+    {
+      "id": "truco-neutro-para-ahorrar-50-por-ciento",
+      "heading": "Cómo duplicar las sesiones diluyendo con líquido neutro",
+      "level": 2,
+      "paragraphs": [
+        "Incorporar una botella de líquido neutro sin fragancia reduce drásticamente el gasto anual. Al mezclar 50 % de fragancia intensa (vainilla, ámbar, especias) y 50 % de neutro en la lámpara, conservas toda la capacidad purificadora del platino mientras suavizas el perfume en habitaciones medianas.",
+        "Además, realizar una sesión de 20 minutos solo con líquido neutro cada cuatro o cinco llenados arrastra los depósitos carbónicos de la cerámica y evita tener que reemplazar el quemador antes de tiempo."
+      ]
+    },
+    {
+      "id": "comparativa-gasto-mensual-otros-sistemas",
+      "heading": "Coste mensual frente a velas, mikados y difusores ultrasónicos",
+      "level": 2,
+      "paragraphs": [
+        "Con cuatro sesiones semanales de 25 minutos, una botella de 500 ml de 16 €/$ supera los dos meses de uso (unos 7-8 €/$ al mes). Una vela vegetal de gama media-alta con un uso equivalente ronda los 12-18 €/$ mensuales y no destruye olores orgánicos.",
+        "Frente a un difusor ultrasónico con aceite esencial puro (5-9 €/$ mensuales), la lámpara catalítica cuesta ligeramente más al mes, pero ofrece mucha mayor fijación ambiental tras apagarla y una neutralización real frente a cocina o tabaco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo debo dejar encendida la lámpara catalítica en cada sesión?",
+      "answer": "Sigue la regla de 1 minuto por cada metro cuadrado de superficie, con un estándar óptimo de 20 a 30 minutos para salones de 20 a 30 m². Pasar de 40 minutos en cuartos cerrados gasta líquido innecesariamente."
+    },
+    {
+      "question": "¿Puedo usar alcohol sanitario de 96° con gotas de aceite esencial?",
+      "answer": "No conviene. El alcohol de farmacia lleva agua y aditivos, y los aceites esenciales contienen ceras naturales no refinadas para catálisis. Esa mezcla apaga la piedra en minutos, produce humo y sella de forma irreversible el recubrimiento de platino."
+    },
+    {
+      "question": "¿Cada cuánto se cambia la piedra quemadora con la mecha?",
+      "answer": "Un quemador bien cuidado dura alrededor de 200 encendidos o un año de uso regular. Si tarda mucho en coger calor, se apaga sola antes de diez minutos o huele acre tras limpiarla con neutro, toca reemplazarla."
+    },
+    {
+      "question": "¿Se evapora el líquido si dejo la lámpara semanas sin encender?",
+      "answer": "Con el tapón apagador hermético bien encajado sobre el cuello metálico la pérdida es mínima durante semanas. Si solo colocas la corona decorativa calada, el alcohol escapará por la mecha en pocos días."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "maison-berger-paris-guia-marca",
+    "air-wick-essential-mist"
+  ]
+}

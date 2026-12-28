@@ -1,0 +1,286 @@
+{
+  "id": 221,
+  "slug": "aceites-esenciales-relajantes-dormir-lavanda",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "aceites-y-fragancias",
+  "title": "Aceites Esenciales para Dormir Mejor: Lavanda, Manzanilla y Mezclas",
+  "metaDescription": "Selección de aceites de lavanda verdadera (Lavandula angustifolia), mejorana, mandarina y sinergias nocturnas reales en Amazon.",
+  "primaryKeyword": "aceites esenciales para dormir lavanda",
+  "secondaryKeywords": [
+    "mejor lavanda difusor",
+    "aceite esencial insomnio",
+    "sinergia relajante dormitorio"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir aceites esenciales para dormir lavanda en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pranarôm Lavanda Oficinal",
+    "Pranarôm Mezcla Sueño",
+    "Puressentiel Spray Sueño",
+    "Plant Therapy Sleep Aid"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aceites esenciales quimiotipados (AEQT) y sinergias nocturnas",
+    "coverage": "12 - 25 m² (dormitorio estándar)",
+    "estimatedMonthlyCost": "5 - 12 €/$ según pauta nocturna",
+    "petSafety": "Precaución alta con gatos; ventilar 30 min antes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1605,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para favorecer la relajación nocturna necesitas lavanda verdadera (Lavandula angustifolia) quimiotipada rica en linalol y acetato de linalilo, nunca lavandín rico en alcanfor estimulante. Pranarôm Lavanda Oficinal lidera en pureza monovarietal AEQT, mientras que Pranarôm Mezcla Sueño, Plant Therapy Sleep Aid y Puressentiel Spray Sueño ofrecen sinergias listas con mandarina, mejorana o manzanilla romana para usar 30 minutos antes de acostarte.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceites esenciales y brumas nocturnas con lavanda en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Composición / Quimiotipo",
+      "Formato",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pranarôm Lavanda Oficinal",
+        "100 % Lavandula angustifolia AEQT",
+        "10 ml / 30 ml",
+        "4-6 gotas/noche (45-135 usos)",
+        "Difusor ultrasónico y mezclas"
+      ],
+      [
+        "Pranarôm Mezcla Sueño",
+        "Lavanda, mandarina, mejorana y manzanilla Bio",
+        "10 ml / 30 ml",
+        "4-6 gotas/noche (45-135 usos)",
+        "Aroma dulce floral equilibrado"
+      ],
+      [
+        "Puressentiel Spray Sueño",
+        "12 aceites (lavanda, neroli, sándalo)",
+        "75 ml / 200 ml",
+        "2-3 sprays/noche (60-120 noches)",
+        "Dormitorios sin difusor y viajes"
+      ],
+      [
+        "Plant Therapy Sleep Aid",
+        "Lavanda, mandarina, ylang-ylang y valeriana",
+        "10 ml / 30 ml",
+        "3-5 gotas/noche (50-150 usos)",
+        "Mente hiperactiva al acostarse"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Lavanda Oficinal",
+      "badge": "Ganador en Pureza AEQT",
+      "bestFor": "Uso nocturno en difusor ultrasónico y brumas caseras",
+      "technology": "Aceite esencial 100 % puro quimiotipado (AEQT)",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "9 - 15 €/$ (10 ml)",
+      "keySpecs": [
+        "Lavandula angustifolia",
+        "Quimiotipo linalol / acetato de linalilo",
+        "Destilación al vapor",
+        "Certificación Bio"
+      ],
+      "pros": [
+        "Perfil floral dulce sin notas alcanforadas picantes",
+        "Tolerancia excelente en dosis bajas nocturnas",
+        "Compatible con ultrasónicos y nebulizadores Venturi"
+      ],
+      "cons": [
+        "Olor muy herbal si se usa sin notas cítricas",
+        "El formato de 10 ml dura ~6 semanas con uso diario"
+      ],
+      "analysis": "Pranarôm Lavanda Oficinal marca la referencia cuando buscas lavanda auténtica para dormir. Su sello AEQT garantiza la especie Lavandula angustifolia cultivada en altura, rica en acetato de linalilo (entre el 30 % y el 48 %) y linalol (25 % a 38 %) con menos del 1 % de alcanfor. Esa química específica evita el efecto tónico del lavandín híbrido barato, cuyo contenido en alcanfor y 1,8-cineol despeja las vías respiratorias pero activa la alerta mental antes de descansar. En un dormitorio de 15 m², cinco gotas en un difusor ultrasónico encendido 30 minutos antes de apagar la luz suavizan la atmósfera con una nota floral dulce y limpia, sin dejar residuo graso en la cubeta piezoeléctrica ni irritar la garganta.",
+      "queryES": "pranarom lavanda oficinal aceite esencial aeqt",
+      "queryUS": "pranarom true lavender essential oil organic"
+    },
+    {
+      "name": "Pranarôm Mezcla Sueño",
+      "badge": "Mejor Sinergia para Difusor",
+      "bestFor": "Dormitorios que prefieren un acorde cítrico-floral redondo",
+      "technology": "Sinergia Bio de 6 aceites esenciales quimiotipados",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "11 - 18 €/$ (10 ml)",
+      "keySpecs": [
+        "Manzanilla romana y lavanda",
+        "Mandarina verde y petitgrain",
+        "Sin fragancias sintéticas",
+        "Gotero de precisión"
+      ],
+      "pros": [
+        "La mandarina y el petitgrain suavizan la nota herbal",
+        "Incluye manzanilla romana rica en ésteres calmantes",
+        "No atasca discos piezoeléctricos de 2,4 MHz"
+      ],
+      "cons": [
+        "Coste por mililitro superior a una lavanda simple",
+        "Exige guardar el frasco lejos del calor por los cítricos"
+      ],
+      "analysis": "Si la lavanda sola te resulta demasiado herbal, la Mezcla Sueño de Pranarôm combina Lavandula angustifolia con mandarina verde, petitgrain de naranjo amargo, mejorana dulce y la apreciada manzanilla romana (Chamaemelum nobile), rica en angelato de isobutilo. Esta sinergia logra una estela cálida, redondeada y ligeramente cítrica que evita la fatiga olfativa en parejas o dormitorios compartidos donde no todos disfrutan del aroma clásico de lavanda seca. Al estar formulada exclusivamente con aceites esenciales quimiotipados destilados y prensados en frío, sin alcohol ni disolventes añadidos, fluye con estabilidad tanto en difusores ultrasónicos con agua filtrada como en nebulizadores de vidrio sin obstruir capilares ni dañar el transductor de 2,4 MHz.",
+      "queryES": "pranarom difusion sueno mezcla aceites esenciales",
+      "queryUS": "pranarom sleep essential oil diffusion blend"
+    },
+    {
+      "name": "Puressentiel Spray Sueño",
+      "badge": "Mejor Sin Difusor",
+      "bestFor": "Rociar esquinas del dormitorio, cortinas o en viajes",
+      "technology": "Bruma de 12 aceites esenciales sin gas propelente",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "13 - 22 €/$ (75 / 200 ml)",
+      "keySpecs": [
+        "12 aceites: lavanda, neroli, sándalo, mejorana",
+        "Pulverizador sin propelentes",
+        "Origen 100 % natural",
+        "Formato portátil de 75 ml"
+      ],
+      "pros": [
+        "Cero mantenimiento ni limpieza de depósitos",
+        "Secado rápido a 30-40 cm de sábanas o cortinas",
+        "Apto para llevar en maleta de mano"
+      ],
+      "cons": [
+        "Persistencia menor (45-60 min) que un difusor",
+        "Contiene alcohol vegetal: evitar ojos y barnices"
+      ],
+      "analysis": "Puressentiel Spray Sueño resuelve la rutina nocturna en habitaciones sin mesilla libre, apartamentos pequeños o durante viajes en hotel. Suspende doce aceites esenciales —entre ellos lavanda fina, palo de ho, mandarina, mejorana, neroli, palmarrosa y sándalo— en un portador vegetal volátil sin gases propelentes ni colorantes. Dos pulverizaciones hacia las esquinas del cuarto 15 minutos antes de dormir crean una nube floral-amaderada limpia de secado rápido que no humedece las sábanas si aplicas a 30-40 cm. Aunque su persistencia atmosférica de 45 a 60 minutos es menor que la de un difusor programable, evita ruidos de ventilador, luces LED molestas o riesgos de derrame junto a la cama.",
+      "queryES": "puressentiel spray sueno descanso 12 aceites",
+      "queryUS": "puressentiel rest and relax air spray"
+    },
+    {
+      "name": "Plant Therapy Sleep Aid",
+      "badge": "Sinergia Intensa Nocturna",
+      "bestFor": "Adultos con dificultad marcada para desconectar la mente",
+      "technology": "Mezcla pura con informes GC/MS verificables por lote",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "12 - 19 €/$ (10 ml)",
+      "keySpecs": [
+        "Lavanda, mandarina, ylang-ylang y mejorana",
+        "Con manzanilla romana y raíz de valeriana",
+        "Informes GC/MS públicos",
+        "Sin diluyentes grasos"
+      ],
+      "pros": [
+        "Trazabilidad química completa por lote",
+        "La nota terrosa de valeriana profundiza el acorde sedante",
+        "Muy buen precio en formato de 30 ml"
+      ],
+      "cons": [
+        "El matiz de valeriana resulta peculiar al primer olfato",
+        "Stock más irregular en Amazon ES que en US"
+      ],
+      "analysis": "Plant Therapy Sleep Aid se diferencia de otras sinergias comerciales por incorporar raíz de valeriana junto a lavanda verdadera, mandarina, ylang-ylang completo, mejorana dulce y manzanilla romana. La valeriana aporta sesquiterpenos de fondo terroso que equilibran el frescor floral y resultan muy útiles cuando las mezclas cítricas habituales se perciben demasiado ligeras frente al insomnio por estrés. La marca publica informes de cromatografía GC/MS por cada lote, garantizando ausencia de ftalatos, pesticidas o aceites vegetales portadores que estropearían el disco piezoeléctrico del difusor. En dormitorios medianos bastan tres o cuatro gotas por sesión de 30 minutos antes de apagar la luz, destacando su formato de 30 ml por coste por gota.",
+      "queryES": "plant therapy sleep aid aceite esencial",
+      "queryUS": "plant therapy sleep aid essential oil blend"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lavanda-verdadera-vs-lavandin-quimica-del-sueno",
+      "heading": "Lavanda verdadera vs lavandín: por qué la etiqueta botánica decide tu descanso",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual al comprar aceites para dormir es elegir un frasco que solo indica «Lavanda» sin nombre latino. La lavanda fina o verdadera (Lavandula angustifolia) concentra del 35 % al 50 % de ésteres calmantes como el acetato de linalilo y apenas trazas de alcanfor.",
+        "En cambio, el lavandín híbrido (Lavandula x intermedia) y el espliego macho (Lavandula latifolia) suman entre un 7 % y un 20 % de alcanfor y 1,8-cineol, compuestos tónicos que despejan la nariz pero activan la alerta nerviosa justo al acostarte."
+      ],
+      "bullets": [
+        "Exige en la etiqueta Lavandula angustifolia y certificación AEQT.",
+        "Evita packs de 6-12 botes por menos de 10 €/$: suelen ser esencias sintéticas IFRA o lavandín rectificado."
+      ],
+      "callout": {
+        "label": "Dato Químico Clave",
+        "text": "El linalol y el acetato de linalilo modulan receptores GABA-A y atenúan la respuesta simpática en inhalaciones suaves de 20-30 minutos."
+      }
+    },
+    {
+      "id": "otros-aceites-clave-manzanilla-mejorana-mandarina",
+      "heading": "Manzanilla romana, mejorana y mandarina: qué aporta cada nota nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Mezclar la lavanda con uno o dos aceites complementarios evita la fatiga olfativa y atiende distintos perfiles de tensión. La manzanilla romana aporta ésteres muy calmantes, la mejorana dulce ofrece terpinen-4-ol frente a la carga muscular y la mandarina verde suaviza el conjunto.",
+        "Estas combinaciones permiten adaptar la intensidad sin recurrir a dosis altas:"
+      ],
+      "bullets": [
+        "Lavanda + mandarina verde (3:2): acorde amable para dormitorios compartidos.",
+        "Lavanda + mejorana dulce (2:1): ideal tras estrés laboral o tensión cervical.",
+        "Lavanda + cedro del Atlas (2:1): base seca que prolonga la estela sin empalagar."
+      ]
+    },
+    {
+      "id": "protocolo-difusion-nocturna-dosis-tiempos",
+      "heading": "Cuántas gotas usar y por qué apagar el difusor antes de dormir",
+      "level": 2,
+      "paragraphs": [
+        "Dejar un difusor ultrasónico encendido ocho horas toda la noche satura los receptores olfativos en 45 minutos, reseca las vías nasales y malgasta aceite.",
+        "Enciende el equipo 30 a 45 minutos antes de acostarte con 4 a 6 gotas para un cuarto de 12-20 m² y prográmalo para apagarse al meterte en la cama."
+      ],
+      "bullets": [
+        "Cuarto de 10-15 m²: 3-4 gotas en 150-200 ml de agua filtrada.",
+        "Dormitorio de 20-25 m²: 5-6 gotas en depósito de 300-500 ml."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-bebes-y-embarazo",
+      "heading": "Seguridad real en el dormitorio: gatos, perros, bebés y embarazo",
+      "level": 2,
+      "paragraphs": [
+        "Los gatos carecen de glucuronil transferasa hepática para metabolizar terpenos y fenoles, por lo que nunca debes difundir aceites esenciales en habitaciones cerradas con felinos dentro.",
+        "Con perros deja la puerta entreabierta para que salgan si lo desean. Evita la difusión directa en cuartos de bebés menores de 3 meses y descarta aceites con mentol o alcanfor durante el embarazo."
+      ],
+      "callout": {
+        "label": "Regla con Mascotas",
+        "text": "Ventila 15 minutos después de apagar el difusor si tu gato entra a dormir en la cama."
+      }
+    },
+    {
+      "id": "costo-mensual-conservacion-y-mantenimiento",
+      "heading": "Costo mensual real, conservación en vidrio ámbar y limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Un frasco de 10 ml contiene unas 200-220 gotas: usando 5 gotas por noche rinde unas 40 sesiones, lo que supone 6 a 12 €/$ al mes frente a cartuchos propietarios cerrados.",
+        "Guarda los frascos en vidrio topacio oscuro lejos de radiadores y limpia la cubeta del difusor semanalmente para que los ésteres oxidados no dañen el disco piezoeléctrico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Si ya tienes difusor ultrasónico para un dormitorio de 12-25 m², empieza con Pranarôm Lavanda Oficinal AEQT: ofrece pureza clínica al mejor coste por gota.",
+      "Elige Pranarôm Mezcla Sueño o Plant Therapy Sleep Aid si prefieres sinergias listas más complejas, o Puressentiel Spray Sueño cuando necesites cero mantenimiento y portabilidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor poner el aceite esencial de lavanda en el difusor o directo en la almohada?",
+      "answer": "En difusor 30 minutos antes de acostarte dispersas microgotas uniformes sin irritar la piel. Aplicar aceite puro directo sobre la funda puede manchar el algodón y provocar escozor ocular o dermatitis al rozar la cara."
+    },
+    {
+      "question": "¿Sirven los packs baratos de 10 ml marcados como aromaterapia?",
+      "answer": "No para uso nocturno inhalado. Muchos sets económicos contienen fragancias sintéticas con ftalatos, solventes o lavandín rico en alcanfor, que en lugar de relajar puede causar dolor de cabeza."
+    },
+    {
+      "question": "¿Cuándo conviene encender el difusor antes de dormir?",
+      "answer": "Enciéndelo entre 30 y 45 minutos antes de acostarte y apágalo o deja un temporizador corto de 30 minutos al entrar en la cama para evitar saturación olfativa nocturna."
+    },
+    {
+      "question": "¿Caduca el aceite esencial de lavanda tras abrirlo?",
+      "answer": "Bien cerrado en vidrio oscuro y sitio fresco dura entre 3 y 5 años. Las mezclas con cítricos como mandarina se oxidan antes y conviene gastarlas en 12 a 18 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "que-es-un-hidrolato-y-como-usarlo-en-brumas",
+    "air-wick-essential-mist"
+  ]
+}

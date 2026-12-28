@@ -1,0 +1,228 @@
+{
+  "id": 192,
+  "slug": "problemas-app-bluetooth-difusores-comerciales-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Problemas con la App Bluetooth en Difusores Comerciales: Soluciones",
+  "metaDescription": "Cómo emparejar apps tipo Scent Marketing / Aroma-Link, códigos PIN de fábrica (8888 / 1234), permisos de ubicación y reset del reloj interno.",
+  "primaryKeyword": "app bluetooth difusor comercial no conecta",
+  "secondaryKeywords": [
+    "codigo pin aroma link",
+    "scent marketing app configuracion",
+    "difusor bluetooth no guarda horario"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"app bluetooth difusor comercial no conecta\" en español.",
+  "amazonBrandsModels": [
+    "AromaPlan DAP-101",
+    "JCloud HVAC Commercial"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulizador Venturi comercial con módulo BLE (Bluetooth Low Energy)",
+    "coverage": "80 - 500 m²",
+    "estimatedMonthlyCost": "20 - 55 €/$ en aceite puro según caudal",
+    "petSafety": "Uso comercial: ajustar ciclos ON/OFF según ventilación del local"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1194,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si la app Bluetooth de tu difusor comercial (Aroma-Link, Scent Marketing o Scent Tech) no conecta, casi siempre ocurre por intentar emparejarlo desde los ajustes del móvil en lugar de hacerlo dentro de la aplicación, o por tener el GPS/Ubicación desactivado en Android para el escaneo BLE. Si solicita contraseña tras enlazar, los códigos PIN de fábrica habituales son 8888, 1234 o 0000.",
+  "comparisonTable": {
+    "caption": "Matriz de diagnóstico rápido para fallos Bluetooth en nebulizadores comerciales",
+    "headers": [
+      "Síntoma / Error",
+      "Causa habitual",
+      "Solución rápida",
+      "Prevención"
+    ],
+    "rows": [
+      [
+        "La app no detecta el equipo",
+        "GPS apagado o vinculado en Bluetooth nativo",
+        "Desvincular en Ajustes, activar Ubicación y buscar en la app",
+        "No emparejar desde el menú del sistema"
+      ],
+      [
+        "Rechaza el código PIN",
+        "Clave de fábrica distinta según firmware",
+        "Probar 8888, 1234, 0000 o 6666; reiniciar corriente",
+        "Anotar el PIN nuevo en el chasis"
+      ],
+      [
+        "No guarda los horarios",
+        "Falta guardar evento o pila RTC agotada",
+        "Pulsar Save/Apply y revisar pila CR1220/CR2032",
+        "Sincronizar reloj tras cortes de luz"
+      ],
+      [
+        "Pulveriza fuera de hora",
+        "Reloj desfasado o tramo cruzando las 00:00",
+        "Igualar hora móvil y dividir tramos nocturnos",
+        "Usar formato 24h sin solapamientos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AromaPlan DAP-101",
+      "badge": "Referencia Doméstica-Comercial",
+      "bestFor": "Locales de 80-180 m², recepciones y oficinas con app Bluetooth estable",
+      "technology": "Nebulización en frío por efecto Venturi con control BLE",
+      "coverageArea": "80 - 180 m²",
+      "priceRange": "110 - 160 €/$",
+      "keySpecs": [
+        "App Bluetooth + pantalla física",
+        "5 grupos horarios independientes",
+        "Depósito 150 ml sin agua",
+        "Montaje en pared o sobremesa"
+      ],
+      "pros": [
+        "Panel físico operativo aunque falle el teléfono",
+        "Conexión BLE estable en radio de 5 a 8 metros",
+        "Cerradura metálica antirrobo para el aceite"
+      ],
+      "cons": [
+        "Solo acepta aceites puros sin agua",
+        "Paredes metálicas reducen alcance Bluetooth"
+      ],
+      "analysis": "El AromaPlan DAP-101 combina control desde app móvil y pantalla táctil integrada, evitando bloqueos si cambias de teléfono o una actualización rompe la aplicación temporalmente. Su módulo BLE responde rápido dentro de 6 metros sin obstáculos, permitiendo programar hasta cinco franjas diarias con pulsos de 5 a 300 segundos.",
+      "queryES": "aromaplan difusor frio bluetooth profesional",
+      "queryUS": "aromaplan pro scent diffuser bluetooth"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Alto Caudal Para Conductos",
+      "bestFor": "Hoteles, clínicas y tiendas de 150-400 m² con app Aroma-Link",
+      "technology": "Nebulizador Venturi de alta presión apto para climatización HVAC",
+      "coverageArea": "150 - 400 m²",
+      "priceRange": "160 - 240 €/$",
+      "keySpecs": [
+        "App Scent Marketing / Aroma-Link",
+        "Botella aluminio 500 ml",
+        "Adaptador para conducto HVAC",
+        "5 eventos semanales"
+      ],
+      "pros": [
+        "Gran autonomía gracias al depósito de 500 ml",
+        "Memoria EEPROM ante cortes breves de luz",
+        "Incluye tubo de inyección en conductos"
+      ],
+      "cons": [
+        "Aroma-Link exige permisos estrictos de ubicación",
+        "Bomba audible (38-45 dB) fuera de falso techo"
+      ],
+      "analysis": "Los difusores de gran caudal como el JCloud HVAC Commercial emplean placas compatibles con Aroma-Link o Scent Marketing. Destacan por su depósito de medio litro y conexión al aire acondicionado, pero requieren seguir el protocolo BLE: abrir la app a menos de 2 metros, activar Ubicación precisa y escanear desde la propia aplicación.",
+      "queryES": "difusor aromas comercial hvac bluetooth 500ml",
+      "queryUS": "jcloud hvac scent diffuser commercial"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-comun-bluetooth-clasico-vs-ble-y-permisos",
+      "heading": "Por qué no aparece el difusor: Bluetooth nativo frente a protocolo BLE",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los nebulizadores comerciales actuales usan Bluetooth Low Energy (BLE), diseñado para intercambiar datos cortos sin emparejamiento de audio. Si intentas vincular la máquina desde Ajustes > Bluetooth del teléfono, el sistema dará error o bloqueará la visibilidad dentro de la app.",
+        "Además, Android e iOS engloban el escaneo BLE dentro de los permisos de geolocalización. Sin el GPS encendido y el permiso de 'Ubicación precisa', la lista de equipos cercanos aparecerá vacía."
+      ],
+      "bullets": [
+        "Pulsa 'Olvidar dispositivo' en Ajustes Bluetooth si llegaste a vincularlo fuera de la app.",
+        "Activa Ubicación / GPS antes de abrir Scent Marketing o Aroma-Link.",
+        "Concede permiso de 'Dispositivos cercanos' en Android 12 o superior."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Una placa BLE solo acepta una sesión activa simultánea. Si otro empleado dejó la app abierta en segundo plano dentro del local, ningún otro móvil podrá detectar el difusor."
+      }
+    },
+    {
+      "id": "codigos-pin-fabrica-y-bloqueo-de-sesion",
+      "heading": "Códigos PIN de fábrica (8888, 1234, 0000) y reseteo de clave olvidada",
+      "level": 2,
+      "paragraphs": [
+        "Al pulsar sobre el difusor, la app pide un PIN de cuatro cifras para evitar manipulaciones de clientes. Según el firmware del fabricante cambian las claves por defecto: 8888 domina en Scent Marketing y Scent Life; 1234 en Aroma-Link; y 0000 o 6666 en series OEM anteriores.",
+        "Si alguien cambió el PIN y lo olvidó, casi todas las placas permiten resetear la clave desde el panel físico."
+      ],
+      "bullets": [
+        "Prueba en orden: 8888, 1234, 0000 y 6666.",
+        "En equipos con pantalla LCD, mantén pulsados 'MODE' y 'SET' durante 5 segundos hasta oír un pitido.",
+        "En modelos sin pantalla, busca el botón oculto de reset junto a la placa interna y mantenlo 10 segundos."
+      ]
+    },
+    {
+      "id": "horarios-no-se-guardan-y-fallo-reloj-rtc",
+      "heading": "Cuando el difusor no guarda los horarios o pulveriza a deshoras",
+      "level": 2,
+      "paragraphs": [
+        "Si programas los horarios y al día siguiente el equipo arranca de madrugada, revisa primero si pulsaste 'Save / Apply' en cada franja y si el interruptor lateral está activo.",
+        "Si tras un corte de luz la hora interna vuelve a las 00:00, el fallo está en la pila botón del reloj en tiempo real (RTC, modelo CR1220 o CR2032) soldada en la placa, que suele agotarse tras dos o tres años."
+      ],
+      "bullets": [
+        "Comprueba en la pantalla principal de la app que la hora del equipo coincide con la del móvil.",
+        "Verifica que los días marcados (Lun-Dom) correspondan con la apertura del local.",
+        "Sustituye la pila botón interna si pierde la hora en cada desconexión eléctrica."
+      ]
+    },
+    {
+      "id": "interferencias-y-distancia-real-en-locales",
+      "heading": "Interferencias electromagnéticas y alcance real en locales",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las especificaciones anuncien 15 metros, los chasis metálicos y falsos techos de aluminio reducen el rango BLE efectivo a 3-5 metros. Si el equipo está conectado a un conducto HVAC sobre el techo, colócate justo debajo de la trampilla al sincronizar.",
+        "En locales con varias máquinas idénticas, renombra cada unidad dentro de la app ('Recepción', 'Tienda') para no editar la placa equivocada."
+      ],
+      "bullets": [
+        "Sitúate a menos de 2 metros al guardar cambios de programación.",
+        "Evita instalar el equipo pegado a routers de 2,4 GHz o cuadros eléctricos.",
+        "Cambia el nombre de cada difusor tras el primer acceso."
+      ]
+    },
+    {
+      "id": "configuracion-optima-de-ciclos-on-off",
+      "heading": "Ajuste correcto de pulsos ON/OFF para evitar errores de guardado",
+      "level": 2,
+      "paragraphs": [
+        "Ciertas versiones de Aroma-Link rechazan silenciosamente tramos con pulsos inferiores a 10 segundos o franjas cuya hora final es menor que la inicial al cruzar la medianoche.",
+        "Si tu negocio cierra pasada la medianoche (por ejemplo a la 01:00), divide la franja en dos eventos: de 18:00 a 23:59 y de 00:00 a 01:00."
+      ],
+      "bullets": [
+        "No configures un mismo evento cruzando las 00:00.",
+        "Arranca con ciclos de 15 s ON / 120 s OFF en locales de 100 m².",
+        "Desenchufa el equipo 30 segundos si la app se queda congelada al sincronizar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el PIN por defecto de Aroma-Link y Scent Marketing?",
+      "answer": "En Scent Marketing la contraseña de fábrica estándar es 8888 y en Aroma-Link suele ser 1234. Algunas placas genéricas usan 0000 o 6666. Si ninguna entra, realiza un reseteo físico desde los botones del panel."
+    },
+    {
+      "question": "¿Por qué la app exige activar el GPS si conecta por Bluetooth?",
+      "answer": "Android e iOS incluyen el escaneo de balizas Bluetooth Low Energy (BLE) dentro del permiso de Ubicación porque sirven para posicionamiento interior. Sin activar el GPS, el sistema bloquea el escáner de la app."
+    },
+    {
+      "question": "¿Puedo manejar un difusor comercial Bluetooth desde fuera del local?",
+      "answer": "No directamente, porque el alcance BLE ronda los 5 metros. Para controlarlo a distancia necesitas un equipo con Wi-Fi de 2,4 GHz integrado o un puente Bluetooth-Wi-Fi compatible."
+    },
+    {
+      "question": "¿Qué hago si mi difusor es versión Wi-Fi y la app Bluetooth no lo ve?",
+      "answer": "Revisa la etiqueta trasera para confirmar si incorpora placa BLE, Wi-Fi (Tuya / Smart Life) o solo control manual por botones, ya que muchos fabricantes comparten la misma carcasa exterior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "alquiler-vs-compra-maquina-marketing-olfativo",
+    "air-wick-essential-mist"
+  ]
+}

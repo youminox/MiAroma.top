@@ -1,0 +1,222 @@
+{
+  "id": 190,
+  "slug": "como-reducir-ruido-difusor-aromas-dormitorio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Por Qué Hace Ruido un Difusor de Aromas y Cómo Volverlo Silencioso",
+  "metaDescription": "Diferencia entre zumbido de ventilador, borboteo de agua y vibración sobre madera hueca; soluciones prácticas con base de silicona.",
+  "primaryKeyword": "difusor de aromas hace ruido solucion",
+  "secondaryKeywords": [
+    "difusor suena mucho",
+    "ruido ventilador difusor",
+    "silenciar difusor noche"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"difusor de aromas hace ruido solucion\" en español.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "Stadler Form Lucy"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Diagnóstico acústico en difusores ultrasónicos (2.4 MHz)",
+    "coverage": "Dormitorios de 10 - 25 m² en uso nocturno",
+    "estimatedMonthlyCost": "0 - 3 €/$ en mantenimiento y base antivibración",
+    "petSafety": "Menor estrés acústico para mascotas sensibles de noche"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1027,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ruido de un difusor suele venir de tres causas: un zumbido grave continuo (ventilador con polvo o eje gastado), un borboteo fuerte (agua por encima de la marca MAX o tapa mal ajustada) o resonancia sobre una mesilla hueca. Colocar una base de silicona o corcho de 3-5 mm, descalcificar el disco cerámico y llenar al 80 % reduce el ruido entre 5 y 10 dB.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el sonido del difusor",
+    "headers": [
+      "Sonido percibido",
+      "Causa probable",
+      "Gravedad",
+      "Solución inmediata"
+    ],
+    "rows": [
+      [
+        "Ronroneo o vibración grave",
+        "Resonancia sobre madera hueca",
+        "Leve",
+        "Posavasos de silicona o corcho debajo"
+      ],
+      [
+        "Borboteo fuerte o chapoteo",
+        "Nivel excesivo o boquilla suelta",
+        "Leve",
+        "Llenar al 80 % y ajustar tapa interna"
+      ],
+      [
+        "Silbido agudo o chisporroteo",
+        "Cal incrustada en disco piezoeléctrico",
+        "Media",
+        "Limpiar con vinagre diluido 15 min"
+      ],
+      [
+        "Zumbido áspero o roce",
+        "Pelusa o desgaste en microventilador",
+        "Alta",
+        "Aspirar rejilla inferior o sustituir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Carcasa Cerámica Amortiguadora",
+      "bestFor": "Dormitorios sensibles al ruido donde la estética y el silencio importan",
+      "technology": "Ultrasónico 2.4 MHz con cubierta gruesa de porcelana",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Funda pesada de porcelana",
+        "Nivel sonoro ~24 dB",
+        "Sin pitidos al pulsar el botón"
+      ],
+      "pros": [
+        "La masa cerámica amortigua vibraciones mejor que el plástico hueco",
+        "Botón físico discreto sin alertas sonoras nocturnas"
+      ],
+      "cons": [
+        "Precio elevado para depósito de 90 ml",
+        "Requiere cuidado frente a golpes por la porcelana"
+      ],
+      "analysis": "Muchos difusores económicos usan carcasas de plástico fino que amplifican el zumbido como una caja de resonancia. El Vitruvi Stone Diffuser envuelve su cámara con porcelana mate pesada que absorbe vibraciones de frecuencias medias, logrando un funcionamiento nocturno muy discreto.",
+      "queryES": "vitruvi stone diffuser difusor ceramica",
+      "queryUS": "vitruvi stone diffuser ceramic"
+    },
+    {
+      "name": "Stadler Form Lucy",
+      "badge": "Silencio Sin Burbujas",
+      "bestFor": "Mesillas de noche para personas de sueño ligero (< 26 dB)",
+      "technology": "Ultrasónico de bajo caudal con batería USB-C",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Depósito compacto de 50 ml",
+        "Autonomía inalámbrica hasta 7 h",
+        "Luz ámbar atenuable o apagable"
+      ],
+      "pros": [
+        "Borboteo casi imperceptible por su conducto recogido",
+        "Apagado total de luz y cero ruido de transformador"
+      ],
+      "cons": [
+        "Depósito pequeño de 50 ml para una sesión",
+        "Caudal suave pensado para habitaciones cerradas"
+      ],
+      "analysis": "El Stadler Form Lucy sustituye la típica fuente ruidosa por un flujo recogido de baja turbulencia y ventilador a bajas revoluciones. Al operar con batería USB-C también elimina posibles zumbidos eléctricos de cargadores baratos.",
+      "queryES": "stadler form lucy difusor aromas",
+      "queryUS": "stadler form lucy aroma diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hace-ruido-un-difusor-tres-fuentes",
+      "heading": "Los tres orígenes reales del ruido en un difusor de aromas",
+      "level": 2,
+      "paragraphs": [
+        "Un modelo anunciado como 'silencioso de 24 dB' puede resultar molesto a las tres de la madrugada cuando el dormitorio cae por debajo de 20 dB. Identificar el origen sonoro evita soluciones inútiles.",
+        "En un ultrasónico hay tres focos acústicos: el movimiento del agua agitado a 2.4 MHz (borboteo), el microventilador interno que impulsa la niebla (zumbido o silbido) y la carcasa transfiriendo microvibración a la mesa."
+      ],
+      "bullets": [
+        "Si el sonido cambia al levantar el aparato en el aire, el culpable es el mueble.",
+        "Transformadores baratos pueden generar un pitido agudo eléctrico (coil whine)."
+      ],
+      "callout": {
+        "label": "Prueba de 5 Segundos",
+        "text": "Levanta el difusor encendido un centímetro sobre la mesilla. Si el ronroneo desaparece en el aire, el problema es resonancia con la madera y se resuelve con una base blanda."
+      }
+    },
+    {
+      "id": "solucion-resonancia-madera-hueca-y-base-silicona",
+      "heading": "Resonancia sobre madera hueca: el truco de la base de silicona o corcho",
+      "level": 2,
+      "paragraphs": [
+        "Las mesillas de aglomerado hueco actúan como la caja de una guitarra acústica, amplificando los 50/60 Hz de la base rígida del difusor en todo el dormitorio.",
+        "Desacopla el aparato poniendo debajo un posavasos grueso de corcho (4-6 mm), una alfombrilla de silicona o cuatro topes de goma EVA en las esquinas sin tapar jamás la toma de aire inferior."
+      ],
+      "bullets": [
+        "Evita bandejas metálicas o de cristal que amplifican agudos.",
+        "Comprueba que todas las patas apoyen planas sin cojear."
+      ]
+    },
+    {
+      "id": "controlar-borboteo-y-limpiar-cal-del-transductor",
+      "heading": "Borboteo excesivo y silbidos agudos por cal en el disco piezoeléctrico",
+      "level": 2,
+      "paragraphs": [
+        "El agua chapotea cuando superas la línea MAX o cuando la tapa deflectora interna está mal encajada. Llenar al 75-80 % estabiliza la columna interna y suaviza el sonido.",
+        "Si aparece un pitido metálico agudo, hay cal incrustada en el disco cerámico. Desenchufa, cubre el fondo con agua tibia y un chorro de vinagre blanco 15 minutos, limpia con bastoncillo suave y aclara."
+      ],
+      "bullets": [
+        "Usa agua filtrada o mineral muy débil para frenar la cal.",
+        "Revisa que el cable no vibre rozando contra la pared."
+      ]
+    },
+    {
+      "id": "zumbido-de-ventilador-limpieza-y-mantenimiento",
+      "heading": "Zumbido de ventilador o roce de aspas: limpieza de la toma inferior",
+      "level": 2,
+      "paragraphs": [
+        "Un zumbido áspero indica pelusas, polvo textil o pelo de mascota atrapados en el microventilador inferior, desequilibrando las aspas.",
+        "Con el depósito vacío y seco, desenchufa, gira el difusor y aspira la rejilla inferior o aplica aire comprimido breve. Si persiste un traqueteo seco, el cojinete del motor está desgastado."
+      ],
+      "bullets": [
+        "No apoyes el difusor sobre alfombras o telas que bloqueen la toma inferior.",
+        "Vacía siempre el agua por el lado opuesto a la salida de aire."
+      ]
+    },
+    {
+      "id": "alternativas-para-dormitorio-cuando-cambiar-de-equipo",
+      "heading": "Si nada funciona: alternativas reales de silencio absoluto para dormir",
+      "level": 2,
+      "paragraphs": [
+        "Si el rodamiento del ventilador está dañado tras años de uso, no compensa repararlo. También conviene replantear si necesitas un motor activo toda la noche.",
+        "Para oído muy sensible, programa el temporizador 1 hora antes de dormir para que se apague al acostarte, o pasa a difusión pasiva de 0 dB reales con piedra cerámica porosa o bruma textil."
+      ],
+      "bullets": [
+        "Los nebulizadores sin agua suenan más (32-40 dB) que los ultrasónicos.",
+        "Las piedras difusoras de arcilla ofrecen silencio total de 0 dB."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido para elegir un difusor silencioso de dormitorio",
+    "paragraphs": [
+      "Busca cifras verificadas bajo 26 dB, posibilidad de apagar el LED y ausencia de pitidos en botones. Carcasas de cerámica o madera maciza vibran menos que el plástico hueco.",
+      "Prioriza temporizadores cortos (1-2 h) y modos intermitentes para reducir horas de funcionamiento nocturno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi difusor hace más ruido por la noche que por el día?",
+      "answer": "De día el ruido ambiente ronda los 35-45 dB y tapa al difusor, mientras de madrugada la habitación baja de 22 dB. Además, una mesilla hueca junto a la pared amplifica las vibraciones cerca de la almohada."
+    },
+    {
+      "question": "¿Es normal el sonido de agua burbujeando dentro del difusor?",
+      "answer": "Sí, un murmullo ligero es propio de la cavitación ultrasónica a 2.4 MHz. Un chapoteo fuerte indica exceso de agua por encima de MAX o tapa interna mal cerrada."
+    },
+    {
+      "question": "¿Qué material pongo debajo del difusor para quitar el zumbido?",
+      "answer": "Silicona densa, corcho natural de 5 mm o cuatro topes adhesivos de goma EVA en las esquinas de la base, vigilando siempre no tapar los orificios de ventilación inferiores."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "stadler-form-jasmine",
+    "air-wick-essential-mist"
+  ]
+}

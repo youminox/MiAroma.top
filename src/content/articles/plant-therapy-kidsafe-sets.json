@@ -1,0 +1,240 @@
+{
+  "id": 139,
+  "slug": "plant-therapy-kidsafe-sets",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "aceites-y-fragancias",
+  "title": "Plant Therapy KidSafe: Análisis de Aceites Seguros con Niños",
+  "metaDescription": "Análisis de los aceites Plant Therapy con pruebas GC/MS por lote y sello KidSafe: seguridad real en habitaciones infantiles y comparativa.",
+  "primaryKeyword": "plant therapy kidsafe aceites",
+  "secondaryKeywords": [
+    "plant therapy opiniones",
+    "aceites esenciales seguros ninos bebes",
+    "aceites testados gcms"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir plant therapy kidsafe aceites en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Plant Therapy KidSafe",
+    "Pranarôm Difusión Zen",
+    "Now Foods Essential Oils"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Sinergias de aceites esenciales 100 % puros testados por GC/MS (KidSafe 2+ años)",
+    "coverage": "12 - 25 m² en difusor ultrasónico intermitente",
+    "estimatedMonthlyCost": "5 - 10 €/$ (1 a 3 gotas por noche)",
+    "petSafety": "Vigilar componentes individuales en hogares con gatos; nunca en cunas cerradas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1311,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los sets Plant Therapy KidSafe son la opción más transparente de Amazon para difusión infantil a partir de 2 años, al excluir moléculas agresivas como el 1,8-cineol alto o el mentol y publicar reportes cromatográficos GC/MS por lote. Frente a packs genéricos garantizan pureza verificable, aunque en España conviene compararlos en precio con el rival farmacéutico Pranarôm por los costes de importación.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceites seguros para difusión familiar: Plant Therapy vs Pranarôm vs Now Foods",
+    "headers": [
+      "Marca / Línea",
+      "Control / Pureza",
+      "Edad mínima",
+      "Precio medio",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Plant Therapy KidSafe (Set 6 x 10 ml)",
+        "GC/MS público por lote (R. Tisserand)",
+        "2+ años",
+        "35 - 50 €/$",
+        "Sinergias listas (Sleep, Sniffle, Immune)"
+      ],
+      [
+        "Pranarôm Difusión Zen / PranaBB",
+        "Certificado AEQT bio europeo",
+        "PranaBB 3m+ / Zen 3a+",
+        "9 - 14 €/$ (30 ml)",
+        "Compradores en España y farmacia"
+      ],
+      [
+        "Now Foods Essential Oils",
+        "Test interno de laboratorio (sin PDF lote)",
+        "Aceites suaves diluidos",
+        "8 - 14 €/$ (30 ml)",
+        "Mononotas económicas (lavanda, naranja)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plant Therapy KidSafe",
+      "badge": "Protagonista · Referencia en Trazabilidad Infantil",
+      "bestFor": "Habitaciones infantiles (2+ años) con mezclas sin mentol ni cineol alto",
+      "technology": "Aceites esenciales 100 % puros con reporte GC/MS por lote",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "35 - 50 €/$ (set 6 x 10 ml)",
+      "keySpecs": [
+        "Supervisado por expertos en seguridad (Robert Tisserand)",
+        "Código de lote rastreable con informe GC/MS público",
+        "Sin menta piperita, eucalipto globulus ni romero cineol",
+        "Incluye Calming the Child, Nighty Night y Sniffle Stopper"
+      ],
+      "pros": [
+        "Máxima trazabilidad analítica del catálogo Amazon",
+        "Sinergias ya equilibradas para sueño o resfriados leves",
+        "Aromas suaves (mandarina, manzanilla, abeto, lavanda)"
+      ],
+      "cons": [
+        "Precio más alto en Europa cuando depende de importadores",
+        "No apto para uso libre en recién nacidos (< 2 años)"
+      ],
+      "analysis": "La gama KidSafe de Plant Therapy resolvió un vacío claro: ofrecer sinergias pensadas para niños de 2 a 10 años evitando activos irritantes para vías respiratorias en desarrollo. Mientras muchos sets baratos mezclan fragancias sintéticas o incluyen eucalipto rico en 1,8-cineol y menta piperita con alto mentol —capaces de provocar reflejos laríngeos en menores—, Plant Therapy formula con alternativas suaves como abeto balsámico, mandarina roja, manzanilla romana y Rosalina. Cada frasco lleva código de lote verificable en su base de reportes GC/MS independientes, descartando diluciones con dipropilenglicol. En Amazon US ofrece un coste muy ajustado; en España conviene vigilar que no supere los 50 €/$ por tasas de importación.",
+      "queryES": "plant therapy kidsafe aceites esenciales set",
+      "queryUS": "plant therapy kidsafe essential oil set"
+    },
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Alternativa Europea Farmacéutica",
+      "bestFor": "Hogares en España y Europa que buscan marca AEQT asequible",
+      "technology": "Aceite esencial quimiotipado (AEQT) bio para difusión",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "9 - 14 €/$ (30 ml)",
+      "keySpecs": [
+        "Frasco ámbar de 30 ml de larga duración",
+        "Fórmula ecológica (naranja dulce, cedro, lavandín)",
+        "Cuentagotas preciso para dosis bajas",
+        "Gama pediátrica hermana PranaBB desde 3 meses"
+      ],
+      "pros": [
+        "Mejor precio por mililitro en Amazon España y farmacias",
+        "Quimiotipo AEQT estricto sin aditivos sintéticos",
+        "Disponibilidad de línea específica para bebés (PranaBB)"
+      ],
+      "cons": [
+        "No permite descargar el PDF GC/MS de cada lote en la web",
+        "Menor variedad de mezclas temáticas infantiles que KidSafe"
+      ],
+      "analysis": "Pranarôm Difusión Zen en botella de 30 ml —junto a su serie pediátrica PranaBB— es el rival directo de Plant Therapy en Europa y Latinoamérica. Con certificación ecológica europea y quimiotipo AEQT garantizado, combina cítricos suaves como naranja dulce y mandarina con cedro del Atlas y lavandín, excluyendo fenoles o cetonas agresivas. Al costar entre 9 y 14 €/$ los 30 ml sin sobrecostes de importación desde EE. UU., resulta bastante más rentable por mililitro para difusión nocturna diaria, aunque no ofrezca el acceso abierto al cromatograma individual de cada lote.",
+      "queryES": "pranarom difusion zen aceite esencial 30ml",
+      "queryUS": "pranarom zen essential oil diffuser blend"
+    },
+    {
+      "name": "Now Foods Essential Oils",
+      "badge": "Alternativa Económica de Mononotas",
+      "bestFor": "Compradores con experiencia que buscan aceites simples suaves",
+      "technology": "Aceites esenciales simples 100 % puros testados en laboratorio",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "8 - 14 €/$ (30 ml)",
+      "keySpecs": [
+        "Botellas grandes de 30 ml y 118 ml",
+        "Control interno de pureza e identidad bajo estándar ISO",
+        "Nombre botánico y extracción declarados en etiqueta",
+        "Sin fragancias añadidas ni aceites portadores"
+      ],
+      "pros": [
+        "Excelente relación cantidad-precio en aceites clásicos",
+        "Amplia disponibilidad en Amazon US e internacional",
+        "Calidad fiable frente a marcas anónimas baratas"
+      ],
+      "cons": [
+        "Sin sello ni guía de formulación pediátrica",
+        "Requiere saber qué especies evitar con niños"
+      ],
+      "analysis": "Now Foods comercializa aceites unitarios clásicos como Lavandula angustifolia o Citrus sinensis en frascos de 30 ml muy económicos. A diferencia de Plant Therapy KidSafe, no ofrece sinergias infantiles ni informes GC/MS públicos por número de lote, dejando en manos del usuario la selección de especies seguras y la mezcla. Aun así, frente a packs genéricos sin nombre botánico, es una apuesta sólida para padres informados que solo buscan lavanda o naranja dulce pura para el difusor familiar.",
+      "queryES": "now foods aceite esencial lavanda 30ml",
+      "queryUS": "now foods lavender essential oil"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-realmente-sello-kidsafe",
+      "heading": "Qué significa el sello KidSafe y qué activos excluye",
+      "level": 2,
+      "paragraphs": [
+        "Como la etiqueta «apto para niños» carece de estándar legal único, conviene mirar el criterio toxicológico. Plant Therapy diseñó KidSafe junto a Robert Tisserand fijando el rango seguro de 2 a 10 años.",
+        "De esta línea quedan fuera el 1,8-cineol alto (eucalipto globulus, romero cineol) y el mentol (menta piperita), ya que en menores pueden activar receptores nasales fríos y desencadenar espasmo respiratorio."
+      ]
+    },
+    {
+      "id": "transparencia-gcms-por-lote-amazon",
+      "heading": "Pruebas GC/MS por lote: cómo evitar aceites adulterados",
+      "level": 2,
+      "paragraphs": [
+        "Muchos packs económicos en Amazon adulteran destilados con dipropilenglicol o aromas sintéticos. La única prueba objetiva es la cromatografía de gases y espectrometría de masas (GC/MS).",
+        "Cada botella Plant Therapy lleva un código alfanumérico que permite descargar en su web el informe independiente de ese lote exacto."
+      ],
+      "callout": {
+        "label": "Advertencia de Edad",
+        "text": "Aunque lleven el sello KidSafe, los aceites esenciales puros NO deben difundirse en dormitorios de bebés menores de 6 meses. Entre 6 y 24 meses limítate a hidrolatos suaves o consulta al pediatra."
+      }
+    },
+    {
+      "id": "analisis-sinergias-populares-del-set",
+      "heading": "Sinergias del set: Nighty Night, Sniffle Stopper e Immune Boom",
+      "level": 2,
+      "paragraphs": [
+        "El pack de 6 x 10 ml reúne las fórmulas más prácticas para el día a día familiar sin tener que comprar ingredientes sueltos."
+      ],
+      "bullets": [
+        "Nighty Night / Calming the Child: lavanda, mandarina, manzanilla romana y cedro para antes de dormir.",
+        "Sniffle Stopper: abeto siberiano, ciprés y Rosalina para congestión leve sin mentol fuerte.",
+        "Immune Boom: limón, palmarosa e incienso con perfil cítrico limpio.",
+        "Germ Destroyer: picea, mejorana y limón para ventilar cuartos de juego."
+      ]
+    },
+    {
+      "id": "dosificacion-difusor-ultrasonico-con-ninos",
+      "heading": "Dosis exacta y ciclos en habitaciones infantiles",
+      "level": 2,
+      "paragraphs": [
+        "Un cuarto infantil de 10 a 15 m² tiene menos volumen de aire que un salón: echar 8 gotas satura el ambiente sin aportar beneficio.",
+        "En un difusor ultrasónico usa solo de 1 a 3 gotas totales, enciéndelo 20 minutos antes de acostar al niño y prográmalo en modo intermitente (30 min ON / 30 min OFF) con la puerta entornada."
+      ]
+    },
+    {
+      "id": "coste-mensual-y-compatibilidad-mascotas",
+      "heading": "Coste por uso y convivencia con perros y gatos",
+      "level": 2,
+      "paragraphs": [
+        "Cada frasco de 10 ml equivale a unas 200 gotas. Con 2 gotas nocturnas rinde unos tres meses por botella, dejando el gasto mensual en torno a 4-6 €/$.",
+        "Recuerda que seguro para niños no significa inocuo para gatos: los felinos carecen de la enzima hepática glucuronil transferasa para metabolizar d-limoneno y ciertos terpenos. Evita que entren mientras difunde."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo decidir entre Plant Therapy KidSafe y alternativas europeas",
+    "paragraphs": [
+      "Elige Plant Therapy KidSafe si compras en Amazon US o lo encuentras por debajo de 45 €/$ en España y priorizas consultar los informes GC/MS de cada lote junto a sinergias listas para mayores de 2 años.",
+      "Si la importación encarece el set por encima de 55 €/$, obtendrás seguridad botánica equivalente y mejor precio por mililitro en Amazon España con Pranarôm (Difusión Zen o PranaBB)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden aplicar los aceites Plant Therapy KidSafe en la piel?",
+      "answer": "Nunca puros. Para uso tópico infantil deben diluirse al 0,5 %-1 % en un aceite portador (1 a 3 gotas por cada 10 ml de jojoba o almendras). En difusión con agua no hace falta diluyente."
+    },
+    {
+      "question": "¿Valen los aceites Plant Therapy KidSafe para bebés recién nacidos?",
+      "answer": "No. KidSafe está formulado a partir de los 2 años. En menores de 6 meses no se recomienda difundir aceites esenciales en la habitación; consulta siempre con el pediatra antes de los 24 meses."
+    },
+    {
+      "question": "¿Sirven en nebulizadores sin agua o solo en ultrasónicos?",
+      "answer": "Al ser aceites 100 % puros sirven en ambos, pero en cuartos infantiles conviene mucho más el difusor ultrasónico con agua porque dispersa dosis muy bajas (1-2 gotas) de forma suave."
+    },
+    {
+      "question": "¿Cómo comprobar si un frasco Plant Therapy de Amazon es original?",
+      "answer": "Comprueba que el vendedor sea la tienda oficial de Plant Therapy o Amazon, revisa el precinto intacto del tapón e introduce el código de lote en la herramienta GC/MS oficial de la marca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "notas-de-hoteles-famosos-westin-edition-1hotel",
+    "air-wick-essential-mist"
+  ]
+}

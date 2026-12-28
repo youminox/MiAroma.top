@@ -1,0 +1,232 @@
+{
+  "id": 130,
+  "slug": "donde-no-enchufar-nunca-un-ambientador-electrico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ambientadores-electricos",
+  "title": "6 Lugares donde Nunca Debes Enchufar un Ambientador Eléctrico",
+  "metaDescription": "Debajo de muebles barnizados, regletas horizontales, junto a jaulas de mascotas, detrás de cortinas o en enchufes invertidos.",
+  "primaryKeyword": "donde no poner ambientador electrico",
+  "secondaryKeywords": [
+    "ambientador mancha mueble arriba",
+    "enchufe horizontal ambientador",
+    "precauciones ambientador enchufe"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"donde no poner ambientador electrico\" en español.",
+  "amazonBrandsModels": [
+    "Ambi Pur 3Volution",
+    "Yankee Candle ScentPlug"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica por resistencia PTC (55 - 75 °C) con mecha",
+    "coverage": "15 - 30 m² (enchufe vertical despejado)",
+    "estimatedMonthlyCost": "4 - 8 €/$ al mes en recambios",
+    "petSafety": "Evitar enchufes bajos cerca de mascotas y prohibido junto a aves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1160,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca enchufes un ambientador eléctrico debajo de muebles o estantes barnizados (a menos de 50 cm), en regletas horizontales sobre el suelo, en enchufes invertidos que inclinen el frasco, detrás de cortinas o sofás, junto a jaulas de aves y camas de mascotas, ni cerca de termostatos o zonas húmedas de ducha. El vapor caliente de disolventes daña lacas, provoca fugas sobre la resistencia y concentra compuestos a baja altura.",
+  "comparisonTable": {
+    "caption": "Riesgos físicos, químicos y eléctricos en las 6 ubicaciones prohibidas",
+    "headers": [
+      "Ubicación inadecuada",
+      "Fallo físico principal",
+      "Consecuencia directa",
+      "Distancia mínima segura",
+      "Alternativa recomendada"
+    ],
+    "rows": [
+      [
+        "Bajo muebles o baldas lacadas",
+        "Condensación de disolventes calientes",
+        "Ampollas, manchas y pérdida de barniz",
+        "Mínimo 50-60 cm libres arriba",
+        "Enchufe en pared abierta o mikado"
+      ],
+      [
+        "Regletas o ladrón en el suelo",
+        "Posición horizontal y fuga de líquido",
+        "Cortocircuito, plástico derretido y toxicidad baja",
+        "Solo toma de pared vertical directa",
+        "Difusor con cable USB o gel en balda"
+      ],
+      [
+        "Enchufes horizontales o invertidos",
+        "Desbordamiento por la mecha capilar",
+        "Goteo aceitoso en rodapié y resistencia",
+        "Botella siempre 100 % vertical",
+        "Modelo con clavija giratoria de 90°"
+      ],
+      [
+        "Detrás de cortinas o cabeceros",
+        "Bloqueo de convección térmica",
+        "Sobrecalentamiento y mancha en tela",
+        "Mínimo 30 cm de despeje frontal",
+        "Despejar cortina o cambiar de enchufe"
+      ],
+      [
+        "Junto a aves, gatos o roedores",
+        "Inhalación concentrada de COV",
+        "Irritación respiratoria o intoxicación",
+        "Habitaciones distintas y ventilación",
+        "Purificador HEPA + carbón activado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Estabilidad y Regulación Digital",
+      "bestFor": "Pasillos y salones con enchufes verticales despejados que buscan evitar fatiga olfativa",
+      "technology": "Doble/triple mecha rotativa con resistencia PTC regulable",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "8 - 14 €/$ (aparato + recambio)",
+      "keySpecs": [
+        "Alternancia automática de 3 fragancias cada 45 min",
+        "Selector de intensidad en parte superior",
+        "Chasis robusto para toma de pared vertical",
+        "Hasta 90 días al mínimo (12 h/día)"
+      ],
+      "pros": [
+        "Menor saturación local al dosificar en intensidad baja",
+        "Frasco rígido sellado con menor riesgo de goteo vertical",
+        "Recambios universales fáciles de encontrar en supermercados y Amazon"
+      ],
+      "cons": [
+        "No tiene clavija giratoria para enchufes horizontales antiguos",
+        "Requiere al menos 50 cm libres por encima de la salida de vapor"
+      ],
+      "analysis": "El Ambi Pur 3Volution alterna tres cámaras de perfume cada 45 minutos para que el cerebro no se acostumbre al olor. Su carcasa exige obligatoriamente una toma de pared vertical con clavijas horizontales estándar en Europa para que los tres frascos trabajen derechos y sin fugas sobre el calentador.",
+      "queryES": "ambi pur 3volution aparato recambio",
+      "queryUS": "febreze plug fade defy"
+    },
+    {
+      "name": "Yankee Candle ScentPlug",
+      "badge": "Clavija Adaptable a Tomas Giradas",
+      "bestFor": "Hogares con enchufes instalados en horizontal donde un ambientador fijo volcaría",
+      "technology": "Resistencia térmica en base con clavija rotatoria y 3 niveles",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "12 - 20 €/$",
+      "keySpecs": [
+        "Clavija giratoria para mantener el frasco vertical",
+        "3 niveles de intensidad regulables",
+        "Recambios intercambiables (Clean Cotton, Pink Sands, etc.)",
+        "Diseño decorativo discreto"
+      ],
+      "pros": [
+        "La base giratoria resuelve tomas de corriente horizontales sin derrames",
+        "Buen control del flujo en el nivel mínimo para cuartos pequeños",
+        "Amplia variedad de fragancias intensas"
+      ],
+      "cons": [
+        "Proyecta con fuerza en el nivel máximo: alejar de muebles superiores",
+        "Recambios algo más caros que las marcas de supermercado"
+      ],
+      "analysis": "Cuando la única toma libre de una pared tiene los orificios orientados de forma que un enchufe fijo queda tumbado, los sistemas con clavija giratoria como Yankee Candle ScentPlug permiten rotar el conector 90 grados para mantener siempre el bote en posición vertical estricta.",
+      "queryES": "yankee candle scentplug difusor",
+      "queryUS": "yankee candle scentplug base"
+    }
+  ],
+  "sections": [
+    {
+      "id": "1-debajo-de-muebles-estantes-barnizados",
+      "heading": "1. Debajo de muebles, escritorios o baldas barnizadas (el error del cerco blanco)",
+      "level": 2,
+      "paragraphs": [
+        "Un ambientador eléctrico calienta la mecha entre 55 y 75 °C. Si choca contra una balda, escritorio o mueble lacado a menos de 50 cm, el vapor de disolventes se condensa y levanta barnices o pintura creando cercos blancos."
+      ],
+      "bullets": [
+        "Deja al menos 50-60 cm completamente despejados encima del difusor.",
+        "Revisa cada mes la pared inmediatamente superior: si notas brillo aceitoso, baja la intensidad o cambia de toma."
+      ]
+    },
+    {
+      "id": "2-regletas-alargadores-en-el-suelo",
+      "heading": "2. En regletas, ladrones múltiples o alargadores tumbados en el suelo",
+      "level": 2,
+      "paragraphs": [
+        "En una regleta horizontal sobre el suelo la botella queda tumbada: el líquido inunda la mecha y gotea sobre los contactos eléctricos, a la vez que concentra el vapor a ras de suelo donde respiran niños y mascotas."
+      ]
+    },
+    {
+      "id": "3-enchufes-horizontales-o-invertidos",
+      "heading": "3. En tomas de corriente horizontales o enchufes montados del revés",
+      "level": 2,
+      "paragraphs": [
+        "En tomas de pared giradas 90° o invertidas, un difusor fijo queda inclinado y derrama perfume por el rodapié sobrecalentando la resistencia."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "El depósito líquido debe permanecer siempre 100 % perpendicular al suelo; nunca compres adaptadores sueltos para enderezar un enchufe flojo."
+      }
+    },
+    {
+      "id": "4-detras-de-cortinas-sofas-y-ropa",
+      "heading": "4. Detrás de cortinas, estores, sofás o muebles pegados a la pared",
+      "level": 2,
+      "paragraphs": [
+        "Ocultarlo detrás de una cortina o del sofá impide la ventilación por convección, recalienta la carcasa y mancha la tela de aceite."
+      ],
+      "bullets": [
+        "Respeta un radio libre de al menos 30 cm por delante y por los lados.",
+        "Si el único enchufe libre queda tapado por un sofá, pasa a un mikado de varillas en altura o a un difusor con cable."
+      ]
+    },
+    {
+      "id": "5-junto-a-jaulas-mascotas-y-bebes",
+      "heading": "5. Junto a jaulas de aves, terrarios, areneros o camas de mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Las tomas bajas (25-30 cm) quedan a la altura de perros y gatos, mientras que las aves sufren toxicidad aguda frente a compuestos volátiles térmicos."
+      ]
+    },
+    {
+      "id": "6-cerca-de-duchas-termostatos-y-detectores-humo",
+      "heading": "6. En zonas húmedas de baño, bajo termostatos o junto a detectores de humo",
+      "level": 2,
+      "paragraphs": [
+        "Evita zonas de ducha por riesgo de condensación eléctrica y no lo pongas bajo termostatos (altera su lectura) ni detectores de humo ópticos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para colocar un ambientador eléctrico de forma segura",
+    "paragraphs": [
+      "Elige siempre una toma de pared vertical firme en una zona de paso ventilada, con al menos 60 cm libres hacia el techo y 30 cm hacia los lados. Mantén la botella erguida, regula la intensidad al mínimo en estancias menores de 15 m² y apaga o desenchufa el equipo cuando te ausentes varios días."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué un ambientador de enchufe estropea la madera o la pintura de arriba?",
+      "answer": "Porque emite vapor tibio cargado de disolventes y aceites perfumados que, al chocar contra una superficie fría situada a menos de 50 cm, vuelve a estado líquido y ataca químicamente barnices, lacas y pinturas plásticas."
+    },
+    {
+      "question": "¿Se puede dejar un ambientador eléctrico enchufado las 24 horas?",
+      "answer": "Están diseñados para funcionamiento continuo en toma vertical despejada, pero desenchufarlos por la noche o cuando sales de vacaciones alarga la vida de la resistencia, ahorra la mitad de recambio y evita sobreexposición olfativa."
+    },
+    {
+      "question": "¿Qué hago si mi enchufe es horizontal y quiero usar ambientador eléctrico?",
+      "answer": "Usa exclusivamente un modelo con clavija giratoria de 90 grados (como Yankee Candle ScentPlug o versiones rotatorias de Air Wick) para que el bote quede derecho. Si el modelo es fijo, busca otro enchufe vertical o cambia a mikado."
+    },
+    {
+      "question": "¿Cuánto consume de electricidad al mes un ambientador de enchufe?",
+      "answer": "Su resistencia PTC consume entre 2 W y 4 W en continuo, lo que equivale a unos 1,5 a 2,8 kWh al mes (alrededor de 0,30 a 0,60 €/$ mensuales en electricidad). El gasto real está en los recambios líquidos."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "glade-automatic-spray",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

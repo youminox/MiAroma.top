@@ -1,0 +1,203 @@
+{
+  "id": 144,
+  "slug": "nebulizador-vidrio-vs-aluminio-botella-directa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Nebulizador de Vidrio Soplado vs Botella Directa Portátil: Diferencias",
+  "metaDescription": "Comparación técnica de mantenimiento, cambio rápido de fragancia, fragilidad, potencia y consumo entre ambos tipos de nebulización en frío.",
+  "primaryKeyword": "nebulizador vidrio vs botella directa",
+  "secondaryKeywords": [
+    "ventajas nebulizador cristal",
+    "nebulizador sin gotero",
+    "tipo de nebulizador elegir"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"nebulizador vidrio vs botella directa\" en español.",
+  "amazonBrandsModels": [
+    "Puressentiel I'conic",
+    "JCloud Waterless USB-C"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío sin agua por efecto Venturi",
+    "coverage": "30 - 120 m² (según bomba y boquilla)",
+    "estimatedMonthlyCost": "15 - 35 €/$ en aceites esenciales puros o fragancias puras",
+    "petSafety": "Alta concentración aérea (< 5 µm): usar ciclos breves de 10-15 min con mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1041,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ambos atomizan aceite puro sin agua por efecto Venturi, pero cubren usos opuestos. El nebulizador de vidrio soplado ofrece pureza química total (sin plástico en contacto con el aceite), gran potencia (50-100 m²) y presencia artesanal, a cambio de fragilidad y limpieza frecuente con alcohol. El de aluminio con botella directa cambia de aroma en cinco segundos enroscando el frasco comercial y resiste viajes, aunque suele integrar juntas poliméricas y menor caudal.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: nebulizador de cristal soplado frente a botella directa portátil",
+    "headers": [
+      "Criterio técnico",
+      "Nebulizador de Vidrio Soplado",
+      "Botella Directa (Aluminio USB-C)"
+    ],
+    "rows": [
+      [
+        "Carga del aceite",
+        "Por gotero en ampolla (15-30 gotas)",
+        "Enroscado directo de frascos 5-20 ml (DIN18)"
+      ],
+      [
+        "Cambio rápido de aroma",
+        "Lento: vaciar y limpiar vidrio con alcohol",
+        "Instantáneo: desenroscar un frasco y poner otro"
+      ],
+      [
+        "Cobertura real",
+        "50 - 100 m² (bomba 220V/110V)",
+        "20 - 60 m² (microbomba a batería)"
+      ],
+      [
+        "Resistencia y movilidad",
+        "Frágil: uso fijo sobre mesa",
+        "Muy robusto: apto para coche y viajes"
+      ],
+      [
+        "Limpieza y atascos",
+        "Sensible a resinas si no se purga",
+        "Purga rápida con frasco de alcohol 96°"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Referencia en Vidrio Soplado",
+      "bestFor": "Salones grandes, consultas de terapia y amantes de la aromaterapia clínica pura",
+      "technology": "Nebulización en frío Venturi en cámara de vidrio Pyrex",
+      "coverageArea": "50 - 100 m²",
+      "priceRange": "55 - 80 €/$",
+      "keySpecs": [
+        "Ampolla de vidrio soplado y base madera",
+        "Bomba eléctrica con regulador de caudal",
+        "Temporizador automático de 1 hora",
+        "Luz LED cálida ambiental"
+      ],
+      "pros": [
+        "El aceite esencial solo toca cristal inerte, conservando su pureza química",
+        "Cubre hasta 100 m² rápidamente sin aportar humedad"
+      ],
+      "cons": [
+        "Ampolla delicada ante caídas al lavar",
+        "Exige limpieza periódica con alcohol si usas resinas densas"
+      ],
+      "analysis": "El Puressentiel I'conic muestra por qué el vidrio soplado sigue siendo el estándar en aromaterapia pura. Al impulsar aire comprimido entre microcapilares de cristal, genera microgotas secas menores de 5 micras que flotan mucho más que la bruma ultrasónica. Es la elección ideal para salones amplios cuando usas sinergias fijas y priorizas la inercia química total del cristal.",
+      "queryES": "puressentiel difusor nebulizador iconic cristal madera",
+      "queryUS": "puressentiel iconic glass nebulizing diffuser"
+    },
+    {
+      "name": "JCloud Waterless USB-C",
+      "badge": "Mejor Botella Directa Portátil",
+      "bestFor": "Despachos, coches, dormitorios y cambios frecuentes de fragancia sin gotero",
+      "technology": "Nebulizador Venturi de rosca directa con batería USB-C",
+      "coverageArea": "25 - 60 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Carcasa metálica de aluminio anodizado",
+        "Compatible con botellas de 5 a 20 ml",
+        "Batería USB-C (30-50 h en modo bajo)",
+        "3 niveles de intervalo programables"
+      ],
+      "pros": [
+        "Cero trasvases: enroscas la botella comercial directamente",
+        "Resiste transporte en mochila o coche sin roturas"
+      ],
+      "cons": [
+        "Boquilla interna con polímeros técnicos frente a cítricos agresivos",
+        "Ligero zumbido mecánico de bomba en silencio nocturno"
+      ],
+      "analysis": "Los nebulizadores portátiles de botella directa como el JCloud Waterless eliminan la pereza de trasvasar gotas y limpiar cristal. Quitas el gotero de tu frasco de 10 o 15 ml, insertas el tubo sifón y lo enroscas en la boquilla DIN18. En cinco segundos pasas de menta en el escritorio a lavanda en casa sin derrames.",
+      "queryES": "jcloud nebulizador aceites esenciales sin agua usb c aluminio",
+      "queryUS": "jcloud waterless essential oil diffuser usb c aluminum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-efecto-venturi",
+      "heading": "El principio común: efecto Venturi y microgotas sin agua",
+      "level": 2,
+      "paragraphs": [
+        "Ambos diseños aplican la misma física: una bomba envía aire comprimido a través de una boquilla estrecha generando una depresión (efecto Venturi) que succiona aceite puro por un capilar y lo pulveriza en microgotas de 1 a 5 micras.",
+        "Al prescindir de agua y calor, ninguno diluye el aroma, sube la humedad relativa ni altera moléculas sensibles como el linalol o el limoneno. Las diferencias reales están en la ergonomía, los materiales en contacto con el aceite y la potencia."
+      ]
+    },
+    {
+      "id": "pureza-materiales-vidrio-vs-polimeros",
+      "heading": "Pureza química y compatibilidad con cítricos o resinas",
+      "level": 2,
+      "paragraphs": [
+        "En un equipo de cristal soplado, el aceite solo toca vidrio borosilicato inerte. Esto importa porque aceites puros ricos en d-limoneno (limón, naranja, bergamota) o resinas espesas (mirra, incienso) pueden atacar plásticos blandos.",
+        "En los modelos portátiles de aluminio, aunque el chasis sea metálico, la boquilla superior y juntas llevan polímeros técnicos (PP, POM o silicona). Resisten bien aceites esenciales puros de calidad, pero debes evitar esencias sintéticas con disolventes agresivos."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca uses aceites vegetales portadores (almendras, coco, jojoba) ni esencias espesas de quemador en ningún nebulizador Venturi: atascan al instante tanto capilares de vidrio como boquillas portátiles."
+      }
+    },
+    {
+      "id": "cambio-rapido-fragancia-y-mantenimiento",
+      "heading": "Cambio rápido de aroma y rutina real de limpieza",
+      "level": 2,
+      "paragraphs": [
+        "El formato de botella directa gana claramente en agilidad: desenroscas un frasco y colocas otro en segundos. Cambiar de olor en cristal soplado obliga a agotar el depósito y enjuagar la ampolla con alcohol de 96° para no mezclar notas ni obturar los capilares.",
+        "Para mantener un nebulizador portátil, basta enroscar un frasco vacío con alcohol isopropílico o etanol de 96° y hacerlo nebulizar tres minutos en una ventana abierta cada tres semanas."
+      ]
+    },
+    {
+      "id": "ruido-db-cobertura-consumo-aceite",
+      "heading": "Ruido (dB), cobertura y consumo mensual de aceite",
+      "level": 2,
+      "paragraphs": [
+        "Ningún nebulizador sin agua iguala el silencio de un ultrasónico (22 dB). Los modelos de cristal sobre madera pesada rondan los 32-38 dB; los portátiles de aluminio sobre mesa dura oscilan entre 35 y 42 dB si no colocas un posavasos de silicona o fieltro.",
+        "En consumo, una ampolla de vidrio en continuo gasta 1-2 ml/h (úsalos 10-15 minutos por ciclo). Los portátiles compensan con ráfagas cortas e intervalos largos para que un frasco de 15 ml dure entre 3 y 6 semanas."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-uso",
+      "heading": "Cuál elegir según tu espacio y hábitos de aromatización",
+      "level": 2,
+      "paragraphs": [
+        "Escoge vidrio soplado si buscas máxima potencia para salones de 50 a 100 m², consultas o estudios, trabajas con aceites puros fijos y valoras la estética artesanal del cristal.",
+        "Elige botella directa de aluminio USB-C si alternas fragancias a menudo, lo mueves entre coche, oficina y dormitorio o quieres cero mantenimiento con goteros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar tu nebulizador sin agua",
+    "paragraphs": [
+      "Comprueba que la rosca del modelo portátil sea estándar europeo DIN18 (compatible con frascos de 5 a 20 ml), que incorpore intervalos cortos programables (10-30 s) para no malgastar aceite puro y que existan boquillas o ampollas de repuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve cualquier frasco de aceite esencial en un nebulizador de botella directa?",
+      "answer": "La mayoría de frascos de 5, 10, 15 y 20 ml usan rosca estándar DIN18 compatible. Algunos envases de 30-50 ml o marcas con tapón propietario pueden requerir trasvase a un frasco estándar."
+    },
+    {
+      "question": "¿Se puede destapar si se obstruye la boquilla de vidrio soplado?",
+      "answer": "Casi siempre es resina seca, no rotura. Remoja la ampolla 30 minutos en alcohol de 96° tibio o nebuliza alcohol al aire libre. Jamás metas agujas metálicas por los capilares o quebrarás el cristal."
+    },
+    {
+      "question": "¿Por qué gasta más aceite un nebulizador sin agua que un difusor ultrasónico?",
+      "answer": "Porque atomiza aceite 100 % puro sin diluirlo en agua. Al lograr una densidad aromática muy superior en minutos, basta encenderlo ciclos breves de 10-15 minutos en lugar de horas continuas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "cecotec-purearoma-3000-sound",
+    "air-wick-essential-mist"
+  ]
+}

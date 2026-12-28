@@ -1,0 +1,285 @@
+{
+  "id": 283,
+  "slug": "difusores-gran-capacidad-500ml-1-litro",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Difusores de Gran Capacidad (500 ml a 3 L): Autonomía Toda la Noche",
+  "metaDescription": "Comparamos difusores con depósitos XL para olvidarte de rellenar agua cada 3 horas: de 500 ml hasta humidificadores aromáticos de 3 litros.",
+  "primaryKeyword": "difusores aromas gran capacidad 500ml",
+  "secondaryKeywords": [
+    "difusor 500ml autonomia",
+    "difusor 12 horas seguidas",
+    "humidificador aromaterapia grande"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir difusores aromas gran capacidad 500ml en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Asakuki 500ml Premium",
+    "Cecotec PureAroma 550 Connected",
+    "Cecotec PureAroma 1300 Hydra",
+    "Levoit Dual 200S"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónica 2.4 MHz de alto volumen / Humidificador con bandeja",
+    "coverage": "25 a 50 m² en estancias diáfanas",
+    "estimatedMonthlyCost": "8 € - 16 €/mes en aceites y consumo (12 - 24 W)",
+    "petSafety": "Vigilar exceso de humedad (>60 %) y ventilar en salas con mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1613,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los difusores de gran capacidad permiten entre 10 y 25 horas de funcionamiento sin rellenar el depósito. Para perfumar salones de 30-40 m² destacan el Asakuki 500ml Premium y el Cecotec PureAroma 550 Connected, que mezclan aceite directo en agua y superan las 12 horas reales. Si además necesitas humidificar aire seco por calefacción, el Levoit Dual 200S (3 litros) integra bandeja aromática independiente y control de humedad.",
+  "comparisonTable": {
+    "caption": "Comparativa de difusores de gran capacidad (500 ml a 3 L) en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Asakuki 500ml Premium",
+        "Ultrasónica 2.4 MHz",
+        "25 - 35 m²",
+        "500 ml / 10 - 16 h (12 W)",
+        "Salones y despachos uso diario"
+      ],
+      [
+        "Cecotec PureAroma 550 Connected",
+        "Ultrasónica 2.4 MHz + Wi-Fi",
+        "30 - 40 m²",
+        "550 ml / hasta 12 h (12 W)",
+        "Domótica y programación horaria"
+      ],
+      [
+        "Cecotec PureAroma 1300 Hydra",
+        "Ultrasónica XL 1.3 L",
+        "35 - 45 m²",
+        "1300 ml / hasta 24 h (18 W)",
+        "Autonomía extrema en salones"
+      ],
+      [
+        "Levoit Dual 200S",
+        "Humidificador 3 L + almohadilla",
+        "25 - 35 m²",
+        "3000 ml / hasta 25 h (24 W)",
+        "Climas secos y calefacción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Ganador Calidad-Precio XL",
+      "bestFor": "Salones de 25-35 m² sin rellenar a diario",
+      "technology": "Ultrasónica 2.4 MHz",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "25 - 32 € / 24 - 30 $",
+      "keySpecs": [
+        "Depósito 500 ml PP sin BPA",
+        "Caudal alto (45 ml/h) y bajo (30 ml/h)",
+        "Temporizador 1 h, 3 h, 6 h y continuo",
+        "Ruido ~26 dB"
+      ],
+      "pros": [
+        "Hasta 16 h en caudal bajo con un solo llenado",
+        "Boca ancha muy cómoda de limpiar",
+        "Mando a distancia incluido en la mayoría de lotes"
+      ],
+      "cons": [
+        "Plástico efecto madera ligero al tacto",
+        "Sin conectividad Wi-Fi ni higróstato"
+      ],
+      "analysis": "El Asakuki 500ml Premium se ha convertido en la referencia práctica cuando un vaso pequeño obliga a rellenar agua dos veces al día. Su cubeta de 500 ml combinada con el selector de niebla suave (alrededor de 30 ml/h) sostiene una difusión estable durante toda la jornada laboral o toda la noche con una sola carga. A diferencia de los humidificadores de varios litros, aquí el aceite esencial cae directamente al agua y se aerosoliza en frío mediante un transductor piezoeléctrico de 2.4 MHz, ofreciendo una proyección aromática mucho más intensa por cada gota añadida. Además, su boca ancha permite limpiar la cal semanalmente en menos de un minuto sin rincones inaccesibles, y el corte automático protege la electrónica con total fiabilidad.",
+      "queryES": "Asakuki difusor aceites esenciales 500ml premium",
+      "queryUS": "Asakuki 500ml premium essential oil diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Mejor Control Inteligente",
+      "bestFor": "Salones de 30-40 m² y rutinas por app",
+      "technology": "Ultrasónica 2.4 MHz con Wi-Fi",
+      "coverageArea": "30 - 40 m²",
+      "priceRange": "35 - 45 € / 40 - 50 $",
+      "keySpecs": [
+        "Depósito 550 ml sin BPA",
+        "App Wi-Fi + pantalla LED frontal",
+        "3 intensidades de vapor",
+        "Altavoz Bluetooth opcional"
+      ],
+      "pros": [
+        "Programación remota desde el smartphone",
+        "Tres niveles reales de niebla y hasta 12 h",
+        "Buena potencia para espacios abiertos"
+      ],
+      "cons": [
+        "Solo compatible con Wi-Fi de 2.4 GHz",
+        "Altavoz integrado básico para música"
+      ],
+      "analysis": "Disponer de medio litro de depósito cobra verdadero sentido cuando no necesitas estar en casa para activar el equipo. El Cecotec PureAroma 550 Connected combina un tanque de 550 ml —suficiente para cubrir tres o cuatro tardes seguidas en ciclos programados de 3 horas— con control remoto por aplicación móvil en redes de 2.4 GHz. Su ventilador interno proyecta la columna de vapor con suficiente empuje como para distribuir fragancias cítricas o amaderadas en salones comedor de hasta 40 m². Permite elegir tres caudales de niebla distintos y cuenta con temporizador de hasta 12 horas. Para dormir, puedes apagar por completo la iluminación LED desde el teléfono manteniendo un ruido de funcionamiento contenido por debajo de los 28 dB.",
+      "queryES": "Cecotec PureAroma 550 Connected difusor",
+      "queryUS": "Cecotec PureAroma 550 smart diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 1300 Hydra",
+      "badge": "Máxima Capacidad Aromática",
+      "bestFor": "Estancias amplias de 35-45 m² uso prolongado",
+      "technology": "Ultrasónica XL depósito 1.3 L",
+      "coverageArea": "35 - 45 m²",
+      "priceRange": "38 - 49 € / 42 - 55 $",
+      "keySpecs": [
+        "Depósito XL de 1,300 ml",
+        "Autonomía hasta 24 h continuas",
+        "Temporizador 2 h, 4 h y 8 h",
+        "Caudal máximo ~55-60 ml/h"
+      ],
+      "pros": [
+        "Hasta 24 horas seguidas sin rellenar",
+        "Admite aceites esenciales en la cubeta PP",
+        "Aporta ligero alivio frente a aire seco"
+      ],
+      "cons": [
+        "Exige 12-15 gotas si se llena al máximo",
+        "Ocupa más base sobre la mesa"
+      ],
+      "analysis": "El Cecotec PureAroma 1300 Hydra ocupa el punto intermedio exacto entre un difusor clásico de aromaterapia y un humidificador de habitación. Con 1.3 litros de capacidad y una cubeta interior fabricada en polipropileno apto para aceites esenciales puros, permite disfrutar hasta 24 horas de bruma aromática continua sin sufrir la degradación química de los plásticos transparentes convencionales. Su flujo de salida de unos 55-60 ml/h cubre salones amplios de hasta 45 m², pero obliga a ajustar bien la dosificación: si viertes solo 3 gotas en 1.3 litros, la dilución será tan baja que apenas habrá olor. Necesitarás entre 10 y 14 gotas para un tanque completo, aunque puedes llenarlo a la mitad en sesiones puntuales.",
+      "queryES": "Cecotec PureAroma 1300 Hydra difusor",
+      "queryUS": "Cecotec PureAroma 1300 Hydra diffuser"
+    },
+    {
+      "name": "Levoit Dual 200S",
+      "badge": "Mejor Híbrido Humidificador 3 L",
+      "bestFor": "Dormitorios secos con calefacción y higróstato",
+      "technology": "Humidificador 3 L + bandeja aroma",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "48 - 60 € / 45 - 55 $",
+      "keySpecs": [
+        "Depósito superior de 3 litros",
+        "Higróstato automático (app VeSync)",
+        "Almohadilla trasera para aceites",
+        "Autonomía hasta 25 h nivel bajo"
+      ],
+      "pros": [
+        "Llenado superior y limpieza comodísimos",
+        "Regula la humedad exacta (40-50 %)",
+        "Silencioso certificado a 26 dB"
+      ],
+      "cons": [
+        "Aroma mucho más tenue que un difusor directo",
+        "Requiere lavar o cambiar la almohadilla"
+      ],
+      "analysis": "Cuando tu prioridad es corregir un ambiente reseco por calefacción o aire acondicionado (por debajo del 35 % de humedad relativa) y añadir un matiz aromático de fondo, el Levoit Dual 200S supera a cualquier difusor estándar. Su depósito de llenado superior de 3 litros rinde hasta 25 horas y su higróstato inteligente detiene el vapor en cuanto alcanza el porcentaje fijado en la aplicación VeSync. Eso sí, conviene tener claro su límite olfativo: los aceites esenciales se aplican exclusivamente sobre una almohadilla trasera independiente y jamás dentro del tanque de agua. Por este diseño, el perfume resulta suave y cercano —ideal para dormitorios nocturnos—, pero notablemente menos intenso que un difusor de cubeta directa de 500 ml.",
+      "queryES": "Levoit Dual 200S humidificador inteligente 3L",
+      "queryUS": "Levoit Dual 200S smart humidifier 3L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "difusor-500ml-vs-humidificador-3-litros",
+      "heading": "Difusor de 500 ml frente a humidificador aromático de 3 litros: diferencias físicas",
+      "level": 2,
+      "paragraphs": [
+        "Un humidificador de 3 litros no aromatiza seis veces más que un difusor de 500 ml: los tanques grandes prohíben mezclar aceite en el agua porque su plástico ABS no resiste terpenos y usan una almohadilla pasiva trasera, mientras que el difusor de 500 ml atomiza la microemulsión directamente a 2.4 MHz."
+      ],
+      "bullets": [
+        "Prioridad olor perceptible en salón (30-40 m²): difusor directo de 500-1300 ml (Asakuki o Cecotec).",
+        "Prioridad hidratación ambiental (> 150 ml/h de vapor): humidificador 3 L con higróstato (Levoit Dual 200S)."
+      ],
+      "callout": {
+        "label": "Advertencia Técnica",
+        "text": "Nunca viertas aceites esenciales en el depósito principal de agua de un humidificador Levoit: los terpenos cuartean el plástico y anulan la garantía."
+      }
+    },
+    {
+      "id": "calculo-autonomia-real-caudal-ml-h",
+      "heading": "Cómo calcular las horas reales de autonomía según el caudal (ml/h)",
+      "level": 2,
+      "paragraphs": [
+        "Divide el volumen útil del tanque (sin rebasar la marca MAX) entre la tasa real de salida en mililitros por hora para estimar la duración nocturna sin cortes."
+      ],
+      "bullets": [
+        "500 ml en flujo alto (45 ml/h): 10 a 11 horas continuas.",
+        "500 ml en flujo bajo o intermitente (30 ml/h): 15 a 18 horas.",
+        "1,300 ml en flujo medio (55 ml/h): 22 a 24 horas."
+      ]
+    },
+    {
+      "id": "dosificacion-en-depositos-grandes-sin-desperdiciar",
+      "heading": "Regla de dosificación en depósitos XL para no perder aroma ni gastar de más",
+      "level": 2,
+      "paragraphs": [
+        "Echar 4 gotas en 1.3 litros diluye demasiado el perfume. No necesitas llenar siempre el depósito hasta el tope: ajusta el agua al tiempo real que permanecerás en la estancia."
+      ],
+      "bullets": [
+        "Sesión vespertina (3 horas): llena solo 200 ml dentro del depósito XL y aplica 4-5 gotas de aceite AEQT.",
+        "Jornada completa (500 ml): aplica 8 a 10 gotas.",
+        "Almohadilla Levoit: 6-8 gotas en el fieltro seco cada 6-8 horas."
+      ]
+    },
+    {
+      "id": "control-de-humedad-moho-y-limpieza-tanque-xl",
+      "heading": "Control de humedad relativa (40-55 %) y prevención de biopelícula en tanques XL",
+      "level": 2,
+      "paragraphs": [
+        "Un tanque grande con agua templada retenida más de 48 horas genera biopelícula bacteriana. Vigila además la humedad interior con higrómetro para no superar el 60 % en dormitorios pequeños."
+      ],
+      "bullets": [
+        "Renueva el agua sobrante cada 48 horas y limpia el disco cada semana con vinagre blanco al 10 %.",
+        "Usa agua fría o a temperatura ambiente; el agua caliente daña el transductor piezoeléctrico."
+      ]
+    },
+    {
+      "id": "conectividad-wifi-y-automatizacion-domotica",
+      "heading": "Automatización inteligente: cuándo merece la pena pagar por Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Programar encendidos 30 minutos antes de llegar a casa en modelos como el Cecotec PureAroma 550 Connected o el Levoit Dual 200S evita malgastar fragancia cuando la vivienda está vacía. Verifica siempre que tu router emita en banda de 2.4 GHz."
+      ],
+      "bullets": [
+        "Programa ciclos de 60-90 minutos en horas pico en lugar de dejar el equipo encendido 12 horas sin presencia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Para salones y despachos de 25 a 40 m² donde buscas aroma claro y bajo coste en aceites, los depósitos de 500-550 ml son la compra más equilibrada. El Asakuki 500ml Premium lidera en sencillez y durabilidad, mientras que el Cecotec PureAroma 550 Connected compensa si quieres control desde el móvil.",
+      "Reserva el Cecotec PureAroma 1300 Hydra para salones abiertos de más de 35 m² con uso continuo, y elige el Levoit Dual 200S de 3 litros únicamente cuando combatir la sequedad invernal sea igual de importante que perfumar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas de aceite esencial necesita un difusor de 500 ml?",
+      "answer": "Al llenar los 500 ml completos, la proporción estándar es de 8 a 12 gotas de aceite esencial AEQT. Para dormitorios o fragancias intensas, 6 gotas en caudal bajo suelen ser suficientes."
+    },
+    {
+      "question": "¿Es malo dejar un difusor de gran capacidad encendido toda la noche?",
+      "answer": "No es peligroso si dispone de corte automático y usas aceites suaves muy diluidos en salas de al menos 15-20 m², aunque lo óptimo es programar 3 o 6 horas para no saturar el olfato."
+    },
+    {
+      "question": "¿Consumen mucha electricidad los difusores de 500 ml o 1.3 litros?",
+      "answer": "Consumen entre 10 y 18 W. Funcionando 8 horas al día durante un mes entero, el impacto en la factura eléctrica ronda entre 0.50 € y 1.00 €."
+    },
+    {
+      "question": "¿Puedo poner agua caliente en un difusor XL para que huela antes?",
+      "answer": "No. El agua por encima de 40 °C deteriora el recubrimiento del disco ultrasónico y deforma las juntas de silicona. Utiliza siempre agua fría o tibia a temperatura ambiente."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "difusores-efecto-llama-y-chimenea",
+    "air-wick-essential-mist"
+  ]
+}

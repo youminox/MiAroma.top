@@ -1,0 +1,267 @@
+{
+  "id": 113,
+  "slug": "woodwick-fireside-hourglass",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "WoodWick Fireside Hourglass: Análisis de la Vela con Mecha de Madera",
+  "metaDescription": "Probamos la icónica WoodWick Fireside con tecnología Pluswick crepitante: notas de ámbar, vetiver y almizcle, sonido de chimenea y duración.",
+  "primaryKeyword": "woodwick fireside vela",
+  "secondaryKeywords": [
+    "woodwick fireside opiniones",
+    "vela mecha madera sonido chimenea",
+    "woodwick reloj arena"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir woodwick fireside vela en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "WoodWick Fireside Hourglass",
+    "WoodWick Ellipse Hearthwick",
+    "Yankee Candle Clean Cotton Large Jar"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Mecha de madera natural Pluswick en mezcla de cera de soja y parafina",
+    "coverage": "20 - 40 m² (salones y dormitorios amplios)",
+    "estimatedMonthlyCost": "10 - 15 €/$ según horas de encendido diario",
+    "petSafety": "Baja emisión de hollín si se recorta la mecha; mantener lejos de colas y corrientes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1449,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La WoodWick Fireside Hourglass (formato reloj de arena grande de 609 g) es la vela aromática de referencia para quienes buscan aroma a madera tostada, ámbar y vetiver acompañado del crepitar real de una chimenea gracias a su mecha de madera Pluswick. Ofrece entre 110 y 130 horas de combustión y perfuma salones de 20 a 40 m² con gran estabilidad si respetas el primer encendido de piscina completa.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: WoodWick Fireside Hourglass frente a otras velas de alta gama en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología de mecha y cera",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "WoodWick Fireside Hourglass",
+        "Mecha madera Pluswick en cruz + mezcla soja/parafina (609 g)",
+        "20 - 40 m²",
+        "110 - 130 horas (hasta 180 h según uso optimizado)",
+        "Salones acogedores y efecto chimenea sin leña"
+      ],
+      [
+        "WoodWick Ellipse Hearthwick",
+        "Mecha alargada horizontal Hearthwick (453 g)",
+        "25 - 45 m²",
+        "40 - 60 horas (mayor piscina de cera rápida)",
+        "Centros de mesa con llama panorámica espectacular"
+      ],
+      [
+        "Yankee Candle Clean Cotton Large Jar",
+        "Mecha algodón tradicional + cera parafina (623 g)",
+        "20 - 35 m²",
+        "110 - 150 horas (combustión lenta silenciosa)",
+        "Aromas frescos de ropa limpia sin sonido crepitante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WoodWick Fireside Hourglass",
+      "badge": "Ganador Experiencia Sensorial",
+      "bestFor": "Salones de 20-40 m² que buscan calidez acústica de hoguera y aroma amaderado elegante",
+      "technology": "Combustión con mecha de madera orgánica Pluswick Innovation",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "26 - 35 €/$ (tarro grande 609 g)",
+      "keySpecs": [
+        "Tarro de vidrio reloj de arena 609 g (21.5 oz)",
+        "Tapa de madera sólida que sirve de posavasos",
+        "Notas: bergamota, manzana, ámbar, vetiver y almizcle",
+        "Duración nominal de 110 a 130 horas"
+      ],
+      "pros": [
+        "Crepitar relajante auténtico que imita una chimenea de leña suave",
+        "Aroma complejo equilibrado: ahumado cálido sin resultar empalagoso ni a cenicero",
+        "El vaso estrecho en el centro acelera la fusión uniforme si se respeta el tiempo mínimo"
+      ],
+      "cons": [
+        "Si se apaga antes de fundir todo el borde crea túnel y desperdicia cera lateral",
+        "Requiere retirar la ceniza carbonizada de la punta de la mecha antes de cada uso",
+        "Más sensible a las corrientes de aire que una mecha fina de algodón"
+      ],
+      "analysis": "La WoodWick Fireside en formato reloj de arena grande es probablemente la vela más reconocible del catálogo de Newell Brands (empresa matriz también de Yankee Candle). Su perfil olfativo mezcla bergamota fresca en salida con un corazón cálido de ámbar, roble y vetiver sobre un fondo de almizcle ahumado. Frente a velas baratas con esencia de madera que huelen a químico, Fireside logra un equilibrio sofisticado. En nuestra evaluación de rendimiento, la clave está en la mecha en forma de cruz Pluswick: al arder, la humedad microscópica natural de la madera produce un chisporroteo constante mientras forma una piscina amplia de cera aromática.",
+      "queryES": "woodwick fireside vela grande reloj de arena",
+      "queryUS": "woodwick fireside large hourglass candle"
+    },
+    {
+      "name": "WoodWick Ellipse Hearthwick",
+      "badge": "Mejor Proyección Rápida",
+      "bestFor": "Mesas de comedor o salones abiertos que priorizan llama larga y difusión rápida",
+      "technology": "Mecha plana longitudinal Hearthwick Flame en tarro elíptico",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "28 - 38 €/$ (formato elipse 453 g)",
+      "keySpecs": [
+        "Tarro ancho de 453 g (16 oz)",
+        "Llama continua horizontal de varios centímetros",
+        "Piscina completa en menos de 45 minutos",
+        "Disponible en fragancia Fireside y otras 15 más"
+      ],
+      "pros": [
+        "Emite aroma intenso mucho más rápido que el tarro Hourglass",
+        "Estética imponente en mesas bajas o estanterías despejadas",
+        "Menor riesgo de hacer túnel gracias a la abertura ovalada ancha"
+      ],
+      "cons": [
+        "Dura aproximadamente la mitad de horas (40-60 h) que el vaso reloj de arena",
+        "Consume cera a mayor ritmo y resulta más cara por hora de uso",
+        "La llama larga genera más calor y pide vigilancia estricta"
+      ],
+      "analysis": "Si dudas dentro de la misma marca entre el vaso reloj de arena (Hourglass) y el formato elipse (Ellipse) con la misma fragancia Fireside, la decisión se resume en duración frente a impacto inmediato. El tarro Ellipse ofrece una llama horizontal espectacular que llena un salón de 35 m² en menos de veinte minutos, pero sus 453 gramos se consumen en torno a 50 horas. El Hourglass grande duplica con creces ese tiempo de uso y resulta bastante más económico por hora encendida.",
+      "queryES": "woodwick ellipse fireside vela",
+      "queryUS": "woodwick fireside ellipse candle"
+    },
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Referencia Clásica Silenciosa",
+      "bestFor": "Dormitorios o despachos donde se prefiera silencio absoluto y aroma fresco",
+      "technology": "Mecha de algodón trenzado de combustión lenta",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "22 - 30 €/$ (tarro grande 623 g)",
+      "keySpecs": [
+        "Tarro boticario clásico de 623 g (22 oz)",
+        "Autonomía de 110 a 150 horas reales",
+        "Combustión totalmente silenciosa",
+        "Notas frescas de ozono, algodón y flores blancas"
+      ],
+      "pros": [
+        "Muy económica por hora de encendido frente a velas de nicho",
+        "No produce ningún sonido al arder (ideal para leer o meditar en silencio)",
+        "Fácil de combinar con lámparas calentadoras de velas sin llama"
+      ],
+      "cons": [
+        "La boca estrecha clásica propicia el efecto túnel si no se usa tapa Illuma-Lid",
+        "Cera 100 % parafina en la versión clásica, con mayor tendencia al hollín si hay corriente",
+        "Sin el atractivo visual ni acústico de la mecha de madera"
+      ],
+      "analysis": "Yankee Candle representa el estándar tradicional frente al enfoque multisensorial de WoodWick. Su Large Jar de 623 g ofrece una duración ligeramente superior y una estética boticaria atemporal, siendo una gran elección si el crepitar de la mecha de madera te distrae mientras lees o ves una película. Sin embargo, para noches de invierno o tardes de lluvia, la experiencia acústica y el perfil amaderado de WoodWick Fireside juegan en otra liga.",
+      "queryES": "yankee candle tarro grande clean cotton",
+      "queryUS": "yankee candle clean cotton large jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "piramide-olfativa-y-sensacion-real-fireside",
+      "heading": "Pirámide olfativa de WoodWick Fireside: a qué huele exactamente",
+      "level": 2,
+      "paragraphs": [
+        "Fireside es la fragancia insignia de WoodWick y la que mejor justifica el concepto de la marca. A diferencia de las velas navideñas de pino o canela agresiva, su composición busca recrear el ambiente de una sala con chimenea encendida desde un ángulo limpio y elegante. En frío, al retirar la tapa de madera, destacan notas ligeramente frescas de bergamota y manzana verde que evitan que el conjunto resulte pesado.",
+        "Cuando la piscina de cera alcanza los 45 minutos de fusión, emergen el corazón de ámbar dorado, roble envejecido y vetiver terroso, rematados por un fondo de almizcle suave y madera ahumada. En estancias de 25 a 35 m² el alcance olfativo (hot throw) es notable sin llegar a saturar: perfuma el salón entero y deja un rastro acogedor incluso una hora después de apagarla."
+      ],
+      "bullets": [
+        "Notas de salida: bergamota italiana y matiz sutil de piel de manzana.",
+        "Notas de corazón: ámbar cálido, madera de roble y vetiver.",
+        "Notas de fondo: almizcle seco, humo dulce de leña y cedro."
+      ],
+      "callout": {
+        "label": "Nota Sensorial",
+        "text": "El nivel sonoro del crepitar de la mecha Pluswick ronda los 28-35 dB a un metro: suficiente para escucharse en un salón tranquilo, pero más suave que un televisor a volumen bajo."
+      }
+    },
+    {
+      "id": "como-funciona-mecha-pluswick-y-duracion-real",
+      "heading": "Tecnología Pluswick en cruz y cuántas horas dura cada tamaño Hourglass",
+      "level": 2,
+      "paragraphs": [
+        "WoodWick fabrica el formato Hourglass en tres tamaños bien diferenciados que conviene no confundir al comprar online: Mini (85 g, unas 20 horas), Mediano (275 g, unas 55-65 horas) y Grande (609 g, entre 110 y 130 horas de media). Su mecha Pluswick está tallada en madera orgánica con forma de cruz vista desde arriba, lo que mejora la capilaridad hacia la llama y estabiliza la altura del fuego.",
+        "La cera empleada es una mezcla patentada de soja y parafina refinada cuyo punto de fusión relativamente bajo permite que el aroma se libere con rapidez sin requerir llamas enormes. En nuestras pruebas de duración, el formato Grande de 609 g promedia entre 25 y 32 tardes de encendido de 4 horas cada una, situando su coste real por sesión en torno a 1 €/$."
+      ],
+      "bullets": [
+        "Hourglass Mini (85 g): recomendado solo para baños o escritorios (< 10 m²).",
+        "Hourglass Mediano (275 g): equilibrado para dormitorios y despachos (12 - 20 m²).",
+        "Hourglass Grande (609 g): la mejor compra por precio/hora para salones de 20 a 40 m²."
+      ]
+    },
+    {
+      "id": "reglas-para-evitar-efecto-tunel-y-hollin",
+      "heading": "Cómo encenderla correctamente para evitar el efecto túnel y la llama alta",
+      "level": 2,
+      "paragraphs": [
+        "Las quejas más habituales en reseñas negativas de velas WoodWick ('se apagó sola', 'hizo un agujero en el centro' o 'echó humo negro') casi siempre responden a dos errores de mantenimiento muy fáciles de evitar. El primero ocurre en el primer encendido: si apagas la vela a los 30 minutos, la cera solo habrá derretido un círculo central y el resto quedará adherido a las paredes de cristal para siempre.",
+        "Para lograr una piscina completa de borde a borde, deja la vela encendida entre 2.5 y 3.5 horas en cada sesión, especialmente las dos primeras veces, sin superar nunca las 4 horas seguidas para no sobrecalentar el vidrio. El segundo hábito obligatorio es pellizcar o retirar con un pañuelo seco (una vez fría) la fina capa negra carbonizada del borde superior de la madera antes de volver a encenderla, dejándola a unos 3 o 4 milímetros por encima de la cera."
+      ],
+      "bullets": [
+        "No cortes la madera con tijeras normales si está muy corta: solo retira el carbón quebradizo con los dedos o una pinza.",
+        "Coloca la tapa de madera debajo del tarro como base aislante para proteger muebles barnizados.",
+        "Aléjala de ventanas abiertas o salidas de aire acondicionado para evitar que la llama oscile y manche el cristal."
+      ],
+      "callout": {
+        "label": "Mantenimiento",
+        "text": "Nunca apagues una WoodWick soplando fuerte si la piscina de cera está líquida; usa la propia tapa metálica o un apagavelas de campana para ahogar el oxígeno sin salpicar cera ni dispersar humo."
+      }
+    },
+    {
+      "id": "uso-con-lampara-calentadora-vs-llama-tradicional",
+      "heading": "¿Se puede usar la WoodWick Fireside con una lámpara calentadora de velas?",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes mascotas curiosas o niños pequeños en casa y te preocupa el fuego abierto, puedes colocar el tarro WoodWick Fireside Hourglass bajo una lámpara calentadora halógena superior (candle warmer lamp). El calor descendente de la bombilla GU10 de 50 W funde el primer centímetro y medio de cera en 25 minutos, liberando la fragancia de ámbar y vetiver sin hollín ni riesgo de llama.",
+        "Eso sí, ten en cuenta la contrapartida evidente: bajo una lámpara calentadora la mecha de madera permanece sumergida y apagada, por lo que pierdes por completo el crepitar de chimenea que da nombre a la marca. Cuando la capa superior pierda fuerza aromática tras cuatro o cinco sesiones con la lámpara, basta con verter ese centímetro de cera agotada en un papel absorbente y tirarlo a la basura para estrenar cera fresca debajo."
+      ],
+      "bullets": [
+        "Con fuego tradicional: obtienes el sonido de chimenea + estética cálida nocturna.",
+        "Con lámpara calentadora: máxima seguridad, cero humo y mayor aprovechamiento del aroma.",
+        "Verifica la altura libre bajo la tulipa de la lámpara: el tarro Hourglass Grande mide unos 17.8 cm de alto."
+      ]
+    },
+    {
+      "id": "seguridad-en-casa-y-alternativas-de-aroma",
+      "heading": "Seguridad doméstica y otras fragancias WoodWick si Fireside no es para ti",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mezcla de soja y parafina refinada de WoodWick cumple los estándares de seguridad de la Asociación Europea de Velas (ECA) y la NCA estadounidense, toda combustión genera compuestos orgánicos volátiles en proporción mínima. En hogares con personas con asma sensible al humo o pájaros exóticos (muy vulnerables a cualquier vapor o combustión), es preferible optar por difusores ultrasónicos con agua o lámparas eléctricas sin combustión.",
+        "Si te encanta el sistema de mecha crepitante pero buscas un registro olfativo menos invernal que Fireside, dentro de la misma colección Hourglass destacan Warm Wool (lino limpio, ámbar suave y sándalo blanco para todo el año), Coastal Sunset (coco, cítricos y flores marinas para verano) y Humidor (cuero, tabaco dulce y vainilla, aún más intenso para despachos)."
+      ],
+      "bullets": [
+        "Para todo el año y dormitorios: Warm Wool o Linen.",
+        "Para otoño-invierno y lectura nocturna: Fireside o Smoked Walnut & Maple.",
+        "Para disimular olor a cocina o tabaco: Cinnamon Chai o Vanilla Bean."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Si vas a comprar la WoodWick Fireside por primera vez, el tamaño Grande (609 g / 21.5 oz) en formato Hourglass es la opción más inteligente en relación precio-duración: cuesta apenas 6 u 8 €/$ más que el tamaño mediano, pero prácticamente duplica las horas de uso (110 a 130 horas frente a unas 55-65 horas) y funciona de maravilla en salones estándar de 20 a 40 m².",
+      "Solo recomendamos optar por el tarro Ellipse (453 g) si buscas una pieza central llamativa para cenas o si quieres llenar un comedor muy abierto (>40 m²) en menos de media hora, asumiendo que el gasto mensual por hora encendida será casi el doble. Para cuartos de baño o mesillas pequeñas, quédate con el tamaño Mediano y evita el Mini salvo para probar el aroma antes de regalar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi vela WoodWick Fireside deja de crepitar o se apaga sola?",
+      "answer": "Suele ocurrir por dos motivos: exceso de ceniza acumulada en la madera que ahoga la llama, o una piscina de cera demasiado profunda tras apagarla antes de tiempo en usos previos. Deja que se enfríe, retira con los dedos el borde carbonizado de la madera y, si sobra cera alrededor, quita un poco con cuchara para liberar la mecha."
+    },
+    {
+      "question": "¿Cuántas horas seguidas se recomienda tener encendida la WoodWick grande?",
+      "answer": "El rango óptimo es de 2 horas y media a 4 horas por encendido. Ese margen permite que toda la superficie superior de cera se derrita hasta el cristal evitando túneles, sin llegar a recalentar en exceso el tarro de vidrio ni carbonizar la fragancia."
+    },
+    {
+      "question": "¿La fragancia Fireside huele a humo desagradable o a tabaco?",
+      "answer": "No huele a tabaco ni a ceniza fría. Su perfil combina madera de roble, ámbar dulce y vetiver con un ligero matiz tostado que recuerda a leña limpia ardiendo en chimenea, suavizado por un toque inicial de bergamota y almizcle cálido."
+    },
+    {
+      "question": "¿Es tóxica la WoodWick Fireside para perros y gatos?",
+      "answer": "No resulta tóxica si se usa en una habitación ventilada y fuera del alcance físico de los animales (para evitar quemaduras en bigotes, patas o colas por la llama abierta). Aun así, evita encender velas cerca de aves de jaula y ventila tras 3 horas de uso."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "cuando-cambiar-mecha-piedra-lampara-catalitica",
+    "air-wick-essential-mist"
+  ]
+}

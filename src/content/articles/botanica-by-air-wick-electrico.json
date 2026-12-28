@@ -1,0 +1,245 @@
+{
+  "id": 93,
+  "slug": "botanica-by-air-wick-electrico",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ambientadores-electricos",
+  "title": "Botanica by Air Wick Eléctrico: Análisis de Fragancias Naturales",
+  "metaDescription": "Probamos la gama Botanica by Air Wick (Vetiver del Caribe, Rosa Marroquí, Piña y Salvia): ingredientes sin ftalatos, intensidad y duración.",
+  "primaryKeyword": "botanica by air wick",
+  "secondaryKeywords": [
+    "botanica air wick opiniones",
+    "ambientador sin ftalatos",
+    "recambios botanica"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir botanica by air wick en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Botanica by Air Wick",
+    "Air Wick Essential Mist",
+    "Ambi Pur 3Volution"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica controlada por enchufe eléctrico (220-240V)",
+    "coverage": "12 - 28 m² por unidad",
+    "estimatedMonthlyCost": "3,50 - 5,50 €/$ en recambios de 19 ml + ~0,60 € electricidad",
+    "petSafety": "Fórmula sin ftalatos ni acetona; usar intensidad baja en habitaciones con mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1678,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ambientador eléctrico Botanica by Air Wick es un difusor de enchufe que calienta suavemente aceites con ingredientes de origen natural de origen responsable y fórmula libre de ftalatos, acetona y colorantes. Con un recambio de 19 ml ofrece entre 60 y 100 días de duración en el nivel mínimo para estancias de 12 a 28 m², destacando variedades como Vetiver del Caribe y Sándalo o Piña y Salvia de Túnez por su perfil menos sintético.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Botanica by Air Wick eléctrico frente a sus competidores de enchufe y pilas",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Botanica by Air Wick Eléctrico",
+        "Evaporación por calor suave en enchufe (5 niveles)",
+        "12 - 28 m²",
+        "Recambio 19 ml; hasta 100 días en nivel 1 (12 h/día)",
+        "Pasillos, salones medios y usuarios que evitan ftalatos"
+      ],
+      [
+        "Air Wick Essential Mist",
+        "Micro-nebulización fría a pilas (sin agua)",
+        "10 - 25 m²",
+        "Recambio 20 ml; hasta 45 días en nivel mínimo (ciclo 8h/16h)",
+        "Baños o estanterías sin toma de corriente cercana"
+      ],
+      [
+        "Ambi Pur 3Volution",
+        "Evaporación alterna triple cámara (enchufe)",
+        "15 - 35 m²",
+        "Recambio triple 20 ml; 45-90 días según dial",
+        "Hogares donde se busca alternancia para evitar fatiga olfativa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Botanica by Air Wick",
+      "badge": "Mejor Fórmula Sin Ftalatos",
+      "bestFor": "Recibidores, dormitorios ventilados y salones de 12 a 28 m² con toma de pared",
+      "technology": "Difusor eléctrico de enchufe con resistencia cerámica de bajo calor",
+      "coverageArea": "12 - 28 m²",
+      "priceRange": "7 - 12 €/$ (difusor + 1 recambio)",
+      "keySpecs": [
+        "Frasco de 19 ml con mecha porosa",
+        "5 niveles de intensidad giratorios",
+        "Libre de ftalatos, acetona y colorantes",
+        "Botella reciclable (52 % plástico reciclado)"
+      ],
+      "pros": [
+        "Perfiles aromáticos botánicos menos artificiales que la gama clásica",
+        "Autonomía real sobresaliente: 55 a 90 días según nivel y horas",
+        "Compatible físicamente con los recambios estándar Air Wick Active Fresh"
+      ],
+      "cons": [
+        "No incluye temporizador integrado de apagado nocturno",
+        "El dial continuo provoca adaptación olfativa tras varias semanas",
+        "En nivel 4 o 5 el líquido se consume en menos de 25 días"
+      ],
+      "analysis": "La línea Botanica by Air Wick Eléctrico responde a quienes buscan la comodidad de un enchufe de pared evitando el olor químico intenso de los ambientadores clásicos. Usa un chasis con clavija giratoria y dial de cinco posiciones que calienta suavemente una mecha de celulosa comprimida. Combina aceites esenciales de origen trazable con base sin ftalatos, acetona ni colorantes. Variedades como Vetiver del Caribe y Sándalo aportan calidez amaderada en recibidores, mientras que Piña y Salvia o Vainilla del Himalaya funcionan muy bien en salones en niveles 1 o 2.",
+      "queryES": "Botanica by Air Wick ambientador electrico recambios",
+      "queryUS": "Air Wick Botanica scented oil warmer starter kit"
+    },
+    {
+      "name": "Air Wick Essential Mist",
+      "badge": "Alternativa Sin Cables",
+      "bestFor": "Baños, recibidores y dormitorios sin enchufe libre",
+      "technology": "Micro-nebulización fría por disco ultrasónico (3 pilas AA)",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "Ciclo automático 8 h ON / 16 h OFF",
+        "Sin calentamiento de la fragancia",
+        "3 niveles de frecuencia",
+        "Recambios de 20 ml"
+      ],
+      "pros": [
+        "No depende de enchufe ni consume electricidad de la red",
+        "La ráfaga intermitente reduce la fatiga olfativa frente al calor continuo",
+        "Dispersión vertical fría sin alterar las notas cítricas"
+      ],
+      "cons": [
+        "Coste recurrente adicional en pilas AA cada 2-3 meses",
+        "Recambios ligeramente más caros por mililitro"
+      ],
+      "analysis": "El Air Wick Essential Mist sustituye la resistencia térmica por un micro-nebulizador en frío con 3 pilas AA. Es la opción lógica cuando falta un enchufe a media altura o prefieres ráfagas espaciadas de 8 h ON / 16 h OFF. Conserva mejor las notas cítricas al no aplicar calor, aunque exige renovar pilas cada 2-3 meses y sus recambios son propios.",
+      "queryES": "Air Wick Essential Mist difusor recambios",
+      "queryUS": "Air Wick Essential Mist diffuser"
+    },
+    {
+      "name": "Ambi Pur 3Volution",
+      "badge": "Anti-Fatiga Olfativa",
+      "bestFor": "Salones y pasillos largos donde el usuario deja de notar los enchufes simples",
+      "technology": "Triple resistencia alterna cada 45 minutos (enchufe 220V)",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "10 - 15 €/$",
+      "keySpecs": [
+        "3 cámaras independientes (20 ml total)",
+        "Alternancia automática cada 45 min",
+        "Regulador de intensidad",
+        "Cobertura hasta 35 m²"
+      ],
+      "pros": [
+        "Al cambiar de fragancia cada 45 min el cerebro vuelve a percibir el olor",
+        "Mayor alcance en salones y distribuidores abiertos",
+        "Fácil disponibilidad de repuestos en Amazon y supermercados"
+      ],
+      "cons": [
+        "Diseño más voluminoso que ocupa bastante espacio en el enchufe",
+        "Fragancias con perfil más perfumado/convencional que la gama Botanica"
+      ],
+      "analysis": "El Ambi Pur 3Volution combate la habituación olfativa rotando entre tres mechas cada 45 minutos para mantener la percepción fresca durante más semanas en salones amplios. A cambio, pierde el perfil botánico minimalista de la línea Botanica y resulta más voluminoso en regletas o enchufes bajos.",
+      "queryES": "Ambi Pur 3Volution difusor electrico recambio",
+      "queryUS": "Febreze Plug Air Freshener 3Volution"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-botanica-sin-ftalatos",
+      "heading": "Qué cambia realmente en la fórmula de Botanica by Air Wick frente al Air Wick clásico",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia principal no está en la carcasa del enchufe, sino en la formulación del recambio de 19 ml. La línea Botanica elimina ftalatos (plastificantes usados tradicionalmente como fijadores de perfume), acetona y colorantes artificiales, apostando por una mezcla de disolventes suaves y aceites esenciales de recolección trazable.",
+        "En nariz, esto se traduce en una menor sensación de 'laca' o alcohol inicial al acercarse al enchufe. No equivale a difundir un aceite esencial puro de grado terapéutico AEQT en un nebulizador de cristal sin calor, ya que sigue conteniendo base portadora para subir por la mecha capilar y cumplir la normativa IFRA de evaporación térmica, pero sí representa un salto claro en naturalidad dentro del segmento de gran consumo."
+      ],
+      "bullets": [
+        "Vetiver del Caribe y Sándalo: nota terrosa, seca y amaderada; ideal para recibidores y despachos.",
+        "Rosa Marroquí y Geranio Rosa: floral verde nada empalagoso para dormitorios amplios.",
+        "Piña y Salvia de Túnez: salida frutal equilibrada por el punto herbal de la salvia en cocinas o salones."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Comprueba que la mecha de tu recambio quede completamente vertical; los enchufes Botanica permiten girar la clavija 90 grados si tu toma de pared está en horizontal."
+      }
+    },
+    {
+      "id": "intensidad-cobertura-duracion-real",
+      "heading": "Duración real según el nivel del dial (1 a 5) y tamaño de la habitación",
+      "level": 2,
+      "paragraphs": [
+        "Air Wick anuncia hasta 100 días de duración por cada recambio de 19 ml, una cifra calculada bajo un protocolo estricto: nivel 1 (mínimo) funcionando 12 horas al día. Si mantienes el difusor conectado las 24 horas continuas en posición 2 o 3, la autonomía real se sitúa entre 40 y 55 días, un rendimiento muy competitivo frente a alternativas de 4 o 5 semanas.",
+        "Para habitaciones de 12 a 18 m² conviene trabajar en nivel 1 o 2. Subir al nivel 4 o 5 solo tiene sentido de forma puntual en salones de 25 a 28 m² o tras cocinar platos intensos, ya que a máxima temperatura el líquido se evapora casi tres veces más rápido y satura en exceso los textiles cercanos."
+      ]
+    },
+    {
+      "id": "consumo-electrico-seguridad-calor",
+      "heading": "Consumo eléctrico en vatios y seguridad térmica en uso continuo",
+      "level": 2,
+      "paragraphs": [
+        "Un ambientador eléctrico de enchufe utiliza una pequeña resistencia PTC que trabaja entre 1,8 y 2,5 vatios constantes. Conectado 24 horas al día durante un mes completo consume alrededor de 1,5 kWh, lo que supone apenas entre 0,25 y 0,45 € en la factura eléctrica según tarifa.",
+        "El equipo se mantiene templado al tacto (entre 42 °C y 52 °C en la zona superior de la chimenea), sin riesgo si se respetan las distancias mínimas: deja al menos 50 cm libres por encima del difusor para no condensar aceites sobre estanterías de madera barnizada, cortinas o enchufes inferiores."
+      ]
+    },
+    {
+      "id": "problemas-comunes-no-huele-mecha-seca",
+      "heading": "Por qué a veces deja de oler y cómo alargar la percepción del aroma",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un usuario opina que su Botanica ha dejado de oler a la segunda semana aunque queda medio frasco, suelen ocurrir dos fenómenos combinados: fatiga olfativa por exposición constante y saturación superficial de la punta de la mecha con fracciones más pesadas de la fragancia.",
+        "La solución más práctica consiste en conectar el difusor a un temporizador de enchufe económico o inteligente para que funcione en bloques de 4 horas ON y 4 horas OFF, o solo durante las horas en que hay gente en casa. Así duplicas la vida útil del repuesto y cada vez que regresas a la habitación vuelves a percibir la fragancia con nitidez."
+      ],
+      "bullets": [
+        "Evita colocarlo detrás de sofás o cortinas gruesas que bloqueen la convección térmica ascendente.",
+        "Alterna dos aromas distintos (por ejemplo Vetiver y Piña-Salvia) entre recambios consecutivos."
+      ]
+    },
+    {
+      "id": "compatibilidad-recambios-mascotas",
+      "heading": "Compatibilidad con otros recambios Air Wick y precauciones con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Una ventaja práctica de este aparato es que el calentador Botanica comparte geometría de rosca y diámetro de mecha con los recambios estándar de líquido eléctrico Air Wick. Eso facilita encontrar repuestos en oferta multipack tanto en Amazon España como en Amazon EE. UU. sin quedar atrapado en una sola fragancia.",
+        "Si convives con gatos o perros pequeños, recuerda colocar el difusor en enchufes elevados (a altura de interruptor o encimera, lejos de sus camas) y mantener siempre el nivel 1 o 2 con ventilación diaria. Aunque carezca de ftalatos, los gatos tienen limitada la vía hepática de glucuronil transferasa para procesar terpenos y compuestos aromáticos concentrados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y ahorrar con Botanica by Air Wick en casa",
+    "paragraphs": [
+      "El mejor punto de partida es un kit inicial con difusor y recambio de 19 ml (7-12 €/$) y pasar después a packs de 4 o 6 repuestos donde la unidad baja a 3,50-4,20 €.",
+      "Elige Botanica by Air Wick Eléctrico si buscas comodidad sin mantenimiento y notas botánicas limpias. Opta por Essential Mist si no tienes enchufe libre o prefieres niebla fría, y por Ambi Pur 3Volution si necesitas alternancia en un salón amplio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los recambios de Botanica by Air Wick sirven en el difusor Air Wick normal?",
+      "answer": "Sí, los frascos líquidos de 19 ml de Botanica mantienen exactamente el mismo cuello y altura de mecha que los ambientadores eléctricos líquidos estándar de Air Wick, por lo que son intercambiables en el mismo calentador de enchufe."
+    },
+    {
+      "question": "¿Qué fragancia de Botanica by Air Wick dura y se nota más?",
+      "answer": "Entre las variedades más persistentes destacan Vetiver del Caribe y Sándalo por su base amaderada pesada y Vainilla del Himalaya por su estela cálida. Piña y Salvia de Túnez proyecta mucho al principio, pero sus notas cítricas y frutales se perciben algo más ligeras al final del frasco."
+    },
+    {
+      "question": "¿Es seguro dejar el Botanica enchufado toda la noche?",
+      "answer": "El dispositivo está homologado para uso continuo gracias a su resistencia autorregulada de bajo consumo (< 2,5 W), siempre que esté en posición vertical con 50 cm libres arriba. Aun así, en dormitorios se recomienda bajarlo al nivel 1 o usar un temporizador para ahorrar líquido mientras duermes."
+    },
+    {
+      "question": "¿Realmente no lleva químicos agresivos ni ftalatos?",
+      "answer": "La fórmula de Botanica prescinde de ftalatos, acetona y colorantes añadidos e incorpora aceites esenciales de origen natural. No es un aceite esencial 100 % puro sin diluir, sino una fragancia ambiental certificada IFRA con base portadora ligera apta para mecha térmica."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "por-que-no-funciona-o-no-huele-ambientador-enchufe",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

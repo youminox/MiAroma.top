@@ -1,0 +1,244 @@
+{
+  "id": 105,
+  "slug": "aromaplan-dap-101-bluetooth",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nebulizadores-profesionales",
+  "title": "AromaPlan DAP-101 Bluetooth: Análisis del Difusor Profesional",
+  "metaDescription": "Evaluamos el nebulizador en frío AromaPlan DAP-101 para viviendas amplias y comercios: programación por franjas, ruido de bomba y gastos.",
+  "primaryKeyword": "aromaplan dap 101",
+  "secondaryKeywords": [
+    "aromaplan opiniones",
+    "difusor aromaplan bluetooth",
+    "maquina aroma hotel hogar"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir aromaplan dap 101 en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "AromaPlan DAP-101",
+    "JCloud HVAC Commercial",
+    "Scentiment Air"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío sin agua por efecto Venturi + Bluetooth",
+    "coverage": "80 - 150 m² (autónomo o en conducto HVAC)",
+    "estimatedMonthlyCost": "25 - 45 €/$ en aceites de fragancia anhidros",
+    "petSafety": "Solo en espacios muy amplios con ciclos espaciados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1662,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El AromaPlan DAP-101 es un nebulizador profesional sin agua con control Bluetooth pensado para estancias amplias de 80 a 150 m², lofts y comercios. Mediante microatomización en frío (efecto Venturi) dispersa gotículas secas de fragancia pura sin mojar superficies ni usar calor, permitiendo programar franjas horarias desde el móvil, aunque su bomba neumática suena más (~40 dB) que un ultrasónico doméstico.",
+  "comparisonTable": {
+    "caption": "Comparativa de nebulizadores profesionales en frío para hogar grande y comercio",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "AromaPlan DAP-101",
+        "Nebulización en frío sin agua + App Bluetooth",
+        "80 - 150 m²",
+        "Botella ~120 ml; 1-2 meses según ciclos",
+        "Viviendas diáfanas, oficinas y tiendas boutique"
+      ],
+      [
+        "JCloud HVAC Commercial",
+        "Nebulización neumática industrial + conexión HVAC",
+        "150 - 300 m²",
+        "Botella 300-500 ml; autonomía de 2-3 meses",
+        "Locales comerciales, hoteles y clínicas por conductos"
+      ],
+      [
+        "Scentiment Air",
+        "Nebulización en frío estilo hotel (Diffuser Mini/Pro)",
+        "40 - 120 m²",
+        "Frascos propietarios 50-120 ml; 1 mes aprox.",
+        "Hogar premium con fragancias tipo resort de lujo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "AromaPlan DAP-101",
+      "badge": "Ganador Equilibrio Hogar y Negocio",
+      "bestFor": "Salones grandes de 80-150 m², recibidores, peluquerías y oficinas con control Bluetooth",
+      "technology": "Nebulización en frío sin agua (efecto Venturi / microgotas secas)",
+      "coverageArea": "80 - 150 m²",
+      "priceRange": "135 - 190 €/$",
+      "keySpecs": [
+        "Control Bluetooth por app con franjas semanales",
+        "Funcionamiento autónomo o acoplable a conducto HVAC",
+        "Botella interna rellenable sin diluir en agua",
+        "Regulación de pulsos de trabajo y pausa en segundos"
+      ],
+      "pros": [
+        "Potencia real de marketing olfativo sin humedecer suelos ni muebles",
+        "Programación horaria muy precisa para ahorrar aceite cuando no estás",
+        "Posibilidad de usar aceites puros compatibles sin bloqueo DRM"
+      ],
+      "cons": [
+        "Zumbido mecánico de bomba (~38-44 dB) audible en cuartos silenciosos",
+        "Coste elevado de las botellas originales de fragancia AromaPlan",
+        "Solo utiliza conectividad Bluetooth local (no control Wi-Fi fuera del local)"
+      ],
+      "analysis": "El AromaPlan DAP-101 lleva el marketing olfativo de hotel al hogar amplio y al comercio. Su compresor inyecta aire en una boquilla Venturi que fragmenta el aceite puro en partículas secas (<3 micras) capaces de suspenderse horas sin humedad. Desde la app Bluetooth fijas pulsos precisos (ej. 15 s encendido / 120 s pausa) por días y horarios. A cambio, la bomba emite ~40 dB en disparo y exige purgas ocasionales con alcohol isopropílico.",
+      "queryES": "aromaplan dap 101 difusor bluetooth",
+      "queryUS": "aromaplan dap 101 bluetooth scent diffuser"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Mejor Para Grandes Locales HVAC",
+      "bestFor": "Gimnasios, vestíbulos de hotel, clínicas y tiendas de más de 150-300 m²",
+      "technology": "Nebulización neumática de alto caudal con adaptador para conductos",
+      "coverageArea": "150 - 300 m²",
+      "priceRange": "150 - 240 €/$",
+      "keySpecs": [
+        "Tanque de gran capacidad (300 a 500 ml)",
+        "Kit de tubo y racor para climatización centralizada",
+        "Chasis metálico con fijación mural y llave",
+        "App Bluetooth / pantalla LCD programable"
+      ],
+      "pros": [
+        "Gran depósito que reduce las reposiciones mensuales",
+        "Caudal suficiente para inyectar aroma en máquinas de conductos HVAC",
+        "Cerradura física de seguridad para evitar manipulaciones en locales públicos"
+      ],
+      "cons": [
+        "Estética industrial metálica poco discreta para el salón de casa",
+        "Mayor nivel sonoro de compresor cuando trabaja al máximo caudal"
+      ],
+      "analysis": "Si tu objetivo es perfumar una superficie comercial que supera los 150 m² o inyectar fragancia directamente en la impulsión del aire acondicionado centralizado, el JCloud HVAC Commercial supera al AromaPlan DAP-101 en capacidad y autonomía. Monta un depósito interno de entre 300 y 500 ml protegido bajo llave metálica, lo que evita recargas frecuentes en negocios de alta rotación. Su diseño en chapa pintada resulta demasiado industrial para dejarlo a la vista en una librería doméstica, pero escondido en un falso techo o sala técnica rinde de maravilla.",
+      "queryES": "jcloud hvac difusor aromas comercial",
+      "queryUS": "jcloud commercial hvac scent diffuser"
+    },
+    {
+      "name": "Scentiment Air",
+      "badge": "Alternativa Estilo Hotel Boutique",
+      "bestFor": "Viviendas que priorizan estética minimalista y aromas inspirados en hoteles",
+      "technology": "Nebulización sin agua en frío por aire comprimido",
+      "coverageArea": "40 - 120 m² (según versión Mini o Pro)",
+      "priceRange": "160 - 250 €/$",
+      "keySpecs": [
+        "Cuerpo cilíndrico minimalista en aluminio anodizado",
+        "Frascos de fragancias inspiradas en hoteles de 5 estrellas",
+        "Regulación por niveles de intensidad",
+        "Sin agua ni calor durante la atomización"
+      ],
+      "pros": [
+        "Acabado decorativo de aluminio fácil de lucir en estanterías",
+        "Catálogo de fragancias muy logrado de estilo resort y spa",
+        "Nebulización seca muy fina sin residuos aceitosos en el entorno"
+      ],
+      "cons": [
+        "Coste de adquisición y recambios de marca sensiblemente más alto",
+        "Menor flexibilidad de programación que la app de AromaPlan en modelos básicos"
+      ],
+      "analysis": "Scentiment Air compite en el mismo terreno residencial de alto nivel apostando por un cilindro de aluminio limpio que encaja como pieza decorativa en salones modernos. Su fortaleza comercial reside en su catálogo de aceites formulados a imagen de hoteles internacionales de lujo (té blanco, sándalo, higo negro y cedro). Sin embargo, tanto el aparato como sus frascos oficiales suelen resultar bastante más caros por mililitro que el AromaPlan DAP-101, y sus modelos básicos ofrecen menos control fino por franjas horarias que el sistema Bluetooth del DAP-101.",
+      "queryES": "scentiment difusor aromas hotel sin agua",
+      "queryUS": "scentiment diffuser cold air"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-nebulizacion-fria-sin-agua-venturi",
+      "heading": "Cómo funciona la nebulización en frío del AromaPlan DAP-101 sin agua ni calor",
+      "level": 2,
+      "paragraphs": [
+        "Un nebulizador profesional como el AromaPlan DAP-101 no utiliza ultrasonidos ni un depósito de agua. En su interior aloja una microbomba de aire y un cabezal con boquilla Venturi acoplado directamente al frasco de aceite aromático.",
+        "Al paso del aire a presión, el líquido sube por un tubo capilar y choca contra el difusor interno rompiéndose en nanopartículas secas de menos de 3 micras. Al no pesar apenas ni llevar humedad añadida, esta nube invisible permanece suspendida en las corrientes térmicas de la estancia hasta cubrir entre 80 y 150 m² con un reparto uniforme."
+      ],
+      "bullets": [
+        "Cero humedad adicional: protege suelos de madera, cuadros y equipos electrónicos frente a difusores de vapor.",
+        "Instalación dual: colócalo sobre una mesa o fija su salida superior mediante manguera de 6-8 mm al conducto del climatizador."
+      ]
+    },
+    {
+      "id": "programacion-bluetooth-franjas-horarias-ciclos",
+      "heading": "App Bluetooth del DAP-101: programación por franjas, segundos de trabajo y ahorro",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero valor diferencial frente a un difusor económico es la precisión de sus ciclos de trabajo y pausa. Desde la aplicación móvil por Bluetooth puedes configurar hasta cuatro o cinco eventos diarios independientes, eligiendo qué días de la semana se activa (por ejemplo, solo horario comercial o tardes en casa).",
+        "En cada tramo regulas la duración del pulso activo (por ejemplo, 10-20 segundos atomizando) y la pausa entre pulsos (de 60 a 300 segundos). Este ajuste resulta decisivo: mantener un nebulizador profesional disparando sin pausa saturaría cualquier vivienda en quince minutos y multiplicaría el consumo mensual sin necesidad."
+      ],
+      "callout": {
+        "label": "Configuración Inicial Recomendada",
+        "text": "Para un salón diáfano de 80-100 m², empieza con ciclos de 15 segundos de encendido y 120 segundos de pausa. Espera 48 horas antes de subir la intensidad para evitar la fatiga olfativa."
+      }
+    },
+    {
+      "id": "ruido-bomba-aire-ubicacion-correcta",
+      "heading": "Nivel de ruido real de la bomba neumática y dónde colocarlo en casa o en tienda",
+      "level": 2,
+      "paragraphs": [
+        "Quien pasa de un difusor ultrasónico silencioso de 24 dB a un nebulizador de bomba de aire suele notar la diferencia acústica desde el primer disparo. Durante los segundos en que el compresor presuriza el cabezal Venturi, el AromaPlan DAP-101 emite un zumbido mecánico de entre 38 y 44 dB a un metro.",
+        "En una recepción comercial, clínica, oficina abierta o salón con ruido ambiental cotidiano, ese breve pulso pasa prácticamente inadvertido entre las pausas de dos minutos. En cambio, no es un equipo recomendable para colocar en la mesilla de un dormitorio silencioso mientras intentas conciliar el sueño."
+      ]
+    },
+    {
+      "id": "gasto-mensual-fragancias-compatibles-limpieza",
+      "heading": "Gasto mensual real en fragancias, aceites compatibles y limpieza del cabezal",
+      "level": 2,
+      "paragraphs": [
+        "Un frasco de 120 ml de fragancia anhidra para nebulizadores (35-55 €/$) dura entre 4 y 7 semanas en ciclos moderados de 8 horas diarias, suponiendo 25-45 €/$ al mes.",
+        "Usa solo aceites fluidos sin agua ni resinas densas para no taponar la boquilla. Al cambiar de aroma, purga 5 minutos con alcohol isopropílico."
+      ]
+    },
+    {
+      "id": "hvac-vs-independiente-rendimiento-cobertura",
+      "heading": "Uso autónomo vs conexión a aire acondicionado por conductos (HVAC)",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas el AromaPlan DAP-101 en modo autónomo sobre una repisa o atornillado a la pared, sitúalo a media altura (entre 1,2 y 1,8 metros) cerca de una corriente natural de paso como el recibidor o el pasillo distribuidor para aprovechar la circulación de aire de la vivienda.",
+        "Si dispones de climatización centralizada por conductos, conectar el tubo de impulsión después del ventilador de la máquina permite repartir el aroma por varias habitaciones de hasta 150 m² con un único aparato oculto en el cuarto técnico, reduciendo a cero el impacto visual y sonoro en las zonas habitadas."
+      ],
+      "callout": {
+        "label": "Precaución con Mascotas y Superficies",
+        "text": "Aunque la niebla sea seca, no dirijas la boquilla vertical directamente debajo de un mueble lacado o de madera barnizada a menos de 60 cm de altura, y utiliza aceites libres de moléculas irritantes si convives con gatos o aves."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el AromaPlan DAP-101 Bluetooth si tienes un hogar diáfano de 80 a 150 m², un despacho profesional o una tienda de tamaño medio y buscas programación horaria automática desde el móvil, sin necesidad de obras y con capacidad opcional de conexión a conductos HVAC.",
+      "Si necesitas cubrir naves, gimnasios o vestíbulos de más de 150-300 m² reduciendo las recargas del depósito, el JCloud HVAC Commercial de 300-500 ml sale más rentable a medio plazo; y si tu prioridad es la estética decorativa en aluminio y las fragancias tipo resort de Scentiment Air en estancias de 40-100 m², valora la gama boutique aunque sus recambios sean más costosos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El AromaPlan DAP-101 funciona con agua o solo con aceite puro?",
+      "answer": "Funciona estrictamente sin agua. Está diseñado para nebulizar en frío aceites esenciales puros fluidos o fragancias anhidras específicas para nebulizadores profesionales. Añadir agua al depósito provoca oxidación interna, atascos en la boquilla Venturi y pérdida de presión de atomización."
+    },
+    {
+      "question": "¿Cuánto ruido hace el AromaPlan DAP-101 en una habitación silenciosa?",
+      "answer": "Durante los segundos en los que la bomba interna está inyectando aire emite un zumbido mecánico de aproximadamente 38 a 44 dB a un metro de distancia, similar al murmullo de una nevera moderna o un pequeño compresor. Es discreto en salones amplios y comercios, pero molesto si se coloca junto a la cama."
+    },
+    {
+      "question": "¿Puedo usar aceites esenciales de otras marcas en el AromaPlan DAP-101?",
+      "answer": "Sí, la botella interna es rellenable y no lleva chip propietario que bloquee otras marcas. Eso sí, utiliza únicamente aceites de baja viscosidad formulados para nebulización en frío y evita aceites portadores vegetales (almendra, jojoba) o esencias solubles en agua."
+    },
+    {
+      "question": "¿Necesita Wi-Fi o funciona por Bluetooth directo con el móvil?",
+      "answer": "Se configura y programa mediante conexión Bluetooth directa entre tu teléfono y el difusor a través de la app oficial, por lo que no depende del router ni de redes Wi-Fi. Una vez guardados los horarios semanales en la memoria interna del aparato, funciona de forma autónoma aunque salgas del alcance Bluetooth."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "ruido-bomba-aire-nebulizadores-como-reducirlo",
+    "air-wick-essential-mist"
+  ]
+}

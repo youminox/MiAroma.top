@@ -1,0 +1,214 @@
+{
+  "id": 134,
+  "slug": "por-que-los-aceites-citricos-duran-menos-en-difusor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Por Qué los Aceites Cítricos Duran Menos (y Cómo Fijar su Aroma)",
+  "metaDescription": "Volatilidad molecular de los monoterpenos (limoneno) y con qué notas de fondo (cedro, vetiver, benjuí) combinarlos para duplicar su permanencia.",
+  "primaryKeyword": "por que aceites citricos duran menos",
+  "secondaryKeywords": [
+    "fijar olor limon naranja difusor",
+    "notas de salida volatiles",
+    "combinar citricos con maderas"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"por que aceites citricos duran menos\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Difusión Zen",
+    "Now Foods Lavanda 118ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Sinergia olfativa: notas de salida (monoterpenos) + fijadores de fondo",
+    "coverage": "15 - 40 m² según difusor utilizado",
+    "estimatedMonthlyCost": "4 - 9 €/$ usando fijadores naturales",
+    "petSafety": "Precaución alta con limoneno en gatos; diluir bien y ventilar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los aceites esenciales cítricos (limón, naranja dulce, mandarina, pomelo o bergamota) duran menos porque contienen entre un 70 % y un 95 % de monoterpenos ligeros como el D-limoneno (136 g/mol), que se evaporan en menos de 45 minutos. Para duplicar su permanencia en difusor, combínalos con notas medias (lavanda, litsea cubeba) y fijadores ricos en sesquiterpenos como cedro del Atlas, vetiver o benjuí.",
+  "comparisonTable": {
+    "caption": "Volatilidad y persistencia real según la familia química del aceite esencial",
+    "headers": [
+      "Nota Olfativa",
+      "Moléculas Dominantes",
+      "Peso Molecular",
+      "Permanencia en Aire",
+      "Ejemplos en Difusor"
+    ],
+    "rows": [
+      [
+        "Salida (Cítricos)",
+        "Monoterpenos (D-limoneno)",
+        "136 g/mol",
+        "20 - 45 min",
+        "Limón, naranja, mandarina"
+      ],
+      [
+        "Corazón (Floral/Herbal)",
+        "Linalol y ésteres",
+        "154 - 196 g/mol",
+        "1,5 - 3 horas",
+        "Lavanda, petitgrain, geranio"
+      ],
+      [
+        "Corazón Cítrico Tenaz",
+        "Aldehídos (citral)",
+        "152 g/mol",
+        "2 - 4 horas",
+        "Litsea cubeba, lemongrass"
+      ],
+      [
+        "Fondo (Fijadores)",
+        "Sesquiterpenos y resinas",
+        "204 - 222+ g/mol",
+        "4 - 8 horas",
+        "Cedro Atlas, vetiver, incienso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Sinergia Equilibrada Lista Para Usar",
+      "bestFor": "Aroma cítrico duradero sin formular mezclas en casa",
+      "technology": "Sinergia AEQT ecológica de cítricos fijados con maderas",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "12 - 17 €/$ (30 ml)",
+      "keySpecs": [
+        "Naranja dulce y mandarina",
+        "Verbena exótica (Litsea)",
+        "Fijador de Cedro del Atlas"
+      ],
+      "pros": [
+        "Ancla el frescor cítrico con citral y cedro para durar horas",
+        "Calidad AEQT ecológica en formato práctico de 30 ml"
+      ],
+      "cons": [
+        "Precio por ml superior a aceites simples grandes",
+        "Deja un fondo amaderado suave al final de la sesión"
+      ],
+      "analysis": "Pranarôm Difusión Zen muestra en un solo frasco cómo se corrige la volatilidad de los cítricos: une naranja dulce y mandarina con Litsea cubeba (rica en citral persistente) y cedro del Atlas (sesquiterpenos pesados). Así sostiene un ambiente fresco y relajante durante horas en lugar de disiparse en media hora.",
+      "queryES": "pranarom difusion zen 30 ml aceite esencial",
+      "queryUS": "pranarom zen organic essential oil blend"
+    },
+    {
+      "name": "Now Foods Lavanda 118ml",
+      "badge": "Corazón Floral Fijador Económico",
+      "bestFor": "Mezclas caseras diarias en difusores ultrasónicos",
+      "technology": "Aceite esencial 100 % puro destilado al vapor",
+      "coverageArea": "15 - 40 m²",
+      "priceRange": "15 - 22 €/$ (118 ml)",
+      "keySpecs": [
+        "Formato ahorro de 118 ml",
+        "Rico en linalol y ésteres",
+        "Alta estabilidad oxidativa"
+      ],
+      "pros": [
+        "Coste mínimo por gota para uso diario",
+        "Actúa como puente entre cítricos volátiles y maderas"
+      ],
+      "cons": [
+        "Boca sin gotero fino: requiere pipeta",
+        "No fija tantas horas como el cedro o vetiver"
+      ],
+      "analysis": "El formato grande de Lavanda Now Foods (118 ml) permite equilibrar mezclas cítricas por céntimos. Sus moléculas de volatilidad media (linalol y acetato de linalilo) suavizan los picos ácidos del limón o la naranja y alargan la sensación de limpieza junto a dos gotas de madera.",
+      "queryES": "now foods aceite esencial lavanda 118 ml",
+      "queryUS": "now foods lavender essential oil 4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-monoterpenos-limoneno-evaporacion",
+      "heading": "La química del limoneno: por qué los cítricos escapan en 30 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites cítricos prensados en frío contienen entre 70 % y 95 % de monoterpenos, sobre todo D-limoneno. Su bajo peso molecular (136 g/mol) hace que pasen a gas con enorme facilidad a temperatura ambiente.",
+        "Por eso llenan la estancia en minutos y parecen desaparecer antes de una hora, sin que sea culpa del difusor ni de una supuesta adulteración."
+      ],
+      "callout": {
+        "label": "Oxidación Rápida",
+        "text": "Los cítricos ricos en monoterpenos caducan a los 9-15 meses de abrirse. Guárdalos en vidrio ámbar oscuro y lugar fresco para frenar la oxidación del limoneno."
+      }
+    },
+    {
+      "id": "papel-petitgrain-litsea-citricos-persistentes",
+      "heading": "Truco de perfumista: cítricos tenaces (Litsea cubeba y Petitgrain)",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas frescor cítrico sin olor a bosque, apoya la cáscara de limón o naranja con Litsea cubeba (verbena exótica, hasta 70 % de citral) o petitgrain (destilado de hojas de naranjo amargo). Ambos resisten entre 2 y 4 horas en suspensión."
+      ],
+      "bullets": [
+        "Sinergia fresca sin madera: 4 gotas de limón + 2 de Litsea cubeba + 2 de petitgrain."
+      ]
+    },
+    {
+      "id": "fijadores-naturales-cedro-vetiver-benjui",
+      "heading": "Con qué notas de fondo fijar limón y naranja para duplicar su vida",
+      "level": 2,
+      "paragraphs": [
+        "Sigue la proporción clásica 50 % salida, 30 % corazón y 20 % fondo. Los sesquiterpenos pesados (> 204 g/mol) de cedro del Atlas, incienso Boswellia carterii, sándalo o vetiver frenan la evaporación del limoneno.",
+        "Para un acabado invernal cálido, 1 gota de benjuí diluido o vainilla convierte la naranja dulce en una mezcla acogedora de larga duración."
+      ],
+      "bullets": [
+        "En nebulizadores sin agua Venturi evita resinas muy densas como vetiver puro o benjuí porque obstruyen el tubo."
+      ]
+    },
+    {
+      "id": "influencia-tipo-difusor-agua-calor-ultrasonico",
+      "heading": "Por qué el tipo de difusor también cambia la permanencia",
+      "level": 2,
+      "paragraphs": [
+        "Los quemadores de vela con calor queman el limoneno en diez minutos. En un ultrasónico frío (2.4 MHz) el perfil se mantiene fiel, rindiendo mejor si añades 4 gotas al inicio y refuerzas con 2 gotas tras dos horas en modo intermitente."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-fotosensibilidad-citricos",
+      "heading": "Precaución con gatos y fotosensibilidad en difusión",
+      "level": 2,
+      "paragraphs": [
+        "Las furanocumarinas del limón o bergamota solo causan manchas si se aplican en piel antes del sol, no en difusión ambiental normal. En cambio, con gatos el riesgo sí importa: el D-limoneno cuesta metabolizarlo sin glucuronil transferasa, así que ventila bien y nunca cierres la puerta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para mezclar y fijar aceites cítricos en casa",
+    "paragraphs": [
+      "Prepara mezclas de 5 o 10 ml en frasco ámbar y déjalas macerar 48 horas antes de difundirlas para que los sesquiterpenos del cedro anclen el limón.",
+      "Si prefieres comodidad directa, elige sinergias listas como Pranarôm Difusión Zen que ya incorporan citral y maderas fijadoras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve añadir glicerina o alcohol al agua del difusor para fijar el limón?",
+      "answer": "No. La glicerina engrasa el transductor piezoeléctrico de 2.4 MHz reduciendo la niebla y el alcohol degrada los plásticos de la cubeta. Para fijar un aceite cítrico usa siempre otro aceite esencial de nota media o de fondo."
+    },
+    {
+      "question": "¿Por qué mi aceite de naranja huele raro o picante tras un año abierto?",
+      "answer": "El D-limoneno se oxida con el oxígeno y la luz formando hidroperóxidos irritantes y perdiendo su dulzor original. Conserva los cítricos cerrados lejos del calor (incluso en nevera) y úsalos en 12 a 15 meses."
+    },
+    {
+      "question": "¿Qué proporción exacta funciona en un difusor de 500 ml?",
+      "answer": "Para un salón de 25 a 35 m² usa 8 a 10 gotas repartidas así: 5 gotas de naranja o limón (salida), 3 gotas de lavanda o verbena exótica (corazón) y 2 gotas de cedro del Atlas o incienso (fondo)."
+    },
+    {
+      "question": "¿Las fragancias cítricas sintéticas duran más que los aceites esenciales?",
+      "answer": "Sí suelen durar más horas porque añaden moléculas fijadoras sintéticas de alto peso molecular que imitan el aroma a limón sin volatilizarse tan rápido, aunque carecen de las propiedades naturales del AEQT."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "lagunamoon-set-20-aceites-esenciales",
+    "air-wick-essential-mist"
+  ]
+}

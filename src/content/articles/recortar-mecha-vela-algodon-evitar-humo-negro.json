@@ -1,0 +1,217 @@
+{
+  "id": 168,
+  "slug": "recortar-mecha-vela-algodon-evitar-humo-negro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Evitar el Humo Negro y el Hollín en los Tarros de Velas",
+  "metaDescription": "Por qué recortar la mecha a 5 mm antes de cada uso, apagar con apagavelas (snuffer) en vez de soplar y evitar corrientes de aire.",
+  "primaryKeyword": "evitar humo negro en velas",
+  "secondaryKeywords": [
+    "por que vela echa humo negro",
+    "limpiar tarro negro vela",
+    "cortamechas vela utilidad"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"evitar humo negro en velas\" en español.",
+  "amazonBrandsModels": [
+    "Yankee Candle Clean Cotton Large Jar",
+    "Candle Warmer Lamp Altura Ajustable"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión capilar en algodón trenzado o fusión halógena sin llama",
+    "coverage": "15 - 35 m²",
+    "estimatedMonthlyCost": "10 - 25 €/$ en velas",
+    "petSafety": "Menos hollín mejora el aire interior; vigilar llama abierta ante mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "5 min de lectura",
+  "wordCount": 1058,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una vela suelta humo negro por combustión incompleta: una mecha larga sube más cera líquida de la que el oxígeno puede quemar y libera carbono en forma de hollín. Para evitarlo, recorta la mecha de algodón a 5 mm antes de cada encendido, aléjala de corrientes de aire y apágala con un apagavelas o sumergidor en vez de soplar.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido del humo negro en velas aromáticas",
+    "headers": [
+      "Síntoma",
+      "Causa física",
+      "Solución exacta"
+    ],
+    "rows": [
+      [
+        "Llama alta con hilo negro continuo",
+        "Mecha mayor de 7-10 mm (exceso de capilaridad)",
+        "Recortar a 5 mm en frío antes de encender"
+      ],
+      [
+        "Mancha oscura en un lado del vaso",
+        "Corriente lateral de ventana o climatización",
+        "Mover a zona sin flujo de aire directo"
+      ],
+      [
+        "Columna de humo gris al apagar",
+        "Soplar bruscamente enfriando vapor de cera",
+        "Usar apagavelas (snuffer) o sumergidor (wick dipper)"
+      ],
+      [
+        "Bola carbonizada en la punta",
+        "Sesiones de más de 4 h o fragancias densas",
+        "Retirar el 'champiñón' negro con cortamechas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Tarro Clásico Sensible",
+      "bestFor": "Salones medios aplicando recorte de mecha riguroso en cada encendido",
+      "technology": "Vela de parafina en tarro alto con mecha de algodón",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "22 - 30 €/$ (623 g)",
+      "keySpecs": [
+        "110 - 150 horas de duración",
+        "Mecha 100 % algodón trenzado",
+        "Tarro de cristal de boca estrecha"
+      ],
+      "pros": [
+        "Gran autonomía si se respeta el corte a 5 mm",
+        "Alta proyección aromática en salones"
+      ],
+      "cons": [
+        "La boca estrecha mancha el vidrio rápido si la mecha supera 7 mm",
+        "Exige 2 horas en el primer uso para evitar túnel"
+      ],
+      "analysis": "Los tarros altos de boca estrecha como el Yankee Candle Clean Cotton evidencian enseguida la importancia de cuidar la mecha. Si el algodón supera los 7 mm, la turbulencia térmica mancha el cuello superior en treinta minutos; manteniéndolo en 5 mm y respetando ciclos de 2 a 4 horas arde limpio hasta el fondo.",
+      "queryES": "yankee candle clean cotton tarro grande",
+      "queryUS": "yankee candle clean cotton large jar"
+    },
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Solución Cero Hollín",
+      "bestFor": "Eliminar al 100 % el humo negro y aprovechar velas sin llama abierta",
+      "technology": "Fusión térmica superior halógena GU10 50W con dimmer",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "32 - 48 €/$",
+      "keySpecs": [
+        "Mástil regulable para cualquier tarro",
+        "Regulador de intensidad y timer 2h/4h/8h",
+        "Cero combustión y cero hollín"
+      ],
+      "pros": [
+        "Elimina por completo el humo negro y el recorte de mecha",
+        "Alarga la vida aromática de la cera frente al fuego"
+      ],
+      "cons": [
+        "Hay que vaciar la capa superior de cera cuando pierde olor",
+        "Requiere enchufe cercano"
+      ],
+      "analysis": "Si quieres olvidarte de recortar mechas o limpiar tarros ennegrecidos, una lámpara calentadora ajustable resuelve el problema de raíz. La bombilla halógena derrite la capa superior de cera sin encender la mecha, liberando la fragancia limpia sin generar partículas de carbono en casa.",
+      "queryES": "lampara calentadora de velas altura ajustable",
+      "queryUS": "candle warmer lamp adjustable height timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-humo-negro-combustión-incompleta",
+      "heading": "La física del humo negro: qué ocurre en la punta de la mecha",
+      "level": 2,
+      "paragraphs": [
+        "La mecha no arde por sí sola: actúa como bomba capilar que sube cera fundida hacia la llama para vaporizarla y oxidarla con oxígeno.",
+        "Cuando la mecha es demasiado larga, absorbe más hidrocarburos líquidos de los que el oxígeno logra quemar. El excedente se descompone por pirólisis en carbono elemental —hollín— que escapa como humo negro y mancha paredes y cristal."
+      ],
+      "bullets": [
+        "Llama limpia: forma de lágrima estable de 2-3 cm sin parpadeo.",
+        "Llama humeante: punta alargada, oscilaciones continuas y bola de carbón en el extremo."
+      ]
+    },
+    {
+      "id": "regla-5-mm-y-cortamechas-profesional",
+      "heading": "La regla de los 5 mm y utilidad del cortamechas curvo",
+      "level": 2,
+      "paragraphs": [
+        "La longitud óptima de una mecha de algodón antes de encender es de 4 a 6 mm (5 mm como referencia). A esa medida, el caudal capilar iguala la entrada de oxígeno.",
+        "Conforme baja la cera en tarros hondos, una tijera normal no entra plana. El cortamechas curvo (wick trimmer) corta al ras a 5 mm en el fondo y recoge el trozo carbonizado en su pala."
+      ],
+      "bullets": [
+        "Corta siempre en frío tras al menos 2 horas apagada.",
+        "Retira cualquier 'champiñón' negro antes de acercar la llama.",
+        "En mechas de madera, recorta a 3-4 mm eliminando el borde quemado."
+      ],
+      "callout": {
+        "label": "Evita el Efecto Túnel",
+        "text": "Deja encendida la vela en su primer uso hasta que toda la superficie se derrita hasta el borde. Un túnel profundo priva de oxígeno lateral a la llama y dispara el hollín."
+      }
+    },
+    {
+      "id": "apagavelas-vs-soplar-y-sumergidor",
+      "heading": "Apagavelas (snuffer) y sumergidor frente a soplar la llama",
+      "level": 2,
+      "paragraphs": [
+        "Soplar una vela enfría la llama de golpe mientras la mecha sigue vaporizando cera, llenando la sala de humo gris acre y salpicando cera caliente.",
+        "Sustituye el soplado por accesorios diseñados para extinguir sin residuo olfativo:"
+      ],
+      "bullets": [
+        "Apagavelas de campana (snuffer): corta el oxígeno durante 3 segundos y retiene el vapor inicial dentro de la campana.",
+        "Sumergidor (wick dipper): empuja la mecha dentro de la cera líquida un segundo y la endereza; apaga con cero humo absoluto."
+      ]
+    },
+    {
+      "id": "corrientes-de-aire-y-duracion-maxima-por-ciclo",
+      "heading": "Corrientes de aire y límite máximo de horas seguidas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con 5 mm exactos, una corriente imperceptible de ventana o aire acondicionado inclina la llama, enfría un flanco y genera ráfagas de hollín.",
+        "Además, pasar de 4 horas seguidas sobrecalienta el tarro, vuelve la cera demasiado fluida y acelera la carbonización de la punta."
+      ],
+      "bullets": [
+        "Ciclo recomendado: mínimo 1,5-2 horas y máximo 3,5-4 horas por sesión.",
+        "Si un lado del vidrio se oscurece antes, gira el vaso 180° y aléjalo de rejillas o zonas de paso."
+      ]
+    },
+    {
+      "id": "como-limpiar-el-hollin-negro-de-un-tarro-ya-manchado",
+      "heading": "Cómo limpiar el hollín de un tarro ya manchado en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Si el borde superior ya tiene un cerco negro, no raspes el cristal ni uses estropajos.",
+        "Con la vela fría, pasa papel de cocina humedecido en alcohol isopropílico o agua tibia jabonosa bien escurrida sin mojar la mecha ni la cera."
+      ],
+      "bullets": [
+        "Seca el interior del cuello antes de volver a encender.",
+        "Cuando queden 10-12 mm de cera en el fondo, pásala a una lámpara calentadora para evitar rotura térmica del vaso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Rutina en 4 pasos para velas sin humo",
+    "paragraphs": [
+      "1) Recorta la mecha a 5 mm en frío antes de cada uso. 2) Coloca el vaso lejos de corrientes de aire. 3) Respeta sesiones de 2 a 4 horas. 4) Apaga siempre con apagavelas o sumergidor en lugar de soplar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es perjudicial el humo negro que sueltan las velas?",
+      "answer": "Contiene hollín (partículas finas de carbono de combustión incompleta). En exposiciones continuadas irrita las vías respiratorias y oscurece techos y cortinas, por lo que conviene eliminarlo recortando la mecha."
+    },
+    {
+      "question": "¿Por qué una vela de soja también echa humo negro?",
+      "answer": "Cualquier cera —soja, colza, abeja o parafina— produce humo negro si la mecha supera los 6-7 mm, recibe corrientes de aire o lleva un exceso de aceites aromáticos pesados."
+    },
+    {
+      "question": "¿Qué hago si corté demasiado la mecha y se ahoga?",
+      "answer": "Apaga la vela y, con la cera líquida todavía tibia, absorbe con una servilleta unos milímetros de cera alrededor de la mecha para devolverle altura y flujo de aire."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "yankee-candle-scenterpiece-wax-melts",
+    "air-wick-essential-mist"
+  ]
+}

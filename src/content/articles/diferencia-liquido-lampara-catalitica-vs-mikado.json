@@ -1,0 +1,208 @@
+{
+  "id": 234,
+  "slug": "diferencia-liquido-lampara-catalitica-vs-mikado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "¿Se Puede Usar Líquido de Mikado en una Lámpara Catalítica? Jamás",
+  "metaDescription": "Explicación química de por qué los aceites de mikado o difusor taponan e incendian un quemador catalítico diseñado solo para alcohol isopropílico específico.",
+  "primaryKeyword": "usar liquido mikado en lampara catalitica",
+  "secondaryKeywords": [
+    "liquido compatible lampe berger",
+    "que lleva liquido catalitico",
+    "estropear mecha catalitica"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"usar liquido mikado en lampara catalitica\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Neutro Air Pur",
+    "Maison Berger Quemador Air Pur 3C"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión catalítica a 200-500 °C con piedra de cerámica y platino",
+    "coverage": "20 - 45 m² en sesiones de 20-30 minutos",
+    "estimatedMonthlyCost": "8 - 15 €/$ en líquido catalítico compatible",
+    "petSafety": "Vigilar llama inicial de 2 min; ventilar si hay aves o gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1161,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No, jamás debes verter líquido de mikado, recambios eléctricos ni aceites esenciales con agua en una lámpara catalítica. El quemador cerámico de platino funciona exclusivamente con alcohol isopropílico anhidro específico para catálisis: los glicoles y aceites de mikado obstruyen los microporos de la piedra, envenenan el catalizador, desprenden humo negro y pueden provocar llamas altas o inutilizar el quemador en pocos minutos.",
+  "comparisonTable": {
+    "caption": "Composición química: líquido catalítico vs mikado vs difusor",
+    "headers": [
+      "Tipo de líquido",
+      "Base disolvente principal",
+      "Comportamiento a 400 °C",
+      "¿Apto para lámpara catalítica?"
+    ],
+    "rows": [
+      [
+        "Líquido catalítico oficial",
+        "Alcohol isopropílico (más de 90 %) + agua pura",
+        "Oxidación catalítica limpia sin hollín",
+        "Sí (uso exclusivo)"
+      ],
+      [
+        "Líquido de mikado",
+        "Éteres de glicol (DPM) o aceites portadores",
+        "Carboniza poros y genera humo negro",
+        "NO — destruye la piedra"
+      ],
+      [
+        "Aceite esencial o bruma",
+        "Terpenos puros o agua + tensioactivos",
+        "Residuos gomosos y llama irregular",
+        "NO — riesgo de incendio"
+      ],
+      [
+        "Alcohol farmacia 96°",
+        "Etanol con agua y desnaturalizantes",
+        "Envenena el platino y chisporrotea",
+        "NO — inestable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Neutro Air Pur",
+      "badge": "Mantenimiento Imprescindible",
+      "bestFor": "Limpiar la piedra catalítica o purificar el aire sin perfume",
+      "technology": "Alcohol isopropílico purificado para catálisis sin fragancia",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "13 - 18 €/$",
+      "keySpecs": [
+        "Fórmula sin perfume ni colorantes",
+        "Limpia residuos ligeros del quemador",
+        "Sirve para diluir fragancias intensas"
+      ],
+      "pros": [
+        "Rescata piedras ligeramente saturadas sin cambiar mecha",
+        "Elimina olores de cocina o tabaco sin añadir perfume",
+        "Permite alternar entre aromas sin mezclar notas"
+      ],
+      "cons": [
+        "No repara piedras quemadas con aceite de mikado grueso",
+        "Se evapora rápido si el tapón queda mal cerrado"
+      ],
+      "analysis": "El líquido Neutro Air Pur de Maison Berger es la herramienta básica para alargar la vida de cualquier lámpara catalítica. Al contener únicamente alcohol isopropílico formulado para catálisis sin carga aromática ni colorantes, atraviesa la mecha de algodón limpiando la corona cerámica mientras oxida moléculas de mal olor en la sala. Resulta muy práctico para cambiar de perfume sin arrastrar notas anteriores, rebajar fragancias demasiado intensas al 50 % y realizar un ciclo preventivo de limpieza cada cuatro o cinco rellenados.",
+      "queryES": "maison berger liquido neutro 1 litro",
+      "queryUS": "maison berger neutral pure air refill"
+    },
+    {
+      "name": "Maison Berger Quemador Air Pur 3C",
+      "badge": "Repuesto Oficial Certificado",
+      "bestFor": "Sustituir un quemador obstruido o dañado por líquido erróneo",
+      "technology": "Cerámica microporosa con catalizador de platino + mecha trenzada",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "14 - 20 €/$",
+      "keySpecs": [
+        "Compatible con todas las lámparas Maison Berger",
+        "Anillo catalítico de platino calibrado",
+        "Vida útil aproximada de 200 encendidos"
+      ],
+      "pros": [
+        "Recupera al 100 % la temperatura catalítica original",
+        "Evita desechar el frasco decorativo de cristal",
+        "Mantiene estable la llama inicial de 2 minutos"
+      ],
+      "cons": [
+        "Coste parecido al de una botella pequeña de perfume",
+        "Exige empapar la mecha al menos 20 minutos antes de prender"
+      ],
+      "analysis": "Cuando una piedra catalítica recibe líquido de mikado o aceite esencial por accidente, suele cristalizarse y quedar sellada por depósitos de hollín interno. Intentar lavarla con agua del grifo o jabón empeora la fractura térmica de la cerámica. Sustituir el conjunto completo mediante el quemador oficial Air Pur 3C devuelve al instante la oxidación limpia y estable sin humo ni olores rancios, devolviendo su capacidad purificadora original a la lámpara.",
+      "queryES": "maison berger quemador mecha repuesto air pur 3c",
+      "queryUS": "maison berger replacement wick burner 3c"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-combustion-catalitica",
+      "heading": "Por qué una lámpara catalítica no es un quemador de aceite normal",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un pebetero de vela o un difusor de varillas, la lámpara catalítica funciona mediante oxidación catalítica sin llama. Al encender la piedra durante dos minutos, su corona periférica alcanza entre 450 y 500 °C; al soplar la llama, el platino incrustado en la cerámica mantiene la reacción sin fuego visible.",
+        "Ese calor aspira el alcohol isopropílico por la mecha de algodón, descompone las moléculas de mal olor en el borde exterior caliente y difunde la fragancia por la cavidad central templada a unos 200 °C sin quemar el perfume."
+      ],
+      "bullets": [
+        "Borde exterior (unos 500 °C): zona de destrucción molecular de olores.",
+        "Centro de la piedra (unos 200 °C): zona de evaporación aromática limpia."
+      ]
+    },
+    {
+      "id": "que-pasa-si-echas-liquido-mikado",
+      "heading": "Qué ocurre exactamente si pones líquido de mikado dentro",
+      "level": 2,
+      "paragraphs": [
+        "Los recambios de mikado están formulados para evaporarse lentamente a 20-25 °C usando dipropilenglicol, éteres pesados o aceites portadores con puntos de ebullición altos (180 a 250 °C) y elevada viscosidad. Cuando la mecha intenta subir esos líquidos hacia una piedra a 450 °C, el sistema falla de inmediato.",
+        "En lugar de oxidarse limpiamente, los glicoles y aceites se pirólisan dentro de los microcanales de la cerámica formando hollín sólido que sella el platino. El resultado es humo negro denso, olor acre a quemado y llamas inestables o altas difíciles de controlar si el disolvente hierve en el cuello."
+      ],
+      "callout": {
+        "label": "Advertencia de Seguridad",
+        "text": "Nunca rellenes una Lampe Berger con líquido de mikado, ambientador eléctrico o aceites esenciales: arruinarás la piedra catalítica y asumes riesgo real de llamarada."
+      }
+    },
+    {
+      "id": "por-que-tampoco-sirve-alcohol-farmacia",
+      "heading": "Por qué el alcohol de farmacia 96° tampoco es buen sustituto",
+      "level": 2,
+      "paragraphs": [
+        "Fabricar líquido casero mezclando alcohol de botiquín con gotas de aceite esencial termina estropeando el quemador en pocos usos. El alcohol sanitario es etanol (no isopropanol), lleva entre un 4 % y un 30 % de agua y añade desnaturalizantes amargos como cloruro de benzalconio o ftalato de dietilo.",
+        "Esos aditivos envenenan progresivamente el catalizador de platino, hacen chisporrotear la llama inicial y, combinados con resinas y ceras de aceites esenciales, taponan la porosidad de la piedra."
+      ]
+    },
+    {
+      "id": "rescate-si-ya-echaste-liquido-equivocado",
+      "heading": "Cómo actuar si ya pusiste líquido de mikado por accidente",
+      "level": 2,
+      "paragraphs": [
+        "Si todavía no has prendido la piedra, vacía el frasco de inmediato, enjuaga el cristal con un poco de alcohol isopropílico limpio (nunca uses jabón) y deja secar el cuello por completo. Si ya llegaste a encenderla y salió humo negro o dejó de calentar tras apagar la llama, sigue estos pasos:"
+      ],
+      "bullets": [
+        "Paso 1: Retira el quemador, vacía la lámpara y limpia el vidrio con isopropanol limpio.",
+        "Paso 2: Sumerge la piedra 2 horas en Maison Berger Neutro Air Pur y deja secar 24 horas al aire.",
+        "Paso 3: Rellena con Neutro Air Pur, espera 20 minutos y haz un encendido de prueba de 2 minutos. Si falla o humea, sustituye el quemador."
+      ]
+    },
+    {
+      "id": "marcas-liquidos-compatibles-seguros",
+      "heading": "Qué líquidos sí son 100% compatibles con lámparas catalíticas",
+      "level": 2,
+      "paragraphs": [
+        "Puedes intercambiar sin problema recambios formulados específicamente para catálisis de Maison Berger Paris, Ashleigh & Burwood London, Boles d'olor (solo su gama para lámpara catalítica, nunca esencias hidrosolubles de brumizador) o Cristalinas línea catalítica. Revisa siempre que figure explícitamente 'lámpara catalítica' en el envase."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar líquido de ambientador eléctrico o brumizador en mi lámpara catalítica?",
+      "answer": "No. Contienen disolventes pesados, agua o tensioactivos diseñados para difusión tibia o fría. En una piedra catalítica a 450 °C carbonizan los microporos, generan humo negro e inutilizan la mecha."
+    },
+    {
+      "question": "¿Sirve el líquido catalítico dentro de un mikado de varillas?",
+      "answer": "No estropea el frasco de vidrio, pero al superar el 90 % de isopropanol se evaporará en pocos días desprendiendo olor fuerte a alcohol y aumentando el riesgo inflamable cerca de fuentes de calor."
+    },
+    {
+      "question": "¿Cómo limpio la piedra si empieza a oler a quemado?",
+      "answer": "Vacía el perfume turbio, rellena un tercio del frasco con líquido Neutro Air Pur y enciéndela durante 20-30 minutos con la corona protectora puesta para ayudar a disolver residuos ligeros de los poros."
+    },
+    {
+      "question": "¿Cada cuánto hay que cambiar el quemador y la mecha?",
+      "answer": "Con líquidos catalíticos adecuados y limpiezas periódicas con Neutro, un quemador dura unos 200 encendidos o cerca de un año. Toca cambiarlo cuando tarde en prender, huela rancio o se apague nada más soplar."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "como-reutilizar-tarros-de-velas-yankee-y-voluspa",
+    "air-wick-essential-mist"
+  ]
+}

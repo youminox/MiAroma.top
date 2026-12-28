@@ -1,0 +1,215 @@
+{
+  "id": 64,
+  "slug": "agua-destilada-o-del-grifo-en-difusor-ultrasonico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "¿Agua Destilada, Filtrada o del Grifo en un Difusor Ultrasónico?",
+  "metaDescription": "Qué pasa con la cal en zonas de agua dura, por qué el agua 100% bidestilada puede confundir sensores de nivel y cuál es el punto óptimo.",
+  "primaryKeyword": "agua destilada o grifo en difusor",
+  "secondaryKeywords": [
+    "que agua usar en difusor aromas",
+    "polvo blanco difusor cal",
+    "sensor agua destilada difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"agua destilada o grifo en difusor\" en español.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 500 Smart",
+    "Levoit Dual 200S"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor piezoeléctrico ultrasónico (2.4 MHz)",
+    "coverage": "15 - 40 m²",
+    "estimatedMonthlyCost": "1 - 3 €/$ en agua filtrada o destilada",
+    "petSafety": "Menor aerosol mineral para bebés y mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto óptimo para casi todos los difusores ultrasónicos es usar agua filtrada (de jarra tipo Brita u ósmosis inversa) o agua mineral de mineralización muy débil (menos de 50 mg/l). El agua del grifo dura incrusta cal en el disco piezoeléctrico y deja polvo blanco sobre los muebles, mientras que el agua 100 % bidestilada carece de iones conductores y puede hacer fallar los sensores de nivel por conductividad.",
+  "comparisonTable": {
+    "caption": "Impacto de cada tipo de agua en el difusor ultrasónico",
+    "headers": [
+      "Tipo de agua",
+      "Minerales (TDS)",
+      "Polvo blanco y cal",
+      "Sensores de nivel"
+    ],
+    "rows": [
+      [
+        "Grifo blanda (menos de 100 ppm)",
+        "40 - 100 mg/l",
+        "Mínimo; limpieza quincenal",
+        "100 % compatible"
+      ],
+      [
+        "Grifo dura (más de 250 ppm)",
+        "250 - 500+ mg/l",
+        "Polvo blanco y sarro rápido",
+        "Se incrusta con el uso"
+      ],
+      [
+        "Filtrada / Ósmosis / Débil",
+        "15 - 60 mg/l",
+        "Casi nulo",
+        "Compatible con todos (óptimo)"
+      ],
+      [
+        "Destilada 100 %",
+        "Inferior a 5 mg/l",
+        "Cero cal ni polvo blanco",
+        "Falla en sensores por conductividad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec PureAroma 500 Smart",
+      "badge": "Fácil Descalcificación",
+      "bestFor": "Zonas de agua media-dura que buscan cubeta accesible",
+      "technology": "Ultrasónico 2.4 MHz con control app",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Depósito abierto de 500 ml",
+        "Temporizador hasta 12 horas",
+        "Acceso directo al disco"
+      ],
+      "pros": [
+        "Boca ancha para limpiar el transductor en segundos",
+        "Buena tolerancia con agua filtrada o mineral débil"
+      ],
+      "cons": [
+        "Exige secar bordes plásticos tras rellenar",
+        "Pitido de botón perceptible de noche"
+      ],
+      "analysis": "En ciudades calcáreas, una cubeta cómoda marca la diferencia. El Cecotec PureAroma 500 Smart ofrece un depósito amplio de 500 ml sin recovecos donde se acumule sarro, permitiendo limpiar el disco piezoeléctrico en segundos. Trabaja con total estabilidad usando agua de jarra filtrante o mineralización muy débil.",
+      "queryES": "cecotec purearoma 500 smart difusor",
+      "queryUS": "cecotec purearoma 500 smart diffuser"
+    },
+    {
+      "name": "Levoit Dual 200S",
+      "badge": "Apto para Agua Destilada",
+      "bestFor": "Dormitorios que requieren cero polvo blanco con alto caudal",
+      "technology": "Humidificador ultrasónico + bandeja aromática",
+      "coverageArea": "10 - 27 m²",
+      "priceRange": "50 - 65 €/$",
+      "keySpecs": [
+        "Depósito de 3 litros",
+        "Flotador mecánico en base",
+        "Ruido hasta 28 dB y app VeSync"
+      ],
+      "pros": [
+        "Al usar flotador físico acepta agua 100 % destilada sin errores",
+        "Sin polvo blanco usando ósmosis o destilada"
+      ],
+      "cons": [
+        "Con agua dura su alto caudal (220 ml/h) ensucia muebles rápido",
+        "Ocupa más espacio en mesilla"
+      ],
+      "analysis": "Un humidificador difusor de alto caudal como el Levoit Dual 200S atomiza hasta 220 ml/h, por lo que usar agua dura llenaría la habitación de polvillo calcáreo. Gracias a su flotador magnético mecánico en lugar de pines conductivos, admite agua 100 % destilada o de ósmosis sin cortes falsos.",
+      "queryES": "levoit dual 200s humidificador difusor",
+      "queryUS": "levoit dual 200s smart humidifier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-ocurre-transductor-con-cal",
+      "heading": "Qué ocurre en el transductor (2.4 MHz) cuando el agua tiene cal",
+      "level": 2,
+      "paragraphs": [
+        "Un disco cerámico piezoeléctrico vibra 2,4 millones de veces por segundo (2.4 MHz) para romper el agua en microgotas frías sin calentar el aceite esencial.",
+        "Con agua dura rica en calcio y magnesio, los minerales precipitan en forma de costra sobre la cerámica, reducen la altura de la niebla, recalientan el transductor y acortan su vida útil."
+      ],
+      "bullets": [
+        "Primer aviso técnico: la columna de bruma pierde fuerza a las dos semanas o aparece un silbido agudo irregular.",
+        "Desgaste prematuro: la incrustación calcárea añade peso sobre el disco y dispara el consumo eléctrico del oscilador."
+      ]
+    },
+    {
+      "id": "mito-agua-bidestilada-sensores",
+      "heading": "Por qué el agua 100 % bidestilada confunde sensores de nivel",
+      "level": 2,
+      "paragraphs": [
+        "Muchos difusores económicos detectan el agua midiendo una microcorriente eléctrica entre dos contactos metálicos en la cubeta.",
+        "El agua bidestilada o desionizada pura carece de iones (por debajo de 2 µS/cm) y actúa como aislante: el sensor interpreta depósito vacío y apaga el equipo a los pocos segundos."
+      ],
+      "callout": {
+        "label": "Solución Rápida",
+        "text": "Si tu difusor se apaga con agua destilada pura, mezcla 80 % destilada con 20 % del grifo o usa agua mineral muy débil para aportar conductividad mínima."
+      }
+    },
+    {
+      "id": "polvo-blanco-muebles-salud",
+      "heading": "Polvo blanco en los muebles y calidad del aire respirable",
+      "level": 2,
+      "paragraphs": [
+        "Los minerales que no quedan adheridos al disco viajan en la bruma y, al evaporarse el agua en el aire, caen como polvo blanco fino sobre televisores y mesas oscuras.",
+        "Respirar aerosol mineral elevado de forma continua resulta poco recomendable en habitaciones con bebés, personas asmáticas o mascotas sensibles."
+      ],
+      "bullets": [
+        "Con agua filtrada o de ósmosis doméstica reduces en más de un 90 % las partículas sólidas en suspensión."
+      ]
+    },
+    {
+      "id": "agua-segun-tu-ciudad-espana-latam",
+      "heading": "Qué agua elegir según tu ciudad en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En zonas de agua blanda (por debajo de 100 ppm) como Madrid capital, Galicia o partes de Bogotá y Santiago sur, el grifo sirve alternando limpiezas quincenales.",
+        "En el arco mediterráneo español (Valencia, Alicante, Murcia, Barcelona, Baleares), Ciudad de México, Monterrey o Lima (más de 250 ppm), conviene usar agua filtrada, de ósmosis o embotellada débil."
+      ],
+      "bullets": [
+        "Evita agua caliente del grifo y agua de drenaje de aire acondicionado o secadora."
+      ]
+    },
+    {
+      "id": "descalcificacion-segura-disco",
+      "heading": "Protocolo seguro para quitar la cal del disco ultrasónico",
+      "level": 2,
+      "paragraphs": [
+        "Nunca raspes la cerámica con cuchillos ni estropajos porque cualquier arañazo altera la frecuencia de 2.4 MHz. Desenchufa, cubre el fondo 10-15 minutos con agua y vinagre blanco al 50 % (o ácido cítrico suave), pasa un bastoncillo y aclara sin mojar la salida de aire.",
+        "Realiza este mantenimiento cada siete o diez días si usas agua del grifo media, o una vez al mes si trabajas siempre con agua filtrada o de mineralización débil."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas diarias con el agua del difusor",
+    "paragraphs": [
+      "Renueva el agua en cada sesión para evitar biopelícula bacteriana y guarda una garrafa de agua de mineralización débil si vives en costa o zona calcárea: mantendrás el disco limpio durante años gastando menos de 2 €/$ al mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el agua de la secadora o del aire acondicionado?",
+      "answer": "No se recomienda: aunque carece de cal, el agua de secadoras arrastra pelusas y tensioactivos de detergente, y la del aire acondicionado suele contener esporas de moho, bacterias y trazas metálicas."
+    },
+    {
+      "question": "¿Ayuda hervir el agua del grifo antes de usarla?",
+      "answer": "Solo reduce parte de la dureza temporal (bicarbonatos) al precipitar en el cazo, pero concentra sales permanentes. Sigue siendo preferible usar agua filtrada o de mineralización débil."
+    },
+    {
+      "question": "¿Qué agua embotellada conviene comprar?",
+      "answer": "Elige etiquetas de 'mineralización muy débil' con residuo seco inferior a 50 mg/l. Las aguas minerales fuertes generan el mismo sarro que un grifo duro."
+    },
+    {
+      "question": "¿Cómo saber si mi difusor acepta agua 100 % destilada?",
+      "answer": "Mira el fondo de la cubeta: si ves un flotador móvil plástico, acepta destilada pura; si solo ves pines metálicos fijos, usa agua filtrada o mezcla 80/20."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "como-limpiar-difusor-ultrasonico-paso-a-paso",
+    "air-wick-essential-mist"
+  ]
+}

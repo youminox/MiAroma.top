@@ -1,0 +1,225 @@
+{
+  "id": 276,
+  "slug": "incienso-y-velas-parafina-vs-difusores-calidad-aire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Incienso y Parafina vs Difusores en Frío: Impacto en el Aire Interior",
+  "metaDescription": "Comparativa real de partículas PM2.5, hollín y ventilación entre quemar incienso/velas económicas frente a difusión en frío y cera de soja.",
+  "primaryKeyword": "incienso vs difusor calidad aire interior",
+  "secondaryKeywords": [
+    "humo incienso salud casa",
+    "calidad aire ambientadores",
+    "alternativa sana al incienso"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"incienso vs difusor calidad aire interior\" en español.",
+  "amazonBrandsModels": [
+    "Puressentiel I'conic",
+    "Candle Warmer Lamp Altura Ajustable"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío y calentamiento sin llama",
+    "coverage": "15 - 50 m²",
+    "estimatedMonthlyCost": "4 - 10 €/$ en aceites esenciales o velas vegetales",
+    "petSafety": "Cero humo y hollín; ventilar si hay gatos o aves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1148,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Quemar incienso o velas baratas de parafina dispara las partículas finas PM2.5, el monóxido de carbono y el hollín en viviendas sin ventilación cruzada. Frente a la combustión, los difusores en frío (nebulizadores Venturi y ultrasónicos) y las lámparas calentadoras para velas de cera de soja dispersan aroma sin humo ni oxidación térmica, manteniendo la calidad del aire interior estable.",
+  "comparisonTable": {
+    "caption": "Impacto en la calidad del aire interior según el método de aromatización",
+    "headers": [
+      "Sistema aromático",
+      "Partículas PM2.5",
+      "Hollín y gases (CO/PAH)",
+      "Ventilación requerida",
+      "Aroma / fidelidad"
+    ],
+    "rows": [
+      [
+        "Incienso tradicional",
+        "Muy altas (300-1,000+ µg/m³)",
+        "Humo denso, CO y benceno",
+        "Ventilación cruzada 20-30 min",
+        "Acre con nota ahumada"
+      ],
+      [
+        "Vela económica parafina",
+        "Moderadas-altas en corrientes",
+        "Hollín negro y tolueno",
+        "Ventilar y recortar mecha",
+        "Medio; fragancia sintética"
+      ],
+      [
+        "Vela soja + lámpara térmica",
+        "Nulas (sin combustión)",
+        "Cero hollín ni CO",
+        "Renovación diaria normal",
+        "Alto y limpio"
+      ],
+      [
+        "Difusor ultrasónico 2.4 MHz",
+        "Bajas (usar agua filtrada)",
+        "Cero humo ni combustión",
+        "Estándar",
+        "Fresco y ligero"
+      ],
+      [
+        "Nebulizador en frío Venturi",
+        "Cero combustión (1-5 µm)",
+        "Cero hollín y cero calor",
+        "Ciclos 15 min ON / 30 OFF",
+        "Máxima pureza AEQT"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Alternativa Sin Humo",
+      "bestFor": "Salones y dormitorios de 20-50 m² sin combustión ni humedad",
+      "technology": "Nebulización en frío por aire comprimido (efecto Venturi)",
+      "coverageArea": "20 - 50 m²",
+      "priceRange": "45 - 65 €/$",
+      "keySpecs": [
+        "Cámara de vidrio soplado y madera de haya",
+        "Sin agua ni calor añadido",
+        "Temporizador automático 1 hora"
+      ],
+      "pros": [
+        "Sustituye al incienso con cero PM2.5 ni hollín en paredes",
+        "Preserva intactos los terpenos de resinas como boswellia o sándalo",
+        "No aporta humedad ni polvo blanco mineral"
+      ],
+      "cons": [
+        "Zumbido leve de bomba (~32-35 dB en silencio)",
+        "Requiere limpieza periódica con alcohol isopropílico"
+      ],
+      "analysis": "Si usabas varillas de incienso por sus notas resinosas de sándalo, palo santo o boswellia, el Puressentiel I'conic ofrece la transición más fiel sin quemar biomasa. Su bomba proyecta aceite esencial puro por efecto Venturi en microgotas de 1 a 5 micras, evitando la degradación térmica de los ésteres aromáticos. Al carecer de llama y agua, elimina por completo el humo visible, el alquitrán sobre cortinas y las partículas sólidas de combustión.",
+      "queryES": "puressentiel iconic difusor nebulizador",
+      "queryUS": "glass nebulizing essential oil diffuser wood base"
+    },
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Para Amantes de Velas",
+      "bestFor": "Velas de cera de soja o abeja sin llama ni humo negro",
+      "technology": "Calentamiento superior halógeno regulable",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "28 - 45 €/$",
+      "keySpecs": [
+        "Bombilla halógena GU10 con regulador dimmer",
+        "Mástil ajustable a distintos tarros",
+        "Temporizador de 2, 4 y 8 horas"
+      ],
+      "pros": [
+        "Elimina el hollín negro en techos al no quemar mecha",
+        "Duplica la duración de cada vela aromática",
+        "Intensidad regulable mediante luz y altura"
+      ],
+      "cons": [
+        "Debes retirar la capa superior de cera agotada cada 3-4 usos",
+        "Bombilla caliente al tacto y cable de corriente"
+      ],
+      "analysis": "Una lámpara calentadora resuelve el dilema de quienes disfrutan los tarros aromáticos pero rechazan el humo del pabilo. El calor halógeno superior funde la cera de soja entre 48 y 55 °C sin carbonizar algodón ni parafina, eliminando el olor a quemado, el benceno y el hollín negro mientras prolonga el rendimiento de cada vela.",
+      "queryES": "lampara calentadora velas altura ajustable",
+      "queryUS": "candle warmer lamp adjustable height timer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-combustion-incienso-pm25",
+      "heading": "Qué ocurre en tus pulmones al quemar una varilla de incienso",
+      "level": 2,
+      "paragraphs": [
+        "Una varilla de incienso combina polvo de madera, resinas, fragancias y nitrato potásico para sostener la brasa sin llama. Esa combustión incompleta entre 400 y 700 °C genera humo cargado de partículas PM2.5, capaces de alcanzar los alvéolos pulmonares.",
+        "Mediciones en estancias cerradas de 20 m² muestran que quemar una sola varilla durante 30 minutos eleva las PM2.5 entre 300 y 1,000 µg/m³, superando veinte veces el límite diario de 15 µg/m³ fijado por la OMS, además de emitir monóxido de carbono, formaldehído e hidrocarburos aromáticos policíclicos."
+      ],
+      "bullets": [
+        "Los conos de flujo invertido y varillas económicas multiplican el hollín frente a resinas puras.",
+        "En hogares con asma, bebés o mascotas sensibles, el humo actúa como irritante respiratorio crónico."
+      ]
+    },
+    {
+      "id": "velas-parafina-vs-soja-mecha",
+      "heading": "Velas de parafina económica frente a cera de soja y mechas sin tratar",
+      "level": 2,
+      "paragraphs": [
+        "La parafina comercial deriva del petróleo mediante alcanos pesados. Las velas económicas combinadas con fragancias sintéticas y mechas largas liberan hollín carbonoso que mancha techos y emite trazas de tolueno.",
+        "Las ceras vegetales de soja o abeja arden a menor temperatura y con mayor limpieza, aunque toda llama abierta sigue generando partículas ultrafinas cuando hay corrientes de aire que hacen parpadear el pabilo."
+      ],
+      "callout": {
+        "label": "Dato de Mantenimiento",
+        "text": "Si enciendes velas puntualmente, recorta la mecha a 5 mm antes de cada uso y apágala con apagavelas de campana en lugar de soplar."
+      }
+    },
+    {
+      "id": "difusion-en-frio-sin-combustion",
+      "heading": "Por qué la difusión en frío protege la calidad del aire interior",
+      "level": 2,
+      "paragraphs": [
+        "Los difusores eléctricos modernos eliminan por completo la oxidación térmica. Un equipo ultrasónico hace vibrar un disco piezoeléctrico a 2.4 MHz para atomizar agua y aceite en bruma fría, mientras que un nebulizador puro proyecta el aceite por efecto Venturi usando aire filtrado.",
+        "Sin llama ni brasa, el monóxido de carbono y el hollín quedan en cero. Basta emplear agua filtrada en los ultrasónicos para evitar polvo blanco calcáreo y dosificar aceites esenciales quimiotipados (AEQT) conforme a las pautas IFRA."
+      ],
+      "bullets": [
+        "El exceso de terpenos en estancias selladas reacciona con el ozono ambiental; ventilar diez minutos diarios lo previene.",
+        "Puedes disfrutar incienso real (Boswellia carterii), cedro o sándalo sin quemar madera ni aglutinantes."
+      ]
+    },
+    {
+      "id": "como-recrear-aroma-incienso-sin-humo",
+      "heading": "Cómo reproducir el aroma ritual de incienso y madera sin humo",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr esa calidez resinosa meditativa sin combustión, mezcla en tu difusor aceites esenciales de olíbano (incienso sacro), cedro del Atlas, vetiver y una gota de bergamota. Si echas de menos el ritual luminoso, acompáñalo de una lámpara calentadora sobre cera de soja libre de ftalatos."
+      ]
+    },
+    {
+      "id": "ventilacion-sensores-calidad-aire",
+      "heading": "Protocolo de ventilación y control con sensores PM2.5",
+      "level": 2,
+      "paragraphs": [
+        "Si quemas incienso o palo santo de forma ocasional, hazlo junto a una ventana abierta y mantén ventilación cruzada 20 minutos tras apagar la brasa. Para el uso diario en salones y despachos, prioriza ciclos intermitentes de difusión en frío (15 minutos activos y 30 en pausa) para perfumar sin comprometer el aire."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para perfumar sin deteriorar el aire interior",
+    "paragraphs": [
+      "Sustituye el incienso diario por un nebulizador en frío con aceite esencial de boswellia y cedro para mantener las PM2.5 en valores basales. Si prefieres formato vela, elige cera de soja bajo lámpara calentadora y ventila diez minutos cada día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El incienso natural japonés o tibetano sin bambú también contamina el aire?",
+      "answer": "Sí. Aunque emite menos humo que las varillas baratas con bambú y resinas sintéticas, sigue siendo combustión vegetal que libera partículas PM2.5 y monóxido de carbono, exigiendo ventilación activa."
+    },
+    {
+      "question": "¿Los difusores de aceites esenciales emiten compuestos orgánicos volátiles?",
+      "answer": "Los terpenos aromáticos naturales son volátiles por definición, pero en sesiones moderadas de 15 a 30 minutos no generan hollín ni gases tóxicos. No excedas de 5 a 10 gotas por carga y renueva el aire a diario."
+    },
+    {
+      "question": "¿Es más sana una vela de cera de soja que una de parafina?",
+      "answer": "La cera 100 % soja con mecha de algodón sin metal produce menos hollín y evita derivados petroquímicos. Usarla bajo lámpara calentadora elimina además las emisiones propias de la llama."
+    },
+    {
+      "question": "¿Puedo usar esencia líquida de quemador en un difusor ultrasónico?",
+      "answer": "No. Las esencias densas con base oleosa o dipropilenglicol pensadas para quemadores de vela obstruyen el disco de 2.4 MHz y los inyectores de vidrio. Emplea solo aceites esenciales puros o esencias hidrosolubles."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "como-aromatizar-recibidor-primera-impresion-hogar",
+    "air-wick-essential-mist"
+  ]
+}

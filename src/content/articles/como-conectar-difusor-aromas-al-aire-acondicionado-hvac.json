@@ -1,0 +1,218 @@
+{
+  "id": 62,
+  "slug": "como-conectar-difusor-aromas-al-aire-acondicionado-hvac",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Cómo Conectar un Difusor Comercial a los Conductos de Aire (HVAC)",
+  "metaDescription": "Guía técnica de instalación en conductos: ubicación exacta tras el ventilador, diámetro de tubo PTFE, válvula antirretorno y sincronización.",
+  "primaryKeyword": "conectar difusor aromas aire acondicionado hvac",
+  "secondaryKeywords": [
+    "instalar aromatizador en conductos",
+    "difusor aire central casa",
+    "tubo conexion hvac aroma"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"conectar difusor aromas aire acondicionado hvac\" en español.",
+  "amazonBrandsModels": [
+    "JCloud HVAC Commercial",
+    "Scentiment Pro HVAC"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío por efecto Venturi (conexión HVAC)",
+    "coverage": "150 - 500 m² según caudal del climatizador",
+    "estimatedMonthlyCost": "28 - 55 €/mes en aceite puro (ciclos intermitentes)",
+    "petSafety": "Usar fragancias certificadas IFRA y ventilar estancias con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1179,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un difusor de aromas al aire acondicionado central (HVAC), instala la boquilla en el plenum o conducto principal de impulsión, siempre aguas abajo del ventilador y de la batería de frío. Usa un tubo rígido PTFE de 6 u 8 mm inferior a 1,5 metros, monta el equipo debajo del punto de entrada con válvula antirretorno y sincroniza los ciclos únicamente con la marcha del ventilador.",
+  "comparisonTable": {
+    "caption": "Criterios técnicos según el punto de conexión en el circuito HVAC",
+    "headers": [
+      "Zona del circuito HVAC",
+      "Viabilidad",
+      "Tubo recomendado",
+      "Comportamiento del flujo",
+      "Cobertura útil"
+    ],
+    "rows": [
+      [
+        "Plenum de impulsión (tras turbina)",
+        "Óptima",
+        "PTFE / PU 6 u 8 mm ext.",
+        "Mezcla turbulenta homogénea sin condensación en serpentín",
+        "150 - 500 m²"
+      ],
+      [
+        "Conducto troncal de suministro",
+        "Recomendada",
+        "PTFE 6 mm ext. (< 1,5 m)",
+        "Reparto estable antes de las derivaciones principales",
+        "100 - 300 m²"
+      ],
+      [
+        "Conducto de retorno (antes de filtros)",
+        "No apta",
+        "No aplica",
+        "Filtros MERV/HEPA y evaporador retienen > 60 % del aroma",
+        "Muy baja"
+      ],
+      [
+        "Difusión libre en sala",
+        "Solo apoyo",
+        "Boquilla superior directa",
+        "Útil cuando el climatizador opera pocas horas diarias",
+        "60 - 150 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Estándar para Conductos",
+      "bestFor": "Viviendas con aire por conductos, clínicas y oficinas de 150 a 350 m²",
+      "technology": "Aire frío (efecto Venturi) con kit HVAC",
+      "coverageArea": "150 - 350 m²",
+      "priceRange": "140 - 190 €/$",
+      "keySpecs": [
+        "Depósito de 500 ml",
+        "Puerto rápido para tubo 6/8 mm",
+        "Programación Bluetooth",
+        "Ruido aprox. 38 dB"
+      ],
+      "pros": [
+        "Incluye racor pasamuros y manguera rígida",
+        "Niebla seca de 1 a 3 micras sin agua",
+        "Ciclos ajustables desde 5 segundos"
+      ],
+      "cons": [
+        "Bomba audible dentro de dormitorios",
+        "Solo admite aceites puros anhidros"
+      ],
+      "analysis": "El JCloud HVAC Commercial integra una bomba de presión constante y un cabezal Venturi metálico diseñado para acoplarse directamente al plenum de impulsión. Atomiza partículas secas de alrededor de 2 micras que permanecen en suspensión a lo largo de 15 a 20 metros de conducto sin humedecer la chapa ni el aislamiento. Su programación horaria permite regular el consumo entre 0,4 y 1,8 ml/h según el volumen climatizado.",
+      "queryES": "JCloud difusor aromas comercial HVAC conductos",
+      "queryUS": "JCloud HVAC commercial scent diffuser machine"
+    },
+    {
+      "name": "Scentiment Pro HVAC",
+      "badge": "Control Inteligente",
+      "bestFor": "Locales comerciales, hoteles y viviendas amplias de hasta 450 m²",
+      "technology": "Nebulización en frío sin agua con adaptador HVAC",
+      "coverageArea": "200 - 450 m²",
+      "priceRange": "190 - 260 €/$",
+      "keySpecs": [
+        "Botella estanca de 500 ml",
+        "App Wi-Fi multiprograma",
+        "Boquilla para plenum",
+        "Consumo < 12 W"
+      ],
+      "pros": [
+        "Ajuste remoto de intensidad desde el móvil",
+        "Presión estable frente a conductos presurizados",
+        "Chasis apto para fijación mural"
+      ],
+      "cons": [
+        "Coste superior a equipos domésticos",
+        "Requiere recambios de baja viscosidad"
+      ],
+      "analysis": "Diseñado para montarse junto a la unidad interior en un falso techo registrable o cuarto técnico, el Scentiment Pro HVAC facilita coordinar cada franja de difusión con el calendario real del termostato mediante Wi-Fi. Su compresor sostiene un caudal estable frente a la presión estática positiva del conducto, evitando retrocesos y garantizando un fondo olfativo constante con pulsos breves.",
+      "queryES": "Scentiment Pro difusor HVAC aire acondicionado",
+      "queryUS": "Scentiment Pro HVAC scent diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ubicacion-exacta-conducto-impulsion",
+      "heading": "Dónde perforar el conducto: plenum de impulsión frente a retorno",
+      "level": 2,
+      "paragraphs": [
+        "Inyectar fragancia en el retorno de aire o antes de la unidad evaporadora provoca pérdidas inmediatas. Las microgotas chocan contra los filtros MERV o HEPA y condensan sobre las aletas húmedas del serpentín de frío, acabando en la bandeja de desagüe antes de llegar a las estancias.",
+        "El punto idóneo se sitúa aguas abajo del ventilador y de la batería térmica: en el plenum de impulsión o en el primer tramo recto del conducto principal, entre 30 y 60 cm después de la turbina. Ahí la turbulencia del aire mezcla la niebla seca de manera uniforme hacia todas las rejillas."
+      ],
+      "bullets": [
+        "Evita perforar justo antes de un codo de 90 grados o de una derivación cerrada.",
+        "Verifica que no pasen cables, sondas ni líneas frigoríficas detrás de la pared del conducto.",
+        "En sistemas con recuperador de calor, conecta la boquilla únicamente en el conducto de aire nuevo impulsado."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En conductos de fibra revestida de aluminio, sella el pasamuros con cinta de aluminio HVAC y silicona neutra para evitar fugas de presión."
+      }
+    },
+    {
+      "id": "diametro-tubo-ptfe-angulo-boquilla",
+      "heading": "Diámetro del tubo PTFE, recorrido y orientación de la boquilla",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor para aire central atomiza aceite puro en gotas de 1 a 3 micras por efecto Venturi, sin agua ni transductor piezoeléctrico de 2,4 MHz. Las mangueras blandas de PVC o silicona absorben terpenos, se endurecen y terminan agrietándose.",
+        "Utiliza tubo rígido de PTFE (teflón) o poliuretano técnico de 6 u 8 mm de diámetro exterior (1/4 o 5/16 de pulgada). Mantén el tramo por debajo de 1,2 a 1,5 metros en ascenso continuo para minimizar la coalescencia dentro de la línea."
+      ],
+      "bullets": [
+        "Perfora un orificio de 8 a 10 mm ajustado al racor pasamuros del fabricante.",
+        "Orienta la boquilla o el corte biselado a favor de la corriente de aire.",
+        "Suprime curvas en forma de U donde el aceite pueda acumularse."
+      ]
+    },
+    {
+      "id": "valvula-antirretorno-altura-montaje",
+      "heading": "Válvula antirretorno y altura de montaje respecto al conducto",
+      "level": 2,
+      "paragraphs": [
+        "Un conducto de impulsión trabaja bajo presión estática positiva, normalmente entre 50 y 250 pascales. Cuando el nebulizador entra en pausa, esa sobrepresión tiende a empujar aire hacia atrás por el tubo de conexión hasta el depósito.",
+        "Instala el difusor entre 30 y 50 cm por debajo del punto de entrada e intercala una válvula antirretorno (check valve) con juntas de Viton o PTFE. Así impides tanto el retorno de presión hacia la bomba como el goteo por gravedad hacia la chapa."
+      ]
+    },
+    {
+      "id": "sincronizacion-ventilador-calculo-consumo",
+      "heading": "Sincronización eléctrica con el ventilador y gasto mensual",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes el difusor nebulizando con el ventilador apagado: sin flujo de arrastre, la niebla oleosa decanta en el fondo del conducto y genera picos de olor excesivos al reiniciar la máquina.",
+        "Vincula la alimentación del equipo a la señal de marcha del ventilador mediante un relé de 24 VAC, contacto seco de la placa o un enchufe inteligente con sensor de consumo en el climatizador. Empieza con ciclos de 10-15 segundos activo y 90-120 segundos en pausa; un local de 200 m² suele estabilizarse entre 0,6 y 1,2 ml/h."
+      ]
+    },
+    {
+      "id": "mantenimiento-aceites-ifra-seguridad",
+      "heading": "Mantenimiento del Venturi, pureza IFRA y seguridad en casa",
+      "level": 2,
+      "paragraphs": [
+        "Al repartirse por toda la vivienda u oficina, conviene emplear fragancias certificadas bajo normativa IFRA o aceites esenciales de calidad definida (AEQT) sin agua, alcohol ni glicerina que obstruyan el microinyector.",
+        "Si hay gatos en casa, recuerda que su hígado presenta baja actividad de glucuronil transferasa para metabolizar ciertos fenoles y terpenos: usa dosis suaves y ventilación cruzada. Cada dos meses, limpia la boquilla y el tubo PTFE haciendo circular alcohol isopropílico durante 3 minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede conectar un difusor ultrasónico de agua al aire acondicionado central?",
+      "answer": "No es aconsejable. Los ultrasónicos generan niebla húmeda con gotas más grandes que condensan dentro del conducto, favoreciendo corrosión metálica y moho en el aislamiento. Para HVAC se requiere un nebulizador en frío sin agua con tecnología Venturi."
+    },
+    {
+      "question": "¿Cuál es la longitud máxima recomendada del tubo PTFE?",
+      "answer": "Lo ideal es no superar entre 1 y 1,5 metros en pendiente ascendente suave. A mayor longitud o con codos cerrados, parte de la niebla condensa en la pared interna del tubo y reduce la difusión efectiva."
+    },
+    {
+      "question": "¿El aceite aromático daña el compresor o el evaporador del HVAC?",
+      "answer": "No, siempre que inyectes aguas abajo de la turbina y de la batería fría con el ventilador encendido. El problema aparece solo si conectas el tubo en el retorno o dejas nebulizar con el flujo detenido."
+    },
+    {
+      "question": "¿Cómo calcular el consumo mensual de recambios en conductos?",
+      "answer": "Multiplica el gasto por hora de tu ciclo (por ejemplo 0,8 ml/h) por las horas diarias reales de climatización y por 30 días. Un frasco de recambio o repuesto de 500 ml suele durar entre 2 y 3 meses en uso moderado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "como-funciona-nebulizador-efecto-venturi-aire-frio",
+    "air-wick-essential-mist"
+  ]
+}

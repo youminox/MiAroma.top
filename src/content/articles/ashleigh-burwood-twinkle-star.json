@@ -1,0 +1,248 @@
+{
+  "id": 85,
+  "slug": "ashleigh-burwood-twinkle-star",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Ashleigh & Burwood Twinkle Star: Análisis de la Lámpara Mosaico",
+  "metaDescription": "Evaluamos la lámpara catalítica artesanal de mosaico Ashleigh & Burwood Twinkle Star (Small vs Large): acabado, potencia y compatibilidad.",
+  "primaryKeyword": "ashleigh burwood twinkle star",
+  "secondaryKeywords": [
+    "ashleigh burwood opiniones",
+    "lampara mosaico fragancia",
+    "ashleigh burwood recambios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir ashleigh burwood twinkle star en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Ashleigh & Burwood Twinkle Star",
+    "Maison Berger Cofre Essential",
+    "Ashleigh & Burwood Moroccan Spice"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Catálisis sin llama con piedra cerámica y mecha",
+    "coverage": "20 - 40 m² (sesiones de 20 a 30 min)",
+    "estimatedMonthlyCost": "10 - 16 €/$ en recargas 500 ml + piedra anual",
+    "petSafety": "Precaución alta durante uso (alcohol 90 % y corona caliente)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1326,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lámpara catalítica Ashleigh & Burwood Twinkle Star destaca por su cuerpo artesanal de mosaico vítreo en tonos plata y nácar que refleja la luz sobre cualquier mueble. Destruye olores persistentes de cocina, humedad o mascotas en salas de 20 a 40 m² mediante catálisis sin llama en solo 25 minutos, pero en Amazon suele venderse sin líquido incluido, por lo que conviene añadir la botella de recarga aparte.",
+  "comparisonTable": {
+    "caption": "Comparativa de Ashleigh & Burwood Twinkle Star frente a sus rivales",
+    "headers": [
+      "Modelo / Criterio",
+      "Diseño y Formato",
+      "Cobertura",
+      "Incluye Líquido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Ashleigh & Burwood Twinkle Star",
+        "Mosaico artesanal plata/nácar (Small ~11 cm o Large ~15-18 cm)",
+        "20 - 40 m²",
+        "No (caja estándar; sí en Gift Sets)",
+        "Decoración vistosa y purificación puntual"
+      ],
+      [
+        "Maison Berger Cofre Essential",
+        "Vidrio grueso transparente liso (~14 cm)",
+        "20 - 45 m²",
+        "Sí (botella 250 ml para ~20 sesiones)",
+        "Estreno inmediato todo incluido"
+      ],
+      [
+        "Ashleigh & Burwood Moroccan Spice",
+        "Mosaico artesanal oro, ámbar y bronce",
+        "20 - 40 m²",
+        "No (salvo edición cofre regalo)",
+        "Salones cálidos y tonos tierra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ashleigh & Burwood Twinkle Star",
+      "badge": "Análisis Protagonista",
+      "bestFor": "Salones, recibidores y cocinas abiertas de 20-40 m² como pieza central",
+      "technology": "Oxidación catalítica sin llama con piedra porosa",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "32 - 48 €/$ (talla S o L)",
+      "keySpecs": [
+        "Mosaico artesanal de vidrio espejo y nácar",
+        "Tallas Small (~11 cm) y Large (~15-18 cm)",
+        "Incluye mecha con piedra, corona, tapón y embudo",
+        "Compatible con recargas A&B y Maison Berger"
+      ],
+      "pros": [
+        "Estética artesanal muy llamativa incluso cuando está apagada",
+        "Neutraliza olores rebeldes (fritura, tabaco) en 20-30 min",
+        "Sin electricidad y catálogo muy amplio de fragancias"
+      ],
+      "cons": [
+        "La caja estándar llega sin líquido: exige comprar recambio aparte",
+        "La lechada del mosaico requiere cuidado frente a derrames de alcohol",
+        "La versión Small exige rellenos más frecuentes"
+      ],
+      "analysis": "Twinkle Star es uno de los diseños más icónicos de la firma británica Ashleigh & Burwood. Cada frasco se recubre a mano con teselas de vidrio espejo y nácar plateado rematadas por una corona calada plateada. Su funcionamiento catalítico destruye moléculas de mal olor en 25 minutos tras encender la piedra dos minutos y soplar la llama, cubriendo de 20 a 40 m². Antes de pedirla en Amazon, revisa siempre si el anuncio corresponde a la talla Small o Large y confirma si incluye botella o debes sumar una recarga de 500 ml al carrito.",
+      "queryES": "ashleigh burwood lampara fragancia twinkle star",
+      "queryUS": "ashleigh and burwood fragrance lamp twinkle star"
+    },
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Mejor Kit Todo Incluido",
+      "bestFor": "Primerizos que desean estrenarla nada más abrir la caja",
+      "technology": "Oxidación catalítica patentada Air Pur 3C",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "38 - 52 €/$",
+      "keySpecs": [
+        "Vidrio grueso liso + embudo",
+        "Quemador cerámico Air Pur 3C",
+        "Botella 250 ml incluida",
+        "Corona recta y tapón apagador"
+      ],
+      "pros": [
+        "Incluye perfume de 250 ml (~20 usos) de serie",
+        "Quemador Air Pur 3C más estable ante corrientes",
+        "Cristal liso muy fácil de limpiar"
+      ],
+      "cons": [
+        "Diseño mucho más sobrio que Twinkle Star",
+        "Recambios franceses algo más costosos"
+      ],
+      "analysis": "Maison Berger Cofre Essential es la alternativa práctica frente al mosaico británico. Su quemador patentado Air Pur 3C mantiene muy bien la temperatura ante ligeras corrientes de aire y el set trae de serie una botella de 250 ml para estrenarlo el primer día. Si priorizas facilidad de limpieza y un cofre cerrado completo, conviene el modelo francés; si buscas una joya decorativa, gana Twinkle Star.",
+      "queryES": "maison berger cofre essential lampara catalitica",
+      "queryUS": "maison berger essential starter gift set"
+    },
+    {
+      "name": "Ashleigh & Burwood Moroccan Spice",
+      "badge": "Mosaico en Tonos Cálidos",
+      "bestFor": "Salones con maderas oscuras o iluminación cálida",
+      "technology": "Catálisis sin llama idéntica a Twinkle Star",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Mosaico artesanal ámbar, cobre y oro",
+        "Tallas Small y Large disponibles",
+        "Corona dorada calada y tapón",
+        "Mismos repuestos A&B"
+      ],
+      "pros": [
+        "Reflejos dorados cálidos muy acogedores",
+        "Idéntica potencia desodorizante",
+        "Combina mejor con roble o nogal"
+      ],
+      "cons": [
+        "Suele venir sin líquido en caja estándar",
+        "Igual delicadeza en las juntas exteriores"
+      ],
+      "analysis": "Moroccan Spice comparte exactamente el mismo mecanismo, mecha y capacidad que Twinkle Star, sustituyendo el acabado plata nacarado por teselas en oro, bronce y ámbar con corona dorada. Es la elección directa si tu mobiliario apuesta por maderas cálidas donde los tonos plateados fríos destacan demasiado.",
+      "queryES": "ashleigh burwood moroccan spice lampara",
+      "queryUS": "ashleigh and burwood moroccan spice lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-small-vs-large-twinkle-star",
+      "heading": "Talla Small vs. Large en Twinkle Star: diferencias reales de depósito",
+      "level": 2,
+      "paragraphs": [
+        "Twinkle Star se fabrica en dos tamaños: Small (~11 cm, 170-200 ml) y Large (15-18 cm, 300-400 ml). La capacidad instantánea de purificación es similar al usar piedra cerámica equivalente, pero el modelo Large resulta más cómodo al rellenar.",
+        "La versión Large aporta mayor presencia sobre consolas amplias, mejor estabilidad y casi el doble de sesiones antes de volver a usar el embudo."
+      ],
+      "bullets": [
+        "Talla Small: 170-200 ml; ideal para dormitorios, baños amplios o estanterías estrechas (15-25 m²).",
+        "Talla Large: 300-400 ml; recomendada para salones y cocinas abiertas de 25-40 m²."
+      ]
+    },
+    {
+      "id": "como-funciona-catalisis-en-lampara-mosaico",
+      "heading": "Cómo purifica el aire: catálisis con alcohol isopropílico sin llama",
+      "level": 2,
+      "paragraphs": [
+        "Tras encender la piedra porosa durante dos minutos exactos, su anillo exterior ronda los 450-500 °C mientras el centro se mantiene sobre 200 °C. Al soplar la llama y colocar la corona plateada, la oxidación catalítica continúa sin fuego ni hollín.",
+        "Esa reacción descompone moléculas de mal olor (pescado, fritura, tabaco o humedad) en vez de taparlas. Bastan 25 a 30 minutos por sesión en un salón de 30 m² antes de tapar la piedra."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "Al estrenar la Twinkle Star espera 20-30 minutos con el tapón apagador colocado tras llenar el depósito para que la mecha de algodón se impregne por completo antes de encenderla."
+      }
+    },
+    {
+      "id": "compatibilidad-recambios-y-costo-mensual",
+      "heading": "Compatibilidad con recargas de otras marcas y costo mensual",
+      "level": 2,
+      "paragraphs": [
+        "Las recargas catalíticas de Ashleigh & Burwood y Maison Berger son compatibles entre sí, pues emplean alcohol isopropílico de alta pureza (~90 %) formulado para quemadores con metales nobles.",
+        "Una botella de 500 ml (14-18 €/$) rinde unas 20 horas netas (~40 sesiones de 30 min). Con 3-4 usos semanales el gasto mensual oscila entre 8 y 12 €/$, más un quemador anual (~12-15 €/$ cada ~200 encendidos)."
+      ],
+      "bullets": [
+        "Válidos: líquidos para lámpara catalítica (A&B, Maison Berger).",
+        "Prohibidos: aceites esenciales puros, alcohol sanitario o esencias con agua."
+      ]
+    },
+    {
+      "id": "cuidado-mosaico-y-limpieza-quemador",
+      "heading": "Cuidado del mosaico artesanal y limpieza de la piedra cerámica",
+      "level": 2,
+      "paragraphs": [
+        "Como el cuerpo lleva teselas pegadas con lechada decorativa, limpia inmediatamente cualquier gota externa tras rellenar para que el alcohol no mate el brillo ni debilite la junta.",
+        "Si notas menor intensidad tras muchos meses de uso, realiza una sesión de 20 minutos con líquido Neutro (Neutral) para regenerar los poros obstruidos por fragancias dulces."
+      ]
+    },
+    {
+      "id": "seguridad-en-hogar-y-mascotas",
+      "heading": "Protocolo de seguridad con alcohol inflamable, niños y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "El líquido es inflamable y la corona calada supera ampliamente los 100 °C durante la difusión. Sitúa la lámpara en una superficie estable lejos de cortinas y fuera del alcance infantil.",
+        "Aparta a perros y gatos durante los 2 minutos de llama y la media hora de catálisis, y ventila brevemente al terminar. Coloca siempre el tapón apagador hermético cuando no la uses para evitar que el alcohol se evapore."
+      ],
+      "callout": {
+        "label": "Advertencia Imprescindible",
+        "text": "Llena máximo a dos tercios de su capacidad y nunca recargues mientras la corona o la piedra sigan calientes."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige Ashleigh & Burwood Twinkle Star (Large para salones de 25-40 m², Small para dormitorios) si buscas una lámpara catalítica decorativa de gran impacto visual y potente efecto anti-olores, recordando añadir una botella de 500 ml al pedido si la caja no especifica Gift Set.",
+      "Si prefieres un cofre inicial todo incluido fácil de limpiar, opta por Maison Berger Cofre Essential; si tu salón pide tonos dorados cálidos en lugar de plata, elige Ashleigh & Burwood Moroccan Spice."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La lámpara Ashleigh & Burwood Twinkle Star incluye líquido perfumado?",
+      "answer": "En la mayoría de listados de Amazon la lámpara individual llega solo con mecha, corona, tapón y embudo, sin perfume. Únicamente las ediciones marcadas como 'Gift Set' o cofre regalo incluyen botella de fragancia."
+    },
+    {
+      "question": "¿Puedo usar líquidos de Maison Berger en la lámpara Twinkle Star?",
+      "answer": "Sí, son plenamente compatibles porque ambos utilizan alcohol isopropílico purificado para catálisis sin llama. Nunca uses aceites esenciales puros ni alcohol de farmacia."
+    },
+    {
+      "question": "¿Cuántos usos da una recarga de 500 ml en Twinkle Star?",
+      "answer": "Cada botella de 500 ml dura unas 20 horas de funcionamiento neto, equivalentes a unas 40 sesiones de 30 minutos para estancias de 20 a 40 m²."
+    },
+    {
+      "question": "¿Es mejor comprar el tamaño Small o Large en Twinkle Star?",
+      "answer": "El tamaño Large (~15-18 cm) es mejor para salones de más de 25 m² por su mayor depósito y presencia decorativa; el Small (~11 cm) encaja en baños grandes, dormitorios o regalos."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "como-funciona-una-lampara-catalitica-ciencia",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 222,
+  "slug": "difusion-en-frio-vs-calor-conservacion-aceites",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Difusión en Frío vs Difusión por Calor: Por Qué el Calor Altera el Aceite",
+  "metaDescription": "Qué sucede a nivel químico cuando calientas un aceite esencial por encima de 45 °C (oxidación de terpenos) frente a la difusión en frío.",
+  "primaryKeyword": "difusion en frio vs calor aceites esenciales",
+  "secondaryKeywords": [
+    "quemar aceite esencial con vela",
+    "temperatura destruye aceites esenciales",
+    "ventajas aire frio"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"difusion en frio vs calor aceites esenciales\" en español.",
+  "amazonBrandsModels": [
+    "Puressentiel I'conic",
+    "Pranarôm Joy"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización Venturi y ultrasónica en frío (< 30 °C) vs calor (> 45 °C)",
+    "coverage": "15 - 120 m² según sistema en frío",
+    "estimatedMonthlyCost": "8 - 25 €/$ en aceites esenciales AEQT",
+    "petSafety": "La difusión en frío sin oxidación térmica evita subproductos irritantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 996,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Calentar un aceite esencial por encima de 40-45 °C en un quemador de vela o resistencia térmica acelera la oxidación de sus monoterpenos (limoneno, pineno, linalol), evaporando primero las notas ligeras y formando hidroperóxidos irritantes junto a un residuo resinoso quemado. La difusión en frío —mediante nebulizador Venturi sin agua o transductor piezoeléctrico a 2,4 MHz— dispersa las moléculas intactas a temperatura ambiente.",
+  "comparisonTable": {
+    "caption": "Diferencias físicas y químicas entre difusión en frío y por calor",
+    "headers": [
+      "Parámetro técnico",
+      "Nebulizador en frío (Venturi)",
+      "Ultrasónico en frío (2,4 MHz)",
+      "Quemador de vela / calor"
+    ],
+    "rows": [
+      [
+        "Temperatura",
+        "20 - 25 °C (ambiente)",
+        "22 - 28 °C (sin calentar)",
+        "50 - 110+ °C (sin control)"
+      ],
+      [
+        "Integridad química",
+        "100 % intacta (sin agua)",
+        "Muy alta (microgotas)",
+        "Oxidación y degradación"
+      ],
+      [
+        "Notas aromáticas",
+        "Dispersión uniforme total",
+        "Uniforme durante el ciclo",
+        "Quema notas de salida"
+      ],
+      [
+        "Cobertura",
+        "50 - 120 m²",
+        "15 - 40 m²",
+        "10 - 18 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Referencia Nebulización Fría",
+      "bestFor": "Salones amplios de 60 a 120 m² con pureza química total",
+      "technology": "Nebulización en frío por efecto Venturi sin agua",
+      "coverageArea": "60 - 120 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Vidrio soplado y madera Hevea FSC",
+        "2 velocidades (2 min ON / 1 min OFF)",
+        "Corte automático a 60 minutos"
+      ],
+      "pros": [
+        "Dispersa aceites puros sin agua ni aumento térmico",
+        "Conserva intactos terpenos, ésteres y sesquiterpenos"
+      ],
+      "cons": [
+        "Consume más aceite que un ultrasónico",
+        "Leve zumbido de bomba en salas silenciosas"
+      ],
+      "analysis": "El Puressentiel I'conic muestra por qué la nebulización en frío domina la aromaterapia clínica. Su bomba impulsa aire ambiente por un capilar de vidrio soplado: por efecto Venturi, el aceite esencial puro asciende y se atomiza en microgotas secas sin pasar de 25 °C, preservando intactas todas sus fracciones volátiles hasta en 120 m².",
+      "queryES": "puressentiel difusor nebulizador iconic",
+      "queryUS": "puressentiel iconic nebulizer diffuser"
+    },
+    {
+      "name": "Pranarôm Joy",
+      "badge": "Ultrasónico en Frío Diario",
+      "bestFor": "Dormitorios y despachos de 15 a 30 m² de bajo consumo",
+      "technology": "Transductor piezoeléctrico ultrasónico en frío",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Niebla fría sin resistencia térmica",
+        "Modo continuo e intermitente",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Solo 4-8 gotas de aceite por sesión",
+        "Funcionamiento silencioso para noche o estudio"
+      ],
+      "cons": [
+        "Aporta humedad al pulverizar agua",
+        "Requiere limpiar la cubeta semanalmente"
+      ],
+      "analysis": "El Pranarôm Joy ilustra cómo la cavitación ultrasónica protege el aceite esencial con gasto mínimo. Al vibrar mecánicamente en lugar de hervir el agua, genera bruma fría a temperatura ambiente que evita oxidar el linalol o el limoneno con apenas unas gotas por sesión.",
+      "queryES": "pranarom joy difusor ultrasonico",
+      "queryUS": "pranarom joy ultrasonic diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "umbral-termico-45-grados-oxidacion-terpenos",
+      "heading": "El umbral crítico de los 40-45 °C: qué ocurre dentro del cuenco caliente",
+      "level": 2,
+      "paragraphs": [
+        "Un aceite esencial reúne entre 50 y 300 moléculas volátiles (monoterpenos, sesquiterpenos, ésteres y alcoholes) con estabilidad térmica muy dispar.",
+        "Cuando calientas unas gotas sobre un quemador de vela, el plato alcanza entre 65 °C y más de 100 °C. Por encima de 40-45 °C y en contacto con el aire se dispara la autooxidación de terpenos insaturados como d-limoneno y alfa-pineno, generando hidroperóxidos y epóxidos irritantes."
+      ],
+      "bullets": [
+        "Se pierde el perfil olfativo original antes de respirarlo.",
+        "Aumenta la irritación en mucosas nasales y vías respiratorias sensibles."
+      ]
+    },
+    {
+      "id": "evaporacion-fraccionada-y-residuo-gomoso",
+      "heading": "Evaporación fraccionada: por qué el aroma huele a quemado a los 20 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Bajo calor, las moléculas escapan según su punto de ebullición: en los primeros diez minutos se volatilizan las notas ligeras de salida (cítricos, menta o eucalipto) dejando las resinas pesadas concentradas en el plato.",
+        "En cuanto se evapora el agua, esos restos polimerizan formando una película oscura pegajosa con olor rancio o tostado."
+      ],
+      "callout": {
+        "label": "Prueba Práctica",
+        "text": "Pon 5 gotas de naranja dulce en quemador de vela frente a un difusor frío: en calor pierde el frescor cítrico en 15 minutos; en frío conserva la nota limpia durante horas."
+      }
+    },
+    {
+      "id": "como-trabaja-la-difusion-en-frio-venturi-y-ultrasonico",
+      "heading": "Cómo dispersa el aceite la difusión en frío (Venturi vs 2,4 MHz)",
+      "level": 2,
+      "paragraphs": [
+        "En un nebulizador Venturi, una bomba de aire presurizado succiona el aceite puro por un capilar de vidrio y lo fragmenta en microgotas secas de 1 a 5 micras que flotan durante horas sin haberse calentado ni un grado, conservando el equilibrio entre monoterpenos volátiles y sesquiterpenos de fondo.",
+        "En un difusor ultrasónico doméstico, un disco piezoeléctrico vibra a 1,7 o 2,4 MHz bajo el agua generando cavitación fría: crea una niebla fina que respeta la química del aceite esencial y reduce el consumo a pocas gotas por sesión, aunque eleva ligeramente la humedad relativa del cuarto."
+      ]
+    },
+    {
+      "id": "diferencia-con-velas-aromaticas-y-calentadores",
+      "heading": "Cuándo sí tiene sentido el calor suave (ceras y fragancias sintéticas)",
+      "level": 2,
+      "paragraphs": [
+        "Las velas de soja perfumadas y los melts para lámparas calentadoras usan fragancias sintéticas IFRA con fijadores diseñados para resistir 55-75 °C sin degradarse.",
+        "Reserva el calor controlado para esas ceras y utiliza siempre difusión en frío para aceites esenciales puros AEQT."
+      ]
+    },
+    {
+      "id": "limpieza-y-conservacion-en-frasco-ambar",
+      "heading": "Limpieza técnica para evitar rancidez en boquillas y cubetas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en frío, dejar aceite expuesto al oxígeno y la luz solar dentro de un bulbo abierto durante semanas oxida los cítricos (aumentando su viscosidad) y acaba taponando los capilares de vidrio.",
+        "Aclara la cubeta ultrasónica tras cada uso para evitar biopelícula, limpia la cristalería del nebulizador con alcohol isopropílico o farmacéutico de 70-96° cada dos semanas y guarda tus botellas cerradas en vidrio ámbar por debajo de 25 °C."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para elegir tecnología sin alterar tus aceites",
+    "paragraphs": [
+      "Descarta los quemadores de vela si usas aceites esenciales puros: oxidan los terpenos y arruinan las notas de salida. Elige un nebulizador Venturi en frío para salones de 50 a 120 m², o un difusor ultrasónico de 2,4 MHz para dormitorios y oficinas de uso diario."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El difusor ultrasónico calienta el agua o los aceites?",
+      "answer": "No. Aunque la base pueda templarse 2 o 3 °C tras horas de uso electrónico, el transductor piezoeléctrico atomiza por vibración mecánica a temperatura ambiente, muy lejos del umbral de 45 °C."
+    },
+    {
+      "question": "¿Por qué los ambientadores de enchufe usan resistencia térmica?",
+      "answer": "Porque emplean perfumería sintética y solventes calibrados para evaporar de forma estable entre 45 y 60 °C sin degradarse, a diferencia de un aceite esencial puro."
+    },
+    {
+      "question": "¿Es perjudicial quemar aceites esenciales con vela?",
+      "answer": "La suma de parafina en combustión e hidroperóxidos generados al sobrecalentar cítricos o coníferas añade compuestos irritantes innecesarios, poco recomendables con niños, asmáticos o mascotas."
+    },
+    {
+      "question": "¿Las piedras porosas de terracota alteran el aceite?",
+      "answer": "No, evaporan en frío de forma pasiva conservando la química del aceite, aunque su alcance efectivo se limita a 3-5 m² junto a la mesilla o el escritorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "difusores-aromas-tiendas-clinicas-oficinas",
+    "air-wick-essential-mist"
+  ]
+}

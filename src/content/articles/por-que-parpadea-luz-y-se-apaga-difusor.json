@@ -1,0 +1,239 @@
+{
+  "id": 126,
+  "slug": "por-que-parpadea-luz-y-se-apaga-difusor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Mi Difusor Parpadea la Luz y Se Apaga Solo: Causas y Solución",
+  "metaDescription": "Cómo diagnosticar el sensor de nivel de agua, el adaptador de corriente de 24 V defectuoso y el sobrecalentamiento del transductor.",
+  "primaryKeyword": "difusor parpadea luz y se apaga",
+  "secondaryKeywords": [
+    "difusor se apaga a los segundos",
+    "luz roja parpadea difusor",
+    "fallo fuente alimentacion difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"difusor parpadea luz y se apaga\" en español.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 300 Yang",
+    "Asakuki 500ml Premium"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz (sensor de nivel y fuente 24 V DC)",
+    "coverage": "15 - 40 m² según capacidad del depósito",
+    "estimatedMonthlyCost": "0 - 15 €/$ (mantenimiento con vinagre o fuente nueva)",
+    "petSafety": "Verificar ventilación y dilución tras reparar el caudal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando un difusor ultrasónico parpadea la luz (roja o blanca tres veces) y se apaga solo a los pocos segundos, el circuito de protección está cortando la corriente por cuatro causas habituales: depósito por encima de la línea MAX o demasiado vacío, sarro o película aceitosa sobre el sensor de nivel, uso de agua ultrapura sin conductividad en sensores de doble pin, o caída de tensión en el adaptador de 24 V DC.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el síntoma del parpadeo y tiempo hasta el corte",
+    "headers": [
+      "Síntoma exacto",
+      "Componente",
+      "Causa probable",
+      "Solución",
+      "Recambio"
+    ],
+    "rows": [
+      [
+        "Parpadea 3 veces al pulsar ON",
+        "Sensor de nivel",
+        "Agua bajo mínimo o destilada pura",
+        "Añadir 10 % de agua filtrada",
+        "No"
+      ],
+      [
+        "Bruma 2-5 s y corta",
+        "Disco 2,4 MHz",
+        "Nivel sobre MAX o cal en cerámica",
+        "Vaciar bajo MAX y limpiar con vinagre",
+        "No"
+      ],
+      [
+        "Funciona 15 min y se apaga",
+        "Ventilador inferior",
+        "Rejilla tapada o exceso de calor (> 60 °C)",
+        "Apoyar en superficie rígida y limpiar",
+        "Solo si falla giro"
+      ],
+      [
+        "Luz tenue o reinicio errático",
+        "Fuente 24 V DC",
+        "Condensador agotado bajo carga",
+        "Probar adaptador 24 V equivalente",
+        "Sí (~8-12 €/$)"
+      ],
+      [
+        "Corta al añadir cierto aceite",
+        "Transductor",
+        "Aceite graso o resina densa",
+        "Limpiar con alcohol isopropílico",
+        "No"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec PureAroma 300 Yang",
+      "badge": "Repuesto Sencillo y Fiable",
+      "bestFor": "Reemplazar difusores averiados en dormitorios de 15-20 m² sin gastar de más",
+      "technology": "Ultrasónico 2,4 MHz con corte automático por nivel",
+      "coverageArea": "15 - 20 m²",
+      "priceRange": "18 - 26 €/$",
+      "keySpecs": [
+        "Depósito de 300 ml en polipropileno",
+        "Temporizador de 1h, 3h y 6h",
+        "Adaptador estándar de 24 V / 0,5 A",
+        "Sistema de apagado seco automático"
+      ],
+      "pros": [
+        "Acceso cómodo al disco piezoeléctrico para limpiarlo sin herramientas",
+        "Electrónica sencilla sin placa Wi-Fi propensa a bloqueos",
+        "Precio inferior al de muchas fuentes de repuesto originales"
+      ],
+      "cons": [
+        "Requiere no sobrepasar la muesca interior de 300 ml",
+        "Conector de alimentación fino que conviene no doblar"
+      ],
+      "analysis": "Cuando un difusor supera los dos años y falla su placa por humedad interna, cambiar el equipo sale más rentable que reparar la electrónica. El Cecotec PureAroma 300 Yang destaca por un interior despejado donde el sensor de nivel y la pastilla de 2,4 MHz se limpian en segundos.",
+      "queryES": "cecotec purearoma 300 yang difusor",
+      "queryUS": "cecotec purearoma 300 diffuser"
+    },
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Mejor Control de Nivel y Repuestos",
+      "bestFor": "Salones de 25-40 m² que necesitan tanque amplio y flotador mecánico estable",
+      "technology": "Ultrasónico 2,4 MHz con sensor de flotador y 24 V / 0,65 A",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "26 - 35 €/$",
+      "keySpecs": [
+        "Depósito de 500 ml con línea MAX visible",
+        "Flotador mecánico inmune al agua destilada pura",
+        "Modo bruma alta/baja y temporizador 60/120/180 min",
+        "Fuente de alimentación 24 V 650 mA estable"
+      ],
+      "pros": [
+        "Su sensor por flotador no da falsos vacíos con agua de ósmosis",
+        "Rejilla de aire lateral elevada frente a salpicaduras",
+        "Fácil localizar transformadores compatibles 24 V en Amazon"
+      ],
+      "cons": [
+        "El flotador debe limpiarse de resina si usas aceites muy espesos",
+        "Ocupa más diámetro en mesillas pequeñas"
+      ],
+      "analysis": "A diferencia de los equipos con sonda metálica conductiva —que parpadean al detectar agua destilada con baja mineralización—, el Asakuki 500ml Premium integra un flotador físico lateral. Manteniendo libre de cal su eje evita cortes prematuros por falsa lectura de tanque vacío.",
+      "queryES": "asakuki 500ml difusor aceites esenciales",
+      "queryUS": "asakuki 500ml essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sensor-nivel-agua-y-agua-destilada",
+      "heading": "Fallo del sensor de nivel: exceso de agua o agua ultrapura",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los cortes con parpadeo rojo o azul a los 3 segundos se deben a una lectura errónea del nivel. Si superas la línea MAX, la columna de agua frena la vibración del disco de 2,4 MHz y el circuito corta por exceso de amperaje.",
+        "Lo contrario sucede en modelos con sonda conductiva de dos pines al usar agua bidestilada (< 5 µS/cm): al no conducir electricidad entre electrodos, el chip cree que el tanque está vacío."
+      ],
+      "bullets": [
+        "Llena siempre entre el 50 % y el 85 % del depósito, por debajo de la muesca MAX.",
+        "Si parpadea con agua destilada pura, mezcla 80 % destilada y 20 % agua filtrada.",
+        "En modelos con flotador lateral, comprueba que sube y baja sin residuos pegajosos."
+      ]
+    },
+    {
+      "id": "adaptador-24v-defectuoso-caida-tension",
+      "heading": "Cómo comprobar si el adaptador de corriente de 24 V ha fallado",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de los difusores ultrasónicos emplean una fuente externa de 24 V DC (500-650 mA, 12-15 W). Tras meses enchufada, sus condensadores se degradan y la tensión cae por debajo de 20 V cuando arrancan el transductor y el ventilador.",
+        "Al bajar el voltaje bajo carga, el regulador de 5 V de la placa se reinicia en bucle y genera ese parpadeo repetido seguido de apagado."
+      ],
+      "bullets": [
+        "Verifica en la base que el cargador de prueba entrega exactamente 24 V DC con centro positivo.",
+        "Con multímetro, una fuente en vacío por debajo de 23,2 V o con lecturas oscilantes está agotada.",
+        "Revisa el cable junto a la clavija cilíndrica (5,5 x 2,1 mm habitual) por falsos contactos."
+      ],
+      "callout": {
+        "label": "Precaución Eléctrica",
+        "text": "Nunca conectes un transformador de 24 V en un difusor USB de 5 V: quemarás la placa controladora al instante."
+      }
+    },
+    {
+      "id": "sobrecalentamiento-transductor-y-ventilador",
+      "heading": "Sobrecalentamiento del transductor y bloqueo del ventilador inferior",
+      "level": 2,
+      "paragraphs": [
+        "Si el equipo trabaja bien de 10 a 20 minutos y luego parpadea y corta, el origen suele ser térmico. Bajo el depósito hay un ventilador centrífugo que refrigera el transistor MOSFET y empuja la bruma.",
+        "Apoyar el difusor sobre manteles, alfombras o paños tapona la entrada inferior de aire; la temperatura supera los 55-60 °C y el sensor térmico corta la corriente."
+      ],
+      "bullets": [
+        "Coloca siempre el difusor sobre superficies rígidas y planas dejando libres las ranuras inferiores.",
+        "Si oyes zumbar el agua pero no notas corriente de aire en la boquilla, el ventilador está atascado o mojado."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-desincrustacion-paso-a-paso",
+      "heading": "Limpieza del disco piezoeléctrico y prueba en 15 minutos",
+      "level": 2,
+      "paragraphs": [
+        "La cal y las resinas espesas (pachulí, benjuí, naranja dulce) crean una película que amortigua la pastilla cerámica y dispara la protección eléctrica. Límpiala sin raspar:"
+      ],
+      "bullets": [
+        "Desenchufa y vacía siempre por el lado opuesto a la salida de aire.",
+        "Cubre el fondo con 2 cm de agua tibia y una cucharadita de vinagre blanco durante 10 minutos.",
+        "Repasa el disco y los pines con un bastoncillo (usa alcohol isopropílico al 70 % si hay restos grasos) y prueba solo con agua."
+      ]
+    },
+    {
+      "id": "cuando-no-merece-reparar-el-difusor",
+      "heading": "Señales de avería irreversible y cuidados preventivos",
+      "level": 2,
+      "paragraphs": [
+        "Si tras limpiar el disco y descartar el adaptador de 24 V persiste el parpadeo, o ves manchas marrones en la cerámica por haber funcionado en seco, el transductor está dañado.",
+        "Para prolongar el equipo nuevo, no dejes agua estancada más de 48 horas y evita aceites portadores vegetales densos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para alargar la vida útil del difusor ultrasónico",
+    "paragraphs": [
+      "Usa agua filtrada o una mezcla 80/20 de agua destilada y filtrada para equilibrar protección antical y conductividad del sensor. Limpia el disco cada dos semanas con vinagre blanco y protege siempre la toma de aire inferior de polvo o telas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué parpadea la luz roja de mi difusor aunque tenga agua?",
+      "answer": "Suele ocurrir por tres causas: superaste la línea MAX, usas agua destilada pura en un sensor conductivo que requiere minerales mínimos, o el flotador lateral está trabado por aceite."
+    },
+    {
+      "question": "¿Se puede usar cualquier cargador para probar si falla la fuente?",
+      "answer": "Solo si coincide en voltaje exacto (24 V DC en modelos de 300-500 ml o 5 V USB en mini difusores), polaridad positiva al centro y amperaje igual o superior al original."
+    },
+    {
+      "question": "¿El vinagre daña el disco ultrasónico del fondo?",
+      "answer": "No si se diluye en agua tibia y actúa de 10 a 15 minutos sin raspar con objetos metálicos. El ácido acético suave disuelve la cal sin atacar la cerámica piezoeléctrica."
+    },
+    {
+      "question": "¿Por qué se apaga solo cuando echo aceite de naranja o vainilla?",
+      "answer": "Los cítricos prensados y esencias muy densas forman gotas pesadas sobre el disco y bloquean su vibración. Desengrasa el fondo con alcohol isopropílico y reduce a 3-4 gotas."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "cecotec-purearoma-150-yang",
+    "air-wick-essential-mist"
+  ]
+}

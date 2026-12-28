@@ -1,0 +1,258 @@
+{
+  "id": 201,
+  "slug": "vitruvi-move-cordless",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Vitruvi Move Cordless: Análisis del Difusor Inalámbrico de Diseño",
+  "metaDescription": "Análisis técnico del Vitruvi Move con base de carga y cuerpo metálico mate: duración de batería, portabilidad y duelo contra Vitruvi Stone.",
+  "primaryKeyword": "vitruvi move cordless diffuser",
+  "secondaryKeywords": [
+    "vitruvi move opiniones",
+    "difusor inalambrico bateria diseño",
+    "vitruvi portatil"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir vitruvi move cordless diffuser en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Vitruvi Move Cordless",
+    "Vitruvi Stone Diffuser",
+    "Stadler Form Sophie"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico portátil a batería (2.4 MHz)",
+    "coverage": "25 - 35 m²",
+    "estimatedMonthlyCost": "5 - 10 €/$ en aceites esenciales puros (AEQT)",
+    "petSafety": "Media: diluir en agua y ventilar; precaución en habitaciones cerradas con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1581,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Vitruvi Move Cordless es un difusor ultrasónico inalámbrico con cuerpo metálico mate y base de carga por contacto que ofrece 4 horas en modo continuo y 8 horas en modo intermitente sin cables. Cubre de 25 a 35 m² con un ruido cercano a 27 dB. Frente al Vitruvi Stone de porcelana, prioriza la movilidad entre baño, despacho y mesa de centro a costa de menor autonomía lejos del enchufe.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Vitruvi Move Cordless frente a Vitruvi Stone y Stadler Form Sophie",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Vitruvi Move Cordless",
+        "Ultrasónico 2.4 MHz con batería",
+        "25 - 35 m²",
+        "~100 ml; 4h continuas / 8h intermitentes",
+        "Mover entre despacho, baño y salón"
+      ],
+      [
+        "Vitruvi Stone Diffuser",
+        "Ultrasónico 2.4 MHz con cable",
+        "30 - 45 m²",
+        "90 ml; 4h continuas / 8h intermitentes",
+        "Mesitas fijas y estética cerámica"
+      ],
+      [
+        "Stadler Form Sophie",
+        "Ultrasónico portátil IP44 USB-C",
+        "30 - 50 m²",
+        "100 ml; hasta 11h en batería",
+        "Interior y terrazas cubiertas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Move Cordless",
+      "badge": "Protagonista Inalámbrico",
+      "bestFor": "Usuarios que mueven un difusor minimalista del despacho al baño o mesa central",
+      "technology": "Ultrasónico en frío 2.4 MHz a batería",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "130 - 165 €/$",
+      "keySpecs": [
+        "Base de carga por contacto",
+        "Cuerpo metálico mate",
+        "4h continuas / 8h intermitentes",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Cero cables sobre mesas, encimeras de baño o estanterías",
+        "Carcasa de metal mate mucho más resistente a golpes que la porcelana",
+        "Carga cómoda apoyando el cilindro sobre su peana"
+      ],
+      "cons": [
+        "Precio premium frente a difusores inalámbricos de plástico",
+        "Solo 4 horas en modo continuo sin volver a la base",
+        "Sin conectividad Wi-Fi ni temporizador desde app"
+      ],
+      "analysis": "El Vitruvi Move Cordless traslada la estética arquitectónica de la firma canadiense a un formato sin ataduras eléctricas. Sustituye la cubierta de cerámica artesanal del Stone por una carcasa cilíndrica de metal pintado en acabado mate, pensada para resistir el traslado diario entre el escritorio, el cuarto de baño y la mesita de noche. Su base de carga discreta permanece conectada a la corriente mientras el cilindro trabaja en cualquier rincón mediante un disco piezoeléctrico a 2.4 MHz. En estancias reales de hasta 30 m², mantiene una columna de bruma fina y silenciosa durante unas cuatro horas seguidas o cerca de ocho horas en intervalos de 30 segundos, deteniéndose automáticamente cuando el depósito de polipropileno sin BPA se vacía por completo.",
+      "queryES": "vitruvi move difusor inalambrico",
+      "queryUS": "vitruvi move cordless diffuser"
+    },
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Alternativa Fija en Porcelana",
+      "bestFor": "Estancias fijas de hasta 45 m² con toma de corriente cercana",
+      "technology": "Ultrasónico en frío 2.4 MHz con cable",
+      "coverageArea": "30 - 45 m²",
+      "priceRange": "110 - 135 €/$",
+      "keySpecs": [
+        "Cubierta de porcelana mate",
+        "Depósito interno de 90 ml",
+        "Modos 4h / 8h intermitente",
+        "Luz LED cálida opcional"
+      ],
+      "pros": [
+        "Acabado en porcelana mate de gran valor decorativo",
+        "Sin degradación de batería de litio con los años",
+        "Precio ligeramente inferior al modelo Move"
+      ],
+      "cons": [
+        "Cable siempre visible sobre la consola o mesita",
+        "Cubierta cerámica frágil si recibe caídas",
+        "Depósito de 90 ml algo justo para jornadas largas"
+      ],
+      "analysis": "El Vitruvi Stone es el referente directo dentro del propio catálogo de la marca cuando no necesitas mover el difusor de sitio. Aunque comparte prácticamente la misma lógica de temporización (4 horas continuas u 8 horas en ciclos de encendido y pausa) y una capacidad de depósito muy similar, prescinde de batería interna para apostar por una cubierta de cerámica mate con textura mineral. Esta diferencia aporta dos ventajas claras a largo plazo: no sufrirás desgaste de celdas de litio tras cientos de ciclos ni olvidarás recargarlo, aunque obliga a convivir con un cable sobre la consola. Si tu prioridad es un rincón fijo en el dormitorio o salón, el Stone rinde igual de bien por algo menos de presupuesto.",
+      "queryES": "vitruvi stone difusor ceramica",
+      "queryUS": "vitruvi stone diffuser"
+    },
+    {
+      "name": "Stadler Form Sophie",
+      "badge": "Mejor Autonomía Exterior/Interior",
+      "bestFor": "Porches cubiertos, salones de hasta 50 m² y uso prolongado sin recarga",
+      "technology": "Ultrasónico portátil IP44 con LED efecto llama",
+      "coverageArea": "30 - 50 m²",
+      "priceRange": "80 - 110 €/$",
+      "keySpecs": [
+        "Certificación IP44 contra salpicaduras",
+        "Hasta 11 horas a batería",
+        "Carga estándar USB-C",
+        "Asa de bambú integrada"
+      ],
+      "pros": [
+        "Casi triplica la autonomía continua inalámbrica del Move",
+        "Apto para terrazas cubiertas gracias al sellado IP44",
+        "Puerto USB-C universal sin bases propietarias"
+      ],
+      "cons": [
+        "Estética de farolillo más llamativa y menos minimalista",
+        "Anillo acrílico transparente que acusa marcas de cal",
+        "Iluminación cálida de mayor protagonismo visual"
+      ],
+      "analysis": "El Stadler Form Sophie compite directamente con el Vitruvi Move en la aromatización sin cables, pero con un enfoque funcional más versátil y un precio sensiblemente inferior. Su batería interna alcanza hasta 11 horas de funcionamiento con una sola carga mediante cable USB-C estándar, duplicando holgadamente las 4 horas continuas del Move y evitando depender de una base propietaria fija. Además, cuenta con protección IP44 frente a salpicaduras ligeras y un asa de bambú real que facilita llevarlo al porche o a la mesa del jardín por la noche para difundir citronela o lavanda. Como contrapartida, su silueta de linterna luminosa resulta menos discreta en baños minimalistas y exige usar agua destilada para no manchar el aro transparente con depósitos minerales.",
+      "queryES": "stadler form sophie difusor portatil",
+      "queryUS": "stadler form sophie aroma diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-arquitectura-y-base-de-carga",
+      "heading": "Diseño del Vitruvi Move: cuerpo metálico mate frente a la porcelana",
+      "level": 2,
+      "paragraphs": [
+        "El mayor cambio constructivo del Vitruvi Move Cordless respecto al Stone radica en sustituir la porcelana porosa por una envolvente cilíndrica de metal con acabado mate. En un difusor pensado para viajar de la encimera del baño a la mesa del comedor, la cerámica resultaba frágil ante golpes diarios; el aluminio pintado resuelve esa vulnerabilidad manteniendo líneas limpias.",
+        "La base circular plana queda enchufada en un rincón fijo y transmite corriente mediante pines inferiores al apoyar el aparato. Así funciona como difusor estacionario sobre tu escritorio y queda cargado para llevarlo con una sola mano a cualquier estancia sin cables."
+      ],
+      "bullets": [
+        "Altura de ~18 cm que encaja bajo baldas y muebles de baño.",
+        "Depósito interior de polipropileno libre de BPA resistente a AEQT.",
+        "LED indicador discreto que evita deslumbrar en el dormitorio."
+      ],
+      "callout": {
+        "label": "Precaución de Traslado",
+        "text": "Aunque el cuerpo sea metálico, no inclines el Vitruvi Move más de 15 grados con el depósito lleno: el agua podría entrar en el conducto de aire del ventilador y dañar la electrónica."
+      }
+    },
+    {
+      "id": "autonomia-bateria-y-cobertura-real",
+      "heading": "Autonomía real de la batería, cobertura en m² y ruido en dB",
+      "level": 2,
+      "paragraphs": [
+        "Mover un transductor piezoeléctrico de 2.4 MHz y un microventilador con batería integrada limita la duración por carga a unas 4 horas en emisión continua o 8 horas en modo intermitente. La recarga completa sobre la peana tarda entre 3.5 y 4 horas.",
+        "En cobertura real, su cámara de ~100 ml rinde muy bien en dormitorios, despachos o baños de 25 a 35 m² con un nivel acústico cercano a 27 dB. En salones diáfanos de 50-60 m² con corrientes de aire, la bruma se dispersa rápido y conviene un depósito de 500 ml o un nebulizador en frío."
+      ],
+      "bullets": [
+        "Tasa de evaporación moderada (~23 ml/h) que evita humedad excesiva.",
+        "Nivel sonoro compatible con videollamadas, lectura y descanso nocturno."
+      ]
+    },
+    {
+      "id": "vitruvi-move-vs-stone-duelo-marca",
+      "heading": "Vitruvi Move vs Vitruvi Stone: cuál conviene según tu rutina",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambos modelos de Vitruvi se reduce a si vas a moverlo o no. Si el difusor permanecerá siempre enchufado en la misma cómoda, el Stone cuesta menos, luce una textura cerámica irrepetible y nunca perderá capacidad de batería tras tres años.",
+        "Si teletrabajas de día en el estudio, te duchas con eucalipto en un baño sin enchufes libres y cenas en el salón, el Move justifica el sobrecoste al evitar comprar dos aparatos cableados."
+      ],
+      "bullets": [
+        "Move Cordless: ideal para zonas húmedas sin tomas libres y mesas centrales.",
+        "Vitruvi Stone: ganador como pieza decorativa fija sin desgaste de litio."
+      ]
+    },
+    {
+      "id": "consumo-mensual-aceites-y-mantenimiento",
+      "heading": "Consumo mensual en aceites esenciales y protocolo de limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Al no emplear cartuchos propietarios con chip, el coste mensual depende únicamente de los aceites esenciales puros (AEQT) que elijas. Con 6 a 10 gotas por sesión diaria de cuatro horas, un frasco de 15 ml dura entre 30 y 40 días (unos 5 a 10 €/$ al mes).",
+        "Usa agua destilada para evitar incrustaciones calcáreas en el disco ultrasónico y limpia las paredes internas cada cinco usos con alcohol isopropílico o agua tibia jabonosa si difundes cítricos o resinas."
+      ],
+      "bullets": [
+        "Vacía y seca el tanque si estará parado más de 48 horas.",
+        "No uses aceites vegetales portadores densos que obstruyen el transductor."
+      ]
+    },
+    {
+      "id": "seguridad-en-hogar-mascotas-y-ninos",
+      "heading": "Seguridad doméstica con mascotas y niños en estancias cerradas",
+      "level": 2,
+      "paragraphs": [
+        "La difusión ultrasónica en frío elimina riesgos de llama, cera caliente o quemaduras, y se detiene sola al acabarse el agua. Aun así, en hogares con gatos recuerda que carecen de la enzima hepática glucuronil transferasa para metabolizar fenoles y ciertos terpenos.",
+        "Mantén siempre la puerta abierta para que la mascota salga si nota saturación y reduce la dosis a 3 o 4 gotas de aceites bien tolerados."
+      ],
+      "bullets": [
+        "Cero hollín ni combustión junto a cortinas o muebles bajos.",
+        "Coloca el cilindro en una repisa firme fuera del alcance de hocicos y manos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo saber si el Vitruvi Move Cordless encaja en tu hogar",
+    "paragraphs": [
+      "El Vitruvi Move destaca si priorizas diseño minimalista, carcasa metálica resistente y libertad total sin cables en habitaciones de hasta 35 m². Para salones abiertos de más de 50 m² o sesiones ininterrumpidas de 10 horas, compensa más un difusor cableado de 500 ml o el Stadler Form Sophie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura la batería del Vitruvi Move sin base?",
+      "answer": "Ofrece alrededor de 4 horas en difusión continua y hasta 8 horas en modo intermitente antes de necesitar paso por su base de carga."
+    },
+    {
+      "question": "¿Funciona mientras está apoyado sobre la base de carga?",
+      "answer": "Sí. Cuando descansa sobre la peana conectada a la red eléctrica opera de forma normal mientras recarga la batería interna."
+    },
+    {
+      "question": "¿Qué diferencia real hay entre Vitruvi Move y Vitruvi Stone?",
+      "answer": "El Move añade batería recargable, base de carga por contacto y cuerpo de metal mate. El Stone va siempre con cable y tiene cubierta de porcelana."
+    },
+    {
+      "question": "¿Qué aceites debo usar en el Vitruvi Move?",
+      "answer": "Aceites esenciales puros (AEQT) o mezclas formuladas para ultrasonidos diluyendo de 6 a 10 gotas en agua destilada, evitando aceites portadores densos."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "aceites-que-danan-difusores-ultrasonicos-plastico",
+    "air-wick-essential-mist"
+  ]
+}

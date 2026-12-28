@@ -1,0 +1,273 @@
+{
+  "id": 211,
+  "slug": "maison-berger-paris-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Maison Berger Paris: Guía de Lámparas Catalíticas, Mikados y Recambios",
+  "metaDescription": "Comparamos los cofres, lámparas catalíticas, quemadores 3C y recambios funcionales anti-olor de Maison Berger Paris en Amazon.",
+  "primaryKeyword": "maison berger paris",
+  "secondaryKeywords": [
+    "lampe berger guia",
+    "maison berger mejores olores",
+    "maison berger catalogo"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir maison berger paris en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Maison Berger Neutro Air Pur",
+    "Maison Berger Quemador 3C",
+    "Maison Berger Anti-Olor Cocina"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión catalítica sin llama (quemador Air Pur 3C) y difusión por varillas",
+    "coverage": "25 - 60 m²",
+    "estimatedMonthlyCost": "10 - 18 €/$ en recambio de 500 ml + quemador anual",
+    "petSafety": "Precaución alta: alcohol isopropílico (~90 %) y piedra caliente (~400 °C)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1659,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Maison Berger Paris (antes Lampe Berger) destaca por sus lámparas catalíticas sin llama que destruyen moléculas de mal olor en lugar de taparlas, cubriendo 25 a 60 m² en sesiones cortas de 20 a 30 minutos. Su catálogo esencial en Amazon reúne cofres de inicio como el Essential, quemadores cerámicos 3C de repuesto, líquido Neutro Air Pur para limpiar y diluir, y fórmulas funcionales Anti-Olor para cocina, tabaco o mascotas.",
+  "comparisonTable": {
+    "caption": "Catálogo esencial de Maison Berger Paris: lámparas, quemadores y recambios",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Maison Berger Cofre Essential",
+        "Lámpara catalítica + recambio 250 ml",
+        "25 - 50 m²",
+        "~10 h / 20 sesiones incluidas",
+        "Primer contacto con catálisis"
+      ],
+      [
+        "Maison Berger Neutro Air Pur",
+        "Alcohol isopropílico puro sin perfume",
+        "30 - 60 m²",
+        "500 ml (~20 h / 40 sesiones)",
+        "Limpiar piedra y diluir aromas"
+      ],
+      [
+        "Maison Berger Quemador 3C",
+        "Mecha algodón + piedra platino 3C",
+        "Hasta 60 m²",
+        "200 encendidos o 1 año",
+        "Repuesto de encendido original"
+      ],
+      [
+        "Maison Berger Anti-Olor Cocina",
+        "Recambio funcional neutralizador",
+        "25 - 55 m²",
+        "500 ml (~20 h / 40 sesiones)",
+        "Eliminar frituras y pescado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Mejor Puerta de Entrada",
+      "bestFor": "Salones y comedores de 25-50 m² para estrenar la catálisis sin llama",
+      "technology": "Lámpara catalítica de vidrio grueso con quemador Air Pur 3C",
+      "coverageArea": "25 - 50 m²",
+      "priceRange": "38 - 52 €/$",
+      "keySpecs": [
+        "Frasco vidrio facetado 260 ml",
+        "Incluye recambio 250 ml",
+        "Embudo, tapón apagador y corona",
+        "Mecha Air Pur 3C"
+      ],
+      "pros": [
+        "Kit completo listo para usar nada más abrir la caja",
+        "Cubre 25 a 50 m² en solo 25 minutos",
+        "Vidrio transparente para vigilar el nivel"
+      ],
+      "cons": [
+        "El bote de 250 ml obliga a reponer pronto",
+        "Exige vigilar 2 minutos de llama inicial"
+      ],
+      "analysis": "El Maison Berger Cofre Essential es la puerta de entrada más equilibrada para comprobar si la catálisis encaja en tu hogar antes de invertir en lámparas de diseño artesanal. Frente a velas de parafina o aerosoles que solo enmascaran el ambiente, este cofre incluye una lámpara facetada estable, embudo dosificador, corona protectora, tapón extintor y un frasco inicial de 250 ml. Tras encender la piedra cerámica dos minutos y soplar la llama, el catalizador de platino mantiene unos 400 °C en el núcleo y oxida compuestos volátiles de cocina, humedad o tabaco sin generar hollín. En un salón de 40 m² bastan 25 minutos antes de volver a colocar el tapón hermético. Su única limitación es el formato corto incluido, que dura unas 10 horas totales.",
+      "queryES": "maison berger cofre essential lampara catalitica",
+      "queryUS": "maison berger essential lamp gift set"
+    },
+    {
+      "name": "Maison Berger Neutro Air Pur",
+      "badge": "Imprescindible de Mantenimiento",
+      "bestFor": "Purificar sin perfume, diluir aromas intensos y limpiar la piedra catalítica",
+      "technology": "Base hidroalcohólica (~90 % alcohol isopropílico) sin perfume",
+      "coverageArea": "30 - 60 m²",
+      "priceRange": "15 - 20 €/$ (500 ml)",
+      "keySpecs": [
+        "Botella de 500 ml (~20 h)",
+        "Cero fragancia añadida",
+        "Diluyente seguro hasta 50/50",
+        "Universal en lámparas Berger"
+      ],
+      "pros": [
+        "Elimina olores sin dejar rastro perfumado",
+        "Desatasca microporos del quemador",
+        "Rebaja fragancias dulces o amaderadas"
+      ],
+      "cons": [
+        "No deja estela aromática en la sala",
+        "Exige sesiones de 25-30 min para limpiar bien"
+      ],
+      "analysis": "Quien estrena una lámpara Maison Berger suele ignorar el Neutro Air Pur hasta que su quemador pierde tiro o un perfume intenso satura una habitación pequeña. Esta botella de 500 ml emplea exactamente la misma base hidroalcohólica purificada que los recambios aromáticos, pero totalmente libre de aceites y moléculas perfumadas. Cumple tres funciones clave: desodorizar una estancia cargada dejando aire neutro si convives con personas sensibles, diluir entre un 20 % y un 50 % tus fragancias favoritas para suavizarlas y alargar el frasco, y limpiar por acción térmica los residuos carbonosos acumulados en la piedra cerámica tras tres o cuatro rellenados. Sin este mantenimiento periódico, las resinas de vainilla o ámbar sellan la cerámica mucho antes de sus 200 usos.",
+      "queryES": "maison berger neutro air pur 500 ml",
+      "queryUS": "maison berger pure air neutral 500ml"
+    },
+    {
+      "name": "Maison Berger Quemador 3C",
+      "badge": "Repuesto Oficial Certificado",
+      "bestFor": "Sustituir mechas agotadas tras ~200 usos o recuperar lámparas antiguas",
+      "technology": "Piedra cerámica catalítica de doble zona con mecha de algodón trenzado",
+      "coverageArea": "Optimiza hasta 60 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Vida útil ~200 ciclos o 1 año",
+        "Anillo exterior Air Pur 3C",
+        "Cuello estándar universal",
+        "Estable ante corrientes de aire"
+      ],
+      "pros": [
+        "Devuelve el rendimiento original a lámparas antiguas",
+        "Mantiene la catálisis estable junto a ventanas",
+        "Instalación inmediata en cuello estándar"
+      ],
+      "cons": [
+        "Pide 20 minutos de empapado antes de encender",
+        "Coste superior a mechas genéricas sin platino"
+      ],
+      "analysis": "El quemador constituye el motor real de cualquier lámpara Maison Berger Paris y su desgaste explica casi todos los problemas de apagado prematuro. El repuesto oficial Air Pur 3C sustituyó a los antiguos quemadores abiertos incorporando una corona cerámica optimizada frente a corrientes de aire y una doble temperatura de trabajo: el centro alcanza mayor calor para oxidar olores mientras la zona periférica difunde el perfume sin quemar sus notas de salida. La marca fija su vida útil en 200 encendidos o un año porque los pigmentos y el polvo ambiente colmatan los microporos del platino. Conviene esperar 20 minutos tras introducir la mecha nueva en el depósito lleno antes de aplicar fuego, y nunca raspar la piedra ni sustituirla por copias genéricas sin catalizador.",
+      "queryES": "maison berger quemador repuesto 3c",
+      "queryUS": "maison berger air pur 3c burner wick"
+    },
+    {
+      "name": "Maison Berger Anti-Olor Cocina",
+      "badge": "Mejor Fórmula Funcional",
+      "bestFor": "Cocinas abiertas al salón y comedores con frituras o pescado",
+      "technology": "Fórmula hidroalcohólica con moléculas patentadas neutralizadoras + notas verdes",
+      "coverageArea": "25 - 55 m²",
+      "priceRange": "16 - 22 €/$ (500 ml)",
+      "keySpecs": [
+        "Botella 500 ml (hasta 40 sesiones)",
+        "Albahaca, fresia, cedro y té verde",
+        "Bloquea sulfuros y aminas",
+        "Solo para lámparas catalíticas"
+      ],
+      "pros": [
+        "Neutraliza olores de fritura o ajo en 20 minutos",
+        "Perfil herbáceo limpio que no empalaga",
+        "Rinde ~20 h equivalentes a más de un mes"
+      ],
+      "cons": [
+        "No sirve para mikados ni difusores de agua",
+        "Requiere ventilación básica tras cocinar mucho"
+      ],
+      "analysis": "Dentro de la gama técnica de Maison Berger Paris, el recambio Anti-Olor Cocina demuestra la ventaja real de la catálisis frente a las velas aromáticas. Mientras encender una vela dulce tras cocinar pescado crea una mezcla pesada, esta fórmula de 500 ml combina la destrucción térmica del quemador con moléculas patentadas que neutralizan compuestos azufrados y aminas en el aire. Su acorde de albahaca fresca, hierbas verdes y té ligero aporta limpieza sin competir con la mesa. Cada botella rinde unas 20 horas de difusión activa —alrededor de 40 sesiones de media hora—, siendo el aliado más rentable en apartamentos con cocina abierta al salón. Recuerda que su base alcohólica está calibrada exclusivamente para lámparas catalíticas y nunca debe verterse en difusores ultrasónicos.",
+      "queryES": "maison berger anti olor cocina 500 ml",
+      "queryUS": "maison berger kitchen odor eliminator 500ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-catalisis-maison-berger",
+      "heading": "Cómo funciona la catálisis de Maison Berger Paris frente a una vela tradicional",
+      "level": 2,
+      "paragraphs": [
+        "El sistema patentado en 1898 por Maurice Berger no quema el perfume en una mecha abierta ni pulveriza agua fría. La mecha de algodón sube por capilaridad el líquido hidroalcohólico hasta una piedra cerámica impregnada con metales catalíticos.",
+        "Tras encenderla 2 minutos y soplar la llama, la piedra conserva unos 400 °C en el centro sin fuego visible, oxidando moléculas malolientes mientras el borde exterior libera la fragancia sin hollín ni humo negro."
+      ],
+      "bullets": [
+        "Sesiones cortas: 20 minutos en cuartos de hasta 25 m² y 30 minutos en salones de 40-55 m².",
+        "Cero humedad añadida sobre muebles, cuadros o paredes."
+      ],
+      "callout": {
+        "label": "Regla de Oro de Encendido",
+        "text": "Cronometra exactamente 2 minutos de llama antes de soplar. Menos tiempo impide iniciar la catálisis; superar los 3 minutos sobrecalienta la corona metálica."
+      }
+    },
+    {
+      "id": "lineas-catalogo-lamparas-mikados-velas",
+      "heading": "Catálogo completo: lámparas catalíticas, mikados y velas vegetales",
+      "level": 2,
+      "paragraphs": [
+        "Además de sus icónicas lámparas, Maison Berger Paris comercializa bouquets mikado con varillas de polímero negro que proyectan fragancia continua en baños o recibidores durante 4 a 6 semanas sin supervisión.",
+        "Sus velas emplean cera vegetal vegana con mecha de algodón sin plomo y sus difusores de coche utilizan pastillas cerámicas recargables. Cada formato usa una base química distinta y jamás deben mezclarse líquidos entre ellos."
+      ]
+    },
+    {
+      "id": "mejores-aromas-recambios-funcionales",
+      "heading": "Mejores olores de Maison Berger y línea funcional Anti-Olor",
+      "level": 2,
+      "paragraphs": [
+        "Entre sus más de 50 aromas en Amazon, las referencias limpias y frescas obtienen la mayor recompra: Vent d'Océan, Thé Blanc Pureté, Fleur de Coton y Terres Sauvages funcionan todo el año sin empalagar.",
+        "Junto a ellas destacan los recambios funcionales Anti-Olor específicos para Cocina, Tabaco, Mascotas y Baño, formulados con complejos neutralizadores específicos para cada fuente de mal olor."
+      ]
+    },
+    {
+      "id": "mantenimiento-quemador-almacenamiento",
+      "heading": "Mantenimiento del quemador 3C, limpieza con Neutro y gasto mensual",
+      "level": 2,
+      "paragraphs": [
+        "Para alcanzar los 200 encendidos sin perder intensidad, haz un ciclo de 25 minutos con Neutro Air Pur cada tres o cuatro botellas, sobre todo al pasar de fragancias dulces a cítricas. Llena máximo dos tercios del depósito.",
+        "Con tres sesiones semanales de 25 minutos consumirás medio frasco de 500 ml al mes (8-11 €/$), más un quemador anual."
+      ]
+    },
+    {
+      "id": "seguridad-hogar-mascotas-ventilacion",
+      "heading": "Seguridad doméstica con niños, gatos y personas sensibles",
+      "level": 2,
+      "paragraphs": [
+        "Aunque difunde sin llama, la corona metálica supera temperaturas seguras al tacto. Coloca la lámpara en superficies estables lejos de cortinas y bordes donde un gato o niño pueda volcarla.",
+        "Al terminar los 20-30 minutos, retira la corona calada, coloca el tapón sólido apagador y ventila brevemente si convives con gatos o personas asmáticas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Empieza por el Maison Berger Cofre Essential junto con una botella de Neutro Air Pur de 500 ml para contar con el equipo completo y poder diluir aromas o regenerar la piedra desde el principio.",
+      "Si tu prioridad es cocina abierta o mascotas, elige directamente un recambio Anti-Olor de 500 ml; y si tienes una lámpara parada que se apaga sola tras soplar la llama, renueva únicamente el Quemador 3C."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura una botella de 500 ml de Maison Berger Paris?",
+      "answer": "Cada botella de 500 ml ofrece unas 20 horas de catálisis activa, equivalentes a unas 40 sesiones de 30 minutos o 50 de 20 minutos. Usándola tres veces por semana en sesiones cortas, un frasco rinde fácilmente entre tres y cuatro meses reales."
+    },
+    {
+      "question": "¿Puedo usar alcohol sanitario o aceites esenciales normales en una lámpara Berger?",
+      "answer": "No. El alcohol de farmacia contiene agua e impurezas que apagan la catálisis o generan humo, y los aceites esenciales puros taponan al instante los microporos de platino de la piedra cerámica, estropeando de forma irreversible el quemador."
+    },
+    {
+      "question": "¿Por qué mi lámpara Maison Berger se apaga al minuto de soplar la llama?",
+      "answer": "Suele deberse a dejar la llama menos de 2 minutos (piedra fría), no esperar 20 minutos de empapado con mecha nueva, o tener la piedra saturada por perfumes dulces y necesitar limpieza con Neutro Air Pur o un Quemador 3C nuevo."
+    },
+    {
+      "question": "¿Es seguro dejar la lámpara catalítica encendida toda la noche?",
+      "answer": "No debe dejarse funcionando sin vigilancia ni durante toda la noche. La marca recomienda ciclos puntuales de 20 a 30 minutos (1 minuto por metro cúbico) y tapar después con el capuchón apagador para cortar el oxígeno y evitar evaporación."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "recambios-liquidos-lampara-catalitica-500ml",
+    "air-wick-essential-mist"
+  ]
+}

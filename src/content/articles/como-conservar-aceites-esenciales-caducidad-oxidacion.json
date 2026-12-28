@@ -1,0 +1,228 @@
+{
+  "id": 72,
+  "slug": "como-conservar-aceites-esenciales-caducidad-oxidacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Cómo Conservar Aceites Esenciales: Caducidad y Signos de Oxidación",
+  "metaDescription": "Cuánto duran los cítricos (1–2 años) frente a maderas y resinas (5+ años), temperatura ideal y cómo evitar que pierdan aroma o irriten.",
+  "primaryKeyword": "caducidad y conservacion aceites esenciales",
+  "secondaryKeywords": [
+    "caducan los aceites esenciales",
+    "donde guardar aceites esenciales",
+    "aceite esencial oxidado"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"caducidad y conservacion aceites esenciales\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Difusión Zen",
+    "Now Foods Lavanda 118ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Frasco vidrio ámbar/cobalto hermético (sin UV ni oxígeno)",
+    "coverage": "Conservación válida para difusor ultrasónico y nebulizador",
+    "estimatedMonthlyCost": "Ahorra 20-35 % evitando degradación prematura",
+    "petSafety": "Los aceites oxidados generan hidroperóxidos muy irritantes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los aceites esenciales caducan por oxidación química al exponerse a oxígeno, luz ultravioleta y calor. Los cítricos ricos en monoterpenos (limón, naranja dulce, bergamota, pomelo) duran de 1 a 2 años; los florales y herbáceos (lavanda, menta, eucalipto) aguantan de 3 a 4 años; y las maderas y resinas ricas en sesquiterpenos (sándalo, cedro, vetiver, incienso) superan los 5 a 8 años guardados en vidrio ámbar bien cerrado entre 10 y 18 °C.",
+  "comparisonTable": {
+    "caption": "Vida útil por familia química y signos de oxidación",
+    "headers": [
+      "Familia / Aceite",
+      "Compuestos Clave",
+      "Vida Útil",
+      "Temperatura Ideal",
+      "Señal de Oxidación"
+    ],
+    "rows": [
+      [
+        "Cítricos (Limón, Naranja, Bergamota)",
+        "Monoterpenos (limoneno, pinenos)",
+        "12 - 24 meses",
+        "5 - 12 °C (nevera recomendada)",
+        "Olor agrio a aguarrás o pintura"
+      ],
+      [
+        "Coníferas y Árbol del Té",
+        "Monoterpenos, terpinen-4-ol",
+        "18 - 36 meses",
+        "10 - 18 °C lugar oscuro",
+        "Nota punzante e irritación nasal"
+      ],
+      [
+        "Florales y Mentas (Lavanda, Menta)",
+        "Ésteres, linalol, mentol",
+        "36 - 48 meses",
+        "12 - 20 °C armario fresco",
+        "Aroma plano a hierba seca"
+      ],
+      [
+        "Maderas y Resinas (Cedro, Pachulí, Sándalo)",
+        "Sesquiterpenos y alcoholes pesados",
+        "60 - 96+ meses",
+        "14 - 20 °C estable",
+        "Espesamiento con película gomosa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Referencia AEQT en Envasado",
+      "bestFor": "Quienes buscan mezclas puras con trazabilidad, fecha de lote y vidrio topacio",
+      "technology": "Aceites esenciales AEQT en vidrio ámbar con obturador hermético",
+      "coverageArea": "20 - 40 m² en difusor o nebulizador",
+      "priceRange": "9 - 15 €/$",
+      "keySpecs": [
+        "Frasco de 30 ml con precinto de seguridad",
+        "Lote y fecha de consumo preferente impresos",
+        "Cítricos y cedro aptos para difusión en frío",
+        "Obturador gota a gota que reduce entrada de aire"
+      ],
+      "pros": [
+        "Vidrio topacio grueso que bloquea la luz UV degradante",
+        "Formato de 30 ml fácil de gastar antes de que caduque",
+        "Etiquetado transparente con origen botánico exacto"
+      ],
+      "cons": [
+        "Al incluir naranja dulce, conviene consumirlo en 12-18 meses tras abrir",
+        "Coste por mililitro superior a envases grandes de 100 ml"
+      ],
+      "analysis": "Pranarôm cuida especialmente la conservación gracias al vidrio topacio grueso y al gotero dosificador que limita el intercambio de aire. En mezclas como Zen —con naranja dulce y cedro del Atlas—, el componente cítrico fija la caducidad práctica en 12 a 18 meses tras la apertura. Mantener el bote lejos de radiadores conserva intactas sus notas frescas y evita residuos gomosos en el transductor ultrasónico.",
+      "queryES": "pranarom difusion zen aceite esencial 30 ml",
+      "queryUS": "pranarom essential oil blend amber glass"
+    },
+    {
+      "name": "Now Foods Lavanda 118ml",
+      "badge": "Gran Formato Para Trasvasar",
+      "bestFor": "Uso diario intensivo en varios difusores o preparación de brumas textiles",
+      "technology": "Destilación al vapor en frasco oscuro de 118 ml (4 oz)",
+      "coverageArea": "20 - 45 m² según difusor",
+      "priceRange": "15 - 24 €/$",
+      "keySpecs": [
+        "Envase económico de 118 ml",
+        "Vidrio oscuro con tapón roscado sin gotero",
+        "Lavandula angustifolia 100 % pura",
+        "Estabilidad de 3 a 4 años bien sellada"
+      ],
+      "pros": [
+        "Precio por mililitro muy competitivo frente a formatos de 10 ml",
+        "La lavanda resiste mejor el oxígeno que los cítricos prensados",
+        "Ideal para hogares con difusión frecuente"
+      ],
+      "cons": [
+        "Acumula mucho aire interior cuando baja de la mitad (headspace)",
+        "Boca ancha sin gotero que exige trasvase cuidadoso"
+      ],
+      "analysis": "Los frascos grandes como el de 118 ml de Now Foods resultan muy rentables, pero sufren oxidación acelerada cuando quedan medio vacíos por exceso de aire atrapado. Para que la lavanda conserve sus ésteres calmantes durante 3 años, conviene trasvasar la mitad a botellitas de vidrio ámbar de 15 o 30 ml llenas hasta el cuello y guardar el envase principal bien cerrado en un lugar fresco.",
+      "queryES": "now foods aceite esencial lavanda 118ml",
+      "queryUS": "now foods lavender essential oil 4 oz"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-oxidan-los-aceites-esenciales",
+      "heading": "Por qué se oxidan los aceites esenciales: oxígeno, luz UV y calor",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales puros no contienen triglicéridos grasos, así que no se enrancian como el aceite de oliva. En cambio, sus terpenos volátiles reaccionan con el oxígeno ambiental formando hidroperóxidos y resinas cuando reciben luz ultravioleta o calor.",
+        "Según las normas de la IFRA, esos hidroperóxidos —especialmente frecuentes en limoneno y pineno oxidados— disparan la irritación de vías respiratorias y piel además de alterar el aroma."
+      ],
+      "bullets": [
+        "Espacio de cabeza: cuanto más vacío queda el bote, más oxígeno contacta con el aceite.",
+        "Luz ultravioleta: degrada enlaces dobles en días si el frasco es transparente.",
+        "Calor: cada subida de 10 °C acelera aproximadamente al doble la degradación."
+      ]
+    },
+    {
+      "id": "caducidad-real-por-familias-quimicas",
+      "heading": "Cuánto dura cada aceite esencial según su composición química",
+      "level": 2,
+      "paragraphs": [
+        "No existe una caducidad única de dos años para todos los frascos. La estabilidad depende del peso molecular y la reactividad de sus familias dominantes.",
+        "Mientras los cítricos prensados en frío pierden su chispa entre los 12 y 24 meses, maderas y resinas densas como sándalo, cedro o vetiver mantienen su integridad entre 5 y 8 años."
+      ],
+      "bullets": [
+        "1-2 años: limón, naranja, bergamota, mandarina, pomelo y lima.",
+        "3-4 años: lavanda, romero, menta, eucalipto radiata y geranio.",
+        "5-8+ años: pachulí, vetiver, cedro del Atlas, incienso y sándalo."
+      ]
+    },
+    {
+      "id": "senales-para-detectar-un-aceite-caducado",
+      "heading": "Señales físicas y olfativas de un aceite esencial oxidado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gotear un frasco antiguo en tu difusor, comprueba siempre su olor sobre una tira de papel y revisa la consistencia junto al tapón. Un lote mal almacenado puede degradarse meses antes de la fecha impresa.",
+        "Descarta cualquier aceite que pique en la garganta al olerlo o presente restos pegajosos solidificados."
+      ],
+      "bullets": [
+        "Olor a disolvente o vinagre: típico del limoneno oxidado.",
+        "Viscosidad espesa o aspecto turbio: polimerización avanzada del aceite.",
+        "Costra amarilla en la rosca: residuos oxidados que atascan goteros."
+      ],
+      "callout": {
+        "label": "Protege tus Difusores",
+        "text": "Un aceite resinificado obstruye las microboquillas de 0,3 mm en nebulizadores Venturi sin agua y forma película adherente en los discos piezoeléctricos de 2,4 MHz de los difusores ultrasónicos."
+      }
+    },
+    {
+      "id": "reglas-practicas-de-almacenamiento",
+      "heading": "Dónde guardarlos: temperatura ideal, frascos y nevera",
+      "level": 2,
+      "paragraphs": [
+        "Evita guardar los aceites sobre la estantería del baño: las duchas generan picos diarios de vapor caliente que dilatan los tapones y dejan entrar aire húmedo.",
+        "Un cajón oscuro entre 12 y 18 °C es ideal para la mayoría, mientras los cítricos y coníferas agradecen refrigeración constante entre 4 y 8 °C en la puerta superior de la nevera."
+      ],
+      "bullets": [
+        "Vidrio ámbar o azul cobalto obligatorio: bloquea radiación inferior a 450 nm.",
+        "Trasvasar envases al 30 %: pasa restos de 30 ml a viales de 10 ml para reducir aire.",
+        "Evitar congelador: los cambios bruscos condensan humedad dentro del frasco."
+      ]
+    },
+    {
+      "id": "que-hacer-con-aceites-oxidados-sin-tirarlos",
+      "heading": "Cómo aprovechar aceites caducados sin difundirlos en el aire",
+      "level": 2,
+      "paragraphs": [
+        "Si un aceite de limón o pino lleva más de dos años abierto y huele ácido, no lo uses en difusores ni sobre textiles en contacto con la piel. Tampoco lo viertas por el desagüe.",
+        "Puedes reutilizarlo con guantes en tareas domésticas fuera de espacios cerrados."
+      ],
+      "bullets": [
+        "Retirar adhesivos: el limoneno residual disuelve pegamento de etiquetas en vidrio.",
+        "Cubo de basura exterior: unas gotas en algodón bajo la bolsa neutralizan olor."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Guardar los aceites esenciales en la nevera daña el aroma?",
+      "answer": "No. Mantener cítricos y coníferas entre 4 y 10 °C frena la oxidación sin alterar sus moléculas aromáticas. Algunos aceites densos pueden enturbiarse o solidificar en frío, pero recuperan su fluidez normal tras reposar 15 minutos a temperatura ambiente."
+    },
+    {
+      "question": "¿Cuánto dura el aceite esencial mezclado con agua dentro del difusor?",
+      "answer": "Como máximo 24 horas. El agua estancada con restos de aceite favorece el desarrollo de biofilm bacteriano y oxida las notas volátiles rápidamente. Vacía, enjuaga y seca la cubeta tras cada jornada."
+    },
+    {
+      "question": "¿Por qué el pachulí o el vetiver aguantan más de 6 años sin estropearse?",
+      "answer": "Su composición rica en sesquiterpenos de alto peso molecular reacciona mucho más lento con el oxígeno que los monoterpenos ligeros de los cítricos. En vidrio oscuro hermético incluso suavizan sus matices terrosos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "aceite-esencial-puro-vs-esencia-hidrosoluble-vs-fragancia",
+    "air-wick-essential-mist"
+  ]
+}

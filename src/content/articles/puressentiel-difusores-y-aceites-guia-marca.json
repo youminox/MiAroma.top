@@ -1,0 +1,277 @@
+{
+  "id": 215,
+  "slug": "puressentiel-difusores-y-aceites-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "nebulizadores-profesionales",
+  "title": "Puressentiel: Comparativa de Nebulizadores, Sprays y Aceites Puros",
+  "metaDescription": "Guía de la marca francesa Puressentiel: nebulizador I'conic, portátil Nomad, complejo Purificante 41 y spray Sueño en Amazon.",
+  "primaryKeyword": "puressentiel difusores y aceites",
+  "secondaryKeywords": [
+    "puressentiel opiniones",
+    "mejores productos puressentiel",
+    "puressentiel difusores"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir puressentiel difusores y aceites en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Puressentiel I'conic",
+    "Puressentiel Nomad",
+    "Puressentiel Purificante 41",
+    "Puressentiel Spray Sueño"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío sin agua (efecto Venturi), difusión USB y spray AEQT",
+    "coverage": "15 - 100 m²",
+    "estimatedMonthlyCost": "10 - 22 €/$ en complejos AEQT",
+    "petSafety": "Precaución alta: aceites puros AEQT concentrados (ventilar con gatos y bebés)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1548,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puressentiel es la referencia de farmacia en aromaterapia ambiental con aceites esenciales AEQT botánicamente definidos sin diluir. En Amazon destacan su nebulizador de vidrio sin agua I'conic (capaz de cubrir hasta 100 m² por efecto Venturi), el portátil Nomad sin agua para coche o despacho, el complejo Purificante 41 para difusor y el Spray Sueño de 12 aceites para textiles.",
+  "comparisonTable": {
+    "caption": "Comparativa del catálogo esencial Puressentiel en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Puressentiel I'conic",
+        "Nebulizador vidrio sin agua (Venturi)",
+        "Hasta 100 m²",
+        "10-15 gotas; ciclo 2 min ON / 1 min OFF",
+        "Salones grandes y consultas"
+      ],
+      [
+        "Puressentiel Nomad",
+        "Difusor directo USB sin agua",
+        "15 - 25 m²",
+        "Frasco 5-30 ml directo; 3 modos",
+        "Escritorio, coche y viajes"
+      ],
+      [
+        "Puressentiel Purificante 41",
+        "Sinergia 41 aceites AEQT puros",
+        "20 - 100 m²",
+        "30 ml (~650 gotas) o spray 200 ml",
+        "Limpiar aire cargado"
+      ],
+      [
+        "Puressentiel Spray Sueño",
+        "Spray textil y ambiental (12 AEQT)",
+        "10 - 25 m²",
+        "75 / 200 ml (2-3 pulsaciones/noche)",
+        "Rutina nocturna sin cables"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Ganador Potencia Sin Agua",
+      "bestFor": "Salones diáfanos, consultas y oficinas de hasta 100 m²",
+      "technology": "Nebulización en frío por efecto Venturi en vidrio soplado + base madera Hevea",
+      "coverageArea": "Hasta 100 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Vidrio soplado + madera certificada",
+        "Sin agua ni calentamiento",
+        "Ciclo 2 min ON / 1 min OFF (1 h)",
+        "Regulador giratorio de caudal"
+      ],
+      "pros": [
+        "Conserva intactos los principios activos AEQT en frío",
+        "Cobertura muy superior a cualquier ultrasónico doméstico",
+        "Apagado automático tras 60 minutos"
+      ],
+      "cons": [
+        "Mayor gasto de aceite puro por hora",
+        "Exige limpiar inyectores de vidrio con alcohol",
+        "Leve zumbido de bomba (~35-40 dB)"
+      ],
+      "analysis": "El Puressentiel I'conic es el referente clásico de nebulización pura en farmacias europeas. Al prescindir de agua y de resistencias térmicas, su bomba impulsa aire a presión por un microcapilar de cristal (efecto Venturi) que rompe el aceite esencial puro en microgotas secas capaces de mantenerse suspendidas y cubrir hasta 100 m² sin humedecer muebles. Su temporizador inteligente alterna dos minutos de trabajo y uno de pausa durante una hora antes de apagarse solo, evitando saturar la habitación o gastar de más. Para mantenerlo fino, vierte 10-15 gotas de aceites fluidos y limpia la campana de vidrio con alcohol cada quince días si utilizas cítricos o resinas.",
+      "queryES": "puressentiel difusor nebulizador iconic",
+      "queryUS": "puressentiel iconic glass nebulizer diffuser"
+    },
+    {
+      "name": "Puressentiel Nomad",
+      "badge": "Mejor Portátil Sin Agua",
+      "bestFor": "Viajes, coche, escritorio y habitaciones de hotel de 15-25 m²",
+      "technology": "Difusor directo sin agua por micro-bombeo sobre frasco estándar",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Compatible con frascos 5 a 30 ml",
+        "Batería recargable vía USB",
+        "3 frecuencias de disparo",
+        "Cuerpo compacto antiderrames"
+      ],
+      "pros": [
+        "Se enrosca directo al frasco sin trasvases ni agua",
+        "Portátil para mochila o portavasos del coche",
+        "Aromatiza bien espacios de 15-25 m²"
+      ],
+      "cons": [
+        "Breve clic audible en cada disparo de bomba",
+        "Corto para salones grandes abiertos"
+      ],
+      "analysis": "Quien busca la pureza sin agua de Puressentiel fuera de casa encuentra en el Puressentiel Nomad la solución más práctica. Sustituye la campana frágil del I'conic por un cabezal portátil con batería recargable USB que se enrosca directamente sobre frascos estándar DIN 18 de 5, 10, 15 o 30 ml. Trabaja en frío mediante micro-pulsaciones programables en tres intensidades sin necesidad de añadir agua ni riesgo de vuelcos en el portavasos del coche o la mesa del despacho. Su alcance óptimo ronda los 15-25 m²; conviene tener en cuenta que en un dormitorio silencioso el pequeño chasquido rítmico de cada disparo resulta perceptible frente a un ultrasónico.",
+      "queryES": "puressentiel difusor nomad sin agua",
+      "queryUS": "puressentiel nomad waterless diffuser"
+    },
+    {
+      "name": "Puressentiel Purificante 41",
+      "badge": "Fórmula Estrella de Farmacia",
+      "bestFor": "Renovar aire viciado en pisos cerrados, oficinas e invierno",
+      "technology": "Sinergia de 41 aceites esenciales AEQT 100 % puros (difusor y spray)",
+      "coverageArea": "20 - 100 m²",
+      "priceRange": "15 - 24 €/$",
+      "keySpecs": [
+        "41 aceites esenciales quimiotipados",
+        "Eucalipto, pino, árbol de té y menta",
+        "Sin gas propelente ni colorantes",
+        "Disponible en 30 ml o spray 200 ml"
+      ],
+      "pros": [
+        "Sensación inmediata de aire fresco y limpio",
+        "Un bote de 30 ml cunde más de 60 sesiones en ultrasónico",
+        "Opción en spray directo sin necesidad de aparato"
+      ],
+      "cons": [
+        "Aroma herbal alcanforado intenso si prefieres flores",
+        "Contraindicado cerca de gatos o bebés menores de 1 año"
+      ],
+      "analysis": "El Puressentiel Purificante 41 es el producto insignia del laboratorio y el motivo por el que muchos usuarios descubren sus difusores. Combina 41 aceites esenciales quimiotipados —entre ellos eucalipto globulus, árbol de té, ravintsara, limón, pino y menta— libres de ftalatos y gases propelentes. Usado en el I'conic o en cualquier difusor ultrasónico despeja rápidamente el olor a cerrado en despachos o salas de estar durante los meses fríos. Al comprar en Amazon conviene revisar bien la etiqueta para distinguir el frasco cuentagotas de 30 ml (para difusores) del Spray Aéreo de 200 ml (pulverización directa), ya que no son intercambiables ni deben verterse sprays hidroalcohólicos en cubetas ultrasónicas.",
+      "queryES": "puressentiel purificante 41 aceites esenciales",
+      "queryUS": "puressentiel purifying air spray 41 essential oils"
+    },
+    {
+      "name": "Puressentiel Spray Sueño",
+      "badge": "Mejor Para Rutina Nocturna",
+      "bestFor": "Dormitorios que buscan pulverización rápida sin aparato ni ruido",
+      "technology": "Bruma vegetal con 12 aceites esenciales AEQT relajantes",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "12 - 19 €/$ (75 / 200 ml)",
+      "keySpecs": [
+        "12 aceites (lavanda, manzanilla, neroli)",
+        "Sin perfume sintético ni propelentes",
+        "Apto para esquinas y almohada",
+        "No mancha tejidos a 30 cm"
+      ],
+      "pros": [
+        "Cero cables, agua o ruido nocturno en la mesilla",
+        "Aroma floral templado con lavanda real y mandarina"
+      ],
+      "cons": [
+        "Evaporación en 1-2 h frente a difusión continua",
+        "Formato 75 ml se agota rápido en uso diario"
+      ],
+      "analysis": "Para quienes evitan cualquier ruido eléctrico o humedad nocturna en el dormitorio, el Puressentiel Spray Sueño resuelve la rutina antes de dormir en cinco segundos. Su fórmula combina 12 aceites esenciales relajantes —lavanda fina, camomila romana, mejorana, neroli, naranja dulce y sándalo— sobre base alcohólica vegetal sin gas propelente. Pulverizado 15 minutos antes de acostarse en las esquinas del cuarto o sobre un pañuelo junto a la almohada, deja un aroma floral limpio y natural que ayuda a desconectar sin saturar el aire hasta el amanecer. Su persistencia olfativa dura entre una y dos horas, por lo que el envase de 200 ml compensa mucho más por mililitro si lo aplicas cada noche.",
+      "queryES": "puressentiel spray sueno descanso 12 aceites",
+      "queryUS": "puressentiel rest relax air spray 12 essential oils"
+    }
+  ],
+  "sections": [
+    {
+      "id": "filosofia-aeqt-farmacia-puressentiel",
+      "heading": "Qué diferencia a Puressentiel: estándar AEQT y control farmacéutico",
+      "level": 2,
+      "paragraphs": [
+        "Nacida en Francia en 2005, Puressentiel trabaja bajo el sello AEQT (Aceite Esencial Botánica y Bioquímicamente Definido), garantizando especie exacta, parte destilada y quimiotipo activo en cada lote.",
+        "Al evitar aceites portadores baratos y fijadores sintéticos, sus sinergias funcionan con pocas gotas en nebulización en frío sin dejar residuos pegajosos en vidrio ni transductores."
+      ],
+      "bullets": [
+        "Sin gases propelentes en toda la gama de sprays ambientales.",
+        "Formulaciones supervisadas por farmacéuticos con advertencias claras por edades."
+      ],
+      "callout": {
+        "label": "Precaución Esencial",
+        "text": "Por su alta concentración de 1,8-cineol y mentol, muchos complejos Puressentiel no deben difundirse con niños menores de 1 a 3 años ni en salas cerradas con gatos."
+      }
+    },
+    {
+      "id": "nebulizador-vs-ultrasonico-puressentiel",
+      "heading": "Nebulizadores sin agua (I'conic y Nomad) frente a ultrasónicos",
+      "level": 2,
+      "paragraphs": [
+        "Si necesitas cubrir salas mayores de 40 m² o conservar la máxima potencia aromática sin añadir humedad ambiental, los nebulizadores Venturi sin agua como I'conic o Nomad superan con claridad a un equipo de cubeta.",
+        "A cambio, un ultrasónico gasta mucho menos aceite al mes y resulta más silencioso para dormitorios pequeños."
+      ]
+    },
+    {
+      "id": "como-elegir-aceite-complejo-puressentiel",
+      "heading": "Guía rápida de complejos Puressentiel para difusor según objetivo",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviene distinguir entre aceites unitarios (Lavanda Fina, Ravintsara, Limón) y sus mezclas de 30 ml listas para difusión.",
+        "Purificante 41 destaca para renovar aire cargado; Respiración aporta notas balsámicas invernales; Zen y Cocoón suavizan salones con cítricos y cedro; y Repelente Mosquitos combina citronela con geranio para verano."
+      ]
+    },
+    {
+      "id": "limpieza-nebulizador-vidrio-venturi",
+      "heading": "Mantenimiento de inyectores Venturi en el I'conic y el Nomad",
+      "level": 2,
+      "paragraphs": [
+        "Cuando quedan restos secos de aceites resinosos o cítricos dentro del tubo capilar de vidrio o de la boquilla del Nomad, el caudal cae de golpe.",
+        "Cada dos semanas vacía el vidrio, vierte 2 ml de alcohol de 70° o 96° sin aceite y deja trabajar el difusor 3 minutos en una habitación ventilada para disolver residuos."
+      ],
+      "bullets": [
+        "Jamás añadas agua en el I'conic ni en el Nomad: oxida el compresor.",
+        "Limpia brevemente con alcohol al pasar de aromas intensos a suaves."
+      ]
+    },
+    {
+      "id": "costo-mensual-seguridad-hogar",
+      "heading": "Gasto mensual real en aceites y pautas con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Un ultrasónico consume unos 5-7 €/$ mensuales con aceites Puressentiel, mientras un nebulizador sin agua usado una hora diaria gasta casi una botella de 30 ml al mes (15-22 €/$). Trabaja en sesiones de 20 minutos para optimizar el gasto.",
+        "Con perros deja la puerta entreabierta; con gatos evita difundir Purificante 41 o eucalipto en estancias cerradas por su déficit hepático de glucuronil transferasa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el Puressentiel I'conic con el frasco de 30 ml Purificante 41 si quieres cubrir un salón grande, recepción o consulta de 40 a 100 m² sin añadir humedad.",
+      "Apuesta por el Puressentiel Nomad si necesitas portabilidad en escritorio, coche o viajes; y quédate con el Spray Sueño de 200 ml si buscas relajación nocturna rápida sin cables ni limpieza."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Puressentiel Purificante 41 en spray sirve para echar en un difusor?",
+      "answer": "No. El formato Spray Aéreo de 200 ml lleva alcohol vegetal para pulverizar al aire y no debe verterse en difusores ultrasónicos ni nebulizadores. Para difusión eléctrica debes comprar el bote cuentagotas de 30 ml 'Complejo para Difusión Purificante'."
+    },
+    {
+      "question": "¿Qué superficie real cubre el nebulizador Puressentiel I'conic?",
+      "answer": "Al nebulizar aceite puro por efecto Venturi sin agua, el Puressentiel I'conic cubre de forma efectiva entre 40 y 100 m² en estancias diáfanas con techos estándar, superando ampliamente a los difusores ultrasónicos domésticos."
+    },
+    {
+      "question": "¿Qué botellas encajan en el difusor portátil Puressentiel Nomad?",
+      "answer": "El cabezal del Nomad se enrosca directamente en roscas estándar europeas DIN 18 de frascos de aceites esenciales de 5 ml, 10 ml, 15 ml y 30 ml, tanto de Puressentiel como de otras marcas compatibles."
+    },
+    {
+      "question": "¿Se puede usar Puressentiel Purificante 41 si hay gatos o bebés en casa?",
+      "answer": "No debe difundirse en habitaciones con bebés menores de 1 año ni en cuartos cerrados con gatos, pues contiene eucalipto, menta y pino ricos en terpenos y cetonas que los felinos no metabolizan bien. Ventila 30 minutos antes de su entrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "problemas-app-bluetooth-difusores-comerciales-solucion",
+    "air-wick-essential-mist"
+  ]
+}

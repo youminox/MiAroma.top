@@ -1,0 +1,301 @@
+{
+  "id": 289,
+  "slug": "difusores-cecotec-purearoma-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Difusores Cecotec PureAroma: Comparativa de Toda la Gama",
+  "metaDescription": "Comparamos todos los modelos Cecotec PureAroma (150, 300 Yang, 500 Smart, 550 Connected, 1300 Hydra y 3000 sin agua) para elegir sin errores.",
+  "primaryKeyword": "difusores cecotec purearoma",
+  "secondaryKeywords": [
+    "cecotec purearoma comparativa",
+    "cual cecotec purearoma comprar",
+    "gama difusores cecotec"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir difusores cecotec purearoma en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 150 Yang",
+    "Cecotec PureAroma 300 Yang",
+    "Cecotec PureAroma 500 Smart",
+    "Cecotec PureAroma 550 Connected",
+    "Cecotec PureAroma 3000 Sound"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2.4 MHz (150 a 1300 ml) y nebulización sin agua (3000)",
+    "coverage": "15 - 30 m² (Yang) hasta 40 - 60 m² (550/3000)",
+    "estimatedMonthlyCost": "5 - 15 €/$ en aceites esenciales o brumas",
+    "petSafety": "Ultrasónicos aptos con dilución baja; precaución con 3000 Sound (aceite puro)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1270,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la gama Cecotec PureAroma, elige según tus metros cuadrados y preferencia por agua o difusión seca. Para dormitorios pequeños (hasta 18 m²) basta el 150 Yang; para estancias medias sin extras, el 300 Yang. En salones de hasta 38 m², el 550 Connected ofrece 500 ml (25 ml/h) y control móvil por encima del 500 Smart. Si buscas cubrir 40-50 m² sin añadir humedad ni rellenar agua, elige el nebulizador PureAroma 3000 Sound.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Cecotec PureAroma por depósito, tecnología y cobertura",
+    "headers": [
+      "Modelo",
+      "Depósito / Tipo",
+      "Temporizador y Extras",
+      "Cobertura",
+      "Perfil Ideal"
+    ],
+    "rows": [
+      [
+        "PureAroma 150 Yang",
+        "150 ml / Ultrasónico",
+        "Hasta 3 h, 7 LED",
+        "10 - 18 m²",
+        "Mesilla o cuarto pequeño"
+      ],
+      [
+        "PureAroma 300 Yang",
+        "300 ml / Ultrasónico",
+        "Hasta 6 h, 7 LED",
+        "15 - 28 m²",
+        "Dormitorio o salón medio"
+      ],
+      [
+        "PureAroma 500 Smart",
+        "500 ml / Ultrasónico (25 ml/h)",
+        "Hasta 12 h, reloj-alarma",
+        "25 - 35 m²",
+        "Mesilla con reloj integrado"
+      ],
+      [
+        "PureAroma 550 Connected",
+        "500 ml / Ultrasónico (25 ml/h)",
+        "Hasta 12 h, altavoz y app",
+        "25 - 38 m²",
+        "Ganador calidad-precio"
+      ],
+      [
+        "PureAroma 3000 Sound",
+        "10 ml / Nebulización sin agua",
+        "Sin agua, altavoz Bluetooth",
+        "35 - 50 m²",
+        "Salones amplios sin humedad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Ganador Calidad-Precio de la Gama",
+      "bestFor": "Salones de 25 a 38 m² que necesitan larga autonomía",
+      "technology": "Ultrasónico 2.4 MHz de 500 ml con Bluetooth",
+      "coverageArea": "25 - 38 m²",
+      "priceRange": "28 - 40 €/$",
+      "keySpecs": [
+        "Depósito 500 ml (caudal 25 ml/h)",
+        "Temporizador hasta 12 h",
+        "Altavoz Bluetooth y control por app",
+        "7 colores LED con apagado"
+      ],
+      "pros": [
+        "Excelente relación entre medio litro de depósito y precio",
+        "Salida equilibrada de 25 ml/h sin charcos",
+        "Control cómodo de tiempo, luz y audio desde el móvil"
+      ],
+      "cons": [
+        "Altavoz funcional para ambiente pero modesto en graves",
+        "Requiere limpieza semanal antical en su cuba amplia"
+      ],
+      "analysis": "El Cecotec PureAroma 550 Connected es la compra más equilibrada de la marca por su relación entre capacidad y prestaciones. Su tanque de 500 ml a 25 ml/h encadena hasta 12 horas programadas sin rellenar, cubriendo salones de 25 a 38 m² sin mojar el mueble ni requerir recargas continuas. Aunque su altavoz Bluetooth cumple mejor para sonidos ambientales que para música exigente, el control desde smartphone facilita ajustar tiempos y 7 colores LED desde el sofá con total comodidad.",
+      "queryES": "Cecotec PureAroma 550 Connected difusor",
+      "queryUS": "Cecotec PureAroma 550 Connected diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 300 Yang",
+      "badge": "Mejor Ultrasónico Sencillo",
+      "bestFor": "Dormitorios o despachos medios sin apps ni altavoces",
+      "technology": "Ultrasónico 2.4 MHz acabado madera",
+      "coverageArea": "15 - 28 m²",
+      "priceRange": "19 - 28 €/$",
+      "keySpecs": [
+        "Depósito 300 ml",
+        "Temporizador hasta 6 horas",
+        "7 colores LED independientes",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Botones físicos directos sin emparejamientos",
+        "300 ml ideales para una tarde o noche completa",
+        "Precio económico y buena fiabilidad mecánica"
+      ],
+      "cons": [
+        "Sin control desde móvil",
+        "Humidificación casi nula por encima de 25 m²"
+      ],
+      "analysis": "Si prefieres botones físicos directos sin depender de aplicaciones móviles ni emparejamientos Bluetooth, el Cecotec PureAroma 300 Yang entrega el equilibrio justo en 300 ml. Su temporizador de hasta 6 horas evita descuidos nocturnos y su tamaño compacto acabado en efecto madera encaja en dormitorios o despachos de 15 a 28 m². Al prescindir de conectividad inalámbrica, reduce puntos de fallo electrónico y ofrece una limpieza rápida del depósito en segundos.",
+      "queryES": "Cecotec PureAroma 300 Yang difusor",
+      "queryUS": "Cecotec PureAroma 300 Yang diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 500 Smart",
+      "badge": "Mejor con Reloj y Alarma",
+      "bestFor": "Dormitorios principales con pantalla despertador y 500 ml",
+      "technology": "Ultrasónico 2.4 MHz con pantalla LED frontal",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "25 - 36 €/$",
+      "keySpecs": [
+        "Depósito 500 ml (25 ml/h)",
+        "Temporizador hasta 12 h",
+        "Reloj y alarma integrados",
+        "7 luces LED regulables"
+      ],
+      "pros": [
+        "Mismo rendimiento hidráulico que el 550 Connected",
+        "Integra reloj despertador en la mesilla",
+        "Autonomía sobrada para toda la noche"
+      ],
+      "cons": [
+        "La pantalla iluminada puede molestar a oscuras",
+        "Suele costar parecido al 550 Connected sin ofrecer app"
+      ],
+      "analysis": "El Cecotec PureAroma 500 Smart comparte depósito de 500 ml y caudal de 25 ml/h con el 550 Connected, pero cambia el altavoz Bluetooth por reloj y alarma frontales en pantalla LED. Resulta muy práctico si quieres un aparato dos-en-uno sobre la mesilla de noche que perfume hasta 12 horas y muestre la hora, aunque conviene valorar si el brillo del display te resulta cómodo cuando duermes a oscuras totales.",
+      "queryES": "Cecotec PureAroma 500 Smart difusor",
+      "queryUS": "Cecotec PureAroma 500 Smart diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 150 Yang",
+      "badge": "Más Compacto y Económico",
+      "bestFor": "Escritorios, recibidores o cuartos pequeños de hasta 18 m²",
+      "technology": "Ultrasónico compacto 150 ml",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Depósito 150 ml",
+        "Temporizador máximo 3 horas",
+        "7 LED con apagado automático",
+        "Acabado ligero efecto madera"
+      ],
+      "pros": [
+        "Ocupa muy poco espacio en mesas pequeñas",
+        "El límite de 3 h evita saturar cuartos de menos de 15 m²",
+        "Inversión mínima de entrada"
+      ],
+      "cons": [
+        "Corto para salones o habitaciones de más de 20 m²",
+        "Autonomía inferior a una noche entera"
+      ],
+      "analysis": "El Cecotec PureAroma 150 Yang es el acceso más económico y compacto de toda la serie. Con 150 ml y tope de temporizador de 3 horas está dimensionado para cuartos pequeños, recibidores o mesas de estudio donde 500 ml añadirían demasiada humedad ambiental. Si dispones de espacio suficiente en el mueble y buscas mayor autonomía continua, el 300 Yang compensa por muy poca diferencia económica.",
+      "queryES": "Cecotec PureAroma 150 Yang difusor",
+      "queryUS": "Cecotec PureAroma 150 Yang diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 3000 Sound",
+      "badge": "Único Sin Agua (Nebulización Pura)",
+      "bestFor": "Salones diáfanos de 35-50 m² sin añadir humedad",
+      "technology": "Nebulización en frío sin agua + Bluetooth",
+      "coverageArea": "35 - 50 m²",
+      "priceRange": "45 - 65 €/$",
+      "keySpecs": [
+        "Frasco directo 10 ml de aceite puro (cero agua)",
+        "Atomización potente para espacios grandes",
+        "Altavoz Bluetooth integrado",
+        "Cero condensación alrededor"
+      ],
+      "pros": [
+        "Perfuma mucho más rápido y lejos que los modelos con agua",
+        "Sin cal ni recargas diarias de agua",
+        "Fidelidad botánica directa"
+      ],
+      "cons": [
+        "Mayor gasto de aceite esencial puro si no se modera",
+        "Prohibido usar brumas hidrosolubles o agua"
+      ],
+      "analysis": "El Cecotec PureAroma 3000 Sound rompe con el resto de la gama al prescindir del depósito de agua y nebulizar aceite esencial puro directamente desde un frasco de 10 ml. Gracias a la atomización seca logra perfumar salones diáfanos de hasta 45-50 m² en pocos minutos sin añadir humedad relativa ni condensación. A cambio, exige aceites puros fluidos —nunca brumas hidrosolubles ni agua— y regular los ciclos para no agotar el frasco rápido.",
+      "queryES": "Cecotec PureAroma 3000 Sound sin agua",
+      "queryUS": "Cecotec PureAroma 3000 Sound waterless"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nomenclatura-cecotec-capacidad-ml-vs-tecnologia",
+      "heading": "Cómo entender la gama Cecotec PureAroma (150, 300, 500, 550, 1300 Hydra y 3000)",
+      "level": 2,
+      "paragraphs": [
+        "Casi toda la familia PureAroma toma su número de la capacidad del depósito de agua en mililitros: 150 ml, 300 ml, 500 ml (500 Smart y 550 Connected a 25 ml/h) y hasta 1,3 litros en el PureAroma 1300 Hydra, orientado a ambientes secos que necesitan algo de apoyo humidificador.",
+        "La excepción clave es el PureAroma 3000 Sound: no lleva tres litros de agua, sino que es un nebulizador seco sin agua para frascos de 10 ml de aceite esencial puro."
+      ],
+      "callout": {
+        "label": "Advertencia de Uso",
+        "text": "No pongas brumas hidrosolubles ni agua en el 3000 Sound, ni aceites densos de quemador en los modelos ultrasónicos 150-550: evitarás atascos en el inyector y grasa en la membrana."
+      }
+    },
+    {
+      "id": "comparativa-500-smart-vs-550-connected-vs-1300-hydra",
+      "heading": "Diferencias reales entre 500 Smart, 550 Connected y 1300 Hydra",
+      "level": 2,
+      "paragraphs": [
+        "El 500 Smart y el 550 Connected comparten depósito de 500 ml y salida de 25 ml/h: perfuman idéntico en salones medianos y ofrecen las mismas 12 horas máximas de temporización. La diferencia reside en los añadidos: el 500 Smart apuesta por reloj-despertador frontal en la mesilla, mientras el 550 Connected integra altavoz Bluetooth y control cómodo mediante aplicación móvil.",
+        "El 1300 Hydra sube a 1,3 litros de agua; solo merece la pena en casas muy secas por calefacción (< 35 % humedad) que requieran apoyo continuo durante jornadas enteras, pues para uso aromático diario renovar 500 ml cada día resulta mucho más higiénico y evita olores de agua estancada."
+      ]
+    },
+    {
+      "id": "ruido-consumo-electrico-y-gasto-aceites",
+      "heading": "Ruido real, consumo eléctrico y gasto mensual en aceites",
+      "level": 2,
+      "paragraphs": [
+        "Los ultrasónicos de Cecotec consumen entre 10 y 14 W (menos de 1,50 €/$ al mes en luz) y emiten unos 25-32 dB por su ventilador interno y leve borboteo del agua en movimiento. Ese nivel resulta tolerable en un salón con actividad o televisión, aunque en dormitorios muy silenciosos conviene colocarlo sobre una alfombrilla o mueble macizo que no amplifique vibraciones.",
+        "El gasto real está en los consumibles mensuales: 10-15 ml al mes (6-14 €/$) en un 300 o 550 usando 5 gotas por sesión, frente a 20-35 ml mensuales en el nebulizador 3000 Sound si trabaja a diario en potencia media-alta."
+      ]
+    },
+    {
+      "id": "mantenimiento-antical-en-cecotec-purearoma",
+      "heading": "Mantenimiento antical y limpieza del disco piezoeléctrico",
+      "level": 2,
+      "paragraphs": [
+        "El agua dura deposita carbonato cálcico sobre el transductor de 2.4 MHz en dos semanas, reduciendo la columna de bruma a un hilillo fino. Usa agua destilada o de ósmosis inversa y limpia el vaso semanalmente con agua templada y dos cucharaditas de vinagre blanco durante diez minutos antes de aclarar y secar suavemente con bastoncillo.",
+        "En el PureAroma 3000 Sound, al no haber agua, el mantenimiento consiste en purgar el inyector cada 30 días usando un frasco limpio con alcohol isopropílico durante cinco minutos para disolver restos de resinas o cítricos."
+      ]
+    },
+    {
+      "id": "seguridad-hogar-mascotas-y-bebe",
+      "heading": "Seguridad con niños, perros y gatos en casa",
+      "level": 2,
+      "paragraphs": [
+        "Al no emplear resistencias térmicas ni llama, ningún PureAroma quema por contacto. Con mascotas o niños pequeños resultan más seguros los ultrasónicos (300 Yang, 550 Connected) con 2-3 gotas suaves diluidas en agua que el 3000 Sound de aceite puro, que debe limitarse a salas ventiladas sin gatos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu Cecotec PureAroma en 30 segundos",
+    "paragraphs": [
+      "Hasta 18 m², elige 150 Yang; de 18 a 28 m² sin complicaciones, 300 Yang; de 25 a 38 m², el 550 Connected es el más completo por 500 ml y control móvil. Da el salto al 3000 Sound únicamente en salones grandes (> 35 m²) donde quieras aroma seco sin rellenar agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál conviene más entre PureAroma 500 Smart y 550 Connected?",
+      "answer": "Ambos tienen 500 ml y 25 ml/h. El 550 Connected suele ser mejor compra por su app y Bluetooth; elige el 500 Smart solo si quieres pantalla de reloj y alarma en la mesilla."
+    },
+    {
+      "question": "¿Qué líquidos admite el Cecotec PureAroma 3000 Sound?",
+      "answer": "Solo aceites esenciales 100 % puros poco viscosos o fragancias diseñadas para nebulización sin agua. Añadir agua o brumas hidrosolubles obstruye el cabezal."
+    },
+    {
+      "question": "¿Por qué mi Cecotec PureAroma saca poca bruma?",
+      "answer": "Por llenar por encima de la marca máxima o por cal y resina pegadas al disco cerámico. Ajusta el nivel de agua y limpia el transductor con vinagre diluido o alcohol isopropílico."
+    },
+    {
+      "question": "¿Sirven como humidificadores reales en invierno?",
+      "answer": "Los modelos de 150 a 550 ml emiten unos 25 ml/h, apenas suficientes para ambientar; para subir la humedad ambiental de verdad necesitas el 1300 Hydra o un humidificador específico."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "difusores-gran-capacidad-500ml-1-litro",
+    "air-wick-essential-mist"
+  ]
+}

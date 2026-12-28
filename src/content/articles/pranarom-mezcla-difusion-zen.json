@@ -1,0 +1,258 @@
+{
+  "id": 69,
+  "slug": "pranarom-mezcla-difusion-zen",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "aceites-y-fragancias",
+  "title": "Pranarôm Difusión Zen: Análisis de la Mezcla 100% Bio AEQT",
+  "metaDescription": "Review técnica de Pranarôm Difusión Zen (naranja dulce y cedro del Atlas): pureza ecológica, dosificación en ultrasónicos y alternativas.",
+  "primaryKeyword": "pranarom difusion zen",
+  "secondaryKeywords": [
+    "pranarom zen opiniones",
+    "aceite esencial pranarom difusor",
+    "mezcla difusion bio"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir pranarom difusion zen en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pranarôm Difusión Zen",
+    "Pranarôm Sueño",
+    "Puressentiel Complejo Zen"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Sinergia 100% aceites esenciales ecológicos AEQT para difusión en frío",
+    "coverage": "15 - 35 m² (según difusor ultrasónico o nebulizador)",
+    "estimatedMonthlyCost": "4 - 6 €/$ al mes en sesiones diarias de 1 hora",
+    "petSafety": "Apta con precaución moderada en perros ventilando; evitar con gatos por limoneno cítrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1416,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Pranarôm Difusión Zen es una sinergia 100% pura y ecológica (AEQT) pensada para equilibrar espacios de trabajo y descanso sin recurrir a perfumes sintéticos. Combina cítricos luminosos como naranja dulce y verbena exótica con la base terrosa del cedro del Atlas. Un frasco de 30 ml rinde entre 600 y 750 gotas —suficiente para más de tres meses de uso diario en difusor ultrasónico— con un gasto mensual de 4 a 6 €/$.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pranarôm Difusión Zen frente a mezclas bio rivales en Amazon",
+    "headers": [
+      "Producto / Criterio",
+      "Composición clave",
+      "Certificación",
+      "Uso principal",
+      "Precio / Formato"
+    ],
+    "rows": [
+      [
+        "Pranarôm Difusión Zen",
+        "Naranja dulce, cedro del Atlas, verbena exótica, mandarina",
+        "100% Bio (Certisys) + AEQT",
+        "Despachos, salones y tardes de desconexión",
+        "12 - 16 €/$ (30 ml)"
+      ],
+      [
+        "Pranarôm Sueño",
+        "Manzanilla, lavanda, petit grain, naranja dulce",
+        "100% Bio (Certisys) + AEQT",
+        "Dormitorios y rutina nocturna",
+        "12 - 16 €/$ (30 ml)"
+      ],
+      [
+        "Puressentiel Complejo Zen",
+        "Naranja, cedro, lavanda, manzanilla y sándalo",
+        "100% puros y naturales (HEBBD)",
+        "Relajación floral-herbal en estancias medianas",
+        "10 - 15 €/$ (30 ml)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Ganador Equilibrio y Pureza",
+      "bestFor": "Salones, salas de yoga y despachos con aroma cítrico-amaderado limpio",
+      "technology": "Aceites esenciales quimiotipados 100% puros sin DPG ni solventes",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "12 - 16 €/$ (30 ml)",
+      "keySpecs": [
+        "Frasco vidrio ámbar 30 ml",
+        "Certificación ecológica BE-BIO-01",
+        "Sin fragancias sintéticas ni ftalatos",
+        "Apto para ultrasónicos y nebulizadores"
+      ],
+      "pros": [
+        "Equilibrio real: el cedro evita que el cítrico huela a limpiador",
+        "Trazabilidad AEQT por cromatografía de gases",
+        "Formato 30 ml mucho más rentable por gota que botes de 10 ml"
+      ],
+      "cons": [
+        "Los cítricos pierden frescura si se dejan abiertos tras 12-18 meses",
+        "Exige limpiar semanalmente el depósito por el limoneno natural"
+      ],
+      "analysis": "Pranarôm Difusión Zen evita los dos errores habituales de las sinergias relajantes: resultar demasiado somnolientas para trabajar de día o excesivamente ácidas por abuso de limón económico. Aquí la naranja dulce (Citrus sinensis) y la verbena exótica (Litsea citrata) aportan luminosidad inmediata, mientras el cedro del Atlas (Cedrus atlantica) fija una base amaderada serena que prolonga la estela en la sala. Al no contener dipropilenglicol ni portadores sintéticos, vaporiza limpio en difusores ultrasónicos de 2.4 MHz y nebulizadores de aire frío con un coste mensual mínimo.",
+      "queryES": "pranarom mezcla difusion zen 30ml bio",
+      "queryUS": "pranarom zen essential oil diffuser blend 30ml"
+    },
+    {
+      "name": "Pranarôm Sueño",
+      "badge": "Mejor Para Dormitorios",
+      "bestFor": "Habitaciones nocturnas y rutinas antes de dormir",
+      "technology": "Sinergia bio AEQT rica en ésteres calmantes",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "12 - 16 €/$ (30 ml)",
+      "keySpecs": [
+        "Formato 30 ml bio certificado",
+        "Manzanilla romana y lavanda",
+        "Tapón de seguridad infantil",
+        "Trazabilidad farmacéutica"
+      ],
+      "pros": [
+        "Formulada específicamente para facilitar el descanso nocturno",
+        "Mayor peso floral-herbal frente al perfil cítrico diurno",
+        "Idéntica pureza AEQT y rendimiento de gotas"
+      ],
+      "cons": [
+        "La nota de manzanilla resulta menos versátil para teletrabajo",
+        "Menor proyección en salones grandes de más de 30 m²"
+      ],
+      "analysis": "Pranarôm Sueño es la alternativa lógica dentro de la misma marca si tu objetivo exclusivo es el dormitorio antes de acostarte. Frente al impulso cítrico equilibrado de Difusión Zen, Sueño prioriza ésteres relajantes de manzanilla romana, lavanda y petit grain naranjo. Si utilizas difusores con temporizador en varias estancias, ambos frascos se complementan perfectamente entre día y noche.",
+      "queryES": "pranarom difusion sueno 30ml bio",
+      "queryUS": "pranarom sleep essential oil blend 30ml"
+    },
+    {
+      "name": "Puressentiel Complejo Zen",
+      "badge": "Alternativa Floral-Herbal",
+      "bestFor": "Quienes prefieren lavanda y sándalo sobre notas cítricas",
+      "technology": "Complejo de aceites esenciales 100% puros HEBBD",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "10 - 15 €/$ (30 ml)",
+      "keySpecs": [
+        "Frasco de 30 ml",
+        "Cedro, lavanda, manzanilla y sándalo",
+        "Sin colorantes ni conservantes",
+        "Control bioquímico HEBBD"
+      ],
+      "pros": [
+        "Perfil más cálido y floral por el aporte de sándalo",
+        "Precio competitivo en ofertas de Amazon y farmacia",
+        "Compatible con difusores cerámicos y ultrasónicos"
+      ],
+      "cons": [
+        "Sin certificación ecológica bio integral en toda la mezcla",
+        "Menos vibrante en despachos durante la mañana"
+      ],
+      "analysis": "Puressentiel Complejo Zen compite directamente con un formato idéntico de 30 ml y control analítico HEBBD. Su diferencia reside en la paleta aromática: atenúa el protagonismo de la verbena cítrica para dar paso a lavanda y sándalo, logrando un acabado más tradicional. Aun así, Pranarôm conserva ventaja si priorizas certificación ecológica integral.",
+      "queryES": "puressentiel difusion zen 30ml",
+      "queryUS": "puressentiel zen diffusion essential oil blend"
+    }
+  ],
+  "sections": [
+    {
+      "id": "composicion-aeqt-y-perfil-olfativo",
+      "heading": "Composición botánica AEQT de Pranarôm Difusión Zen y perfil olfativo real",
+      "level": 2,
+      "paragraphs": [
+        "El sello AEQT (Aceite Esencial Quimiotipado) junto al aval Certisys garantiza identificación botánica exacta y análisis cromatográfico de cada lote. En Pranarôm Difusión Zen, la sinergia evita tanto los perfumes sintéticos planos como la acidez cruda de un cítrico aislado.",
+        "En la salida dominan los monoterpenos frescos de naranja dulce (Citrus sinensis), mandarina y el citral de la verbena exótica (Litsea citrata). Pasados diez minutos, los sesquiterpenos del cedro del Atlas (Cedrus atlantica) anclan el conjunto con un fondo amaderado seco y sereno."
+      ],
+      "bullets": [
+        "Salida (0-15 min): naranja dulce, mandarina y verbena exótica.",
+        "Fondo (15-60 min): cedro del Atlas con fijación limpia.",
+        "Pureza: 0% ftalatos, 0% aceites minerales y 0% propelentes."
+      ],
+      "callout": {
+        "label": "Nota Técnica AEQT",
+        "text": "Por su riqueza en d-limoneno, no uses esta mezcla en quemadores de vela ni calentadores térmicos: el exceso de calor oxida los terpenos cítricos y vuelve agrio el aroma."
+      }
+    },
+    {
+      "id": "rendimiento-ultrasonico-vs-nebulizador",
+      "heading": "Dosificación en difusores ultrasónicos (2.4 MHz) y nebulizadores sin agua",
+      "level": 2,
+      "paragraphs": [
+        "Gracias a su viscosidad media-ligera, Pranarôm Difusión Zen trabaja sin obstruir el disco piezoeléctrico de 2.4 MHz de cualquier difusor ultrasónico doméstico. En depósitos de 100 a 200 ml bastan 3 a 5 gotas para habitaciones de 15 m².",
+        "En cubetas grandes de 300 a 500 ml para salones de 25 a 35 m² conviene subir a 6 u 8 gotas. Si usas un nebulizador de vidrio sin agua por efecto Venturi, añade de 10 a 15 gotas puras en intervalos cortos de 15 minutos."
+      ],
+      "bullets": [
+        "Ultrasónico 100-200 ml: 3 a 5 gotas por sesión.",
+        "Ultrasónico 300-500 ml: 6 a 8 gotas por sesión.",
+        "Nebulizador sin agua: 10 a 15 gotas en ciclos de 15 min ON / 30 min OFF."
+      ]
+    },
+    {
+      "id": "costo-mensual-por-gota-30ml",
+      "heading": "Costo mensual real por gota y rendimiento del frasco de 30 ml",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 14 €/$ por 30 ml pueda parecer elevado frente a ambientadores diluidos, cada mililitro puro entrega entre 20 y 25 gotas reales. El bote completo proporciona de 600 a 750 gotas.",
+        "Con una sesión diaria de 5 gotas en difusor ultrasónico, el frasco rinde entre 120 y 150 días (cuatro a cinco meses), situando el gasto mensual entre 3 y 6 €/$ según intensidad."
+      ],
+      "bullets": [
+        "Coste aproximado por gota: ~0,02 €/$ en botella de 30 ml.",
+        "Ahorro del 35% al 45% por mililitro respecto a formatos de 10 ml."
+      ]
+    },
+    {
+      "id": "mantenimiento-deposito-y-seguridad-mascotas",
+      "heading": "Limpieza del depósito por limoneno y seguridad con perros y gatos",
+      "level": 2,
+      "paragraphs": [
+        "El limoneno natural de naranja y mandarina deja una leve película en cubetas de polipropileno. Limpia el depósito semanalmente con agua tibia, una gota de jabón neutro y un bastoncillo suave sobre el disco ultrasónico.",
+        "Con perros puedes difundir 3 gotas en 300 ml durante 20-30 minutos con puerta abierta para que salgan si lo desean. Con gatos conviene evitar su difusión en habitaciones cerradas, ya que carecen de la enzima hepática glucuronil transferasa para metabolizar terpenos cítricos."
+      ],
+      "bullets": [
+        "Limita las sesiones en estancias cerradas a un máximo de 60 minutos.",
+        "Evita difundir en cuartos con bebés menores de 3 meses o asma reactiva.",
+        "Uso estrictamente ambiental: nunca aplicar sin diluir sobre la piel."
+      ]
+    },
+    {
+      "id": "comparativa-zen-vs-sueno-vs-puressentiel",
+      "heading": "Pranarôm Zen vs Sueño vs Puressentiel: qué mezcla comprar según tu horario",
+      "level": 2,
+      "paragraphs": [
+        "Pranarôm Difusión Zen gana por versatilidad diaria en despachos, salones y tardes tranquilas. Pranarôm Sueño encaja mejor en la mesilla media hora antes de dormir por su manzanilla y lavanda, mientras Puressentiel Complejo Zen aporta un matiz floral con sándalo sin sello bio integral."
+      ],
+      "bullets": [
+        "Zen: frescor cítrico-amaderado todo el día.",
+        "Sueño: calma herbal exclusivamente nocturna.",
+        "Puressentiel Zen: perfil floral clásico con sándalo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo verificar la compra y conservar intacto Pranarôm Zen",
+    "paragraphs": [
+      "Al comprar en Amazon, verifica que sea el envase de 30 ml vendido por farmacia o distribuidor autorizado y revisa el precinto al recibirlo. Conserva la botella cerrada por debajo de 25 °C y lejos de la luz solar para que los cítricos mantengan su frescor entre 12 y 18 meses tras abrir.",
+      "Para salones de 20 a 35 m², programa ciclos intermitentes de 30 minutos con 5 a 7 gotas y agua del tiempo: evitarás la fatiga olfativa y prolongarás el frasco hasta cinco meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve Pranarôm Difusión Zen para cualquier difusor ultrasónico?",
+      "answer": "Sí, funciona en cualquier difusor ultrasónico de depósito (Cecotec, Asakuki, Pranarôm) y en nebulizadores de vidrio sin agua. Al carecer de glicerina o aceites portadores, no atasca los conductos ni daña el transductor."
+    },
+    {
+      "question": "¿Cuántas gotas debo echar y cuánto dura el bote de 30 ml?",
+      "answer": "Añade entre 3 y 5 gotas en cuartos medianos y hasta 8 en salones amplios. Con unas 650-750 gotas totales, una sesión diaria alarga el frasco entre 3 y 5 meses."
+    },
+    {
+      "question": "¿Se puede usar Pranarôm Difusión Zen sobre la piel o en el baño?",
+      "answer": "No. Está formulada únicamente para difusión atmosférica. Sus cítricos concentrados son fotosensibilizantes y pueden irritar la piel o mucosas si se aplican tópicamente."
+    },
+    {
+      "question": "¿Es seguro difundir Pranarôm Zen con perros o gatos en casa?",
+      "answer": "Con perros puede usarse en dosis bajas (3 gotas en 300 ml) ventilando y dejando la puerta abierta. Con gatos debe evitarse en espacios cerrados debido al limoneno cítrico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "pranarom-vs-puressentiel-aceites-esenciales",
+    "air-wick-essential-mist"
+  ]
+}

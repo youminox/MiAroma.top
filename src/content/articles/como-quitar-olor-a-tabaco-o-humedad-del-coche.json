@@ -1,0 +1,209 @@
+{
+  "id": 154,
+  "slug": "como-quitar-olor-a-tabaco-o-humedad-del-coche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neutralizadores-y-espacios",
+  "title": "Cómo Quitar el Mal Olor a Tabaco, Humedad o Mascota del Coche",
+  "metaDescription": "Cambio del filtro de habitáculo de carbón activo, limpieza de tapicería enzimática y desinfección de conductos A/C antes de poner ambientador.",
+  "primaryKeyword": "quitar mal olor del coche",
+  "secondaryKeywords": [
+    "eliminar olor aire acondicionado coche",
+    "quitar olor perro auto",
+    "filtro habitaculo mal olor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"quitar mal olor del coche\" en español.",
+  "amazonBrandsModels": [
+    "Ambi Pur Car",
+    "Rituals Car Perfume"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Saneamiento físico (carbón activo, enzimas, higienizador A/C) + aromatización final",
+    "coverage": "Habitáculo de 2,5 - 4,5 m³",
+    "estimatedMonthlyCost": "3 - 8 €/$ tras higienización inicial",
+    "petSafety": "Ventilar bien tras limpiadores enzimáticos o aerosoles A/C antes de subir mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar el mal olor a tabaco, humedad o mascota del coche debes eliminar primero la fuente física antes de poner ambientador: cambia el filtro de habitáculo por uno de carbón activo, limpia tapicería, techo y moqueta con un limpiador enzimático o multiusos neutro, e higieniza el evaporador del aire acondicionado. Solo cuando el coche huela neutro conviene instalar un ambientador de rejilla regulable.",
+  "comparisonTable": {
+    "caption": "Diagnóstico por origen del mal olor en el coche y tratamiento eficaz",
+    "headers": [
+      "Origen del Olor",
+      "Dónde se Aloja",
+      "Solución Definitiva",
+      "Error a Evitar"
+    ],
+    "rows": [
+      [
+        "Humo de tabaco",
+        "Techo interior, cristales y filtro",
+        "Limpieza de techo + cambio filtro + carbón/ozono",
+        "Tapar con ambientador dulce encima"
+      ],
+      [
+        "Humedad / moho A/C",
+        "Evaporador y conductos del clima",
+        "Higienizador A/C + filtro de carbón activo",
+        "Rociar perfume en las rejillas"
+      ],
+      [
+        "Perro u orina",
+        "Espuma de asientos y moqueta",
+        "Limpiador enzimático + secado total",
+        "Usar lejía o empapar sin secar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ambi Pur Car",
+      "badge": "Neutralizador Post-Limpieza",
+      "bestFor": "Mantener fresco un coche recién higienizado con control de intensidad",
+      "technology": "Membrana líquida de rejilla Odourclear",
+      "coverageArea": "Habitáculo de hasta 4 m³",
+      "priceRange": "4 - 7 €/$ (kit con recambio)",
+      "keySpecs": [
+        "Duración de 30 a 45 días",
+        "Regulador superior de 1 a 5",
+        "Recambios de 2 ml",
+        "Tecnología neutralizadora ligera"
+      ],
+      "pros": [
+        "No satura si se ajusta al nivel mínimo",
+        "Fácil de reponer en España y Latam",
+        "Sin goteos en posición vertical"
+      ],
+      "cons": [
+        "Inútil si persiste moho en el A/C o nicotina en el techo",
+        "El calor veraniego acelera su evaporación"
+      ],
+      "analysis": "Ambi Pur Car es la opción más práctica una vez saneado el habitáculo. Su membrana libera fragancia solo cuando circula aire por la rejilla y ayuda a neutralizar pequeños olores residuales tras lavar tapicerías y cambiar el filtro. Conviene dejar el regulador en el nivel 1 o 2 para mantener frescor limpio sin fatiga olfativa en viajes largos.",
+      "queryES": "ambi pur car ambientador coche",
+      "queryUS": "febreze car vent clip odor fighter"
+    },
+    {
+      "name": "Rituals Car Perfume",
+      "badge": "Aroma Sólido Elegante",
+      "bestFor": "Vehículos ya saneados que buscan fragancia de perfumería sin líquido",
+      "technology": "Soporte de madera con pastilla sólida",
+      "coverageArea": "Habitáculo de turismo o berlina",
+      "priceRange": "18 - 24 €/$ (soporte + 2 recambios)",
+      "keySpecs": [
+        "Barra reutilizable de madera con clip",
+        "6 a 8 semanas por recambio",
+        "Perfiles limpios y amaderados",
+        "Incluye dos cargas sólidas"
+      ],
+      "pros": [
+        "Cero riesgo de derrames corrosivos sobre plásticos",
+        "Aroma sofisticado alejado de los pinos sintéticos",
+        "Muy buena duración real"
+      ],
+      "cons": [
+        "No neutraliza moho ni olor fuerte a tabaco",
+        "Coste inicial superior a clips básicos"
+      ],
+      "analysis": "Cuando el interior del coche ya huele neutro, Rituals Car Perfume aporta una fragancia limpia o amaderada sin riesgo de fugas líquidas sobre el salpicadero. Sus pastillas sólidas se activan con el aire de la rejilla y rinden entre seis y ocho semanas por recambio, ofreciendo un resultado elegante y duradero.",
+      "queryES": "rituals car perfume ambientador coche",
+      "queryUS": "rituals life is a journey car perfume"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ambientador-no-tapa-mal-olor",
+      "heading": "Por qué un ambientador nunca elimina el olor a tabaco o humedad",
+      "level": 2,
+      "paragraphs": [
+        "Colgar un ambientador intenso sobre olor a humo o perro mojado empeora el ambiente: los compuestos fenólicos de la nicotina y la geosmina del moho siguen evaporándose desde los tejidos y se mezclan con el perfume generando un olor pesado.",
+        "Ningún aromatizador destruye suciedad biológica ni hongos en el climatizador; primero hay que limpiar el foco."
+      ]
+    },
+    {
+      "id": "paso-1-filtro-habitaculo-carbon-activo",
+      "heading": "Paso 1: Cambiar el filtro de habitáculo por uno de carbón activo",
+      "level": 2,
+      "paragraphs": [
+        "Todo el aire exterior atraviesa el filtro de habitáculo (normalmente tras la guantera o bajo la luna delantera). Si está húmedo o saturado de hojas y hollín, inyectará mal olor en cuanto enciendas el ventilador.",
+        "Sustitúyelo siempre por un filtro de carbón activo (gris oscuro), cuyos microporos adsorben gases, humedad y olores del tráfico con mucha mayor eficacia que los filtros básicos de papel blanco."
+      ]
+    },
+    {
+      "id": "paso-2-limpieza-enzimatica-tapiceria-techo",
+      "heading": "Paso 2: Limpieza enzimática de tapicería, moqueta y tela del techo",
+      "level": 2,
+      "paragraphs": [
+        "El humo se fija arriba en el techo, los parasoles y los cristales; el olor a perro se incrusta en las espumas de los asientos, cinturones y maletero.",
+        "Para restos orgánicos de mascota u orina usa un limpiador enzimático que degrade proteínas y ácidos grasos. Para el techo interior de fumadores frota suavemente con bayeta de microfibra y APC neutro sin empapar la tela para que no se descuelgue."
+      ],
+      "bullets": [
+        "Aspira a fondo rieles, ranuras y bajo las alfombrillas.",
+        "Limpia el interior de los cristales con alcohol para retirar la película amarillenta de nicotina.",
+        "Seca completamente con ventanillas abiertas antes de cerrar el coche."
+      ]
+    },
+    {
+      "id": "paso-3-desinfeccion-conductos-aire-acondicionado",
+      "heading": "Paso 3: Desinfectar el evaporador y los conductos del aire acondicionado",
+      "level": 2,
+      "paragraphs": [
+        "Si huele a trapo húmedo al arrancar el clima, hay moho y bacterias en el evaporador por condensación acumulada.",
+        "Retira el filtro viejo, aplica un spray higienizador A/C en modo frío y recirculación interior durante 10-15 minutos con el coche vacío, ventila otros 15 minutos y monta después el filtro nuevo de carbón activo."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Apaga el botón del compresor A/C dos minutos antes de aparcar dejando solo el ventilador encendido; así secas el evaporador y evitas que vuelva el olor a humedad."
+      }
+    },
+    {
+      "id": "paso-4-ozono-carbon-y-ambientador-final",
+      "heading": "Paso 4: Carbón activado u ozono para rematar antes de aromatizar",
+      "level": 2,
+      "paragraphs": [
+        "Si tras limpiar persiste un fondo rebelde de tabaco antiguo, deja dos bolsas de carbón activado bajo los asientos durante una semana o realiza un choque breve de ozono (siempre con el coche vacío y ventilando 40 minutos después).",
+        "Solo cuando el aire del habitáculo sea neutro instala tu ambientador de rejilla regulable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para mantener el habitáculo libre de olores",
+    "paragraphs": [
+      "Renueva el filtro de habitáculo de carbón activo cada 12 meses o 15.000 km y sacude alfombrillas húmedas tras días de lluvia.",
+      "Si viajas con mascotas, protege los asientos con fundas impermeables lavables y coloca una bolsa absorbente de carbón activado en el maletero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve dejar café molido o vinagre en el coche para quitar el olor a tabaco?",
+      "answer": "No de forma duradera. El café solo enmascara unas horas y el vinagre deja olor ácido sin eliminar la nicotina adherida al techo ni a los cristales. Es más eficaz limpiar con APC neutro y usar carbón activado."
+    },
+    {
+      "question": "¿El tratamiento de ozono puede dañar los plásticos del coche?",
+      "answer": "Una sesión puntual de 15 a 20 minutos es segura, pero abusar de tratamientos largos o frecuentes con ozono concentrado puede resecar gomas y plásticos. Ventila siempre al terminar."
+    },
+    {
+      "question": "¿Cuánto cuesta quitar el olor del aire acondicionado uno mismo?",
+      "answer": "Entre 20 y 35 €/$ en total sumando un filtro de carbón activo (12-22 €/$) y un bote higienizador de conductos A/C (8-14 €/$), resolviéndolo en menos de media hora."
+    },
+    {
+      "question": "¿Puedo usar ambientadores líquidos de rejilla si viajo con perro?",
+      "answer": "Sí, bien sujetos fuera de su alcance para evitar mordiscos o ingestión del líquido, regulados al mínimo y manteniendo cierta ventilación interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neutralizadores-de-olores-mascotas-hogar",
+    "mejores-ambientadores-coche-larga-duracion",
+    "mejores-sprays-textiles-brumas-almohada",
+    "pura-car-pro-smart",
+    "air-wick-essential-mist"
+  ]
+}

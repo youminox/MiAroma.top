@@ -1,0 +1,265 @@
+{
+  "id": 145,
+  "slug": "stadler-form-lucy",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Stadler Form Lucy: Análisis del Difusor Efecto Vela Ámbar",
+  "metaDescription": "Review detallada del Stadler Form Lucy con tecnología Amber Light: autonomía de 7 h, ruido en dormitorio y comparativa con difusores llama.",
+  "primaryKeyword": "stadler form lucy",
+  "secondaryKeywords": [
+    "stadler form lucy opiniones",
+    "difusor efecto vela",
+    "stadler form amber light"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir stadler form lucy en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Stadler Form Lucy",
+    "Stadler Form Sophie",
+    "InnoGear Flame Diffuser"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2.4 MHz con luz LED ámbar (Amber Light)",
+    "coverage": "15 - 30 m² (hasta 50 m² según fabricante en ambiente cerrado)",
+    "estimatedMonthlyCost": "4 - 8 €/$ en aceites esenciales",
+    "petSafety": "Precaución media: seguro físicamente (sin llama real), usar ciclos cortos con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stadler Form Lucy es un difusor ultrasónico compacto con tecnología Amber Light diseñada en Suiza que ilumina la bruma fría simulando una vela real sin fuego ni hollín. Integra batería recargable USB-C con hasta 7 horas de autonomía sin cables (o hasta 10 horas enchufado), depósito de 50 ml y funcionamiento silencioso de 26 dB para dormitorios y mesas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Stadler Form Lucy frente a rivales con efecto llama/vela en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Stadler Form Lucy",
+        "Ultrasónico Amber Light USB-C",
+        "15 - 30 m²",
+        "Depósito 50 ml; 7 h batería / 10 h red",
+        "Mesillas y rincones sin enchufe"
+      ],
+      [
+        "Stadler Form Sophie",
+        "Farol Amber Light IP44 bambú",
+        "20 - 40 m²",
+        "Depósito 100 ml; hasta 11 h batería",
+        "Terrazas cubiertas y salones"
+      ],
+      [
+        "InnoGear Flame Diffuser",
+        "Ultrasónico llama con cable",
+        "20 - 35 m²",
+        "Depósito 150-240 ml; 6-10 h en red",
+        "Escritorios fijos bajo presupuesto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stadler Form Lucy",
+      "badge": "Ganador Portabilidad y Diseño",
+      "bestFor": "Dormitorios, mesas auxiliares y veladas íntimas de 15-30 m² sin cables visibles",
+      "technology": "Transductor ultrasónico 2.4 MHz + Amber Light + batería USB-C",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Depósito de 50 ml con corte automático",
+        "Batería USB-C hasta 7 h sin cable",
+        "Nivel sonoro discreto de 26 dB",
+        "Luz ámbar regulable o apagada"
+      ],
+      "pros": [
+        "Sin cables: llévalo al centro de mesa, baño o mesilla libremente",
+        "Efecto vela cálido muy elegante sin aspecto plástico barato",
+        "Apagado total del LED para descansar a oscuras"
+      ],
+      "cons": [
+        "Depósito de 50 ml obliga a rellenar con frecuencia en uso continuo",
+        "Cobertura justa en salones abiertos mayores de 35 m²",
+        "Carece de modo intermitente automático"
+      ],
+      "analysis": "El Stadler Form Lucy destaca entre los difusores efecto vela por cuidar dos detalles que los clones económicos descuidan: la portabilidad sin cables mediante batería USB-C y una iluminación cálida limpia sin destellos estridentes. Con solo 7 cm de diámetro por 15 cm de altura y acabado mate en blanco o negro, proyecta una fina columna de bruma iluminada por LED ámbar que imita la oscilación natural de una vela. Sus 26 dB lo mantienen casi imperceptible junto a la cama, y el control táctil deja atenuar o apagar la luz por completo. Aunque su tanque de 50 ml pide recargas frecuentes en sesiones largas, resulta imbatible como pieza portátil ambiental.",
+      "queryES": "stadler form lucy difusor efecto vela",
+      "queryUS": "stadler form lucy aroma diffuser amber light"
+    },
+    {
+      "name": "Stadler Form Sophie",
+      "badge": "Mejor para Terrazas y Salones",
+      "bestFor": "Salones de 20-40 m², terrazas techadas y exteriores protegidos",
+      "technology": "Farol ultrasónico Amber Light con protección IP44 y batería USB-C",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "80 - 110 €/$",
+      "keySpecs": [
+        "Depósito de 100 ml (doble que Lucy)",
+        "Protección IP44 contra salpicaduras",
+        "Asa de bambú y cuerpo acrílico",
+        "Hasta 11 horas de batería"
+      ],
+      "pros": [
+        "Apto para terrazas cubiertas con aceites de citronela antimosquitos",
+        "Doble capacidad hídrica y mayor presencia decorativa",
+        "Autonomía inalámbrica para veladas completas"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Lucy",
+        "Volumen más grande para mesillas estrechas"
+      ],
+      "analysis": "Dentro de la misma familia suiza de Stadler Form, Sophie es la hermana mayor orientada a exteriores cubiertos y estancias amplias. Comparte la tecnología Amber Light, pero adopta formato farol con cuerpo acrílico transparente, asa de bambú, depósito de 100 ml y certificación IP44 contra salpicaduras ligeras. Si buscas un difusor efecto vela para disfrutar en el porche o decorar un salón de 35-40 m², Sophie justifica la inversión adicional; para mesillas compactas y baños interiores, el Lucy sigue siendo más discreto y manejable.",
+      "queryES": "stadler form sophie difusor farol",
+      "queryUS": "stadler form sophie aroma diffuser lantern"
+    },
+    {
+      "name": "InnoGear Flame Diffuser",
+      "badge": "Alternativa Económica Fija",
+      "bestFor": "Escritorios, estanterías con enchufe cercano y usuarios con presupuesto bajo",
+      "technology": "Ultrasónico 2.4 MHz con luz LED ámbar/azul tipo llama",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "20 - 30 €/$",
+      "keySpecs": [
+        "Depósito amplio de 150-240 ml",
+        "Alimentación fija por cable USB",
+        "Luz efecto llama en dos colores",
+        "Temporizadores de 1 h, 3 h y 5 h"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que Stadler Form",
+        "Mayor tanque y temporizadores directos por horas",
+        "Cubeta abierta fácil de limpiar"
+      ],
+      "cons": [
+        "Sin batería interna: depende siempre del enchufe",
+        "Plásticos más ligeros y ruido algo mayor (30-34 dB)"
+      ],
+      "analysis": "El InnoGear Flame Diffuser y modelos similares tipo chimenea de mesa en Amazon replican el efecto fuego frío por unos 25 €/$. Frente al Stadler Form Lucy aporta un depósito tres veces mayor y temporizadores programables, pero renuncia tanto a la libertad inalámbrica como al acabado mate minimalista y al silencio fino del transductor suizo. Si va a vivir fijo junto a una toma de corriente en tu escritorio, cumple con nota; si quieres moverlo al centro de la mesa durante una cena sin cables a la vista, el Lucy gana con claridad.",
+      "queryES": "innogear difusor efecto llama aceites esenciales",
+      "queryUS": "innogear flame essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnologia-amber-light-diseno-suizo",
+      "heading": "Tecnología Amber Light: cómo crea el efecto vela sin llama",
+      "level": 2,
+      "paragraphs": [
+        "Diseñado por Fabian Zimmerli en Suiza, el Stadler Form Lucy descarta los LED RGB multicolor y apuesta por luz ámbar cálida dirigida hacia la salida central de niebla. Al vibrar el disco piezoeléctrico de 2.4 MHz, la bruma fría actúa como pantalla translúcida creando una llama suave sin fuego, calor ni hollín.",
+        "Mediante un botón táctil alternas entre brillo completo, luz atenuada al 50 % y apagado total del LED para dormir sin contaminación lumínica."
+      ]
+    },
+    {
+      "id": "autonomia-real-deposito-50ml-bateria",
+      "heading": "Autonomía real de la batería USB-C y depósito de 50 ml",
+      "level": 2,
+      "paragraphs": [
+        "Su batería interna USB-C proporciona hasta 7 horas sin cables, mientras que enchufado a corriente alcanza hasta 10 horas gracias a un caudal fino contenido de unos 5 a 7 ml/h.",
+        "Esta capacidad compacta de 50 ml obliga a dosificar con precisión: añade solo entre 2 y 4 gotas de aceite esencial puro por recarga y renueva el agua en cada nueva sesión."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca eches 8 o 10 gotas en el tanque de 50 ml del Lucy: sobrecargarías el disco ultrasónico y acumularías residuos aceitosos en la boquilla superior."
+      }
+    },
+    {
+      "id": "cobertura-real-y-ruido-dormitorio",
+      "heading": "Cobertura real en m² y nivel sonoro (26 dB) en dormitorio",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ficha comercial habla de hasta 50 m², su cobertura aromática real óptima oscila entre 15 y 30 m² (dormitorios, baños principales y despachos). En salones diáfanos mayores de 40 m² decora muy bien la mesa, pero su estela olfativa se concentra en los primeros tres metros.",
+        "Su nivel sonoro de 26 dB resulta prácticamente inaudible de noche, convirtiéndolo en un aliado silencioso para rutinas de descanso."
+      ]
+    },
+    {
+      "id": "consumo-mensual-mantenimiento-agua",
+      "heading": "Mantenimiento, tipo de agua y costo mensual en aceites",
+      "level": 2,
+      "paragraphs": [
+        "En depósitos pequeños de 50 ml la cal afecta antes al caudal: en ciudades de agua dura (> 200 ppm) utiliza agua filtrada de jarra o mineral débil, limpiando el disco cada diez días con un bastoncillo y vinagre blanco diluido.",
+        "Con una sesión diaria de 3 horas y 3 gotas de aceite AEQT (~0,15 ml/día), un frasco de 10 ml dura cerca de dos meses, manteniendo el costo mensual entre 4 y 7 €/$."
+      ],
+      "table": {
+        "caption": "Dosificación y gasto mensual con el Stadler Form Lucy (50 ml)",
+        "headers": [
+          "Objetivo",
+          "Gotas recomendadas",
+          "Tiempo óptimo",
+          "Costo mensual"
+        ],
+        "rows": [
+          [
+            "Descanso nocturno (15 m²)",
+            "2 - 3 gotas (lavanda)",
+            "45 - 60 min antes de dormir",
+            "3 - 5 €/$"
+          ],
+          [
+            "Teletrabajo / estudio",
+            "3 gotas (romero o limón)",
+            "1 - 2 ciclos por la mañana",
+            "4 - 7 €/$"
+          ],
+          [
+            "Cenas / visitas",
+            "3 - 4 gotas (naranja y cedro)",
+            "2 - 3 h como centro de mesa",
+            "4 - 6 €/$"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-mascotas-y-uso-diario",
+      "heading": "Seguridad con mascotas, niños y cuidados de carga USB-C",
+      "level": 2,
+      "paragraphs": [
+        "Al carecer de fuego real y cera caliente, el Lucy elimina riesgos de quemaduras cerca de niños o mascotas. Sin embargo, no posee protección IP44 para lluvia ni debe moverse inclinado con agua dentro.",
+        "Con gatos o perros en casa, usa aceites suaves sin fenoles en ciclos cortos de 20-30 minutos con puerta abierta, y recarga la batería con un cargador estándar USB de 5V."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el Stadler Form Lucy si buscas un difusor portátil sin cables, silencioso (26 dB) y con efecto vela elegante para dormitorios, baños o centros de mesa de 15 a 30 m².",
+      "Si necesitas perfumar terrazas cubiertas o salones amplios de hasta 40 m² con mayor autonomía de agua, sube al Stadler Form Sophie (100 ml e IP44) o elige un difusor fijo de 500 ml."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Stadler Form Lucy funciona enchufado o solo con batería?",
+      "answer": "Admite ambos modos: ofrece hasta 7 horas inalámbricas con su batería USB-C y hasta 10 horas conectado a un adaptador USB estándar de corriente."
+    },
+    {
+      "question": "¿Se puede apagar por completo la luz ámbar para dormir?",
+      "answer": "Sí. El control táctil permite alternar entre luz brillante, atenuada y apagado total del LED manteniendo la difusión silenciosa."
+    },
+    {
+      "question": "¿Qué pasa si uso agua destilada pura en el Stadler Form Lucy?",
+      "answer": "Los sensores por conductividad pueden apagarse con agua 100 % bidestilada sin iones. Para evitar parpadeos y prevenir sarro al mismo tiempo, usa agua filtrada de jarra o mineral débil."
+    },
+    {
+      "question": "¿Vale la pena frente a difusores llama baratos de 25 €/$?",
+      "answer": "Si lo dejarás fijo en un escritorio con enchufe, un modelo económico cumple. El Lucy justifica su precio cuando buscas batería portátil, silencio de 26 dB, materiales sobrios y diseño sin reflejos plásticos."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "por-que-parpadea-luz-y-se-apaga-difusor",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "id": 103,
+  "slug": "cecotec-purearoma-150-yang",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Cecotec PureAroma 150 Yang: ¿Merece la Pena por Menos de 20 €?",
+  "metaDescription": "Análisis a fondo del difusor compacto Cecotec PureAroma 150 Yang: ideal para escritorios y baños, pros, contras y comparativa con InnoGear.",
+  "primaryKeyword": "cecotec purearoma 150 yang",
+  "secondaryKeywords": [
+    "purearoma 150 yang review",
+    "cecotec 150 ml difusor",
+    "difusor barato cecotec"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir cecotec purearoma 150 yang en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 150 Yang",
+    "InnoGear 150ml",
+    "Pranarôm Pop"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz en frío con depósito compacto de 150 ml",
+    "coverage": "10 - 15 m²",
+    "estimatedMonthlyCost": "5 - 9 €/$ en aceites esenciales puros",
+    "petSafety": "Apto con aceites seguros y buena ventilación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1661,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cecotec PureAroma 150 Yang es un difusor ultrasónico económico de 150 ml diseñado para espacios de 10 a 15 m², como escritorios, cuartos de baño o dormitorios pequeños. Por menos de 20 €/$ ofrece temporizador de 3 horas, 7 luces LED y apagado automático sin agua, aunque carece de modo intermitente y su alcance resulta insuficiente para salones grandes.",
+  "comparisonTable": {
+    "caption": "Comparativa de difusores ultrasónicos compactos de 100 a 150 ml",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Cecotec PureAroma 150 Yang",
+        "Ultrasónico 2,4 MHz (10 W)",
+        "10 - 15 m²",
+        "Depósito 150 ml; 4-5 h continuas; timer 3 h",
+        "Presupuesto ajustado en escritorio o baño"
+      ],
+      [
+        "InnoGear 150ml",
+        "Ultrasónico 2,4 MHz con modo intermitente",
+        "12 - 18 m²",
+        "Depósito 150 ml; 4 h continuo / 7-8 h intermitente",
+        "Jornada completa de oficina sin rellenar agua"
+      ],
+      [
+        "Pranarôm Pop",
+        "Ultrasónico portátil con boquilla orientada",
+        "10 - 18 m²",
+        "Depósito 100 ml; 3,5-7 h según ciclo",
+        "Calidad farmacéutica y limpieza fácil en viajes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec PureAroma 150 Yang",
+      "badge": "Ganador en Precio Menor de 20 €",
+      "bestFor": "Mesas de teletrabajo, tocadores, baños y dormitorios pequeños de hasta 15 m²",
+      "technology": "Ultrasónico piezoeléctrico en frío (2,4 MHz)",
+      "coverageArea": "10 - 15 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Depósito de 150 ml libre de BPA",
+        "Temporizador de 3 horas + modo continuo",
+        "7 colores LED con modo fijo o rotativo",
+        "Autoapagado por sensor de nivel bajo"
+      ],
+      "pros": [
+        "Precio imbatible por debajo de 20 €/$ con estética efecto madera",
+        "Tamaño muy manejable para estanterías estrechas o escritorios",
+        "Consumo eléctrico mínimo (~10 W) y mantenimiento sencillo"
+      ],
+      "cons": [
+        "No incluye modo de bruma intermitente (30 s encendido / 30 s apagado)",
+        "En salones de más de 20 m² el aroma se diluye demasiado rápido",
+        "Incluye un zumbido suave del ventilador perceptible en silencio nocturno"
+      ],
+      "analysis": "El Cecotec PureAroma 150 Yang es el difusor ultrasónico económico de entrada para estancias reducidas. Con su depósito de 150 ml y un transductor de 2,4 MHz (~10 W), genera una bruma fría constante de unos 25-30 ml/h suficiente para aromatizar en 15 minutos un despacho de 12 m² o un baño. Su cuerpo acabado en madera clara encaja bien sin cables aparatosos, aunque prescinde de modo intermitente (4-5 horas de autonomía) y se queda corto en salones grandes.",
+      "queryES": "cecotec purearoma 150 yang difusor",
+      "queryUS": "cecotec purearoma 150 yang ultrasonic diffuser"
+    },
+    {
+      "name": "InnoGear 150ml",
+      "badge": "Mejor Autonomía Intermitente",
+      "bestFor": "Quienes trabajan 8 horas seguidas y no quieren recargar el tanque a mediodía",
+      "technology": "Ultrasónico 2,4 MHz con ciclo 30s on / 30s off",
+      "coverageArea": "12 - 18 m²",
+      "priceRange": "18 - 26 €/$",
+      "keySpecs": [
+        "Depósito de 150 ml con recubrimiento antideslizante",
+        "Modo continuo (4 h) e intermitente (7-8 h)",
+        "8 luces LED independientes del difusor",
+        "Apagado automático de seguridad"
+      ],
+      "pros": [
+        "El modo intermitente duplica la duración de la carga sin saturar",
+        "Excelente estanqueidad de la tapa frente a condensación",
+        "Muy probado en Amazon ES y US con recambios y adaptadores fiables"
+      ],
+      "cons": [
+        "Acabado blanco o negro clásico menos decorativo que el efecto madera",
+        "Suele costar entre 4 y 6 €/$ más que el Cecotec Yang en oferta"
+      ],
+      "analysis": "El InnoGear de 150 ml es el competidor directo que conviene mirar si valoras la autonomía por encima de la estética madera. Aunque comparte idéntica capacidad útil de 150 ml y una potencia similar, incorpora el imprescindible botón de niebla intermitente en ciclos de 30 segundos encendido y 30 segundos apagado. Ese detalle extiende una sola carga de agua de 4 horas hasta unas 7 u 8 horas reales, cubriendo una jornada laboral entera en oficina o evitando tener que rellenarlo dos veces al día, además de prevenir la fatiga olfativa en despachos pequeños.",
+      "queryES": "innogear difusor 150ml aceites esenciales",
+      "queryUS": "innogear essential oil diffuser 150ml"
+    },
+    {
+      "name": "Pranarôm Pop",
+      "badge": "Alternativa Portátil de Marca",
+      "bestFor": "Viajes, hoteles y difusión puntual de aromaterapia junto al ordenador",
+      "technology": "Ultrasónico portátil con alimentación USB/adaptador",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Depósito compacto de 100 ml",
+        "Alimentación versátil por puerto USB-C / USB",
+        "Dos modos de difusión: continuo e intermitente",
+        "Materiales resistentes a aceites esenciales puros"
+      ],
+      "pros": [
+        "Polipropileno de alta resistencia química frente a cítricos puros",
+        "Boquilla ligera fácil de guardar en una maleta de cabina",
+        "Respaldo de marca referente en aromaterapia científica"
+      ],
+      "cons": [
+        "Precio casi doble frente al PureAroma 150 Yang",
+        "Tanque menor de 100 ml con menor autonomía continua"
+      ],
+      "analysis": "Si buscas un aparato miniatura para llevar en la maleta o colocar al lado de la cama con aceites esenciales quimiotipados puros, el Pranarôm Pop ofrece plásticos de grado superior que resisten mejor el limoneno de cítricos y las resinas sin amarillear a los seis meses. Su alimentación USB permite conectarlo incluso a baterías externas, aunque su depósito baja a 100 ml y cuesta prácticamente el doble que el Cecotec PureAroma 150 Yang.",
+      "queryES": "pranarom pop difusor ultrasonico",
+      "queryUS": "pranarom pop ultrasonic diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capacidad-150-ml-cobertura-real-habitaciones",
+      "heading": "Capacidad real de 150 ml y cobertura en escritorios, baños y dormitorios",
+      "level": 2,
+      "paragraphs": [
+        "El PureAroma 150 Yang indica claramente su capacidad desde el nombre: un depósito de 150 mililitros. En la práctica, esto equivale a una autonomía máxima de entre 4 y 5 horas de vaporización continua antes de que la boya o el sensor piezoeléctrico active el corte de seguridad por falta de agua.",
+        "La cobertura declarada por Cecotec de hasta 15 m² es honesta y realista. En un baño de 6 m², un despacho de 10 m² o una habitación individual de 12-14 m², la bruma llena el espacio de forma rápida y uniforme. En cambio, si intentas aromatizar un salón de 30 m², el caudal de ~25-30 ml/h queda demasiado disperso."
+      ],
+      "bullets": [
+        "Para estancias de 10-12 m² bastan 3 a 5 gotas de aceite esencial por depósito completo.",
+        "Si lo colocas en el escritorio, mantén una separación mínima de 40 cm respecto al portátil o monitores para evitar condensación directa."
+      ]
+    },
+    {
+      "id": "temporizador-luces-led-nivel-sonoro",
+      "heading": "Temporizador de 3 horas, iluminación LED y ruido medido en uso cercano",
+      "level": 2,
+      "paragraphs": [
+        "Su panel frontal consta de dos botones muy simples: uno controla la niebla (encendido continuo, temporizador de 3 horas o apagado) y el otro gestiona el anillo de 7 colores LED (transición progresiva, color fijo o luz totalmente apagada para dormir).",
+        "Al tenerlo a menos de un metro en una mesa de estudio, el ruido se sitúa entre 26 y 30 dB: un rumor muy leve procedente del pequeño ventilador inferior que impulsa la niebla hacia arriba y del chapoteo ocasional de las gotas internas. Durante el día o con música de fondo pasa inadvertido, aunque quienes duermen en silencio absoluto suelen preferir activar el temporizador de 3 horas."
+      ],
+      "callout": {
+        "label": "Dato Práctico",
+        "text": "Puedes utilizar el anillo LED del Cecotec PureAroma 150 Yang como luz quitamiedos ambiental de forma independiente o apagar la iluminación por completo manteniendo activa solo la difusión de aroma."
+      }
+    },
+    {
+      "id": "consumo-electrico-gasto-mensual-aceites",
+      "heading": "Consumo eléctrico de 10 W y gasto mensual real en aceites esenciales",
+      "level": 2,
+      "paragraphs": [
+        "En términos energéticos consume ~10 W (apenas 1,2 kWh al mes usándolo 4 horas diarias) y te libra de comprar recambios propietarios caros.",
+        "Con 4 gotas por carga una o dos veces al día gastarás unos 8-12 ml de aceite esencial al mes: entre 5 y 9 €/$ mensuales."
+      ]
+    },
+    {
+      "id": "diferencias-cecotec-150-yang-vs-300-y-550",
+      "heading": "PureAroma 150 Yang frente a PureAroma 300 Yang y 550 Connected",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la familia Cecotec resulta fácil confundir tamaños. El 150 Yang (150 ml, 10-15 m²) es la puerta de entrada pensada para rincones pequeños. Si necesitas cubrir un dormitorio principal de 20-25 m² durante toda la noche sin rellenar el vaso, el PureAroma 300 Yang (300 ml) ofrece hasta 10 horas de autonomía por unos pocos euros más.",
+        "Por su parte, si buscas automatizar horarios desde el teléfono móvil y cubrir un salón de hasta 30 m², tendrás que saltar al PureAroma 550 Connected (depósito real de 500 ml y conectividad Wi-Fi de 2,4 GHz)."
+      ]
+    },
+    {
+      "id": "mantenimiento-antical-durabilidad-deposito",
+      "heading": "Limpieza semanal del transductor y trucos para evitar que pierda caudal",
+      "level": 2,
+      "paragraphs": [
+        "Los difusores compactos de 150 ml tienen una cámara pequeña donde los residuos de cal o los aceites cítricos densos se acumulan más rápido que en un tanque de medio litro. Si vives en zona de agua muy dura, utiliza agua filtrada o mineral de baja mineralización para proteger el disco cerámico de 2,4 MHz.",
+        "Cada cinco o siete días, vacía el agua restante en sentido opuesto a la salida de aire (marcada con un icono en el borde del vaso), limpia el interior con un paño suave y pasa un bastoncillo con unas gotas de vinagre blanco o alcohol por la pastilla central sin frotar con objetos metálicos."
+      ],
+      "callout": {
+        "label": "Evita Este Fallo Común",
+        "text": "Nunca llenes el PureAroma 150 Yang por encima de la línea MAX ni muevas el difusor encendido con agua dentro: si entra líquido por el conducto del ventilador, puede dañar la placa base."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Compra el Cecotec PureAroma 150 Yang si buscas gastar menos de 20 €/$ en un difusor bonito para tu escritorio, cuarto de baño o dormitorio de hasta 15 m², y te basta con sesiones continuas de 3 a 5 horas sin automatización.",
+      "Si vas a usarlo 8 horas seguidas mientras trabajas y quieres ahorrar agua y aceite con ciclos automáticos de descanso, el InnoGear 150 ml con modo intermitente compensa la pequeña diferencia de precio; y si tu estancia supera los 20 m², da el salto directo a un modelo de 300 o 500 ml."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cecotec PureAroma 150 Yang sirve para un salón de 25 o 30 metros cuadrados?",
+      "answer": "No es lo ideal. Su depósito de 150 ml y su salida de niebla están calibrados para habitaciones pequeñas de 10 a 15 m². En un salón de 25 a 30 m² apenas percibirás el aroma salvo que te sientes justo al lado; para ese tamaño conviene un modelo de 300 a 500 ml."
+    },
+    {
+      "question": "¿Cuántas horas dura encendido el Cecotec PureAroma 150 Yang con el depósito lleno?",
+      "answer": "Con los 150 ml llenos hasta la marca máxima funciona entre 4 y 5 horas continuas, según la temperatura ambiente y la humedad de la habitación. Además incluye un temporizador fijo de 3 horas y apagado automático cuando se vacía el depósito."
+    },
+    {
+      "question": "¿Tiene función humidificador real para el dormitorio?",
+      "answer": "No sustituye a un humidificador doméstico. Emite alrededor de 25-30 ml de bruma fría por hora, una cantidad suficiente para transportar moléculas aromáticas pero insuficiente para elevar de forma apreciable el porcentaje de humedad relativa de una habitación seca."
+    },
+    {
+      "question": "¿Se puede usar por USB o necesita enchufe de pared?",
+      "answer": "El Cecotec PureAroma 150 Yang incluye su propio adaptador de corriente AC/DC para enchufar a la toma de pared, lo que asegura potencia estable para el transductor ultrasónico. No funciona con pilas ni está diseñado para conectarse directamente a un puerto USB estándar de ordenador."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "cuantas-gotas-aceite-esencial-poner-en-difusor",
+    "air-wick-essential-mist"
+  ]
+}

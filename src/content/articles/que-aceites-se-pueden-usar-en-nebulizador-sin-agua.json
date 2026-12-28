@@ -1,0 +1,237 @@
+{
+  "id": 96,
+  "slug": "que-aceites-se-pueden-usar-en-nebulizador-sin-agua",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Qué Aceites Usar (y Cuáles Prohibir) en un Nebulizador Sin Agua",
+  "metaDescription": "Viscosidad máxima permitida, por qué las esencias hidrosolubles o aceites portadores arruinan la bomba y cómo diluir aceites espesos.",
+  "primaryKeyword": "que aceites usar en nebulizador sin agua",
+  "secondaryKeywords": [
+    "aceite hidrosoluble en nebulizador",
+    "aceites compatibles scentiment",
+    "viscosidad aceite nebulizador"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"que aceites usar en nebulizador sin agua\" en español.",
+  "amazonBrandsModels": [
+    "Hotel Collection My Way",
+    "Pranarôm Difusión Zen"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío por aire comprimido (efecto Venturi sin agua)",
+    "coverage": "30 - 150 m² según potencia de bomba",
+    "estimatedMonthlyCost": "12 - 30 €/$ en aceites puros o fragancias HVAC",
+    "petSafety": "Precaución alta: libera microgotas puras sin dilución; evitar con gatos en la sala"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1185,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En un nebulizador sin agua solo debes usar aceites esenciales puros de baja viscosidad (cítricos, lavanda, eucalipto, romero) o fragancias oleosas anhidras formuladas para difusión en frío (grado HVAC/Scentiment). Nunca introduzcas esencias hidrosolubles, agua ni aceites vegetales portadores como almendras o jojoba: obstruyen la boquilla capilar de 1 a 3 micras, corroen las juntas internas y queman el compresor de aire.",
+  "comparisonTable": {
+    "caption": "Compatibilidad química y viscosidad de líquidos en nebulizadores de aire frío",
+    "headers": [
+      "Tipo de líquido / Aceite",
+      "Viscosidad aprox.",
+      "¿Compatible?",
+      "Efecto en boquilla Venturi",
+      "Recomendación técnica"
+    ],
+    "rows": [
+      [
+        "Aceites esenciales fluidos (limón, lavanda, menta)",
+        "1 - 5 cP",
+        "Sí (100 % apto)",
+        "Atomización en niebla seca de 1-3 micras",
+        "Uso directo en ciclos intermitentes"
+      ],
+      [
+        "Fragancias oleosas anhidras (Hotel Collection / HVAC)",
+        "4 - 12 cP",
+        "Sí (100 % apto)",
+        "Flujo estable sin residuo acuoso",
+        "Verificar certificación IFRA y sin agua"
+      ],
+      [
+        "Resinas y maderas densas (vetiver, mirra, sándalo)",
+        "50 - 400+ cP",
+        "Solo diluido",
+        "Atasca capilares y bloquea la succión",
+        "Diluir al 10-20 % en aceite cítrico fluido"
+      ],
+      [
+        "Esencias hidrosolubles (brumas para ultrasónico)",
+        "Base agua/emulgente",
+        "Prohibido",
+        "Oxida válvulas y genera espuma pastosa",
+        "Solo en difusores ultrasónicos con agua"
+      ],
+      [
+        "Aceites portadores (jojoba, almendras, coco MCT)",
+        "25 - 60 cP",
+        "Prohibido",
+        "No volatiliza y gripa la bomba",
+        "Solo para uso tópico o masaje"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hotel Collection My Way",
+      "badge": "Fragancia HVAC Lista para Nebulizar",
+      "bestFor": "Nebulizadores comerciales, equipos Scentiment y difusores sin agua de 50-150 m²",
+      "technology": "Fragancia oleosa anhidra de baja viscosidad para aire frío",
+      "coverageArea": "50 - 150 m²",
+      "priceRange": "35 - 55 €/$ (50-120 ml)",
+      "keySpecs": [
+        "Fórmula 100 % libre de agua y alcohol",
+        "Viscosidad calibrada para boquillas Venturi",
+        "Notas de sándalo, cardamomo y cuero",
+        "Cumplimiento normativo IFRA"
+      ],
+      "pros": [
+        "No obstruye inyectores finos ni deja restos gomosos",
+        "Persistencia olfativa superior a los aceites cítricos",
+        "Compatible con roscas estándar de nebulizadores de torre"
+      ],
+      "cons": [
+        "Precio por mililitro elevado frente a aceites básicos",
+        "Perfil perfumístico intenso para dormitorios pequeños"
+      ],
+      "analysis": "Hotel Collection My Way está formulada para evitar la separación de fases y el atasco de boquilla en nebulizadores secos. Su base oleosa anhidra mantiene una viscosidad inferior a 12 cP, permitiendo generar una nube seca uniforme sin humedecer muebles. Frente a perfumes diluidos en agua o dipropilenglicol espeso, rinde entre 400 y 600 horas en ciclos bajos.",
+      "queryES": "Hotel Collection My Way aceite difusor",
+      "queryUS": "Hotel Collection My Way diffuser oil"
+    },
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Sinergia Pura 100 % AEQT",
+      "bestFor": "Nebulizadores de vidrio que exigen aceites esenciales botánicos puros",
+      "technology": "Mezcla de aceites esenciales quimiotipados (AEQT) fluidos",
+      "coverageArea": "25 - 60 m²",
+      "priceRange": "9 - 14 €/$ (30 ml)",
+      "keySpecs": [
+        "100 % aceites puros (naranja, cedro, lavanda)",
+        "Sin disolventes sintéticos ni portadores",
+        "Fluidez equilibrada para nebulización directa",
+        "Frasco vidrio ámbar con cuentagotas"
+      ],
+      "pros": [
+        "Composición botánica íntegra sin aditivos",
+        "El alto porcentaje de cítricos compensa el cedro",
+        "Aroma natural limpio sin saturación"
+      ],
+      "cons": [
+        "Los cítricos se oxidan tras 12 meses abiertos",
+        "Menor proyección en techos muy altos"
+      ],
+      "analysis": "Pranarôm Difusión Zen equilibra aceites esenciales quimiotipados muy fluidos —naranja dulce y lavandín— con un porcentaje moderado de cedro del Atlas. La mezcla conserva una fluidez óptima que asciende sin esfuerzo por el capilar de succión de vidrio, evitando cristalizaciones prematuras en el inyector.",
+      "queryES": "Pranarom Difusion Zen aceite esencial 30ml",
+      "queryUS": "Pranarom essential oil blend diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-del-nebulizador-venturi-y-viscosidad",
+      "heading": "Por qué la viscosidad manda en un nebulizador de aire frío",
+      "level": 2,
+      "paragraphs": [
+        "Un nebulizador sin agua emplea una microbomba de aire comprimido que impulsa un chorro rápido sobre un conducto capilar estrecho. Por efecto Venturi, esa caída de presión succiona el aceite y lo fragmenta en microgotas secas de entre 1 y 3 micras.",
+        "Estas bombas trabajan con líquidos cuya viscosidad dinámica oscila entre 1 y 15 centipoises (cP). Si introduces un fluido más denso, la succión no eleva el aceite y la bomba trabaja forzada en vacío."
+      ],
+      "bullets": [
+        "Rango ideal: 1 a 10 cP (similar al agua, pero sin fase acuosa).",
+        "Límite crítico: por encima de 20-25 cP el capilar se obstruye."
+      ]
+    },
+    {
+      "id": "aceites-compatibles-puros-y-fragancias-hvac",
+      "heading": "Qué aceites y fragancias sí puedes usar sin dañar la bomba",
+      "level": 2,
+      "paragraphs": [
+        "En aromaterapia pura, los mejores candidatos tienen moléculas ligeras de monoterpenos y ésteres: limón, naranja dulce, bergamota, eucalipto radiata, romero, menta piperita, pino y lavanda verdadera.",
+        "Para perfumes tipo lobby de hotel en equipos como Scentiment o Aroma360, usa fragancias oleosas anhidras de grado HVAC. Sustituyen los glicoles pesados por ésteres ligeros compatibles con juntas de silicona y bombas neumáticas."
+      ],
+      "bullets": [
+        "Aceites AEQT fluidos: óptimos para nebulizadores con cámara de vidrio soplado.",
+        "Fragancias grado HVAC: formuladas para frascos roscados de 50 a 500 ml sin sedimentos."
+      ]
+    },
+    {
+      "id": "por-que-prohibir-esencias-hidrosolubles-y-portadores",
+      "heading": "Por qué las esencias hidrosolubles y los aceites portadores arruinan el equipo",
+      "level": 2,
+      "paragraphs": [
+        "Verter una bruma hidrosoluble —pensada para humidificadores ultrasónicos— en un nebulizador seco genera espuma densa, oxida las válvulas metálicas internas y sella el inyector con residuos blanquecinos.",
+        "Los aceites vegetales portadores (almendras, jojoba o coco fraccionado MCT) tampoco se evaporan a temperatura ambiente: caen en llovizna grasa sobre el suelo y forman una película pegajosa que gripa el diafragma."
+      ],
+      "callout": {
+        "label": "Alerta de Mantenimiento",
+        "text": "Si notas gotas aceitosas alrededor de la boquilla o manchas grasas bajo el difusor, detén el uso: esa fragancia contiene aceite portador no volátil."
+      }
+    },
+    {
+      "id": "como-diluir-aceites-espesos-y-resinas",
+      "heading": "Cómo diluir aceites espesos como vetiver, mirra o sándalo sin perder pureza",
+      "level": 2,
+      "paragraphs": [
+        "Aceites auténticos ricos en sesquiterpenos y resinas —vetiver, pachulí envejecido, sándalo, benjuí o mirra— superan los 50 a 300 cP y taponan el tubo si se nebulizan puros.",
+        "La solución consiste en diluir entre un 10 % y un 20 % del aceite resinoso dentro de un 80 % a 90 % de aceite esencial cítrico fluido (naranja dulce, bergamota o mandarina), nunca en aceite vegetal ni agua."
+      ],
+      "bullets": [
+        "Proporción de prueba: 2 gotas de vetiver o sándalo + 12 gotas de naranja dulce.",
+        "Agita suavemente antes de enroscar para homogeneizar la densidad."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-alcohol-isopropilico",
+      "heading": "Mantenimiento mensual y limpieza con alcohol isopropílico",
+      "level": 2,
+      "paragraphs": [
+        "Al entrar en contacto continuo con el aire comprimido, los aceites se oxidan y generan gomas microscópicas. Limpia el circuito cada cuatro semanas o al cambiar de aroma.",
+        "Vacía el frasco, vierte 5 a 10 ml de alcohol isopropílico al 96 % o 99 % (evita etanol perfumado o acetona) y haz funcionar el equipo 5 minutos en zona ventilada para disolver residuos polimerizados."
+      ],
+      "bullets": [
+        "Periodicidad: cada 30 días o al agotar cada frasco de 50 ml.",
+        "Revisa el filtro de espuma de entrada si tu equipo incorpora bomba interna."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista rápida de comprobación antes de comprar aceites",
+    "paragraphs": [
+      "Antes de comprar en Amazon, comprueba que la etiqueta indique 'sin agua' o 'apto para nebulizador en frío' y descarta fórmulas con agua purificada, aceite MCT o glicerina. Compra los cítricos puros en frascos ámbar de 15 a 30 ml para evitar que se oxiden y espesen antes de terminarlos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceites esenciales económicos tipo LagunaMoon o Mayjam en un nebulizador sin agua?",
+      "answer": "Los cítricos o lavanda puros suelen fluir bien, pero algunos sets baratos añaden portadores ocultos. Haz la prueba del papel: pon una gota en un folio blanco; si tras 24 horas queda un cerco graso permanente, contiene portador y no es apta."
+    },
+    {
+      "question": "¿Qué pasa si mezclo unas gotas de agua con el aceite para hacerlo más líquido?",
+      "answer": "Nunca lo hagas. El agua queda en el fondo donde aspira el tubo, oxida la microválvula interna y produce salpicaduras en lugar de niebla seca."
+    },
+    {
+      "question": "¿Qué aceites son compatibles con los difusores Scentiment o Hotel Collection?",
+      "answer": "Aceites esenciales 100 % puros de baja viscosidad o fragancias oleosas anhidras de grado HVAC cuya rosca ajuste herméticamente con la junta del cabezal."
+    },
+    {
+      "question": "¿Por qué mi nebulizador deja de echar niebla aunque el motor suena?",
+      "answer": "Casi siempre el capilar se ha taponado por aceite espeso u oxidado. Ejecuta un ciclo de 5 a 10 minutos con alcohol isopropílico puro al 99 % para destaparlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "jcloud-nebulizador-portatil-usb-c",
+    "air-wick-essential-mist"
+  ]
+}

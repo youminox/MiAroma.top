@@ -1,0 +1,235 @@
+{
+  "id": 58,
+  "slug": "por-que-mi-difusor-no-echa-vapor-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Por Qué Mi Difusor No Echa Vapor (o Sale Muy Poco): 8 Soluciones",
+  "metaDescription": "Diagnóstico técnico rápido: cal en el disco piezoeléctrico, exceso de agua por encima de MAX, aceite demasiado denso o ventilador bloqueado.",
+  "primaryKeyword": "por que mi difusor no echa vapor",
+  "secondaryKeywords": [
+    "difusor ultrasonico no sale humo",
+    "arreglar difusor aromas",
+    "difusor enciende pero no vaporiza"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"por que mi difusor no echa vapor\" en español.",
+  "amazonBrandsModels": [
+    "Asakuki 500ml Premium",
+    "InnoGear 150ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor piezoeléctrico 2.4 MHz + microventilador DC",
+    "coverage": "15 - 40 m² según depósito",
+    "estimatedMonthlyCost": "0,50 €/$ en vinagre/alcohol de limpieza",
+    "petSafety": "Aclarar siempre todo resto de vinagre antes de difundir"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1198,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el 85 % de los casos en que un difusor ultrasónico enciende la luz pero no echa vapor —o saca un hilo muy débil—, el fallo no es eléctrico sino mecánico o de mantenimiento: exceso de agua por encima de la línea MAX, incrustaciones de cal o aceite resinoso sobre el disco piezoeléctrico, toma de aire inferior tapada por una superficie blanda o el microventilador bloqueado por pelusas.",
+  "comparisonTable": {
+    "caption": "Tabla de diagnóstico rápido por síntoma observado",
+    "headers": [
+      "Síntoma Exacto",
+      "Causa Más Probable",
+      "Comprobación Rápida",
+      "Solución"
+    ],
+    "rows": [
+      [
+        "Luz encendida, el agua burbujea pero no sale humo arriba",
+        "Nivel sobre MAX o ventilador parado",
+        "Quita la tapa y escucha si sopla aire",
+        "Vaciar hasta bajo MAX o liberar toma inferior"
+      ],
+      [
+        "Luz encendida, el agua está quieta sin olas",
+        "Cal en disco piezoeléctrico o sensor de agua",
+        "Toca suavemente el disco (desenchufado)",
+        "Descalcificar con vinagre 15 min o revisar adaptador"
+      ],
+      [
+        "Sale poquísimo vapor tras usar aceites nuevos",
+        "Aceite portador graso o resina densa",
+        "Mira si hay película aceitosa en el disco",
+        "Limpiar disco con bastoncillo y alcohol"
+      ],
+      [
+        "Funciona 3 segundos y se apaga solo",
+        "Agua demasiado pura (desionizada) o fallo nivel",
+        "Prueba con agua filtrada / embotellada",
+        "Mezclar 50 % destilada y 50 % mineral débil"
+      ],
+      [
+        "Echa vapor dentro pero choca con la tapa",
+        "Tapa interna antisalpicaduras mal encajada",
+        "Revisar junta y chimenea interna",
+        "Alinear muescas de cierre correctamente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Fácil Mantenimiento",
+      "bestFor": "Uso diario prolongado con acceso amplio al disco cerámico",
+      "technology": "Ultrasónico 2.4 MHz con selector High/Low",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "24 - 35 €/$",
+      "keySpecs": [
+        "Depósito 500 ml de apertura ancha",
+        "Modos de caudal fuerte y suave",
+        "Temporizador 1/3/6 h y continuo",
+        "Protección automática por bajo nivel"
+      ],
+      "pros": [
+        "Boca amplia que facilita limpiar el transductor sin desmontar nada",
+        "Incluye modo de niebla fuerte útil en estancias grandes",
+        "Soporta bien sesiones diarias si se descalcifica mensualmente"
+      ],
+      "cons": [
+        "La rejilla inferior absorbe polvo si se apoya en alfombras",
+        "Su adaptador de 24 V es propietario"
+      ],
+      "analysis": "El Asakuki 500ml Premium sufre menos averías prematuras que modelos cerrados gracias a su cubeta ancha, que permite limpiar el disco piezoeléctrico en segundos. Si saca poco vapor, suele deberse a haber activado el modo suave o rebasar los 500 ml.",
+      "queryES": "Asakuki 500ml difusor aceites esenciales",
+      "queryUS": "Asakuki 500ml essential oil diffuser"
+    },
+    {
+      "name": "InnoGear 150ml",
+      "badge": "Compacto Fiable",
+      "bestFor": "Mesillas de noche y escritorios con limpieza semanal rápida",
+      "technology": "Ultrasónico 2.4 MHz con flujo intermitente",
+      "coverageArea": "12 - 20 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Depósito 150 ml compacto",
+        "Modo intermitente 30s ON / 30s OFF",
+        "Apagado automático sin agua",
+        "Alimentación estable de bajo consumo"
+      ],
+      "pros": [
+        "El modo intermitente alarga la vida del disco piezoeléctrico",
+        "Piezas internas muy sencillas de alinear al cerrar",
+        "Ideal para aceites ligeros sin recargar la cubeta"
+      ],
+      "cons": [
+        "Al tener depósito pequeño, pasarse de la línea MAX es muy fácil",
+        "Cobertura insuficiente para salones abiertos"
+      ],
+      "analysis": "En modelos compactos como InnoGear 150ml, el error más común es llenar el vaso por encima de MAX: unos mililitros extra ahogan la onda del disco cerámico. Respetando la marca y limpiando la junta semanalmente mantiene una bruma estable durante años.",
+      "queryES": "InnoGear 150ml difusor aceites esenciales",
+      "queryUS": "InnoGear essential oil diffuser 150ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-produce-vapor-un-difusor-ultrasonico",
+      "heading": "Anatomía del problema: qué hace realmente el disco y el ventilador",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico hace vibrar un disco cerámico piezoeléctrico a 2,4 MHz creando cavitación fría sobre el agua y el aceite.",
+        "Un microventilador inferior toma aire del exterior y empuja esa nube por la chimenea. Si falla el disco o el flujo de aire, no sale vapor."
+      ],
+      "bullets": [
+        "Prueba visual rápida: retira la tapa exterior, enciende el difusor y mira si el agua burbujea formando una pequeña fuente central."
+      ]
+    },
+    {
+      "id": "soluciones-1-a-4-agua-cal-y-aceites-densos",
+      "heading": "Soluciones 1 a 4: nivel de agua, cal incrustada, aceites densos y agua desionizada",
+      "level": 2,
+      "paragraphs": [
+        "Ataca primero los cuatro bloqueos físicos del disco piezoeléctrico antes de dar por muerto el aparato.",
+        "1. Agua por encima de MAX: la presión hidrostática frena la cavitación; vacía 3 mm bajo la marca. 2. Cal incrustada: cubre el fondo con agua tibia y 1 cucharada de vinagre blanco 15 min sin encender y frota suave con bastoncillo."
+      ],
+      "bullets": [
+        "3. Aceite espeso o con aceite portador: resinas (mirra, vetiver, sándalo) o fragancias baratas diluidas en aceite vegetal crean una película pegajosa sobre el disco. Límpialo con un hisopo humedecido en alcohol de 70°.",
+        "4. Agua demasiado desionizada o destilada pura: algunos sensores capacitivos necesitan una conductividad mínima para detectar agua y cortan a los 3 segundos. Mezcla 50 % agua destilada y 50 % agua filtrada de mineralización débil."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Jamás rasques el disco cerámico con cuchillos, estropajos metálicos ni objetos duros: una microfisura inutiliza el transductor para siempre."
+      }
+    },
+    {
+      "id": "soluciones-5-a-8-ventilador-tapa-y-adaptador-electrico",
+      "heading": "Soluciones 5 a 8: toma de aire obstruida, tapa mal puesta y fuente de alimentación",
+      "level": 2,
+      "paragraphs": [
+        "Si el agua burbujea al quitar la tapa pero al cerrarla no sale niebla, el problema es de circulación de aire o chimenea.",
+        "5. Toma inferior tapada por alfombras o toallas. 6. Ventilador atascado por pelusas o agua vertida por el lado equivocado al vaciar (ignorar la marca 'DRAIN SIDE')."
+      ],
+      "bullets": [
+        "7. Tapa o deflector antisalpicaduras desalineado: comprueba que el cono interno esté encajado sin obstruir la chimenea de salida.",
+        "8. Adaptador de corriente agotado: si el transformador de 24 V entrega menos amperaje del nominal, enciende las luces LED pero no tiene fuerza para excitar el circuito piezoeléctrico."
+      ]
+    },
+    {
+      "id": "como-evitar-que-vuelva-a-fallar-rutina-mantenimiento",
+      "heading": "Rutina preventiva para que el transductor dure más de 3 años",
+      "level": 2,
+      "paragraphs": [
+        "Un transductor dura entre 2.500 y 4.000 horas si trabaja limpio y sin recalentarse en seco.",
+        "Vacía siempre por el lado opuesto a la boquilla de aire para no mojar la placa y limpia la cubeta semanalmente."
+      ],
+      "bullets": [
+        "Usa agua tibia (20-25 °C), nunca hirviendo ni helada.",
+        "Emplea solo 3 a 5 gotas de aceite esencial 100 % puro; el exceso no da más aroma y ensucia antes la membrana.",
+        "Si no vas a usar el difusor durante varios días, déjalo completamente seco y abierto."
+      ]
+    },
+    {
+      "id": "cuando-reemplazar-el-difusor-en-lugar-de-reparar",
+      "heading": "Cuándo asumir que el disco piezoeléctrico ha muerto y conviene renovar",
+      "level": 2,
+      "paragraphs": [
+        "Si tras descalcificar, limpiar con alcohol, ajustar el nivel y comprobar el ventilador el agua sigue quieta, el disco o el MOSFET de placa están dañados.",
+        "En difusores de 15 a 35 €/$ con electrónica sellada, reemplazar el conjunto cuesta casi igual que estrenar equipo."
+      ],
+      "bullets": [
+        "Verifica primero la garantía si el equipo tiene menos de 24 meses en España/UE o 12 meses en Latinoamérica.",
+        "Guarda el adaptador de corriente antiguo si coincide en voltaje (24 V DC) y polaridad por si sirve de repuesto."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para evitar futuras averías al comprar difusor",
+    "paragraphs": [
+      "Elige difusores con cubeta abierta y boca ancha donde quepa tu mano cómodamente para limpiar el disco sin ángulos ciegos, como el Asakuki 500ml Premium, y verifica que incluyan un borde elevado protector sobre la entrada de aire para evitar inundar el ventilador al vaciar el agua sobrante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi difusor echa vapor muy bajito o casi invisible?",
+      "answer": "Suele ocurrir por estar en modo de niebla baja (LED tenue), exceso de agua sobre la marca MAX o cal sobre el disco cerámico."
+    },
+    {
+      "question": "¿Puedo echar vinagre y encender el difusor para limpiarlo?",
+      "answer": "No lo enciendas con vinagre: remoja en frío con agua tibia 15 minutos, limpia el disco con bastoncillo y aclara dos veces con agua limpia."
+    },
+    {
+      "question": "¿Qué pasa si entra agua por el agujero del aire al vaciar el difusor?",
+      "answer": "Desenchúfalo al instante, vacíalo por el lado correcto y déjalo secar boca abajo 24-48 horas antes de volver a conectarlo."
+    },
+    {
+      "question": "¿Es malo usar aceites esenciales de supermercado o esencias hidrosolubles?",
+      "answer": "Los aceites sintéticos con base mineral o grasa obstruyen el disco. Usa solo aceites esenciales puros destilados (AEQT) en pequeñas gotas."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "vitruvi-stone-diffuser",
+    "air-wick-essential-mist"
+  ]
+}

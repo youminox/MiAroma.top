@@ -1,0 +1,258 @@
+{
+  "id": 5,
+  "slug": "maison-berger-lampara-catalitica-cofre",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Maison Berger Paris Cofre Lámpara Catalítica: Análisis Completo",
+  "metaDescription": "Review detallada del cofre de inicio Maison Berger (lámpara + quemador 3C + líquido 250 ml): purificación real de olores y costo por uso.",
+  "primaryKeyword": "maison berger lampara catalitica cofre",
+  "secondaryKeywords": [
+    "maison berger opiniones",
+    "lampe berger como funciona",
+    "cofre inicio maison berger"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir maison berger lampara catalitica cofre en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Maison Berger Luka",
+    "Ashleigh & Burwood Twinkle Star"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Catálisis sin llama (quemador Air Pur 3C)",
+    "coverage": "20 - 45 m²",
+    "estimatedMonthlyCost": "12 - 20 €/$ en recargas 500 ml + quemador anual",
+    "petSafety": "Precaución alta durante encendido (alcohol 90%); ventilar tras uso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1586,
+  "requiresImage": true,
+  "image": "/images/articles/maison-berger-lampara-catalitica-cofre.webp",
+  "imageAlt": "Lámpara catalítica cuadrada de cristal esmerilado Maison Berger Paris con corona protectora plateada junto a un frasco de fragancia sobre consola de roble",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "El cofre de inicio Maison Berger Paris reúne frasco de cristal, quemador Air Pur 3C con mecha, corona calada, tapón apagador, embudo y recarga de 250 ml. Tras apagar la llama inicial a los 2 minutos, su catálisis sin fuego destruye moléculas de mal olor (cocina, tabaco, mascotas) y perfuma 20-45 m² en sesiones de 20 a 30 minutos.",
+  "comparisonTable": {
+    "caption": "Comparativa de lámparas catalíticas de inicio disponibles en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Maison Berger Cofre Essential",
+        "Catálisis Air Pur 3C (alcohol isopropílico)",
+        "20 - 45 m²",
+        "Botella 250 ml incluida (~10 h / 20 sesiones)",
+        "Primer contacto completo con diseño clásico"
+      ],
+      [
+        "Maison Berger Luka",
+        "Catálisis Air Pur 3C (vidrio biselado)",
+        "20 - 45 m²",
+        "Compatible con recargas 500 ml (~20 h uso)",
+        "Regalo elegante y decoración contemporánea"
+      ],
+      [
+        "Ashleigh & Burwood Twinkle Star",
+        "Catálisis con piedra cerámica porosa artesanal",
+        "20 - 40 m²",
+        "Recambios 250/500 ml (~10-20 h uso)",
+        "Estética de mosaico artesanal y precio contenido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Ganador En Primer Uso y Calidad",
+      "bestFor": "Salones y cocinas abiertas de 20-45 m² con necesidad de eliminar olores",
+      "technology": "Oxidación catalítica patentada Air Pur 3C sin llama",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "38 - 52 €/$",
+      "keySpecs": [
+        "Lámpara de cristal grueso + embudo",
+        "Quemador Air Pur 3C patentado",
+        "Frasco fragancia 250 ml incluido",
+        "Corona calada + tapón apagador"
+      ],
+      "pros": [
+        "Neutraliza olores rebeldes de fritura, humedad o tabaco en 25 minutos",
+        "No requiere electricidad ni pilas y no añade humedad al hogar",
+        "Incluye recarga de 250 ml lista para ~20 sesiones completas"
+      ],
+      "cons": [
+        "Exige protocolo manual de encendido 2 minutos y tapado final",
+        "El líquido contiene más del 90 % de alcohol isopropílico inflamable",
+        "El quemador debe renovarse cada ~200 encendidos o una vez al año"
+      ],
+      "analysis": "El Cofre Essential de Maison Berger Paris (heredera de Lampe Berger desde 1898) es la entrada más fiable a la catálisis doméstica. Incluye botella de vidrio grueso, quemador cerámico Air Pur 3C con platino/paladio, corona calada, tapón apagador, embudo y recarga de 250 ml (~20 sesiones). Enciendes la piedra 2 minutos, apagas la llama y la oxidación sin fuego destruye olores de fritura, humedad o tabaco en 25 minutos con eficacia muy superior a un difusor ultrasónico.",
+      "queryES": "maison berger cofre inicio lampara catalitica",
+      "queryUS": "maison berger essential starter gift set"
+    },
+    {
+      "name": "Maison Berger Luka",
+      "badge": "Alternativa de Diseño Contemporáneo",
+      "bestFor": "Regalos y salones modernos que buscan vidrio facetado o color",
+      "technology": "Oxidación catalítica Air Pur 3C idéntica al Cofre Essential",
+      "coverageArea": "20 - 45 m²",
+      "priceRange": "45 - 65 €/$",
+      "keySpecs": [
+        "Frasco de cristal facetado/lacado",
+        "Mismo quemador Air Pur 3C",
+        "Incluye frasco 250 ml (según edición)",
+        "Corona recta plateada o dorada"
+      ],
+      "pros": [
+        "Acabado visual mucho más decorativo como pieza central de consola",
+        "Misma compatibilidad con toda la carta de perfumes Maison Berger",
+        "Estabilidad excelente gracias a la base ancha del vidrio"
+      ],
+      "cons": [
+        "Algunos sets Luka se venden sin líquido incluido si no son edición cofre",
+        "Precio entre 10 y 15 €/$ superior por el trabajo del cristal",
+        "Idéntica exigencia de mantenimiento y recambio de piedra catalítica"
+      ],
+      "analysis": "Modelos de diseño como Maison Berger Luka (o Glaçon) comparten el mismo quemador Air Pur 3C que el Cofre Essential, por lo que purifican y perfuman igual. La diferencia está en el vidrio facetado o lacado y coronas arquitectónicas ideales como pieza central de salón. Al comprar en Amazon verifica siempre si la edición corresponde al cofre con botella de 250 ml o a la lámpara suelta sin perfume.",
+      "queryES": "maison berger lampara catalitica cofre regalo",
+      "queryUS": "maison berger fragrance lamp gift set"
+    },
+    {
+      "name": "Ashleigh & Burwood Twinkle Star",
+      "badge": "Mejor Estética Mosaico Artesanal",
+      "bestFor": "Decoración bohemia o clásica y menor precio de entrada",
+      "technology": "Catálisis sin llama con piedra cerámica y mecha porosa",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "30 - 45 €/$",
+      "keySpecs": [
+        "Cuerpo artesanal de mosaico vítreo",
+        "Incluye embudo y capuchón apagador",
+        "Compatible con botellas 250/500 ml",
+        "Piedra catalítica intercambiable"
+      ],
+      "pros": [
+        "Diseños de mosaico hechos a mano muy llamativos y originales",
+        "Precio habitual algo inferior al de los cofres franceses",
+        "Gran variedad de fragancias británicas intensas y especiadas"
+      ],
+      "cons": [
+        "La mayoría de lámparas se venden sin líquido en la caja base",
+        "El quemador estándar puede ser algo más sensible a corrientes de aire",
+        "Superficie de mosaico más delicada ante golpes o derrames de alcohol"
+      ],
+      "analysis": "La firma británica Ashleigh & Burwood es la gran rival europea de Maison Berger, destacando en la Twinkle Star por su cuerpo artesanal de mosaico vítreo. Emplea idéntica catálisis con alcohol isopropílico y piedra caliente sin llama tras dos minutos de encendido, con recargas algo más económicas. Sin embargo, suele venderse sin líquido de inicio y su quemador estándar resiste algo peor las corrientes que el Air Pur 3C.",
+      "queryES": "ashleigh burwood lampara catalitica twinkle star",
+      "queryUS": "ashleigh and burwood fragrance lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-catalisis-quemador-air-pur-3c",
+      "heading": "Cómo funciona el cofre Maison Berger: catálisis sin llama y quemador Air Pur 3C",
+      "level": 2,
+      "paragraphs": [
+        "La lámpara ejecuta una reacción química continua sin llama abierta gracias al quemador Air Pur 3C, cuya corona cerámica incorpora metales nobles (platino y paladio).",
+        "Tras arder 2 minutos, la periferia alcanza 450-500 °C mientras el centro ronda 200 °C. Al soplar la llama, el alcohol isopropílico mantiene la oxidación catalítica destruyendo olores de cocina o humo mientras libera el aroma."
+      ],
+      "bullets": [
+        "Purificación real: reduce bacterias aéreas y destruye olores en lugar de enmascararlos con notas dulces.",
+        "Cero humo negro ni hollín durante la fase activa, ya que no hay combustión con llama."
+      ],
+      "callout": {
+        "label": "Dato Técnico Clave",
+        "text": "El primer estreno exige esperar al menos 20 minutos con el líquido dentro y la tapa cerrada para que la mecha de algodón se empape por completo; encenderla en seco carboniza la piedra."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-tiempo-uso",
+      "heading": "Protocolo exacto de encendido en 5 pasos y duración de cada sesión",
+      "level": 2,
+      "paragraphs": [
+        "Llena el frasco como máximo a dos tercios con el embudo para dejar cámara libre al vapor.",
+        "Calcula 1 minuto de difusión por metro cuadrado: en un salón de 25-30 m² bastan 25 a 30 minutos para perfumar durante horas."
+      ],
+      "bullets": [
+        "Paso 1: Llena 2/3 de la lámpara, inserta mecha y piedra, coloca el tapón apagador y espera 20 minutos.",
+        "Paso 2: Retira el tapón y enciende la piedra con mechero durante 2 minutos exactos.",
+        "Paso 3: Sopla suavemente la llama y coloca inmediatamente la corona metálica calada protectora.",
+        "Paso 4: Deja difundir 20-30 minutos (nunca horas enteras sin necesidad).",
+        "Paso 5: Retira la corona caliente con cuidado, coloca el tapón apagador hermético para cortar la reacción y vuelve a poner la corona encima cuando enfríe."
+      ]
+    },
+    {
+      "id": "cobertura-real-consumo-costo-por-sesion",
+      "heading": "Cobertura real en m², rendimiento de 250 ml y costo mensual por uso",
+      "level": 2,
+      "paragraphs": [
+        "Una lámpara cubre de 20 a 45 m², superando en poder desodorizante a enchufables y mikados tras cocinar pescado o fritos.",
+        "Cada botella de 500 ml (16-19 €/$) rinde 20 horas netas (~40 sesiones); los 250 ml del cofre dan unas 20 sesiones. Con 4 usos semanales gastas 10-16 €/$ al mes más un quemador anual (~15 €/$)."
+      ]
+    },
+    {
+      "id": "elegir-perfume-neutro-esencial-mantenimiento",
+      "heading": "El papel del líquido Neutre Essentiel, mejores fragancias y limpieza del quemador",
+      "level": 2,
+      "paragraphs": [
+        "La botella sin olor Neutre Essentiel sirve para purificar el aire sin perfumar, diluir fragancias intensas al 50 % y limpiar la piedra entre aromas.",
+        "Si el quemador pierde potencia, una sesión de 20 minutos con Neutre Essentiel regenera los poros cerámicos saturados."
+      ],
+      "bullets": [
+        "Limpios y frescos: Coton d'Eau / Flor de Algodón y Vent d'Océan son apuestas seguras todo el año.",
+        "Amaderados y cálidos: Bois de Santal o Ambre Précieux funcionan muy bien al 50 % con Neutro.",
+        "Anti-olores sin perfume: Neutre Essentiel elimina humo o fritura sin sobrecargar olfatos sensibles."
+      ]
+    },
+    {
+      "id": "seguridad-alcohol-isopropilico-mascotas",
+      "heading": "Seguridad con alcohol isopropílico, niños, mascotas y prohibiciones críticas",
+      "level": 2,
+      "paragraphs": [
+        "Las recargas usan ~90 % de alcohol isopropílico puro: jamás añadas aceites esenciales puros, alcohol sanitario con aditivos ni líquidos ultrasónicos, pues bloquean el catalizador de platino.",
+        "Vigila los 2 minutos de llama inicial lejos de cortinas y mascotas. La corona metálica quema al tacto durante la catálisis; mantenla elevada lejos de gatos y ventila tras terminar."
+      ],
+      "callout": {
+        "label": "Advertencia Imprescindible",
+        "text": "Nunca dejes la lámpara abierta sin la corona calada ni soples dentro de la botella; si se olvida el tapón apagador puesto mientras no la usas, el alcohol se evapora lentamente por la mecha."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "El Cofre Essential de Maison Berger es la mejor compra si buscas estrenar la purificación catalítica con garantías: incluye lámpara, quemador 3C y líquido de 250 ml para unas 20 sesiones capaces de limpiar olores intensos en salones y cocinas de 20 a 45 m².",
+      "Si quieres una pieza escultórica para regalar y compruebas que incluya recarga, opta por la serie Luka; y si prefieres estética de mosaico en vidrio a un precio inicial menor comprando el líquido aparte, revisa la Ashleigh & Burwood Twinkle Star."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura el cofre de inicio Maison Berger con la botella de 250 ml incluida?",
+      "answer": "La recarga de 250 ml incluida en el cofre rinde aproximadamente 10 horas de difusión catalítica efectiva, lo que equivale a unas 20 sesiones de 30 minutos cada una. Si la enciendes entre 3 y 4 veces por semana después de cocinar, tendrás autonomía suficiente para mes y medio o dos meses antes de comprar una botella de 500 ml."
+    },
+    {
+      "question": "¿Se puede usar aceite esencial o alcohol de farmacia en una lámpara Maison Berger?",
+      "answer": "No, está terminantemente desaconsejado. Los aceites esenciales puros y los aceites vegetales saturan y obstruyen los microporos de platino del quemador Air Pur 3C en pocos usos, mientras que el alcohol de farmacia puede contener alcanfor o aditivos incompatibles. Debes utilizar exclusivamente recargas formuladas para lámparas catalíticas."
+    },
+    {
+      "question": "¿Por qué se apaga el quemador Maison Berger a los pocos minutos de soplar la llama?",
+      "answer": "Suele ocurrir por tres motivos: no esperar los 2 minutos completos con la llama encendida antes de soplar, olvidar esperar los 20 minutos iniciales de impregnación de la mecha al estrenarla, o tener la piedra saturada por suciedad tras muchos usos. También puede apagarse si la lámpara está situada bajo una corriente fuerte de aire acondicionado."
+    },
+    {
+      "question": "¿Cuándo hay que cambiar el quemador y la mecha de la lámpara catalítica?",
+      "answer": "Maison Berger recomienda sustituir el conjunto de mecha y quemador Air Pur 3C aproximadamente cada 200 encendidos o una vez al año, lo que suceda antes. Sabrás que toca renovarlo cuando la piedra tarde en calentarse, mantenga menos intensidad aromática o presente grietas visibles en la cerámica superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "maison-berger-vs-ashleigh-burwood",
+    "mejores-velas-aromaticas-duraderas",
+    "air-wick-essential-mist"
+  ]
+}

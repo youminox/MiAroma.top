@@ -1,0 +1,278 @@
+{
+  "id": 241,
+  "slug": "difusores-inteligentes-pura-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ambientadores-electricos",
+  "title": "Ecosistema Pura Smart: Pura 4 vs Pura Plus vs Pura Car Pro",
+  "metaDescription": "Comparamos todos los difusores inteligentes Pura, su compatibilidad con viales de diseñador (Nest, Capri Blue, Lafco) y el costo mensual.",
+  "primaryKeyword": "difusores pura smart",
+  "secondaryKeywords": [
+    "pura diffuser modelos",
+    "pura smart home opiniones",
+    "pura viales compatibles"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir difusores pura smart en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pura 4 Smart",
+    "Pura Plus",
+    "Pura Car Pro"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica inteligente con lectura RFID y App Wi-Fi",
+    "coverage": "15 - 95 m² según modelo (hogar y coche)",
+    "estimatedMonthlyCost": "15 - 30 €/$ al mes en viales de diseñador",
+    "petSafety": "Fórmulas libres de ftalatos y parabenos; ventilar con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1653,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema de difusores Pura Smart combina hardware conectado por Wi-Fi o Bluetooth con viales RFID de firmas como Capri Blue, Nest New York y Lafco. El Pura 4 cubre habitaciones estándar de 25 a 45 m² enchufado a la pared; el Pura Plus añade turbina para salones diáfanos de hasta 95 m²; y el Pura Car Pro traslada esa precisión al coche mediante acelerómetro y puerto USB-C.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de la gama de difusores inteligentes Pura Smart",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pura 4 Smart",
+        "Calentamiento térmico + doble vial RFID (Wi-Fi)",
+        "25 - 45 m²",
+        "Vial 10 ml; 3-5 semanas por frasco",
+        "Dormitorios, despachos y salones"
+      ],
+      [
+        "Pura Plus",
+        "Convección forzada con ventilador + doble vial RFID",
+        "55 - 95 m²",
+        "Vial 10 ml; 2-4 semanas por frasco",
+        "Salones abiertos y techos altos"
+      ],
+      [
+        "Pura Car Pro",
+        "Microventilador frío USB-C + acelerómetro",
+        "3 - 6 m³ (vehículo)",
+        "Cartucho coche; 30-45 días de uso",
+        "Coches, SUV y furgonetas"
+      ],
+      [
+        "Pura Mini",
+        "Evaporación térmica compacta de 1 vial RFID",
+        "10 - 22 m²",
+        "Vial 10 ml; 4-6 semanas por frasco",
+        "Baños amplios y vestidores"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura 4 Smart",
+      "badge": "Estándar Equilibrado Hogar",
+      "bestFor": "Salones medianos, dormitorios y despachos de 25 a 45 m²",
+      "technology": "Evaporación térmica inteligente de doble cámara con Puralast",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "50 - 65 €/$",
+      "keySpecs": [
+        "Doble ranura para viales de 10 ml con RFID",
+        "Intensidad de 1 a 10 vía app iOS/Android",
+        "Luz LED nocturna y geocercado GPS",
+        "Clavija giratoria para tomas de pared"
+      ],
+      "pros": [
+        "Ajusta la temperatura según cada fórmula RFID sin quemar notas altas",
+        "Alterna dos aromas distintos por horarios evitando fatiga olfativa",
+        "Operación silenciosa a 0 dB sin ventilador mecánico"
+      ],
+      "cons": [
+        "Versión americana requiere adaptador físico en tomas europeas",
+        "Vinculación inicial exclusiva en red Wi-Fi de 2,4 GHz",
+        "El coste por mililitro de los viales triplica al gran consumo"
+      ],
+      "analysis": "El Pura 4 Smart constituye la pieza central del hogar conectado de la marca frente al antiguo Pura 3. Su avance decisivo está en el algoritmo Puralast y los sensores térmicos ambientales: al encajar un vial con chip RFID, el aparato identifica si contiene una mezcla cítrica ligera de Capri Blue o un fondo resinoso de Lafco y regula los vatios exactos de sus placas cerámicas para mantener una evaporación estable hasta el final. Con dos cámaras independientes, puedes programar té verde por la mañana y lavanda al anochecer en estancias de 25 a 45 m² sin emitir ruido alguno (0 dB). Incorpora además luz guía nocturna atenuable, clavija giratoria para enchufes verticales u horizontales y geocercado GPS que pausa el equipo cuando sales de casa para ahorrar fragancia sin tocar el móvil.",
+      "queryES": "pura 4 difusor inteligente smart",
+      "queryUS": "pura 4 smart home fragrance diffuser"
+    },
+    {
+      "name": "Pura Plus",
+      "badge": "Máxima Potencia Diáfana",
+      "bestFor": "Salones diáfanos, lofts y oficinas de 55 a 95 m²",
+      "technology": "Difusor de sobremesa con calentamiento dual y turbina",
+      "coverageArea": "55 - 95 m²",
+      "priceRange": "80 - 100 €/$",
+      "keySpecs": [
+        "Sobremesa con cable trenzado de 1,8 m",
+        "Ventilador silencioso de 24 a 31 dB",
+        "Controles táctiles capacitivos en tapa",
+        "Compatible con viales domésticos de 10 ml"
+      ],
+      "pros": [
+        "Proyecta el aroma tres veces más lejos que un modelo de pared",
+        "Botones físicos para pausar o cambiar de vial sin usar el teléfono",
+        "Diseño limpio en acabado mate para aparadores o mesas"
+      ],
+      "cons": [
+        "En niveles altos (8-10) se percibe el zumbido suave del flujo de aire",
+        "Acelera el consumo del frasco al usar ventilación elevada continua",
+        "Desembolso inicial alto antes de sumar los primeros recambios"
+      ],
+      "analysis": "Cuando un difusor de pared queda corto en salones con cocina integrada o techos altos por encima de 2,8 metros, el Pura Plus soluciona el alcance mediante convección activa de sobremesa. En lugar de esperar a que el aire caliente suba junto al zócalo, aspira aire por su base, atraviesa dos cámaras calefactadas calibradas por RFID y lo expulsa horizontalmente cubriendo entre 55 y 95 m². A diferencia del Pura 4, permite situarlo en una mesa central o consola gracias a su cable de 1,8 metros e integra botones táctiles superiores para alternar fragancias, pausar o variar intensidad al instante. Mantiene la compatibilidad total con los viales domésticos estándar de 10 ml, convirtiéndose en la opción más sólida para plantas bajas abiertas y recepciones comerciales pequeñas.",
+      "queryES": "pura plus difusor inteligente grande",
+      "queryUS": "pura plus smart fragrance diffuser large rooms"
+    },
+    {
+      "name": "Pura Car Pro",
+      "badge": "Mejor Para Automóvil",
+      "bestFor": "Coches, SUV y vehículos diarios sin depender de rejillas",
+      "technology": "Difusión fría por microturbina USB-C con acelerómetro",
+      "coverageArea": "3 - 6 m³ (habitáculo)",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Puerto USB-C con cable incluido",
+        "Acelerómetro para encendido al arrancar",
+        "Tres intensidades vía botón y app Bluetooth",
+        "Cartuchos específicos antiderrame Pura Car"
+      ],
+      "pros": [
+        "Se apaga solo al estacionar evitando evaporación inútil al sol",
+        "Funciona independientemente del caudal del aire acondicionado",
+        "Chasis cilíndrico de aluminio resistente al calor del salpicadero"
+      ],
+      "cons": [
+        "Sus cartuchos de coche no sirven en los difusores de pared",
+        "Necesita permanecer enchufado por USB-C mientras conduces",
+        "Menor catálogo de recambios en Amazon España frente a US"
+      ],
+      "analysis": "Los ambientadores líquidos de rejilla dependen del climatizador y hierven cuando el coche queda aparcado en verano. El Pura Car Pro resuelve ambos fallos alojando un acelerómetro interno y conectividad Bluetooth en un cilindro metálico compacto alimentado por USB-C que encaja en cualquier portavasos. Nada más detectar el movimiento o la vibración del motor, activa su microventilador interno en frío en una de sus tres potencias y se detiene automáticamente minutos después de aparcar. Sus cartuchos secos sellados evitan fugas sobre la tapicería ante frenazos o calor extremo y liberan notas refinadas de firmas colaboradoras durante 30 a 45 días de trayectos diarios. Aunque exige cable USB-C conectado y recambios exclusivos para automóvil, ofrece la experiencia olfativa más limpia y duradera sobre ruedas.",
+      "queryES": "pura car pro ambientador coche",
+      "queryUS": "pura car pro smart car diffuser"
+    },
+    {
+      "name": "Pura Mini",
+      "badge": "Compacto Baños y Cuartos",
+      "bestFor": "Baños amplios, cuartos de invitados y vestidores de 10-22 m²",
+      "technology": "Evaporación térmica inteligente de un solo vial (Wi-Fi)",
+      "coverageArea": "10 - 22 m²",
+      "priceRange": "35 - 45 €/$",
+      "keySpecs": [
+        "Chasis un 35 % más estrecho que Pura 4",
+        "Una ranura RFID para vial estándar de 10 ml",
+        "Programación horaria completa en app",
+        "Sin aro LED frontal para oscuridad total"
+      ],
+      "pros": [
+        "Deja libre la toma contigua en enchufes dobles de pared",
+        "Precio más contenido para estancias secundarias de aroma único",
+        "Usa exactamente los mismos viales de diseñador del ecosistema"
+      ],
+      "cons": [
+        "No permite alternar dos fragancias en el mismo dispositivo",
+        "Sin luz nocturna ambiental integrada",
+        "Alcance justo en pasillos largos con puertas abiertas"
+      ],
+      "analysis": "Pensado para espacios donde un difusor de doble vial resulta voluminoso o innecesario, el Pura Mini condensa la lectura RFID y el control horario Wi-Fi en un cuerpo estrecho de una sola cámara. Emplea exactamente los mismos viales de 10 ml del Pura 4 y el Pura Plus, permitiendo aprovechar frascos ya empezados en baños amplios, estudios o dormitorios de invitados entre 10 y 22 m². Su gran ventaja ergonómica frente al Pura 4 reside en no invadir la toma adyacente en enchufes dobles de baño o mesilla, además de prescindir de luz LED frontal para no molestar durante el descanso. Operando a intensidad 2 o 4 por franjas horarias concretas, un solo vial supera fácilmente las cinco semanas de autonomía real con cero ruido de funcionamiento.",
+      "queryES": "pura mini difusor inteligente",
+      "queryUS": "pura mini smart diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-tecnologia-rfid-puralast",
+      "heading": "Tecnología RFID y algoritmo Puralast en el ecosistema Pura",
+      "level": 2,
+      "paragraphs": [
+        "Cada vial doméstico integra una etiqueta RFID calibrada junto a casas como Nest New York, Capri Blue, Lafco o Brooklyn Candle Studio. Al insertarlo, el aparato lee la curva térmica óptima para esa fórmula.",
+        "Así, un cítrico ligero evapora a menos vatios que un acorde amaderado de sándalo, conservando el perfil olfativo limpio hasta la última gota."
+      ],
+      "bullets": [
+        "Intensidad 1-10: el rango 2-4 basta para uso diario; el 7-10 sirve para neutralizar olores puntuales.",
+        "Geocercado GPS: apaga el calentador al salir y lo reactiva antes de tu llegada."
+      ],
+      "callout": {
+        "label": "Voltaje Importado",
+        "text": "Si compras versiones de Amazon US para España o Latam (220-240V), confirma que la fuente admita 100-240V antes de usar adaptador de clavija."
+      }
+    },
+    {
+      "id": "catalogo-viales-compatibles-marcas-disenador",
+      "heading": "Viales compatibles y fragancias más equilibradas del catálogo",
+      "level": 2,
+      "paragraphs": [
+        "Pura 4, Pura Plus, Pura Mini y Pura 3 comparten el mismo frasco de 10 ml de rosca con mecha cerámica. En cambio, los cartuchos del Pura Car Pro son exclusivos del vehículo.",
+        "Entre los más populares para diario destacan Capri Blue Volcano (cítrico vibrante), Nest Bamboo (verde limpio) y Lafco Sea & Dune (brisa marina suave)."
+      ],
+      "bullets": [
+        "No rellenar: abrir los viales inutiliza el contador RFID y puede dañar la resistencia."
+      ]
+    },
+    {
+      "id": "cobertura-ruido-ubicacion",
+      "heading": "Cobertura en m², ruido en dB y colocación correcta",
+      "level": 2,
+      "paragraphs": [
+        "El Pura 4 y el Pura Mini operan a 0 dB por convección térmica pasiva, por lo que necesitan enchufes despejados lejos de cortinas o baldas bajas.",
+        "El Pura Plus rompe el estancamiento del aire con su turbina de 24-31 dB, alcanzando hasta 95 m² colocado sobre un aparador central."
+      ]
+    },
+    {
+      "id": "costo-mensual-consumo-electrico",
+      "heading": "Costo mensual real en viales y consumo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "El gasto eléctrico es despreciable (2,5-4 W activos, menos de 0,60 €/$ al mes). El presupuesto real recae en los viales (12-20 €/$ cada uno), sumando 15-30 €/$ mensuales en uso medio.",
+        "Para contener ese gasto, programa bloques horarios de 2 a 3 horas con descansos intermedios y aprovecha los packs dobles."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-ifra",
+      "heading": "Seguridad con mascotas y fórmulas libres de ftalatos",
+      "level": 2,
+      "paragraphs": [
+        "Los recambios cumplen estándares IFRA sin ftalatos, parabenos, formaldehído ni BHT. Con gatos en casa —que carecen de glucuronil transferasa para metabolizar terpenos—, mantén intensidades bajas (2-4) y ventilación cruzada diaria."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu difusor Pura según tus m²",
+    "paragraphs": [
+      "Elige Pura 4 Smart para dormitorios y salones de hasta 45 m² si buscas 0 dB y alternancia de dos aromas. Da el salto al Pura Plus en plantas abiertas de 55 a 95 m².",
+      "Reserva el Pura Mini para baños o vestidores secundarios y el Pura Car Pro si pasas muchas horas al volante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un vial de 10 ml en un difusor Pura?",
+      "answer": "Programado de 6 a 8 horas diarias a intensidad 4 o 5, cada vial de 10 ml dura entre 25 y 35 días. En modo continuo 24 horas al máximo puede agotarse en unas 2 semanas."
+    },
+    {
+      "question": "¿Funcionan los difusores Pura si falla el Wi-Fi?",
+      "answer": "Sí. Necesitas Wi-Fi de 2,4 GHz para la configuración inicial, pero los horarios quedan en la memoria interna del aparato y el Pura Plus incluye botones físicos."
+    },
+    {
+      "question": "¿Son seguros para perros y gatos?",
+      "answer": "Están libres de ftalatos y parabenos bajo normas IFRA, pero siguen liberando fragancia concentrada. Con gatos, evita niveles altos en cuartos cerrados y ventila a diario."
+    },
+    {
+      "question": "¿Sirven los viales de Pura 3 en el Pura 4?",
+      "answer": "Todos los Smart Vials actuales con chip RFID funcionan en Pura 4, Pura Plus y Pura Mini. Solo lotes muy antiguos sin etiqueta RFID requieren selección manual en la app."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "ambientadores-electricos-bajo-consumo-sin-ftalatos",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

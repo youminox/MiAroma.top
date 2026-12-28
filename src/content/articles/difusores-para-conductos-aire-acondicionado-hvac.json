@@ -1,0 +1,286 @@
+{
+  "id": 161,
+  "slug": "difusores-para-conductos-aire-acondicionado-hvac",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "nebulizadores-profesionales",
+  "title": "Difusores de Aromas para Conductos de Aire Acondicionado (HVAC)",
+  "metaDescription": "Guía técnica y comparativa de máquinas aromatizadoras que se conectan al sistema HVAC central para perfumar toda la casa o un hotel entero.",
+  "primaryKeyword": "difusor aire acondicionado hvac",
+  "secondaryKeywords": [
+    "aromatizador conductos climatizacion",
+    "perfumar toda la casa aire central",
+    "difusor hvac amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir difusor aire acondicionado hvac en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "JCloud HVAC Commercial",
+    "Scentiment Pro HVAC",
+    "AromaPlan DAP-101",
+    "Aroma360 DaVinci360"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío por aire comprimido (efecto Venturi) conectable a conducto HVAC",
+    "coverage": "100 - 1.000+ m² (según caudal de climatización)",
+    "estimatedMonthlyCost": "18 - 65 €/$ en aceites puros sin agua",
+    "petSafety": "Precaución media-alta: requiere dilución y programación moderada si hay gatos o aves"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1523,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un difusor para conductos HVAC es un nebulizador de aire frío sin agua que inyecta micropartículas de aceite aromático (1 a 3 micras) mediante un tubo de poliuretano directamente en el plenum de impulsión del aire acondicionado central. Aprovecha el flujo de la turbina para perfumar viviendas de más de 150 m², oficinas y hoteles de forma uniforme, invisible y con consumo programable por horas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de difusores de aromas conectables a conductos HVAC en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "JCloud HVAC Commercial",
+        "Nebulización Venturi + ventilador",
+        "300 - 600 m²",
+        "500 ml (~0,5-2,5 ml/h); 30-60 días",
+        "Viviendas grandes y clínicas"
+      ],
+      [
+        "Scentiment Pro HVAC",
+        "Aire frío + app móvil",
+        "200 - 450 m²",
+        "450-500 ml; hasta 45 días",
+        "Casas con clima central y oficinas"
+      ],
+      [
+        "AromaPlan DAP-101",
+        "Nebulizador compacto Bluetooth",
+        "100 - 200 m²",
+        "150 ml (~0,3-1,2 ml/h); 20-35 días",
+        "Pisos y chalets pequeños"
+      ],
+      [
+        "Aroma360 DaVinci360",
+        "Micro-nebulización profesional",
+        "450 - 1.000 m²",
+        "500 ml; programación multipulso",
+        "Hoteles boutique y retail amplio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Mejor Relación Capacidad-Precio",
+      "bestFor": "Viviendas de 200-500 m², clínicas y tiendas con conductos",
+      "technology": "Nebulización en frío por bomba de aire con acople HVAC",
+      "coverageArea": "300 - 600 m²",
+      "priceRange": "130 - 185 €/$",
+      "keySpecs": [
+        "Depósito aluminio 500 ml",
+        "Manguera PU y racor incluidos",
+        "Control Bluetooth + LCD",
+        "Ventilador auxiliar interno"
+      ],
+      "pros": [
+        "Incluye kit completo de conexión rápida para conductos metálicos o de fibra",
+        "Botella de 500 ml reduce recargas a cada mes y medio",
+        "Carcasa metálica apta para fijar junto al fancoil"
+      ],
+      "cons": [
+        "Ruido de ~43 dB si se instala dentro de zonas habitadas",
+        "Aplicación Bluetooth más básica que sistemas Wi-Fi"
+      ],
+      "analysis": "El JCloud HVAC Commercial es uno de los equipos más equilibrados de Amazon para pasar de ambientadores sueltos a aromatización integral por conductos. Su bomba de membrana presuriza el frasco de 500 ml y pulveriza aceite puro en neblina seca menor a 3 micras, evitando condensación dentro del conducto. Incluye tubo de poliuretano, válvula antirretorno y soportes para atornillarlo junto al fancoil o manejadora. Desde la app configuras cuatro franjas diarias con ciclos al segundo (por ejemplo 15 s ON / 90 s OFF), regulando el gasto entre 0,5 y 2,5 ml/h. En cuartos técnicos o falsos techos su zumbido pasa inadvertido.",
+      "queryES": "jcloud difusor aromas comercial hvac 500ml",
+      "queryUS": "jcloud hvac commercial scent diffuser 500ml"
+    },
+    {
+      "name": "Scentiment Pro HVAC",
+      "badge": "Más Fácil de Instalar en Casa",
+      "bestFor": "Casas residenciales con aire centralizado y despachos modernos",
+      "technology": "Aire frío sin agua con boquilla de latón y kit HVAC",
+      "coverageArea": "200 - 450 m²",
+      "priceRange": "170 - 230 €/$",
+      "keySpecs": [
+        "Cobertura hasta 450 m²",
+        "App móvil niveles 1-10",
+        "Chasis aluminio anodizado",
+        "Uso autónomo o en conducto"
+      ],
+      "pros": [
+        "Manual claro para instalar el racor tras el ventilador HVAC",
+        "Atomización fina sin película oleosa en rejillas",
+        "Alterna fácil entre uso libre y conexión central"
+      ],
+      "cons": [
+        "Precio superior a modelos genéricos equivalentes",
+        "Aceites de marca propios de coste elevado"
+      ],
+      "analysis": "El Scentiment Pro HVAC acerca la aromatización hotelera al hogar sin exigir conocimientos técnicos avanzados. Combina una bomba silenciosa con una boquilla calibrada para trabajar frente a la presión estática del conducto principal. Al no usar agua, evita humedad y moho en aislamientos internos. Desde su app ajustas horarios de oficina o fin de semana y cadencias breves de pulverización para equilibrar todas las habitaciones con rejilla abierta. Aunque promociona fragancias propias, su depósito acepta aceites para nebulizador seco de cualquier proveedor con certificación IFRA.",
+      "queryES": "scentiment pro hvac difusor aire acondicionado",
+      "queryUS": "scentiment diffuser pro hvac whole home"
+    },
+    {
+      "name": "AromaPlan DAP-101",
+      "badge": "Mejor Opción Compacta",
+      "bestFor": "Pisos de 90-180 m² con aire por conductos y presupuesto ajustado",
+      "technology": "Micro-nebulización fría compacta + Bluetooth",
+      "coverageArea": "100 - 200 m²",
+      "priceRange": "85 - 120 €/$",
+      "keySpecs": [
+        "Depósito rellenable 150 ml",
+        "Conexión pared o conducto",
+        "Programación semanal Bluetooth",
+        "Consumo eléctrico 5 W"
+      ],
+      "pros": [
+        "Coste de entrada inferior a la mitad de equipos industriales",
+        "Tamaño reducido para registros de falso techo",
+        "Consumo contenido (0,3 a 1,2 ml/h)"
+      ],
+      "cons": [
+        "Justo en viviendas mayores de 200 m²",
+        "Depósito de 150 ml exige relleno cada 20-30 días"
+      ],
+      "analysis": "El AromaPlan DAP-101 demuestra que no hace falta gastar varios cientos de euros para aromatizar un piso con aire centralizado. Con 150 ml de capacidad y un compresor de 5 W, impulsa niebla seca dentro de conductos residenciales de hasta 200 m² cuando funciona la turbina interior. Su chasis ligero cabe junto a la trampilla de mantenimiento del falso techo en el baño. Al gastar entre 0,3 y 1,2 ml/h por Bluetooth, evita saturar dormitorios pequeños y mantiene un coste mensual bajo. En chalets de más de 250 m² se queda corto, pero en pisos medianos cumple sobradamente.",
+      "queryES": "aromaplan dap 101 difusor nebulizador hvac",
+      "queryUS": "aromaplan dap 101 hvac scent diffuser"
+    },
+    {
+      "name": "Aroma360 DaVinci360",
+      "badge": "Gama Alta Profesional",
+      "bestFor": "Recepciones de hotel, showrooms y residencias hasta 1.000 m²",
+      "technology": "Difusión aire frío comercial con control multizona",
+      "coverageArea": "450 - 1.000 m²",
+      "priceRange": "350 - 490 €/$",
+      "keySpecs": [
+        "Capacidad 500 ml alta autonomía",
+        "Manguera HVAC reforzada",
+        "Temporizador de precisión",
+        "Carcasa metálica uso 24/7"
+      ],
+      "pros": [
+        "Presión capaz de vencer contrapresión de grandes conductos",
+        "Distribución estable en edificios con varios ramales",
+        "Repuestos de boquillas documentados"
+      ],
+      "cons": [
+        "Inversión inicial alta frente a JCloud o AromaPlan",
+        "Sobredimensionado bajo 150 m²"
+      ],
+      "analysis": "El Aroma360 DaVinci360 está pensado para instalaciones exigentes donde la turbina HVAC mueve grandes caudales y una bomba doméstica perdería empuje. Su compresor continuo genera micropartículas ultrafinas que recorren decenas de metros por los conductos principales sin precipitar en las curvas. Incluye depósito de 500 ml, kit de acople HVAC y programación granular por días laborables y horarios comerciales. Es habitual en recepciones hoteleras, gimnasios y casas grandes que buscan una firma olfativa constante en varias plantas. Para pisos estándar resulta excesivo, pero de 400 a 1.000 m² ofrece estabilidad profesional.",
+      "queryES": "aroma360 davinci 360 difusor hvac",
+      "queryUS": "aroma360 davinci 360 hvac diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-difusor-hvac-venturi",
+      "heading": "Cómo funciona un difusor HVAC: nebulización en frío por efecto Venturi",
+      "level": 2,
+      "paragraphs": [
+        "Un aromatizador para conductos no usa agua ni resistencias térmicas. Una bomba de diafragma impulsa aire a presión por un estrechamiento (efecto Venturi) que succiona el aceite aromático puro y lo fragmenta contra un deflector en gotas secas de 1 a 3 micras.",
+        "Ese tamaño submicrónico permite que la fragancia viaje suspendida como un gas dentro del flujo de climatización sin mojar conductos ni alterar sondas."
+      ],
+      "bullets": [
+        "Cero humedad añadida: evita moho y condensación en conductos de fibra.",
+        "Aceites sin diluir: utiliza solo fragancias secas para nebulizador, nunca mezclas con agua."
+      ],
+      "callout": {
+        "label": "Advertencia Técnica",
+        "text": "Jamás conectes un difusor ultrasónico de agua a un conducto de aire acondicionado: la humedad condensa en el aislamiento y genera malos olores permanentes."
+      }
+    },
+    {
+      "id": "donde-conectar-plenum-impulsion-vs-retorno",
+      "heading": "Instalación correcta: por qué va en la impulsión y no antes del filtro",
+      "level": 2,
+      "paragraphs": [
+        "El error más común es perforar el retorno antes del filtro: gran parte del aroma queda atrapada en las fibras filtrantes, la bandeja húmeda y la batería térmica.",
+        "La conexión correcta se hace en el plenum de impulsión (tras el ventilador), perforando un orificio de 8-10 mm para fijar el racor con la manguera orientada a favor del flujo."
+      ],
+      "bullets": [
+        "Sitúa la máquina por debajo del punto de inserción o usa válvula antirretorno en el tubo.",
+        "Mantén la manguera corta y vertical (menos de 1 metro) para evitar acumulaciones en codos."
+      ]
+    },
+    {
+      "id": "dimensionamiento-metros-cuadrados-y-caudal",
+      "heading": "Cómo dimensionar el equipo según tus m², altura de techos y caudal HVAC",
+      "level": 2,
+      "paragraphs": [
+        "Las coberturas comerciales suponen techos de 2,7 metros. Con techos de 4 metros o alta renovación exterior, calcula el volumen en m³ antes de elegir bomba.",
+        "En entretiempo, cuando el termostato apenas arranca frío o calor, conviene programar el ventilador en modo continuo (FAN ON) durante los pulsos aromáticos."
+      ],
+      "bullets": [
+        "100 - 200 m²: suficiente con equipo compacto de 150 ml como AromaPlan DAP-101.",
+        "200 - 500 m²: exige depósito de 450-500 ml como JCloud o Scentiment Pro.",
+        "500 - 1.000 m²: requiere compresor comercial continuo con boquilla metálica reforzada."
+      ]
+    },
+    {
+      "id": "consumo-aceites-mantenimiento-boquillas",
+      "heading": "Consumo mensual de aceite aromático y mantenimiento de boquillas",
+      "level": 2,
+      "paragraphs": [
+        "El gasto depende del ciclo segundos ON / OFF. En 200 m² funcionando 10 horas diarias con 10 s ON y 120 s OFF, consume 0,6-1,0 ml/h (180-300 ml al mes), lo que supone entre 18 y 40 €/$ mensuales según la calidad del aceite.",
+        "Cada dos meses realiza un ciclo de 10 minutos con alcohol isopropílico en un frasco limpio para despejar resinas en el microinyector."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Evita esencias hidrosolubles y aceites vegetales densos: taponan el capilar Venturi en pocos días."
+      }
+    },
+    {
+      "id": "seguridad-salud-mascotas-asma-ifra",
+      "heading": "Seguridad con mascotas, personas con asma y normativa IFRA",
+      "level": 2,
+      "paragraphs": [
+        "Al aromatizar todas las habitaciones por igual, conviene usar intensidades moderadas si conviven personas asmáticas o mascotas sensibles que necesiten aire neutro.",
+        "Exige fragancias con hoja SDS y cumplimiento IFRA vigente, evitando en casas con gatos aceites ricos en fenoles o cetonas (eucalipto, árbol de té, menta) porque carecen de la enzima glucuronil transferasa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Comprueba primero si tienes acceso al plenum de impulsión y enchufe cercano. Para pisos y chalets hasta 200 m², el AromaPlan DAP-101 optimiza espacio y consumo mensual.",
+      "Para casas de 250-600 m², clínicas o tiendas, el JCloud HVAC Commercial o el Scentiment Pro HVAC ofrecen depósitos de 500 ml ideales; reserva el Aroma360 DaVinci360 para hoteles y superficies amplias."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El difusor HVAC daña el equipo de aire acondicionado o ensucia los conductos?",
+      "answer": "No si se conecta tras la turbina en la impulsión y utiliza aceites puros sin agua diseñados para nebulización fría. Las gotas de 1 a 3 micras viajan secas sin mojar el aislamiento ni corroer el compresor."
+    },
+    {
+      "question": "¿Funciona el difusor cuando el aire acondicionado está apagado?",
+      "answer": "Sin flujo de aire en el conducto la niebla no se distribuye y puede condensarse junto a la boquilla. En días templados basta activar el modo ventilación (FAN) del termostato."
+    },
+    {
+      "question": "¿Cuánto consume al mes un aromatizador por conductos?",
+      "answer": "En una vivienda de 200 m² con pulsos moderados durante 8-10 horas al día, un frasco de 500 ml dura 45-60 días, con un gasto habitual de 18 a 35 €/$ mensuales."
+    },
+    {
+      "question": "¿Se puede usar en aire acondicionado split de pared?",
+      "answer": "No directamente, porque los splits individuales no tienen red de conductos. Para estancias con splits conviene un nebulizador independiente de suelo o pared."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "nebulizador-vidrio-vs-aluminio-botella-directa",
+    "air-wick-essential-mist"
+  ]
+}

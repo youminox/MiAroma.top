@@ -1,0 +1,268 @@
+{
+  "id": 155,
+  "slug": "calentadores-electricos-wax-melts-cera",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Calentadores Eléctricos de Wax Melts y Cera Aromática: Guía",
+  "metaDescription": "Comparativa de quemadores eléctricos de cerámica y bombilla para fundir wax melts de soja sin llama abierta, humo ni mechas.",
+  "primaryKeyword": "calentador electrico wax melts",
+  "secondaryKeywords": [
+    "quemador electrico cera aromatica",
+    "fundidor wax melts sin vela",
+    "wax melts duraderos amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir calentador electrico wax melts en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Yankee Candle Scenterpiece",
+    "Candle Warmers Etc Cerámico",
+    "Calentador Wax Melts Placa Eléctrica",
+    "Yankee Candle Wax Melts Pack"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Calor eléctrico controlado (placa PTC o bombilla halógena 15-25 W)",
+    "coverage": "15 - 35 m² según tamaño del plato y tipo de cera",
+    "estimatedMonthlyCost": "5 - 12 €/$ entre cera y electricidad (0,50 - 1 €/$ en luz)",
+    "petSafety": "Sin llama abierta ni hollín; situar en altura para evitar contacto con cera líquida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1490,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los calentadores eléctricos de wax melts funden ceras aromáticas mediante una placa térmica o bombilla de 15 a 25 W, eliminando llama abierta, hollín y sobrecalentamiento. Para máxima comodidad con temporizador y cero limpieza, Yankee Candle Scenterpiece es la opción líder; si prefieres usar cualquier cubito económico de soja o parafina, un modelo de plato cerámico extraíble como Candle Warmers Etc ofrece el menor coste mensual.",
+  "comparisonTable": {
+    "caption": "Comparativa de los mejores calentadores eléctricos de wax melts y recambios",
+    "headers": [
+      "Modelo / Tipo",
+      "Tecnología de Calor",
+      "Cobertura",
+      "Mantenimiento / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Yankee Candle Scenterpiece",
+        "Placa térmica + timer 3/6/9 h",
+        "20 - 35 m²",
+        "Cápsulas MeltCup sin limpieza",
+        "Comodidad y cambio rápido"
+      ],
+      [
+        "Candle Warmers Etc Cerámico",
+        "Placa o bombilla 20-25 W",
+        "15 - 30 m²",
+        "Cualquier melt; plato extraíble",
+        "Libertad de marcas y ahorro"
+      ],
+      [
+        "Calentador Wax Melts Placa Eléctrica",
+        "Resistencia PTC 2 en 1",
+        "15 - 28 m²",
+        "Sin bombillas; plato o vela tarro",
+        "Presupuesto ajustado y velas"
+      ],
+      [
+        "Yankee Candle Wax Melts Pack",
+        "Pastillas individuales 22 g",
+        "15 - 30 m²",
+        "8 - 12 horas por unidad",
+        "Variedad olfativa intensa"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yankee Candle Scenterpiece",
+      "badge": "Ganador en Comodidad y Seguridad",
+      "bestFor": "Salones y oficinas donde se busca temporizador y cero limpieza de cera",
+      "technology": "Placa calefactora eléctrica para cápsulas",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "32 - 48 €/$ (equipo) | Cápsulas: 6 - 8 €/$",
+      "keySpecs": [
+        "Temporizador de 3, 6 o 9 horas",
+        "Base cerámica fría al tacto",
+        "Cápsulas MeltCup de hasta 24 h",
+        "Interruptor frontal cómodo"
+      ],
+      "pros": [
+        "No hay que rascar ni limpiar restos de cera del cuenco",
+        "Apagado automático programable contra olvidos",
+        "Cambio de aroma en segundos guardando cada vaso tapado"
+      ],
+      "cons": [
+        "Limitado a cápsulas MeltCup de la propia marca",
+        "Coste por hora ligeramente superior al de cubitos sueltos"
+      ],
+      "analysis": "Yankee Candle Scenterpiece soluciona el mayor inconveniente de los fundidores tradicionales: vaciar cera solidificada cada pocos días. Emplea una placa eléctrica calibrada donde encajan las cápsulas MeltCup con tapa propia para guardarlas al alternar fragancias. Su temporizador integrado de 3, 6 o 9 horas aporta tranquilidad real frente a quemadores básicos con un simple interruptor, evitando dejarlo conectado toda la noche. Con un consumo cercano a 20 W, perfuma estancias de hasta 35 m² con rapidez y sin quemar las notas aromáticas.",
+      "queryES": "yankee candle scenterpiece calentador electrico",
+      "queryUS": "yankee candle scenterpiece melt warmer"
+    },
+    {
+      "name": "Candle Warmers Etc Cerámico",
+      "badge": "Mejor Diseño Universal",
+      "bestFor": "Usar cualquier wax melt de soja o parafina con acabado decorativo",
+      "technology": "Bombilla halógena o placa cerámica (15-25 W)",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "22 - 36 €/$",
+      "keySpecs": [
+        "Plato superior cerámico extraíble",
+        "Versiones con luz cálida o placa opaca",
+        "Compatible con melts universales",
+        "Temperatura estable de 60-75 °C"
+      ],
+      "pros": [
+        "Acepta pastillas artesanales de soja o packs económicos",
+        "Cuenco desmontable fácil de limpiar en el congelador",
+        "Diseño cerámico muy cuidado para salón o dormitorio"
+      ],
+      "cons": [
+        "Sin temporizador automático en la mayoría de modelos",
+        "Las versiones de bombilla requieren repuesto ocasional"
+      ],
+      "analysis": "Candle Warmers Etc destaca en Amazon por sus quemadores universales con plato cerámico superior desmontable. Poder separar el cuenco del cuerpo eléctrico simplifica al máximo el mantenimiento: basta esperar a que la cera enfríe y llevar solo el plato diez minutos al congelador para expulsar el bloque entero. Dispone de versiones con bombilla cálida de 25 W —ideales como luz ambiental nocturna— y modelos sin luz con resistencia oculta. Para quienes disfrutan comprando ceras artesanales o tabletas variadas, ofrece el menor coste por hora de aromatización.",
+      "queryES": "candle warmers etc calentador cera electrico",
+      "queryUS": "candle warmers etc wax warmer ceramic"
+    },
+    {
+      "name": "Calentador Wax Melts Placa Eléctrica",
+      "badge": "Mejor Opción 2 en 1 Económica",
+      "bestFor": "Alternar pastillas de cera en plato con velas en tarro pequeño",
+      "technology": "Placa térmica PTC autorregulada (16-20 W)",
+      "coverageArea": "15 - 28 m²",
+      "priceRange": "15 - 24 €/$",
+      "keySpecs": [
+        "Placa plana para plato o tarro",
+        "Resistencia PTC sin bombillas",
+        "Cuenco extraíble fácil de limpiar",
+        "Gasto eléctrico de unos 0,02 kWh/h"
+      ],
+      "pros": [
+        "Sin bombillas halógenas frágiles que sustituir",
+        "Aprovecha velas en vaso cuya mecha se haya agotado",
+        "Precio de entrada muy económico"
+      ],
+      "cons": [
+        "Tarda unos 25 minutos en fundir la pastilla inicial",
+        "Estética más sencilla que los modelos cerámicos calados"
+      ],
+      "analysis": "Los calentadores de placa plana PTC 2 en 1 son la compra más pragmática por debajo de 25 €/$. Al no llevar bombilla interior, evitas recambios eléctricos y disfrutas de una resistencia autorregulada entre 65 y 78 °C con consumo eléctrico mínimo. Si retiras el platillo metálico o cerámico superior, la base funciona como calentador para tarros de vela pequeños o medianos, rescatando cera perfumada que ya no enciende. Es un equipo robusto, sencillo y muy fácil de limpiar con discos de algodón o forros de silicona.",
+      "queryES": "calentador electrico wax melts placa ceramica 2 en 1",
+      "queryUS": "2 in 1 electric wax melt warmer plate"
+    },
+    {
+      "name": "Yankee Candle Wax Melts Pack",
+      "badge": "Recambio Más Vendido",
+      "bestFor": "Estrenar variedad de fragancias intensas en quemadores universales",
+      "technology": "Pastillas de mezcla parafina-vegetal (22 g)",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "14 - 22 €/$ (pack de 6-12 uds)",
+      "keySpecs": [
+        "Monodosis selladas de 22 gramos",
+        "8 a 12 horas de olor por pastilla",
+        "Alta proyección desde los 15 min",
+        "Aromas clásicos como Clean Cotton"
+      ],
+      "pros": [
+        "Intensidad rápida y constante en salas medias",
+        "Se pueden partir por la mitad para platos pequeños",
+        "Fáciles de extraer en bloque tras enfriar"
+      ],
+      "cons": [
+        "Base de parafina refinada en lugar de soja 100 %",
+        "Algunos aromas dulces saturan en cuartos pequeños"
+      ],
+      "analysis": "El rendimiento de cualquier calentador depende de la calidad de su cera. Los packs de Wax Melts de 22 g de Yankee Candle son el recambio de referencia en Amazon por su alta carga de perfume y regularidad: entregan de 8 a 12 horas de aroma limpio sin oler a cera quemada. Si tu cuenco es compacto, corta cada pastilla en dos mitades para dosificar mejor la intensidad y duplicar las sesiones. Al enfriar quedan rígidas y saltan enteras tras unos minutos en el congelador.",
+      "queryES": "yankee candle wax melts pack surtido",
+      "queryUS": "yankee candle wax melts variety pack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bombilla-halogena-vs-placa-ptc",
+      "heading": "Bombilla halógena frente a placa PTC: cuál funde mejor cada tipo de cera",
+      "level": 2,
+      "paragraphs": [
+        "Los modelos de bombilla halógena (20-25 W) iluminan cuerpos cerámicos calados creando luz cálida ambiental mientras derriten el plato superior. Son perfectos para salones al anochecer.",
+        "Los equipos de placa PTC calientan en oscuridad total —idóneos para dormitorios— y mantienen una temperatura estable entre 60 y 75 °C sin bombillas que fundir, licuando tanto soja blanda (48-54 °C) como parafina (54-62 °C)."
+      ]
+    },
+    {
+      "id": "cobertura-m2-y-proyeccion-sin-hollin",
+      "heading": "Cobertura en m² y eliminación total de hollín frente a velas de té",
+      "level": 2,
+      "paragraphs": [
+        "La piscina líquida en un plato amplio libera fragancia de forma continua cubriendo entre 15 y 35 m². Al suprimir la vela de té inferior, desaparece el hollín negro que mancha el plato, paredes y techos.",
+        "En estancias abiertas de más de 35 m² conviene situar dos puntos opuestos o alternar con un difusor de aire frío."
+      ]
+    },
+    {
+      "id": "consumo-electrico-y-gasto-mensual-cera",
+      "heading": "Consumo eléctrico en vatios y presupuesto mensual en cera aromática",
+      "level": 2,
+      "paragraphs": [
+        "Con potencias de 15 a 25 W, un calentador eléctrico usado 3 horas diarias consume apenas 2 kWh al mes, lo que representa menos de 0,60 €/$ en electricidad.",
+        "El gasto principal está en los recambios: consumiendo entre 6 y 10 pastillas al mes, el coste mensual ronda entre 6 y 12 €/$ según compres tabletas de soja sueltas o cápsulas cerradas."
+      ]
+    },
+    {
+      "id": "limpieza-plato-y-moldes-silicona",
+      "heading": "Plato cerámico desmontable y moldes de silicona para cambiar de olor rápido",
+      "level": 2,
+      "paragraphs": [
+        "Elige siempre modelos universales con cuenco superior extraíble; los de una sola pieza complican el vaciado. Además, añadir cestitas reutilizables de silicona antiadherente permite doblar el molde en frío y retirar la cera agotada en dos segundos."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca dejes encendido el calentador con el plato vacío ni mojes la base eléctrica. Para limpiar cera sin congelador, absorbe el líquido tibio con dos discos de algodón."
+      }
+    },
+    {
+      "id": "seguridad-mascotas-y-uso-nocturno",
+      "heading": "Seguridad doméstica, mascotas y temporizadores de apagado automático",
+      "level": 2,
+      "paragraphs": [
+        "Aunque desaparece el peligro de llama abierta, la cera líquida a 65 °C puede causar quemaduras leves o manchas si un gato vuelca el aparato. Colócalo siempre en repisas estables y ventila cada día.",
+        "Para uso antes de dormir, prioriza modelos con temporizador (3/6/9 h) o usa un enchufe programable externo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu calentador eléctrico de wax melts según tu rutina",
+    "paragraphs": [
+      "Si valoras la comodidad absoluta sin limpiar cera y el apagado automático por temporizador, elige Yankee Candle Scenterpiece aunque sus cápsulas cuesten algo más por hora.",
+      "Si prefieres el menor coste mensual y libertad para usar wax melts de soja artesanales o packs variados, apuesta por Candle Warmers Etc o una placa PTC 2 en 1 con moldes de silicona."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto gasta de luz un calentador eléctrico de wax melts?",
+      "answer": "Trabaja entre 15 y 25 vatios; encendido 3 horas cada día consume cerca de 2 kWh mensuales, es decir, menos de 0,60 €/$ en la factura habitual."
+    },
+    {
+      "question": "¿Se pueden poner aceites esenciales en un calentador de wax melts?",
+      "answer": "No conviene echar aceite esencial puro sobre el plato seco porque las temperaturas de 65-75 °C lo oxidan rápido y generan humo. Úsalos solo diluidos en cera base templada o en un difusor ultrasónico."
+    },
+    {
+      "question": "¿Qué diferencia hay entre calentador de bombilla y de placa oculta?",
+      "answer": "El de bombilla aporta luz decorativa cálida y exige reponer el foco tras muchos meses; el de placa PTC no emite luz —ideal para dormir— y carece de consumibles eléctricos."
+    },
+    {
+      "question": "¿Es seguro dejar el calentador de cera encendido toda la noche?",
+      "answer": "No es recomendable dejar aparatos térmicos sin vigilancia mientras duermes. Usa modelos con temporizador integrado o un enchufe programable a 2 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "por-que-una-vela-aromatica-no-huele-al-encenderla",
+    "air-wick-essential-mist"
+  ]
+}

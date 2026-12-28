@@ -1,0 +1,252 @@
+{
+  "id": 39,
+  "slug": "aceites-esenciales-seguros-para-perros-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Difusores y Aceites Esenciales con Perros: Qué Evitar y Cómo Usarlos",
+  "metaDescription": "Cómo proteger el olfato hiperdesarrollado de tu perro, qué aceites son tóxicos y cómo programar sesiones seguras y ventiladas en casa.",
+  "primaryKeyword": "aceites esenciales seguros para perros",
+  "secondaryKeywords": [
+    "difusor aromas perros",
+    "aceites prohibidos perros",
+    "ambientador seguro mascotas"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites esenciales seguros para perros\" en español.",
+  "amazonBrandsModels": [
+    "PowAir Gel & Block",
+    "Asakuki 300ml Dew Plus"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico diluido (2.4 MHz) o gel sin aerosol",
+    "coverage": "15 - 35 m² con ventilación cruzada",
+    "estimatedMonthlyCost": "4 - 12 €/$ en recambios o AEQT",
+    "petSafety": "Apto con dilución baja (1-2 gotas/300 ml) y puerta abierta"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes perfumar tu casa con perros eligiendo aceites esenciales quimiotipados (AEQT) de baja toxicidad —como lavanda verdadera, manzanilla romana, incienso o cedro del Atlas— diluidos en un difusor ultrasónico con agua (1 o 2 gotas por cada 300 ml) en sesiones de 15 a 30 minutos. Mantén la puerta abierta para que salga si se satura, evita fenoles y salicilatos (árbol del té, gaulteria, clavo, canela) y descarta nebulizadores de aceite puro.",
+  "comparisonTable": {
+    "caption": "Seguridad de aceites esenciales y neutralizadores con perros",
+    "headers": [
+      "Compuesto / Producto",
+      "Riesgo",
+      "Moléculas Clave",
+      "Uso Seguro",
+      "Límite"
+    ],
+    "rows": [
+      [
+        "Lavanda (L. angustifolia)",
+        "Bajo",
+        "Linalol, acetato linalilo",
+        "1-2 gotas / 300 ml",
+        ">= 20 m², 30 min"
+      ],
+      [
+        "Manzanilla romana",
+        "Bajo",
+        "Ésteres alifáticos",
+        "1 gota / 300 ml",
+        ">= 15 m², 30 min"
+      ],
+      [
+        "Cedro del Atlas",
+        "Bajo",
+        "Himachaleno (sin tujona)",
+        "1 gota diluida",
+        ">= 20 m², 20 min"
+      ],
+      [
+        "Árbol del té",
+        "Prohibido",
+        "Terpinen-4-ol",
+        "No difundir ni aplicar",
+        "0 min"
+      ],
+      [
+        "Gaulteria / Clavo / Canela",
+        "Tóxico",
+        "Salicilato metilo, eugenol",
+        "Exclusión total",
+        "0 min"
+      ],
+      [
+        "Gel PowAir",
+        "Muy Bajo",
+        "Aceites encapsulados",
+        "Evaporación pasiva",
+        "Continuo en alto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "PowAir Gel & Block",
+      "badge": "Neutralizador Pasivo Seguro",
+      "bestFor": "Perros sensibles que necesitan eliminar olor sin bruma ambiental",
+      "technology": "Evaporación pasiva en gel",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "15 - 28 €/$",
+      "keySpecs": [
+        "Envase 400 g",
+        "Sin aerosol ni combustión",
+        "Aceites encapsulados",
+        "Duración 30-60 días"
+      ],
+      "pros": [
+        "Cero microgotas sobre el pelaje",
+        "Neutraliza olores orgánicos por unión molecular",
+        "Sin ruido ni consumo eléctrico"
+      ],
+      "cons": [
+        "Aroma muy sutil",
+        "Requiere colocación en altura"
+      ],
+      "analysis": "Cuando buscas suprimir el olor a pelo húmedo sin saturar el epitelio olfativo del perro, PowAir actúa por unión molecular en fase gaseosa. Al prescindir de transductores y propulsores, libera agentes neutralizantes gradualmente sin depositar película oleosa sobre el manto ni el suelo. Su formato de 400 g cubre hasta 25 m² durante cuatro a seis semanas si se coloca en un estante elevado fuera del alcance bucal.",
+      "queryES": "PowAir Gel neutralizador olores mascotas",
+      "queryUS": "PowAir Gel odor neutralizer pet safe"
+    },
+    {
+      "name": "Asakuki 300ml Dew Plus",
+      "badge": "Control de Temporizador",
+      "bestFor": "Sesiones breves de aromaterapia diluida en salas ventiladas",
+      "technology": "Ultrasónico 2.4 MHz",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "22 - 32 €/$",
+      "keySpecs": [
+        "Depósito 300 ml sin BPA",
+        "Temporizador 1/3/6 h",
+        "Caudal 25-35 ml/h",
+        "Apagado automático"
+      ],
+      "pros": [
+        "Permite diluir 1 gota en 300 ml de agua",
+        "Modo de niebla suave y silencioso (< 25 dB)",
+        "Corta automáticamente al vaciarse"
+      ],
+      "cons": [
+        "Exige limpieza semanal",
+        "Temporizador mínimo de 1 hora"
+      ],
+      "analysis": "Un depósito de 300 ml ofrece un margen de dilución mucho más noble que los difusores compactos. El Asakuki 300ml Dew Plus vibra a 2.4 MHz generando una bruma fría donde una sola gota de lavanda verdadera se dispersa en treinta veces más masa de agua que en un nebulizador de aire frío. Usando el caudal bajo durante 20 minutos en una sala de 25 m², la concentración ambiental permanece suave.",
+      "queryES": "Asakuki 300ml difusor aceites esenciales",
+      "queryUS": "Asakuki 300ml essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "olfato-canino-y-metabolismo-hepatico",
+      "heading": "Por qué el olfato y el hígado de tu perro reaccionan distinto a los aromas",
+      "level": 2,
+      "paragraphs": [
+        "Un perro posee entre 150 y 300 millones de receptores olfativos frente a unos 5 millones en humanos, además del órgano vomeronasal de Jacobson en el paladar. Una fragancia ligera y agradable para ti puede resultar abrumadora para su bulbo olfativo y estimular de forma continua las terminaciones del nervio trigémino.",
+        "Frente a los gatos —que carecen de la enzima hepática glucuronil transferasa y sufren acumulación rápida—, el hígado canino conjuga mejor ciertos compuestos, pero sigue siendo vulnerable a fenoles, cetonas, salicilatos y monoterpenos concentrados, especialmente en perros de menos de 12 kg o razas braquicéfalas con menor tolerancia respiratoria."
+      ],
+      "bullets": [
+        "Exposición dual: inhalan moléculas volátiles y lamen microgotas depositadas en patas y lomo.",
+        "Razas sensibles: Carlino, Bulldog Francés y perros senior con problemas traqueales toleran peor la bruma."
+      ],
+      "callout": {
+        "label": "Dato Fisiológico",
+        "text": "La capacidad de detección canina supera entre 10,000 y 100,000 veces la humana; menos aroma siempre es más seguridad."
+      }
+    },
+    {
+      "id": "aceites-prohibidos-y-seguros-para-perros",
+      "heading": "Aceites esenciales prohibidos vs. opciones seguras con certificación AEQT",
+      "level": 2,
+      "paragraphs": [
+        "Exige siempre aceites quimiotipados (AEQT) y estándares IFRA, evitando perfumes sintéticos con ftalatos, almizcles artificiales o solventes irritantes. Debes excluir del hogar moléculas hepatotóxicas o neurotóxicas como terpinen-4-ol, eugenol, cinamaldehído, pulegona, tujona y salicilato de metilo, presentes en plantas de uso cotidiano.",
+        "En contraste, ciertos aceites ricos en linalol, ésteres calmantes o sesquiterpenos suaves ofrecen buena tolerancia ambiental cuando se difunden en diluciones mínimas con agua y ventilación adecuada."
+      ],
+      "bullets": [
+        "Prohibidos: árbol del té (Melaleuca alternifolia), gaulteria, abedul, poleo, clavo, canela corteza, anís, alcanfor, tuya y ylang-ylang concentrado.",
+        "Precaución alta: eucalipto globulus (1,8-cineol), menta piperita, pino y cítricos ricos en d-limoneno.",
+        "Seguros muy diluidos: lavanda verdadera (Lavandula angustifolia), manzanilla romana, incienso (Boswellia carterii) y cedro del Atlas."
+      ]
+    },
+    {
+      "id": "tecnologia-de-difusion-y-tamano-de-particula",
+      "heading": "Difusores ultrasónicos vs. nebulizadores de aire frío y velas",
+      "level": 2,
+      "paragraphs": [
+        "Un nebulizador de aire frío por efecto Venturi atomiza aceite puro al 100 % en partículas de 1 a 3 micras, saturando rápidamente el aire y depositando película oleosa sobre el pelaje que el perro ingiere al lamerse. En cambio, un difusor ultrasónico con transductor piezoeléctrico a 2.4 MHz dispersa agua muy diluida a 25-35 ml/h.",
+        "Descarta velas de parafina e inciensos por su humo y hollín, así como ambientadores enchufables térmicos bajos que liberan compuestos volátiles justo a la altura de su hocico."
+      ],
+      "bullets": [
+        "Ultrasónico con agua: mejor control de dosis (1-2 gotas por 300 ml).",
+        "Mikado de varillas: válido solo con base vegetal sin ftalatos y en estantes altos."
+      ]
+    },
+    {
+      "id": "protocolo-ventilacion-y-rutina-diaria",
+      "heading": "Protocolo práctico para difundir aromas con seguridad en casa",
+      "level": 2,
+      "paragraphs": [
+        "Aplica la regla de voluntariedad espacial: deja siempre la puerta abierta hacia otra estancia sin aroma y nunca enciendas el aparato junto a su cama, jaula o bebedero. Programa ciclos de 15 a 30 minutos con ventilación cruzada para renovar el aire.",
+        "Vacía el depósito tras cada sesión y límpialo semanalmente con vinagre blanco diluido y aclarado completo para evitar biopelícula de moho y esporas."
+      ],
+      "bullets": [
+        "Dosis: 1 gota por cada 150-200 ml de agua en salas mayores de 20 m².",
+        "Altura mínima: ubica el difusor por encima de 1,5 metros."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si observas humedad condensada alrededor del difusor, baja el caudal: esa bruma arrastra gotas hacia el suelo."
+      }
+    },
+    {
+      "id": "senales-alerta-y-primeros-auxilios",
+      "heading": "Señales tempranas de rechazo o intoxicación y primeros auxilios",
+      "level": 2,
+      "paragraphs": [
+        "Vigila la conducta de tu mascota durante los primeros cinco minutos de cada sesión. El rechazo leve aparece como estornudos repetidos, lagrimeo, frotarse el hocico con las patas o salir corriendo de la habitación. La toxicidad clínica tras ingestión o sobreexposición incluye hipersalivación, letargo, ataxia, vómitos y temblores.",
+        "Ante cualquier incidente, apaga el equipo, abre las ventanas, lava las patas con jabón neutro para mascotas si hubo derrame y llama de inmediato al veterinario sin provocar nunca el vómito por riesgo de neumonía aspirativa."
+      ],
+      "bullets": [
+        "Lleva al veterinario el frasco exacto con su nombre botánico AEQT y estima el peso del animal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas de ventilación y elección de repuestos",
+    "paragraphs": [
+      "Prioriza difusores ultrasónicos con temporizador programable, depósito mínimo de 300 ml y caudal de salida regulable. Si solo buscas neutralizar el olor a perro mojado en días húmedos, combina el lavado frecuente de fundas textiles con bloques de gel pasivo sin aerosol, y guarda todos los frascos con tapón cuentagotas en un armario alto y bien cerrado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar el difusor encendido toda la noche con mi perro?",
+      "answer": "No es recomendable. Ocho horas seguidas en un dormitorio cerrado saturan su olfato y su hígado. Difunde durante 20 minutos antes de acostarte, ventila suavemente y apaga el equipo antes de cerrar la puerta."
+    },
+    {
+      "question": "¿Los ambientadores mikado de varillas son seguros?",
+      "answer": "Solo si usan base vegetal libre de ftalatos y aceites tóxicos, y se colocan en muebles altos donde el perro no pueda volcarlos con la cola ni lamer el líquido concentrado."
+    },
+    {
+      "question": "¿La lavanda calma realmente a un perro nervioso?",
+      "answer": "La lavanda verdadera (Lavandula angustifolia) en concentraciones ambientales mínimas puede favorecer el reposo, pero no sustituye feromonas específicas ni educación conductual, y siempre requiere puerta abierta."
+    },
+    {
+      "question": "¿Qué hago si mi perro lame aceite esencial del suelo?",
+      "answer": "Retíralo de la zona, limpia el suelo, enjuágale la boca con agua sin inducir el vómito y contacta al veterinario indicando su peso y la especie botánica exacta del frasco."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromatizacion-para-personas-con-asma-alergias-migranas",
+    "como-hacer-que-tu-casa-huela-a-hotel-cinco-estrellas",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": 121,
+  "slug": "glade-sense-and-spray",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ambientadores-electricos",
+  "title": "Glade Sense & Spray con Sensor de Movimiento: Análisis para Baños",
+  "metaDescription": "¿Funciona bien el sensor de movimiento de Glade Sense & Spray? Ahorro de recambio frente a sprays continuos y mejores ubicaciones en casa.",
+  "primaryKeyword": "glade sense and spray",
+  "secondaryKeywords": [
+    "glade sensor movimiento opiniones",
+    "ambientador baño automatico",
+    "glade sense recambios"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir glade sense and spray en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Glade Sense & Spray",
+    "Ambi Pur Baño",
+    "Air Wick Essential Mist"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aerosol automático con sensor óptico de movimiento (2 pilas AA)",
+    "coverage": "8 - 18 m²",
+    "estimatedMonthlyCost": "3,5 - 5,5 €/$ en recambios + pilas AA",
+    "petSafety": "Precaución media-alta: propelentes y fragancia concentrada cerca de gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1491,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Glade Sense & Spray es un ambientador automático a pilas (2x AA) para baños de 8 a 18 m² que solo dispara una ráfaga seca cuando su sensor frontal detecta cambio de luz o paso, bloqueándose 20 a 30 minutos tras cada descarga para ahorrar producto. Cada recambio de 18 ml dura de 30 a 60 días reales según tránsito, con un gasto mensual de 3,5 a 5,5 €/$.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Glade Sense & Spray frente a alternativas para baño en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Glade Sense & Spray",
+        "Aerosol bajo demanda con sensor óptico + botón boost",
+        "8 - 18 m²",
+        "Recambio 18 ml; 30 - 60 días según tránsito",
+        "Baños iluminados sin enchufe"
+      ],
+      [
+        "Ambi Pur Baño",
+        "Membrana pasiva OdourClear sin pilas",
+        "6 - 14 m²",
+        "Cápsula 7,5 ml; 45 - 50 días",
+        "Aseos pequeños con silencio total"
+      ],
+      [
+        "Air Wick Essential Mist",
+        "Micro-nebulización fría a pilas (3x AA)",
+        "10 - 25 m²",
+        "Recambio 20 ml; hasta 45 días (ciclo 8h/16h)",
+        "Baños amplios y dormitorios"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Glade Sense & Spray",
+      "badge": "Ganador Uso Bajo Demanda",
+      "bestFor": "Baños principales, aseos y entradas de 8-18 m² sin toma de corriente libre",
+      "technology": "Aerosol presurizado con sensor óptico de sombra y bloqueo temporal",
+      "coverageArea": "8 - 18 m²",
+      "priceRange": "10 - 16 €/$ (kit inicio)",
+      "keySpecs": [
+        "2 pilas AA incluidas",
+        "Botón boost frontal manual",
+        "Reposo 20-30 min tras disparo",
+        "Cartuchos de 18 ml"
+      ],
+      "pros": [
+        "No malgasta perfume de madrugada ni con la casa vacía",
+        "Botón frontal para ráfaga extra tras usar el WC",
+        "Base compacta apta para estante o pared"
+      ],
+      "cons": [
+        "Chasquido mecánico perceptible en silencio nocturno",
+        "Pierde sensibilidad en baños totalmente a oscuras",
+        "Usa propelentes en aerosol presurizado"
+      ],
+      "analysis": "Glade Sense & Spray resuelve el principal defecto de los sprays por temporizador clásico, como Freshmatic: en lugar de pulverizar cada 18 o 36 minutos mientras duermes o trabajas fuera, vincula cada ráfaga a la entrada real de una persona. Su fotocélula frontal detecta cambios bruscos de luz y sombra al abrir la puerta o encender la lámpara, activando una leva motorizada que libera una niebla fina vertical del cartucho de 18 ml. Inmediatamente después entra en reposo de 20 a 30 minutos para evitar disparos seguidos si entran varias personas. Cuando hace falta un refuerzo puntual, basta pulsar el botón frontal sin esperar al temporizador. En hogares de dos o tres personas, el recambio suele rondar las cinco o seis semanas con apenas dos pilas AA que aguantan varios meses.",
+      "queryES": "glade sense and spray ambientador recambio",
+      "queryUS": "glade sense and spray automatic air freshener starter kit"
+    },
+    {
+      "name": "Ambi Pur Baño",
+      "badge": "Mejor Sin Pilas ni Ruido",
+      "bestFor": "Aseos pequeños (6-14 m²) donde el chasquido de un aerosol molesta",
+      "technology": "Evaporación continua por membrana microporosa con OdourClear",
+      "coverageArea": "6 - 14 m²",
+      "priceRange": "4 - 8 €/$",
+      "keySpecs": [
+        "Cero pilas y cero cables",
+        "Cápsula de 7,5 ml",
+        "Duración de 45 a 50 días",
+        "Neutralización pasiva continua"
+      ],
+      "pros": [
+        "Silencio absoluto sin sobresaltos nocturnos",
+        "Coste de entrada muy bajo sin baterías",
+        "Fórmula específica para olores de baño"
+      ],
+      "cons": [
+        "Sin botón de refuerzo ante olores intensos",
+        "Cae en intensidad los últimos 10 días",
+        "Corto alcance si hay extractor potente"
+      ],
+      "analysis": "Ambi Pur Baño apuesta por la simplicidad absoluta frente al sistema motorizado de Glade Sense & Spray: elimina pilas, sensores y latas presurizadas para difundir sus moléculas neutralizadoras a través de una membrana microporosa activada con un clic trasero. Su mayor virtud es el silencio total y la ausencia de mantenimiento eléctrico, lo que lo hace imbatible en baños en suite pegados al cabecero de la cama. A cambio, ofrece una salida lineal y discreta sin posibilidad de dar un golpe extra tras usar el inodoro ni cubrir más de 14 m² si la ventana permanece abierta. Funciona mejor como fondo constante en aseos secundarios o para usuarios sensibles al ruido mecánico y a los aerosoles con gas propelente.",
+      "queryES": "ambi pur bano ambientador pack",
+      "queryUS": "febreze small spaces bathroom air freshener"
+    },
+    {
+      "name": "Air Wick Essential Mist",
+      "badge": "Mejor Bruma Sin Propelentes",
+      "bestFor": "Baños amplios, pasillos y dormitorios de 10-25 m²",
+      "technology": "Micro-nebulización ultrasónica fría sin agua (3x AA)",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "3 pilas AA",
+        "Ciclo automático 8h ON / 16h OFF",
+        "3 niveles de intensidad",
+        "Frascos de 20 ml"
+      ],
+      "pros": [
+        "Sin gases propelentes inflamables",
+        "Sonido mucho más suave que un resorte aerosol",
+        "Cobertura superior hasta 25 m²"
+      ],
+      "cons": [
+        "Pulveriza por reloj fijo, no por presencia",
+        "Consume 3 pilas AA en lugar de 2",
+        "Exige espacio libre encima de la boquilla"
+      ],
+      "analysis": "Air Wick Essential Mist eleva la calidad sensorial frente al aerosol seco de Glade al sustituir el propelente por un disco piezoeléctrico que atomiza una mezcla líquida de 20 ml con aceites esenciales en bruma fría. Su diferencia clave frente al Sense & Spray es la lógica de disparo: Air Wick sigue un reloj interno de ocho horas activas y dieciséis de reposo desde el momento en que lo enciendes, sin detectar si entra alguien al baño. Esto obliga a programarlo a primera hora del día para no desaprovechar ráfagas con la casa vacía. A cambio, produce una nube más natural, silenciosa y capaz de llenar cuartos de baño amplios o dormitorios medianos hasta 25 m² con notas menos metálicas.",
+      "queryES": "air wick essential mist difusor recambio",
+      "queryUS": "air wick essential mist diffuser starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-sensor-glade-sense-spray",
+      "heading": "Cómo funciona el sensor de movimiento de Glade Sense & Spray",
+      "level": 2,
+      "paragraphs": [
+        "El ojo frontal del Glade Sense & Spray no es un infrarrojo PIR térmico, sino un fotodetector óptico sensible a cambios rápidos de luz y sombra. Al entrar en el baño y encender el foco o cruzar delante bloqueando claridad, el circuito acciona una pequeña leva que presiona el cartucho de 18 ml.",
+        "Justo después de la descarga, el aparato entra en bloqueo durante 20 a 30 minutos para que una familia numerosa no agote el recambio en pocos días. Si hace falta repetir antes de ese tiempo, el botón boost frontal ejecuta un disparo inmediato."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "En baños interiores totalmente a oscuras, si entras sin encender la luz principal el cambio en lux suele ser insuficiente para activar el sensor óptico."
+      }
+    },
+    {
+      "id": "duracion-real-recambios-costo-mensual",
+      "heading": "Duración real de los recambios de 18 ml y gasto mensual",
+      "level": 2,
+      "paragraphs": [
+        "Cada cartucho presurizado de 18 ml entrega entre 220 y 260 pulverizaciones cortas. En un aseo individual alcanza hasta 50 o 60 días, mientras que en un baño familiar con doce usos diarios la autonomía real ronda los 25 a 38 días gracias al bloqueo temporal.",
+        "Frente a un aerosol automático temporizado cada 18 minutos (80 disparos diarios), el ahorro de fragancia supera el 60 %. En Amazon, los multipacks sitúan cada repuesto entre 3,5 y 5,5 €/$ y dos pilas AA duran cuatro a seis meses."
+      ],
+      "bullets": [
+        "Aromas mejor valorados: Clean Linen (ropa limpia), Relaxing Zen y Bali Sandalwood.",
+        "Al cerrar la tapa tras cambiar el bote realiza una pulverización inicial de prueba."
+      ]
+    },
+    {
+      "id": "donde-colocar-glade-sense-spray-bano",
+      "heading": "Mejores ubicaciones y errores que estropean el disparo",
+      "level": 2,
+      "paragraphs": [
+        "La boquilla superior necesita al menos 40 cm despejados por encima; bajo un mueble espejo la niebla choca contra el tablero y humedece la madera. Colócalo sobre la cisterna, una repisa alta o fijado en pared a 1,50-1,70 m orientado hacia la puerta.",
+        "Evita instalarlo dentro del área de vapor directo de la ducha para proteger los contactos metálicos de las pilas y no lo enfrentes a cortinas movidas por corrientes que disparen el sensor en falso."
+      ]
+    },
+    {
+      "id": "comparativa-sensor-vs-temporizador-vs-electrico",
+      "heading": "Sensor de movimiento frente a enchufe eléctrico y membrana pasiva",
+      "level": 2,
+      "paragraphs": [
+        "Un ambientador de enchufe como Ambi Pur 3Volution ofrece fondo olfativo constante, pero requiere toma libre lejos de salpicaduras y gasta electricidad todo el día. Un aerosol temporizado resulta ruidoso y derrochador en estancias vacías.",
+        "Glade Sense & Spray ocupa el punto intermedio: impacto inmediato justo cuando hay presencia humana y consumo cercano a cero mientras el baño permanece cerrado."
+      ],
+      "callout": {
+        "label": "Nota de Saneamiento",
+        "text": "Si percibes olor a alcantarilla constante, ningún spray lo eliminará: revisa primero el cierre hidráulico del sifón o limpia el biofilm de la ducha."
+      }
+    },
+    {
+      "id": "seguridad-mascotas-gatos-propelentes",
+      "heading": "Seguridad con gatos, perros y ventilación en baños pequeños",
+      "level": 2,
+      "paragraphs": [
+        "Al emplear propelentes en aerosol y fragancias sintéticas concentradas, conviene evitar que pulverice cerca del suelo donde duermen mascotas o junto al arenero del gato. Los felinos carecen de glucuronil transferasa hepática suficiente para metabolizar con facilidad ciertos terpenos.",
+        "Coloca la unidad por encima de 1,60 m, prioriza aromas suaves y mantén ventilación o extracción tras la ducha."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu baño y consumo mensual",
+    "paragraphs": [
+      "Elige Glade Sense & Spray para baños luminosos de 8 a 18 m² sin enchufe donde buscas impacto puntual al entrar y un gasto contenido comprando repuestos en multipack.",
+      "Si el baño es ciego sin luz automática o duermes pegado a la puerta con sueño ligero, opta por Ambi Pur Baño sin ruido o Air Wick Essential Mist en ciclo diurno."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi Glade Sense & Spray no dispara al entrar al baño?",
+      "answer": "Suele ocurrir porque acaba de disparar hace menos de 20-30 minutos y está en bloqueo, o porque la estancia está demasiado oscura para que el fotodetector note variación de luz. Limpia la lente frontal y verifica que el recambio encajó con clic."
+    },
+    {
+      "question": "¿Qué recambios son compatibles con este modelo?",
+      "answer": "Solo admite cartuchos propietarios Glade Sense & Spray de 18 ml. No encajan los botes grandes de 269 ml de Glade Automatic Spray ni las botellas de Air Wick."
+    },
+    {
+      "question": "¿Se puede apagar por la noche o en vacaciones?",
+      "answer": "No lleva interruptor físico, porque a oscuras deja de activarse prácticamente solo. Para desconectarlo por completo durante un viaje largo, basta retirar una pila AA."
+    },
+    {
+      "question": "¿Asusta a los gatos cerca del arenero?",
+      "answer": "Sí puede asustarlos por el chasquido repentino del aerosol y depositar gotas sobre el pelaje. Instálalo alto y alejado de su caja de arena."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "como-funciona-geofencing-difusores-inteligentes-pura",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

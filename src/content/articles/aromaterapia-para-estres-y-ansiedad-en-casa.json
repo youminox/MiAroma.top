@@ -1,0 +1,225 @@
+{
+  "id": 150,
+  "slug": "aromaterapia-para-estres-y-ansiedad-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "aceites-y-fragancias",
+  "title": "Aromaterapia Ambiental contra el Estrés Diario: Bergamota, Lavanda y Petitgrain",
+  "metaDescription": "Qué compuestos aromáticos (linalol y acetato de linalilo) favorecen la calma al llegar del trabajo y cómo preparar tu ritual vespertino.",
+  "primaryKeyword": "aceites esenciales para estres y ansiedad difusor",
+  "secondaryKeywords": [
+    "aromas relajantes casa",
+    "bergamota difusor estres",
+    "aromaterapia ansiedad"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites esenciales para estres y ansiedad difusor\" en español.",
+  "amazonBrandsModels": [
+    "Pranarôm Difusión Zen",
+    "Puressentiel Complejo Zen"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión en frío (ultrasónico 2.4 MHz o nebulizador sin agua)",
+    "coverage": "15 - 35 m² en sesiones de 20-30 minutos",
+    "estimatedMonthlyCost": "5 - 10 €/$ en aceites esenciales puros AEQT",
+    "petSafety": "Precaución media: ventilar tras la sesión y vigilar cítricos/linalol con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1154,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los aceites esenciales más eficaces para rebajar la activación nerviosa al final del día comparten dos moléculas clave: el linalol y el acetato de linalilo, presentes en alta proporción en la lavanda verdadera (Lavandula angustifolia), el petitgrain naranjo amargo y la bergamota sin furocumarinas. Difundidos en frío durante 20 a 30 minutos mediante un equipo ultrasónico o nebulizador, estimulan el sistema límbico sin saturar el ambiente.",
+  "comparisonTable": {
+    "caption": "Perfil bioquímico y dosificación recomendada de aceites esenciales calmantes",
+    "headers": [
+      "Aceite Esencial (Nombre Botánico)",
+      "Moléculas Principales",
+      "Perfil Olfativo",
+      "Gotas (Depósito 250 ml)",
+      "Momento Ideal"
+    ],
+    "rows": [
+      [
+        "Lavanda verdadera (Lavandula angustifolia)",
+        "Acetato de linalilo (35-50 %) + Linalol (25-40 %)",
+        "Floral herbáceo limpio y suave",
+        "4 - 6 gotas",
+        "Última hora de la tarde y antes de dormir"
+      ],
+      [
+        "Bergamota (Citrus bergamia)",
+        "Limoneno + Acetato de linalilo + Linalol",
+        "Cítrico luminoso, cálido y nada ácido",
+        "5 - 7 gotas",
+        "Al regresar del trabajo para cambiar de chip"
+      ],
+      [
+        "Petitgrain bigarade (Citrus aurantium hojas)",
+        "Acetato de linalilo (45-55 %) + Linalol",
+        "Verde amaderado con fondo floral cítrico",
+        "3 - 5 gotas",
+        "Tardes de tensión mental o teletrabajo intenso"
+      ],
+      [
+        "Mandarina roja (Citrus reticulata)",
+        "Limoneno + Gamma-terpineno + Antranilato de metilo",
+        "Dulce, afrutado y reconfortante",
+        "5 - 8 gotas",
+        "Salón familiar y transición nocturna suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Difusión Zen",
+      "badge": "Sinergia Botánica Lista para Difusor",
+      "bestFor": "Desconexión vespertina y calma ambiental en salones o dormitorios de 15-35 m²",
+      "technology": "Sinergia de aceites esenciales 100 % puros y ecológicos (AEQT)",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "11 - 16 €/$ (30 ml)",
+      "keySpecs": [
+        "Frasco de 30 ml con dosificador cuentagotas",
+        "Combina naranja dulce, lavandín, cedro y bergamota",
+        "Certificación ecológica y quimiotipado garantizado",
+        "Apto para difusores ultrasónicos y nebulizadores Venturi"
+      ],
+      "pros": [
+        "Mezcla equilibrada de cítricos y maderas sin necesidad de comprar varios frascos sueltos",
+        "Aroma redondo que evita la nota demasiado medicinal de la lavanda pura aislada",
+        "Envase de 30 ml con muy buena relación duración-precio para difusión diaria"
+      ],
+      "cons": [
+        "No permite ajustar por separado la proporción de cedro o naranja",
+        "Los cítricos prensados dejan un ligero cerco amarillo si no enjuagas el depósito semanalmente"
+      ],
+      "analysis": "Pranarôm Difusión Zen está formulada para difusión ambiental y evita tener que combinar varios frascos sueltos. Reúne naranja dulce y bergamota sobre una base templada de cedro del Atlas y lavandín. Con 6 a 8 gotas en 300 ml proyecta un aroma sereno durante 30 minutos sin empalagar.",
+      "queryES": "pranarom difusion zen aceites esenciales 30 ml",
+      "queryUS": "pranarom zen essential oil diffuser blend"
+    },
+    {
+      "name": "Puressentiel Complejo Zen",
+      "badge": "Mezcla 100 % Pura de Farmacia",
+      "bestFor": "Quienes buscan una fórmula floral-amaderada muy suave en momentos de tensión",
+      "technology": "Complejo de 8 aceites esenciales puros HEBBD",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "10 - 15 €/$ (30 ml)",
+      "keySpecs": [
+        "Incluye petitgrain, manzanilla romana, sándalo y lavanda",
+        "Aceites botánica y bioquímicamente definidos (HEBBD)",
+        "Libre de fragancias sintéticas y ftalatos",
+        "Compatible con difusión en frío o cerámica porosa"
+      ],
+      "pros": [
+        "Presencia de manzanilla romana y petitgrain, dos activos de altísima gama en relajación",
+        "Estela muy limpia que no provoca dolor de cabeza en personas sensibles",
+        "Fácil localización en Amazon y parafarmacias europeas"
+      ],
+      "cons": [
+        "Perfil olfativo más sutil y herbáceo que las sinergias puramente cítricas",
+        "Requiere un difusor en frío; el calor de quemadores de vela altera la manzanilla"
+      ],
+      "analysis": "Puressentiel Complejo Zen apuesta por una mezcla sofisticada bajo estándar HEBBD: petitgrain naranjo amargo, manzanilla romana, sándalo y lavanda verdadera. Su elevada proporción de ésteres calmantes crea una atmósfera envolvente ideal para lectura, respiración pausada o el cierre del día laboral.",
+      "queryES": "puressentiel complejo difusion zen 30ml",
+      "queryUS": "puressentiel zen essential oil blend diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actuan-linalol-y-acetato-de-linalilo",
+      "heading": "Por qué funcionan el linalol y el acetato de linalilo en el sistema nervioso",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales auténticos contienen moléculas volátiles que llegan al bulbo olfativo, conectado directamente con la amígdala y el hipocampo.",
+        "El linalol y el acetato de linalilo modulan receptores asociados al sistema GABAérgico, favoreciendo una bajada progresiva de la activación tras jornadas intensas."
+      ],
+      "bullets": [
+        "Lavanda verdadera (Lavandula angustifolia): evita confundirla con espliego macho o lavandín alto en alcanfor.",
+        "Bergamota: aporta frescor cítrico alegre manteniendo más de un 30 % de ésteres calmantes.",
+        "Petitgrain naranjo amargo: destilado de hojas, ofrece un perfil verde con casi tanto acetato de linalilo como la lavanda."
+      ]
+    },
+    {
+      "id": "sinergia-practica-vespertina-receta",
+      "heading": "Receta práctica paso a paso para tu ritual de desconexión al llegar a casa",
+      "level": 2,
+      "paragraphs": [
+        "La eficacia en aromaterapia ambiental alcanza su punto óptimo en los primeros 20 a 30 minutos; mantenerlo horas seguidas solo satura los receptores nasales.",
+        "Esta fórmula para depósitos de 250-300 ml equilibra salida cítrica, corazón herbal y base amaderada:"
+      ],
+      "bullets": [
+        "3 gotas de Bergamota (Citrus bergamia) para despejar el ánimo sin excitar.",
+        "2 gotas de Petitgrain bigarade (Citrus aurantium) contra la tensión mental.",
+        "2 gotas de Lavanda verdadera y 1 de Cedro del Atlas como fijador suave."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Enciende el difusor 20 minutos en el salón mientras te cambias de ropa o preparas la cena y apágalo antes de que el olor sature la habitación. Menos gotas en ciclos cortos funcionan mejor que saturar el aire."
+      }
+    },
+    {
+      "id": "difusor-frio-vs-quemador-de-vela",
+      "heading": "Por qué debes evitar los quemadores de vela para aromaterapia antiestrés",
+      "level": 2,
+      "paragraphs": [
+        "Los quemadores cerámicos con vela calientan la mezcla por encima de 70-90 °C, degradando ésteres delicados como el acetato de linalilo.",
+        "Usa siempre un difusor ultrasónico en frío a 2.4 MHz o un nebulizador sin agua en nivel bajo."
+      ]
+    },
+    {
+      "id": "limites-clinicos-y-expectativas-realistas",
+      "heading": "Qué puede hacer la aromaterapia ambiental y dónde están sus límites",
+      "level": 2,
+      "paragraphs": [
+        "Difundir aceites esenciales de calidad apoya la relajación leve y funciona como ancla sensorial para marcar el fin del horario laboral.",
+        "Sin embargo, no sustituye la atención médica ni psicológica ante ansiedad clínica, ataques de pánico o insomnio persistente."
+      ]
+    },
+    {
+      "id": "precauciones-ninos-embarazo-y-gatos",
+      "heading": "Precauciones con niños, embarazo, asma y gatos en casa",
+      "level": 2,
+      "paragraphs": [
+        "En menores de 3 años evita difusión continua y ventila; en personas asmáticas empieza probando 1 o 2 gotas solo 10 minutos.",
+        "Con gatos, reduce la dosis y deja la puerta abierta para que salgan si quieren, debido a su déficit hepático de glucuronil transferasa."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir aceites relajantes auténticos",
+    "paragraphs": [
+      "Verifica en la etiqueta el nombre botánico en latín (Lavandula angustifolia), la parte destilada y el envase de vidrio oscuro.",
+      "Evita packs baratos de 10 botes sin quimiotipo: suelen ser fragancias sintéticas en dipropilenglicol sin linalol natural."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor aceite esencial para calmar el estrés al llegar del trabajo?",
+      "answer": "La combinación más agradecida para el final de la tarde es bergamota con petitgrain o lavanda verdadera. La bergamota aporta calidez cítrica sin resultar excitante, mientras que el petitgrain y la lavanda concentran altos niveles de linalol y acetato de linalilo asociados a sensación de calma."
+    },
+    {
+      "question": "¿Cuántas horas seguidas conviene dejar puesto el difusor por la noche?",
+      "answer": "Lo óptimo es programar el temporizador del difusor entre 20 y 45 minutos antes de acostarte o al inicio del sueño y dejar que se apague automáticamente. Mantener niebla aromática continua las 8 horas de sueño puede resecar ligeramente la garganta o producir saturación olfativa."
+    },
+    {
+      "question": "¿Es mejor comprar los aceites sueltos o una sinergia ya preparada como Pranarôm Zen?",
+      "answer": "Si te inicias en la aromaterapia, una sinergia quimiotipada lista para difundir resulta más cómoda y económica porque reúne 4 o 6 extractos equilibrados en un solo frasco de 30 ml. Comprar aceites sueltos compensa cuando deseas personalizar proporciones exactas."
+    },
+    {
+      "question": "¿Los aceites cítricos en el difusor manchan o irritan si da el sol?",
+      "answer": "La fototoxicidad de cítricos prensados como la bergamota se produce por aplicación directa sobre la piel seguida de exposición solar, no por difusión aérea diluida en un difusor ultrasónico doméstico. Aun así, limpia periódicamente el vaso del equipo porque los cítricos dejan restos resinosos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "mayjam-pack-aceites-esenciales-difusor",
+    "air-wick-essential-mist"
+  ]
+}

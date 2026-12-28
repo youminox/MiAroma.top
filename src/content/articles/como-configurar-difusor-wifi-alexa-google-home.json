@@ -1,0 +1,218 @@
+{
+  "id": 220,
+  "slug": "como-configurar-difusor-wifi-alexa-google-home",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Cómo Configurar un Difusor Wi-Fi con Alexa, Google Home y Rutinas",
+  "metaDescription": "Guía paso a paso para vincular redes 2.4 GHz (app Tuya/Smart Life o Cecotec) y automatizar encendidos 15 minutos antes de llegar a casa.",
+  "primaryKeyword": "configurar difusor wifi alexa google home",
+  "secondaryKeywords": [
+    "conectar difusor smart life",
+    "rutina alexa difusor aromas",
+    "difusor wifi no conecta 5ghz"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"configurar difusor wifi alexa google home\" en español.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 550 Connected",
+    "Asakuki Smart WiFi 500ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Módulo Wi-Fi 2.4 GHz (Tuya/Smart Life) + transductor 2.4 MHz",
+    "coverage": "20 - 40 m² automatizados",
+    "estimatedMonthlyCost": "3 - 8 €/$ en aceites con menos desperdicio por horarios",
+    "petSafety": "Permite apagar automáticamente en franjas o activar modo suave"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 971,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conectar un difusor inteligente a Alexa o Google Home debes vincularlo primero en la app fabricante (Tuya, Smart Life o Cecotec) sobre una red Wi-Fi de 2,4 GHz, ya que sus chips no admiten 5 GHz. Una vez emparejado en modo EZ o AP, activa la skill correspondiente en Alexa o Google Home y programa rutinas automáticas para encenderlo 15 minutos antes de llegar.",
+  "comparisonTable": {
+    "caption": "Compatibilidad Wi-Fi y control por voz entre plataformas",
+    "headers": [
+      "Plataforma / Modelo",
+      "App nativa",
+      "Red exigida",
+      "Control Alexa / Google",
+      "Fallo habitual"
+    ],
+    "rows": [
+      [
+        "Asakuki Smart WiFi 500ml",
+        "Tuya / Smart Life",
+        "2,4 GHz (b/g/n)",
+        "Encendido, niebla y luz LED",
+        "SSID unificado con 5 GHz"
+      ],
+      [
+        "Cecotec PureAroma 550 Connected",
+        "App Cecotec",
+        "2,4 GHz WPA2-PSK",
+        "Encendido, rutinas y tiempos",
+        "Clave con símbolos o WPA3"
+      ],
+      [
+        "Difusor normal + Enchufe",
+        "Tapo / Meross / Tuya",
+        "2,4 GHz",
+        "Solo corte eléctrico",
+        "No arranca sin pulsar botón"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asakuki Smart WiFi 500ml",
+      "badge": "Mejor Integración Smart Life y Alexa",
+      "bestFor": "Usuarios que ya usan Smart Life, Alexa o Google Home",
+      "technology": "Ultrasónico 2.4 MHz con chip Wi-Fi Tuya",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "34 - 46 €/$",
+      "keySpecs": [
+        "Depósito 500 ml (hasta 16h)",
+        "Control independiente niebla y LED",
+        "Compatible Smart Life y Alexa",
+        "Corte automático sin agua"
+      ],
+      "pros": [
+        "Ecosistema Smart Life estable y rápido de enlazar",
+        "Comandos de voz para ajustar niebla o apagar la luz"
+      ],
+      "cons": [
+        "Requiere separar 2,4 y 5 GHz si falla el alta inicial",
+        "No reanuda automáticamente tras cortes de luz"
+      ],
+      "analysis": "El Asakuki Smart WiFi 500ml se apoya en el estándar Tuya / Smart Life, facilitando la vinculación inmediata con Alexa y Google Home mediante su Skill oficial. Su depósito de 500 ml con agua filtrada rinde varias rutinas diarias cortas —como 30 minutos antes de volver a casa— evitando evaporar aceites en estancias vacías.",
+      "queryES": "asakuki smart wifi difusor 500ml alexa",
+      "queryUS": "asakuki smart wifi essential oil diffuser 500ml"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Buena Cobertura en España",
+      "bestFor": "Salones de hasta 35 m² gestionados desde app en español",
+      "technology": "Difusor ultrasónico Wi-Fi 550 ml",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "35 - 48 €/$",
+      "keySpecs": [
+        "Capacidad amplia de 550 ml",
+        "Temporizador hasta 12 horas",
+        "Pantalla LED y 7 colores",
+        "Control Wi-Fi 2.4 GHz"
+      ],
+      "pros": [
+        "Boca ancha cómoda para limpiar cal del disco",
+        "App en español sencilla para horarios diarios"
+      ],
+      "cons": [
+        "Pide desconectar 5 GHz durante el primer emparejamiento",
+        "Comandos de voz más básicos en iluminación LED"
+      ],
+      "analysis": "El Cecotec PureAroma 550 Connected destaca por su cubeta de 550 ml y garantía directa en España. Con un solo llenado de agua filtrada cubre rutinas de 40 minutos durante cuatro días laborables seguidos, manteniendo los horarios guardados en la nube una vez superado el enlace inicial en banda de 2,4 GHz.",
+      "queryES": "cecotec purearoma 550 connected difusor wifi",
+      "queryUS": "cecotec purearoma 550 connected diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-difusor-wifi-no-conecta-5ghz",
+      "heading": "Por qué falla al conectar en routers actuales (2,4 GHz frente a 5 GHz)",
+      "level": 2,
+      "paragraphs": [
+        "Los difusores Wi-Fi utilizan módulos económicos compatibles únicamente con 2,4 GHz (802.11 b/g/n). Los routers modernos activan band steering mezclando 2,4 y 5 GHz bajo un solo nombre, haciendo que el móvil envíe credenciales de 5 GHz y falle al 90 %.",
+        "También bloquean el enlace el cifrado WPA3 exclusivo o contraseñas con caracteres especiales y tildes."
+      ],
+      "bullets": [
+        "Solución 1: separa temporalmente el SSID en tu router creando una red dedicada de 2,4 GHz.",
+        "Solución 2: aléjate 10-15 metros con el móvil hasta forzar cambio automático a 2,4 GHz."
+      ]
+    },
+    {
+      "id": "paso-a-paso-emparejamiento-ez-vs-ap",
+      "heading": "Paso a paso: emparejamiento en Modo EZ frente a Modo AP",
+      "level": 2,
+      "paragraphs": [
+        "Activa Bluetooth y ubicación en el móvil antes de abrir la app. Pulsa el botón Wi-Fi del difusor 5-7 segundos hasta oír un pitido.",
+        "Un parpadeo rápido indica Modo EZ estándar; un parpadeo lento indica Modo AP, ideal cuando el enlace rápido falla."
+      ],
+      "bullets": [
+        "Modo EZ: añade dispositivo -> Difusor Wi-Fi, introduce tu clave 2,4 GHz y espera 30 segundos.",
+        "Modo AP: selecciona Modo AP arriba a la derecha, únete a la red temporal SmartLife-XXXX y vuelve a la app."
+      ]
+    },
+    {
+      "id": "vincular-alexa-y-google-home-comandos",
+      "heading": "Cómo enlazarlo con Alexa y Google Home paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "En Alexa abre Más -> Skills y juegos, activa Smart Life (o Cecotec) e inicia sesión con tu cuenta de la app.",
+        "En Google Home entra en Dispositivos -> Añadir -> Funciona con Google, enlaza el servicio y asigna el difusor a una estancia real."
+      ],
+      "callout": {
+        "label": "Nomenclatura Limpia",
+        "text": "Nombra el equipo simplemente como «Difusor» dentro de su habitación; nombres largos confunden el reconocimiento de voz."
+      }
+    },
+    {
+      "id": "rutinas-inteligentes-llegar-casa-dormir",
+      "heading": "Tres rutinas útiles para automatizar encendidos sin gastar aceite de más",
+      "level": 2,
+      "paragraphs": [
+        "Automatizar ciclos breves de 20 a 40 minutos perfuma al llegar sin evaporar esencias cuando estás fuera ni agotar el depósito en horas.",
+        "Recuerda que si falta agua el sensor bloquea el aparato hasta que rellenes manualmente."
+      ],
+      "bullets": [
+        "Llegada por GPS: al acercarte a 1-2 km entre 17:00 y 21:00, encender 30 minutos en niebla media.",
+        "Mañana: de lunes a viernes a las 07:15 encender 20 minutos con luz cálida suave.",
+        "Noche: apagar niebla y LED todos los días a las 23:00."
+      ]
+    },
+    {
+      "id": "truco-enchufe-inteligente-no-funciona",
+      "heading": "Por qué un enchufe inteligente NO automatiza un difusor clásico",
+      "level": 2,
+      "paragraphs": [
+        "Salvo modelos muy antiguos con interruptor mecánico físico, los difusores ultrasónicos actuales llevan pulsadores electrónicos momentáneos.",
+        "Al recibir corriente desde un enchufe Wi-Fi tipo Tapo o Meross quedan en espera sin soltar niebla; por eso necesitas un difusor Wi-Fi nativo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas de seguridad en difusores conectados",
+    "paragraphs": [
+      "Renueva el agua filtrada cada dos o tres días para prevenir biopelícula antes de ejecutar rutinas remotas, limita los bloques automáticos a 30 minutos y verifica siempre tener nivel suficiente antes de activarlo fuera de casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Consume mucha luz un difusor conectado al Wi-Fi todo el día?",
+      "answer": "En espera consume apenas 0,5 a 1 vatio (menos de 0,15 €/$ al mes). En funcionamiento activo ronda entre 10 y 14 vatios."
+    },
+    {
+      "question": "¿Puedo encenderlo desde la calle con datos 5G en el móvil?",
+      "answer": "Sí. Solo el difusor exige estar en Wi-Fi de 2,4 GHz en casa; tu móvil puede controlarlo desde cualquier red 4G, 5G o Wi-Fi externa."
+    },
+    {
+      "question": "¿Qué hago si aparece desconectado tras cambiar de router?",
+      "answer": "Mantén pulsado el botón Wi-Fi 6 segundos para reiniciar la memoria y repite el emparejamiento con la nueva red de 2,4 GHz."
+    },
+    {
+      "question": "¿Es seguro activarlo por rutina sin nadie en casa?",
+      "answer": "Incorporan corte automático por falta de agua, pero con mascotas conviene programar sesiones cortas de 15-30 minutos justo antes de volver y usar aceites seguros."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "vitruvi-move-cordless",
+    "air-wick-essential-mist"
+  ]
+}

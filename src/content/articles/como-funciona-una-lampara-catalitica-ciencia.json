@@ -1,0 +1,225 @@
+{
+  "id": 46,
+  "slug": "como-funciona-una-lampara-catalitica-ciencia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Funciona una Lámpara Catalítica: Encendido, Uso y Purificación",
+  "metaDescription": "Manual completo paso a paso: llenado máximo 2/3, los 2 minutos de llama inicial, combustión sin llama a 450 °C y tiempo ideal por m².",
+  "primaryKeyword": "como funciona lampara catalitica",
+  "secondaryKeywords": [
+    "instrucciones lampe berger",
+    "cuanto tiempo dejar lampara catalitica",
+    "catalisis purificacion aire"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como funciona lampara catalitica\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Maison Berger Neutro Air Pur"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Oxidación catalítica sin llama (~450 °C en corona cerámica con platino)",
+    "coverage": "20 - 55 m² en sesiones de 20 a 30 minutos",
+    "estimatedMonthlyCost": "10 - 20 €/mes en recambio hidroalcohólico específico",
+    "petSafety": "Corona caliente al tacto; ventilar y evitar aceites puros cerca de gatos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lámpara catalítica funciona por oxidación catalítica sin llama: llena el frasco máximo a 2/3 con recambio específico de base isopropílica, espera 20 minutos a que empape la mecha, enciende la piedra cerámica exactamente 2 minutos y sopla la llama. La corona con platino mantiene entonces una reacción a ~450 °C que destruye moléculas de mal olor y perfuma la sala en 20–30 minutos.",
+  "comparisonTable": {
+    "caption": "Lámpara catalítica frente a velas y difusores domésticos",
+    "headers": [
+      "Sistema",
+      "Temperatura",
+      "Acción frente al olor",
+      "Sesión ideal",
+      "Hollín"
+    ],
+    "rows": [
+      [
+        "Lámpara catalítica",
+        "~450 °C (sin llama)",
+        "Oxidación catalítica (destruye)",
+        "20 - 30 min (1 min/m²)",
+        "Nulo tras soplar"
+      ],
+      [
+        "Vela perfumada",
+        "Llama (~800 °C)",
+        "Enmascaramiento",
+        "2 - 4 horas",
+        "Leve sin recorte"
+      ],
+      [
+        "Lámpara calentadora",
+        "55 - 75 °C",
+        "Solo aromatización",
+        "1 - 3 horas",
+        "Nulo"
+      ],
+      [
+        "Difusor ultrasónico",
+        "Frío (2,4 MHz)",
+        "Aromatización húmeda",
+        "1 - 4 horas",
+        "Nulo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Estándar Original en Catálisis",
+      "bestFor": "Cocinas abiertas, salones con olor a fritura o tabaco y estancias de 25 a 45 m²",
+      "technology": "Quemador catalítico Air Pur System 3C (cerámica y platino)",
+      "coverageArea": "20 - 50 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Frasco de vidrio grueso",
+        "Quemador platino 3C",
+        "Embudo, tapón y corona",
+        "Recambio 250 ml incluido"
+      ],
+      "pros": [
+        "Neutraliza olores de pescado o humo en 25 minutos",
+        "Incluye todos los accesorios de encendido",
+        "Recambios de mecha universales de la marca"
+      ],
+      "cons": [
+        "La corona metálica quema durante el uso",
+        "Exige combustible catalítico específico"
+      ],
+      "analysis": "El Cofre Essential de Maison Berger ofrece la entrada más fiable a la catálisis doméstica gracias al quemador patente Air Pur System 3C, que estabiliza la temperatura tras dos minutos de llama. Su cuello estándar cierra de forma hermética con el tapón apagador para evitar que el alcohol se evapore entre usos.",
+      "queryES": "Maison Berger cofre essential lampara catalitica",
+      "queryUS": "Maison Berger catalytic fragrance lamp essential kit"
+    },
+    {
+      "name": "Maison Berger Neutro Air Pur",
+      "badge": "Mantenimiento Imprescindible",
+      "bestFor": "Purificar sin perfumar y limpiar la piedra cerámica del quemador",
+      "technology": "Solución hidroalcohólica catalítica sin fragancia",
+      "coverageArea": "20 - 50 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Envase 500 ml o 1 L",
+        "Sin perfume añadido",
+        "Diluye aromas intensos",
+        "Regenera poros del platino"
+      ],
+      "pros": [
+        "Elimina olores de cocina sin dejar perfume dulce",
+        "Alarga la vida del quemador más de 200 usos",
+        "Permite rebajar fragancias fuertes al 50 %"
+      ],
+      "cons": [
+        "No perfuma por sí solo",
+        "Mantener cerrado lejos del calor"
+      ],
+      "analysis": "Contar con líquido Neutro Air Pur resulta clave para mantener operativa la lámpara. Al carecer de moléculas aromáticas pesadas, un ciclo de 20 minutos con líquido neutro limpia los microporos de la corona de platino cada cinco recargas y permite desodorizar el comedor sin interferir con el olor de la comida.",
+      "queryES": "Maison Berger recambio neutro Air Pur 500 ml",
+      "queryUS": "Maison Berger neutral essential fluid catalytic lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-catalisis-heterogenea-450-grados",
+      "heading": "La ciencia de la catálisis: qué ocurre a 450 °C sin llama",
+      "level": 2,
+      "paragraphs": [
+        "Creada a finales del siglo XIX por el farmacéutico Maurice Berger, esta técnica se basa en una piedra cerámica porosa recubierta en su borde exterior por platino.",
+        "Al apagar la llama inicial, el alcohol isopropílico que asciende por la mecha reacciona con el oxígeno sobre el platino caliente (catálisis heterogénea). La corona se sostiene entre 400 °C y 480 °C sin llama visible, generando convección que atrae el aire de la sala y oxida aminas de pescado, sulfuros o humo en vapor de agua y trazas de CO2."
+      ],
+      "bullets": [
+        "El centro de la piedra trabaja más templado (~200 °C) para liberar el perfume intacto.",
+        "Sin llama abierta durante la sesión, no emite hollín ni humo negro.",
+        "Coloca siempre la corona calada protectora para evitar quemaduras."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Calcula 1 minuto de funcionamiento por cada metro cuadrado (25 minutos para 25 m²). Dejarla encendida varias horas desperdicia recambio y sobrecarga la estancia."
+      }
+    },
+    {
+      "id": "manual-encendido-paso-a-paso",
+      "heading": "Protocolo exacto paso a paso: del llenado al apagado",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los fallos —piedra que se enfría o falta de difusión— ocurren por omitir la imbibición inicial o llenar el frasco en exceso.",
+        "Realiza estos cinco pasos sobre una superficie firme:"
+      ],
+      "bullets": [
+        "1. Llenado máximo 2/3: retira tapones y llena con embudo hasta dos tercios como máximo.",
+        "2. Imbibición 20 minutos: inserta mecha y piedra, pon el tapón apagador y espera 20 minutos la primera vez.",
+        "3. Llama 2 minutos: retira el tapón y prende la piedra exactamente 2 minutos hasta que caliente.",
+        "4. Soplado y corona: sopla suave la llama y coloca enseguida la corona calada protectora.",
+        "5. Apagado hermético: tras 20–30 minutos, quita la corona con cuidado y cierra con el tapón sólido para cortar el oxígeno."
+      ]
+    },
+    {
+      "id": "por-que-no-usar-aceites-esenciales-puros",
+      "heading": "Por qué nunca debes verter aceites esenciales puros en el frasco",
+      "level": 2,
+      "paragraphs": [
+        "La lámpara catalítica no admite agua, parafina ni aceites esenciales puros. Un aceite puro no tiene la volatilidad ni la cinética del alcohol isopropílico anhidro y se carboniza sobre los microporos del platino, dejando la piedra inservible en minutos.",
+        "Usa solo recambios o repuestos catalíticos homologados. Si un perfume te resulta intenso, mézclalo con líquido neutro catalítico al 50 %."
+      ]
+    },
+    {
+      "id": "mantenimiento-piedra-errores-comunes",
+      "heading": "Mantenimiento del quemador y fallos habituales",
+      "level": 2,
+      "paragraphs": [
+        "Un quemador bien cuidado dura alrededor de 200 encendidos o un año. Haz un ciclo de 20 minutos con recambio neutro cada cuatro o cinco llenados o al cambiar de aroma.",
+        "Si la piedra se apaga tras soplar a los 2 minutos, comprueba que el nivel no esté por debajo del alcance de la mecha y evita tocar la cerámica con los dedos."
+      ],
+      "bullets": [
+        "La grasa de los dedos sella los puntos activos de platino.",
+        "Nunca laves la piedra bajo el grifo ni con jabón.",
+        "Asegura siempre el tapón apagador para frenar la evaporación pasiva."
+      ]
+    },
+    {
+      "id": "seguridad-en-hogar-mascotas-ventilacion",
+      "heading": "Seguridad doméstica, ventilación y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Durante los 2 minutos iniciales hay llama viva y después la rejilla supera temperaturas de quemadura. Sitúa la lámpara lejos de cortinas, niños y saltos de mascotas.",
+        "Ventila brevemente tras terminar la sesión. Con gatos en casa —cuyo hígado procesa peor ciertos compuestos por baja glucuronil transferasa— prioriza sesiones cortas y elige recambio neutro sin fragancia cuando solo necesites eliminar olor a cocina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si dejo la llama encendida más de 2 minutos?",
+      "answer": "Superar los dos minutos consume alcohol sin beneficio, recalienta en exceso el cuello de vidrio y puede depositar hollín sobre la corona de platino, reduciendo el rendimiento futuro de la catálisis."
+    },
+    {
+      "question": "¿Puedo hacer líquido casero con alcohol de 96° y aceite esencial?",
+      "answer": "No conviene. El alcohol sanitario contiene agua y aditivos que provocan combustión irregular, y el aceite esencial puro vitrifica los poros del quemador. Usa siempre recambio catalítico específico."
+    },
+    {
+      "question": "¿Cada cuánto se cambia la piedra y la mecha?",
+      "answer": "Con tres o cuatro usos semanales suele durar alrededor de un año (unos 200 encendidos). Toca sustituirla cuando la corona deja de mantener el calor incluso tras limpiarla con líquido neutro."
+    },
+    {
+      "question": "¿Consume mucho oxígeno en una habitación cerrada?",
+      "answer": "En una sesión de 20 a 30 minutos el consumo es muy bajo, similar al de una vela pequeña, sin generar humo ni hollín cuando se emplea combustible homologado y se respetan los tiempos por m²."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "maison-berger-vs-ashleigh-burwood",
+    "air-wick-essential-mist"
+  ]
+}

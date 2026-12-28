@@ -1,0 +1,237 @@
+{
+  "id": 65,
+  "slug": "pura-plus-smart-diffuser",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "ambientadores-electricos",
+  "title": "Pura Plus: Análisis del Difusor Inteligente para Salones Grandes",
+  "metaDescription": "Todo sobre el Pura Plus con ventilador integrado y control por app para espacios amplios de hasta 90 m²: comparativa con Pura 4 y Scentiment.",
+  "primaryKeyword": "pura plus smart diffuser",
+  "secondaryKeywords": [
+    "pura plus opiniones",
+    "difusor inteligente salon grande",
+    "pura plus vs pura 4"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir pura plus smart diffuser en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pura Plus",
+    "Pura 4 Smart",
+    "Scentiment Air"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Doble calentador adaptativo + ventilador + Wi-Fi 2.4 GHz",
+    "coverage": "50 - 90 m² (salones grandes y plantas abiertas)",
+    "estimatedMonthlyCost": "14 - 28 €/$ en viales inteligentes Pura",
+    "petSafety": "Fragancias IFRA sin ftalatos; ventilar en cuartos con gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "7 min de lectura",
+  "wordCount": 1388,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pura Plus es un difusor inteligente de sobremesa con doble vial RFID, doble calentador térmico adaptativo y ventilador integrado silencioso para perfumar salones grandes, conceptos abiertos y techos altos de 50 a 90 m² (más de 500 sq ft). Añade botones físicos en el chasis frente al Pura 4 de pared, aunque implica un alto coste mensual en recambios propietarios (14-28 €/$ al mes).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pura Plus frente a Pura 4 Smart y Scentiment Air",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura real",
+      "Control y recambios",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pura Plus",
+        "Doble calentador + ventilador (sobremesa)",
+        "50 - 90 m²",
+        "App Wi-Fi + botones; 2 viales RFID",
+        "Salones diáfanos y techos altos"
+      ],
+      [
+        "Pura 4 Smart",
+        "Calentador pasivo (enchufe pared)",
+        "25 - 50 m²",
+        "App Wi-Fi + geocercado; 2 viales RFID",
+        "Dormitorios y salones medianos"
+      ],
+      [
+        "Scentiment Air",
+        "Nebulización fría Venturi sin agua",
+        "60 - 120 m²",
+        "App Bluetooth/Wi-Fi; botellas recargables",
+        "Efecto hotel sin viales cerrados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura Plus",
+      "badge": "Ganador Salones Grandes",
+      "bestFor": "Salones abiertos de 50-90 m² sobre mesa o consola",
+      "technology": "Difusión dinámica Puralast con ventilador y doble vial RFID",
+      "coverageArea": "50 - 90 m²",
+      "priceRange": "75 - 90 €/$",
+      "keySpecs": [
+        "Ventilador silencioso (~28-32 dB)",
+        "Botones físicos + temporizador 4h",
+        "Detección RFID Smart Scent",
+        "Wi-Fi 2.4 GHz y geocercado"
+      ],
+      "pros": [
+        "El ventilador proyecta el aroma mucho más lejos que un enchufe pasivo",
+        "Controles manuales en la carcasa sin depender siempre del móvil",
+        "Formato con cable ideal para centrarlo en muebles altos"
+      ],
+      "cons": [
+        "Viales propietarios caros (14-22 €/$ por unidad)",
+        "Exige Wi-Fi 2.4 GHz y stock desigual de recambios en España"
+      ],
+      "analysis": "El Pura Plus resuelve el límite clásico del Pura 4 en plantas abiertas: cuando un salón supera los 45 m² o tiene techos altos, la convección natural de un enchufe pegado al rodapié se queda corta. Con un formato de sobremesa de unos 15 cm y un ventilador axial silencioso acoplado a dos calentadores independientes, impulsa el perfume hacia el centro de la estancia en pocos minutos. Su sistema Puralast lee el chip RFID de cada vial y mide la temperatura ambiental para regular el calor de forma continua, evitando que las notas cítricas desaparezcan la primera semana. Además, integra botones físicos superiores para activar un ciclo rápido de cuatro horas o cambiar entre intensidad sutil, media y fuerte sin abrir la app. Su coste recurrente en recambios ronda los 14-28 €/$ al mes según horarios y exige red Wi-Fi de 2,4 GHz.",
+      "queryES": "pura plus difusor inteligente smart",
+      "queryUS": "pura plus smart home fragrance diffuser"
+    },
+    {
+      "name": "Pura 4 Smart",
+      "badge": "Alternativa Compacta de Pared",
+      "bestFor": "Estancias de 25-50 m² con enchufe libre visible",
+      "technology": "Doble calentador adaptativo de enchufe directo",
+      "coverageArea": "25 - 50 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Enchufe directo sin cables",
+        "2 ranuras RFID + luz nocturna RGB",
+        "App Wi-Fi con horarios"
+      ],
+      "pros": [
+        "Un 35-40 % más económico y cero espacio en muebles",
+        "Incluye luz nocturna LED regulable",
+        "Usa exactamente los mismos viales que el Pura Plus"
+      ],
+      "cons": [
+        "Sin ventilador: alcance insuficiente más allá de 50 m²",
+        "Sin botones físicos en el cuerpo"
+      ],
+      "analysis": "El Pura 4 Smart mantiene el mismo catálogo de fragancias colaborativas y la aplicación móvil de su hermano mayor, pero en un chasis compacto enchufable directamente a la pared. Es la compra más sensata para dormitorios, despachos o salones medianos de 25 a 45 m² donde buscas discreción total sin cables ni equipos sobre las mesas auxiliares. Al carecer de ventilador funciona en completo silencio (0 dB reales), además de aportar una luz nocturna RGB personalizable muy práctica en pasillos y cuartos de invitados. Comparte exactamente las dos ranuras RFID inteligentes y el modo ausente por geolocalización GPS, con un gasto por vial idéntico al Plus; sin embargo, si la toma eléctrica queda detrás de un sofá o la sala supera los 50 m², su dispersión térmica pasiva se queda claramente por detrás del Pura Plus.",
+      "queryES": "pura 4 difusor inteligente smart",
+      "queryUS": "pura 4 smart diffuser"
+    },
+    {
+      "name": "Scentiment Air",
+      "badge": "Mayor Potencia Tipo Hotel",
+      "bestFor": "Lofts y oficinas de 60-120 m² sin viales cerrados",
+      "technology": "Nebulización en frío sin agua por efecto Venturi",
+      "coverageArea": "60 - 120 m²",
+      "priceRange": "120 - 170 €/$",
+      "keySpecs": [
+        "Atomización seca en micras sin calor",
+        "Botella recargable de 100-120 ml",
+        "Programación Bluetooth/Wi-Fi por segundos"
+      ],
+      "pros": [
+        "Conserva intactas las notas frescas sin calor",
+        "Menor coste por ml en uso intensivo y sin chips RFID",
+        "Cobertura superior para espacios abiertos"
+      ],
+      "cons": [
+        "Zumbido de bomba (35-42 dB) durante cada pulso",
+        "Mayor desembolso inicial"
+      ],
+      "analysis": "Para quien necesita perfumar más de 70 m² con intensidad constante de hotel de lujo pero rechaza atarse a viales pequeños con chip RFID, el Scentiment Air ofrece una arquitectura distinta. En lugar de resistencias térmicas, emplea un microcompresor por efecto Venturi que atomiza aceite puro sin agua en micropartículas secas de 1 a 3 micras capaces de mantenerse en suspensión durante horas sin humedecer muebles ni degradar notas frescas por calor. Exige una inversión inicial mayor y produce un leve zumbido mecánico (35-42 dB) durante los segundos de disparo, por lo que conviene ubicarlo en salones amplios u oficinas; a cambio, compensa gracias a sus depósitos recargables de 100 a 120 ml, control por app Bluetooth/Wi-Fi y un gasto por metro cuadrado más contenido a medio plazo.",
+      "queryES": "scentiment air difusor frio hotel",
+      "queryUS": "scentiment diffuser air cold air"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ingenieria-pura-plus-ventilador-puralast",
+      "heading": "Ingeniería del Pura Plus: ventilador silencioso, doble calentador y Puralast",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un ambientador térmico convencional, el Pura Plus suma dos cámaras calefactoras independientes y un ventilador axial de bajas revoluciones que impulsa el aire perfumado hacia arriba.",
+        "Su sistema Puralast cruza la temperatura ambiental con el perfil químico guardado en el chip RFID del vial para estabilizar la evaporación desde el primer día hasta el último."
+      ],
+      "bullets": [
+        "Formato compacto de sobremesa (~15 cm de alto) con cable eléctrico.",
+        "Murmullo suave (~28-32 dB) prácticamente imperceptible en un salón diurno."
+      ],
+      "callout": {
+        "label": "Ubicación Óptima",
+        "text": "Colócalo sobre una consola a 80-110 cm de altura en zona despejada; aprovecharás el flujo del ventilador mucho mejor que junto al rodapié."
+      }
+    },
+    {
+      "id": "cobertura-real-salones-grandes-vs-pura-4",
+      "heading": "Cobertura real de 50 a 90 m² frente al Pura 4 de pared",
+      "level": 2,
+      "paragraphs": [
+        "Pura diseña el Plus para espacios abiertos desde 500 pies cuadrados (~46 m²) hasta unos 85-90 m², incluidos salones con cocina integrada y techos altos.",
+        "En intensidad media (5-6 sobre 10), la corriente activa llena un salón de 65 m² en menos de 20 minutos, superando con holgura al Pura 4 pasivo."
+      ]
+    },
+    {
+      "id": "controles-fisicos-rfid-app-wifi",
+      "heading": "Botones físicos, detección RFID y automatización Wi-Fi 2.4 GHz",
+      "level": 2,
+      "paragraphs": [
+        "La gran mejora práctica del Pura Plus son sus botones táctiles superiores: puedes subir intensidad, apagar o lanzar un refuerzo de 4 horas al recibir visitas sin tocar el móvil.",
+        "En la app (red Wi-Fi de 2,4 GHz) configuras horarios semanales, alternancia entre vial A y B, aviso de agotamiento y geocercado (Away Mode) para pausar al salir de casa."
+      ]
+    },
+    {
+      "id": "costo-mensual-viales-espana-latam",
+      "heading": "Costo mensual real en viales y disponibilidad en España y Latam",
+      "level": 2,
+      "paragraphs": [
+        "Cada vial oficial con chip RFID cuesta entre 14 y 22 €/$ y dura de 3 a 5 semanas usando unas 6 horas al día en nivel medio, lo que supone entre 14 y 28 €/$ al mes.",
+        "Mientras en Estados Unidos el stock es inmediato, en Amazon España y Latinoamérica la variedad de recambios puede ser más limitada y costosa por importación."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-ifra-mantenimiento",
+      "heading": "Seguridad con niños y mascotas, normativa IFRA y mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "Las fragancias Pura cumplen estándares IFRA sin parabenos, ftalatos ni formaldehído. Aun así, en hogares con gatos —que carecen de glucuronil transferasa— conviene usar intensidad sutil (2-4) y ventilar.",
+        "Al no llevar agua, no hay cal ni moho que limpiar: basta pasar un paño seco por la rejilla superior al cambiar viales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Compra el Pura Plus si buscas perfumar un salón diáfano de 50 a 90 m² con programación GPS, botones físicos cómodos y cero mantenimiento de agua, asumiendo un gasto mensual de 14-28 €/$ en viales cerrados.",
+      "Si tu salón mide menos de 40 m² te basta ahorrar con el Pura 4 Smart de pared; y si prefieres potencia de hotel por encima de 70 m² usando aceites recargables sin chip RFID, el Scentiment Air resulta más rentable a largo plazo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven los viales antiguos de Pura 3 en el Pura Plus?",
+      "answer": "Sí: los viales de Pura 4 con chip RFID se reconocen automáticamente, y los anteriores de Pura 3 encajan físicamente seleccionando la fragancia manualmente en la app."
+    },
+    {
+      "question": "¿Se pueden rellenar los viales del Pura Plus con aceites propios?",
+      "answer": "No conviene. Forzar el tapón daña el sellado, el chip RFID queda bloqueado al agotar sus horas estimadas y los aceites densos pueden carbonizar la mecha sobre el calentador."
+    },
+    {
+      "question": "¿Hace mucho ruido el ventilador integrado del Pura Plus?",
+      "answer": "Produce un murmullo suave de 28 a 32 dB durante la difusión activa; en un salón diurno pasa casi inadvertido, aunque puede notarse en dormitorios muy silenciosos."
+    },
+    {
+      "question": "¿Funciona con Wi-Fi de 5 GHz o si se corta internet?",
+      "answer": "La vinculación inicial requiere banda de 2,4 GHz, no 5 GHz puro. Si cae internet, sus botones físicos permiten encenderlo, regular intensidad y activar el ciclo de 4 horas sin conexión."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "cuanto-dura-realmente-recambio-ambientador-electrico",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 160,
+  "slug": "como-cambiar-de-aroma-en-nebulizador-sin-mezclar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Cómo Cambiar de Fragancia en un Nebulizador Sin Mezclar Olores",
+  "metaDescription": "Truco de purgado rápido de 3 minutos con alcohol etílico/isopropílico y uso de botellas vacías dedicadas para rotar aromas limpiamente.",
+  "primaryKeyword": "cambiar aroma nebulizador sin mezclar",
+  "secondaryKeywords": [
+    "limpiar entre aromas nebulizador",
+    "purgar difusor sin agua",
+    "botellas repuesto nebulizador"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cambiar aroma nebulizador sin mezclar\" en español.",
+  "amazonBrandsModels": [
+    "Zen'Arôme Aurora",
+    "Asakuki Waterless"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío sin agua (cristal Venturi o boquilla directa)",
+    "coverage": "20 - 120 m² según modelo doméstico o comercial",
+    "estimatedMonthlyCost": "1 - 2 €/$ en alcohol de limpieza + botellas ámbar extra",
+    "petSafety": "Ventilar al purgar con alcohol para no irritar a mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1140,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar de fragancia en un nebulizador sin agua sin mezclar olores, purga el circuito durante 3 minutos nebulizando alcohol etílico (96 %) o isopropílico (99 %) junto a una ventana abierta y usa botellas de vidrio ámbar dedicadas con su propio tubo capilar por familia olfativa, evitando que notas intensas como menta o pachulí contaminen cítricos o florales.",
+  "comparisonTable": {
+    "caption": "Protocolo de transición según la compatibilidad entre fragancias",
+    "headers": [
+      "Cambio de aroma",
+      "Tiempo de purga",
+      "Solvente",
+      "Botella / Tubo",
+      "Resultado"
+    ],
+    "rows": [
+      [
+        "Misma familia (limón -> naranja)",
+        "1 min en vacío (sin alcohol)",
+        "Ninguno",
+        "Misma botella vacía",
+        "Transición limpia"
+      ],
+      [
+        "Cambio fuerte (eucalipto -> lavanda)",
+        "3 min activo + 2 min secado",
+        "Alcohol 96 % o isopropílico",
+        "Botella y tubo dedicados",
+        "Cero arrastre previo"
+      ],
+      [
+        "Resinas densas (mirra, vetiver)",
+        "15 min remojo + 3 min purga",
+        "Alcohol isopropílico tibio",
+        "Boquilla dedicada",
+        "Disuelve goma interna"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Zen'Arôme Aurora",
+      "badge": "Fácil Limpieza en Cristal",
+      "bestFor": "Rotar aceites puros a diario en salones o consultas de hasta 80 m²",
+      "technology": "Nebulización Venturi en matraz de cristal soplado",
+      "coverageArea": "40 - 80 m²",
+      "priceRange": "45 - 65 €/$",
+      "keySpecs": [
+        "Cámara de vidrio borosilicato desmontable",
+        "Regulador continuo de caudal",
+        "Cero plásticos en contacto con el aceite",
+        "Luz LED ambiental en base"
+      ],
+      "pros": [
+        "El vidrio es inerte y no retiene olores tras enjuagar con alcohol",
+        "Permite ver restos o atascos al instante",
+        "Limpieza completa en 3 minutos separando el matraz"
+      ],
+      "cons": [
+        "Cristal frágil frente a golpes",
+        "Exige verter gotas, no enrosca frascos comerciales"
+      ],
+      "analysis": "Los nebulizadores de cámara de vidrio como el Zen'Arôme Aurora facilitan enormemente rotar aceites esenciales porque el borosilicato no absorbe moléculas olorosas como los tubos plásticos. Basta vaciar el resto, añadir un chorrito de alcohol de 96°, encender dos minutos junto a la ventana y dejar secar al aire antes de cargar la siguiente fragancia.",
+      "queryES": "zen arome difusor nebulizador cristal",
+      "queryUS": "glass nebulizing diffuser essential oils"
+    },
+    {
+      "name": "Asakuki Waterless",
+      "badge": "Botellas Intercambiables",
+      "bestFor": "Alternar al instante 2 o 3 frascos roscados sin derrames",
+      "technology": "Nebulizador portátil sin agua compatible con frascos estándar",
+      "coverageArea": "30 - 60 m²",
+      "priceRange": "38 - 55 €/$",
+      "keySpecs": [
+        "Enrosca botellas de 10/15/20 ml",
+        "Batería recargable USB-C",
+        "Boquilla superior desmontable",
+        "Temporizadores de intervalo"
+      ],
+      "pros": [
+        "Cambio rápido desenroscando un frasco por otro",
+        "Admite botellas ámbar con tubo capilar propio",
+        "Portátil sin agua ni cables"
+      ],
+      "cons": [
+        "El capilar y boquilla retienen trazas si no se purga entre cambios fuertes",
+        "Los aceites espesos exigen limpieza quincenal"
+      ],
+      "analysis": "En nebulizadores portátiles de botella directa como el Asakuki Waterless, la clave para no estropear una esencia delicada con restos del frasco previo es tener tubos capilares dedicados y reservar un frasco vacío lleno de alcohol exclusivamente para hacer purgas rápidas de 3 minutos entre familias olfativas opuestas.",
+      "queryES": "asakuki nebulizador sin agua portatil",
+      "queryUS": "asakuki waterless essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-persiste-el-olor-anterior",
+      "heading": "Por qué persiste el olor previo en boquillas Venturi y tubos plásticos",
+      "level": 2,
+      "paragraphs": [
+        "En un nebulizador sin agua circula aceite esencial al 100 %: apenas 0,05 ml atrapados en el microcapilar o en la junta del cabezal bastan para alterar el nuevo aroma durante horas.",
+        "Además, los tubitos de succión de polietileno o silicona absorben compuestos muy intensos —como mentol, eugenol de clavo o cinamaldehído de canela— que siguen desprendiendo rastro incluso tras cambiar la botella."
+      ],
+      "bullets": [
+        "El vidrio borosilicato se limpia al 100 % sin memoria olfativa.",
+        "Los tubos capilares plásticos y juntas blandas acumulan olor residual."
+      ]
+    },
+    {
+      "id": "purgado-rapido-3-minutos-alcohol",
+      "heading": "Protocolo de purgado rápido en 3 minutos con alcohol etílico o isopropílico",
+      "level": 2,
+      "paragraphs": [
+        "Jamás uses agua del grifo en un nebulizador sin agua: no disuelve aceites esenciales, puede oxidar piezas internas y deja humedad que enturbia la bruma. Utiliza únicamente alcohol etílico de 96° sin perfume o alcohol isopropílico al 99 %.",
+        "Coloca el equipo junto a una ventana abierta, enrosca un frasco limpio con unos 10 ml de alcohol (o viértelo en la cámara de cristal) y hazlo funcionar 3 minutos a máxima potencia. Luego retira el alcohol y déjalo 2 minutos en vacío para secar completamente el conducto."
+      ],
+      "callout": {
+        "label": "Seguridad al Purgar",
+        "text": "Realiza la purga siempre en estancia ventilada, lejos de llamas abiertas y sin mascotas cerca para evitar inhalar vapor concentrado de alcohol."
+      }
+    },
+    {
+      "id": "botellas-vacias-dedicadas",
+      "heading": "El truco de las botellas ámbar y tubos dedicados por familia aromática",
+      "level": 2,
+      "paragraphs": [
+        "Si alternas aromas a diario —por ejemplo cítricos de mañana y lavanda de noche—, purgar con alcohol dos veces al día resulta incómodo. La solución práctica es usar frascos de vidrio ámbar con rosca estándar DIN18 y su propio tubo capilar cortado a medida.",
+        "Guarda un juego de botella más tubo para aromas frescos y ten siempre preparada una botella etiquetada con alcohol lista para enroscar y purgar en tres minutos cuando saltes a una familia totalmente distinta."
+      ]
+    },
+    {
+      "id": "cambios-compatibles-vs-obligatorios",
+      "heading": "Cuándo puedes saltarte la purga y cuándo es imprescindible",
+      "level": 2,
+      "paragraphs": [
+        "Si cambias dentro de la misma familia —de limón a naranja o pomelo, o de pino a abeto—, basta agotar las últimas gotas en vacío y conectar el frasco nuevo porque comparten terpenos afines.",
+        "En cambio, la purga con alcohol es obligatoria al pasar de notas dominantes (menta, eucalipto, canela, pachulí o árbol del té) hacia aceites sutiles y caros como neroli, rosa o lavanda fina."
+      ]
+    },
+    {
+      "id": "desatasco-aceites-resinosos",
+      "heading": "Cómo limpiar boquillas obstruidas por aceites resinosos o espesos",
+      "level": 2,
+      "paragraphs": [
+        "Si el nebulizador silba sin sacar bruma, probablemente cristalizó una resina (mirra, benjuí) en el microorificio de 1-3 micras. Nunca metas agujas metálicas ni alfileres, ya que agrandan el paso calibrado y estropean el efecto Venturi.",
+        "Desmonta el cabezal o matraz de cristal y sumérgelo 15 minutos en alcohol isopropílico templado al baño María (siempre lejos del fuego), luego sopla aire con una pera de goma o purga 3 minutos para despejar el inyector."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve usar vodka o vinagre en lugar de alcohol de 96° para purgar?",
+      "answer": "No. El vodka contiene un 60 % de agua que no disuelve bien resinas ni seca rápido, y el vinagre aporta agua y ácido acético que impregna las gomas de olor avinagrado. Usa solo alcohol etílico sanitario inodoro o isopropílico."
+    },
+    {
+      "question": "¿Puedo purgar con alcohol de farmacia con cloruro de benzalconio?",
+      "answer": "Evítalo. Muchos alcoholes de botiquín incorporan antisépticos no volátiles o amargantes que dejan residuo químico al atomizarse. Busca alcohol etílico puro sin aditivos o alcohol isopropílico al 99 %."
+    },
+    {
+      "question": "¿Se pueden mezclar dos aceites esenciales en la misma botella?",
+      "answer": "Sí puedes mezclar aceites esenciales puros compatibles dentro de un frasco limpio antes de nebulizarlos, pero nunca combines aceite esencial puro con ambientadores de base glicol o alcohol porque pueden separarse y atascar el tubo."
+    },
+    {
+      "question": "¿Cada cuánto debo purgar el nebulizador si no cambio de aroma?",
+      "answer": "Incluso usando siempre la misma fragancia conviene hacer una purga rápida de 3 minutos cada 15 a 30 días —o al terminar cada bote— para eliminar ceras oxidadas y mantener intacto el caudal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "asakuki-waterless-battery-diffuser",
+    "air-wick-essential-mist"
+  ]
+}

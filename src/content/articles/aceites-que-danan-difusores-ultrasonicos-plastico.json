@@ -1,0 +1,211 @@
+{
+  "id": 176,
+  "slug": "aceites-que-danan-difusores-ultrasonicos-plastico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "difusores-ultrasonicos",
+  "title": "Aceites que Dañan o Obstruyen un Difusor Ultrasónico (y Alternativas)",
+  "metaDescription": "Por qué los aceites vegetales portadores (almendra, jojoba), las resinas espesas (mirra, benjuí) y los plásticos no-PP estropean tu equipo.",
+  "primaryKeyword": "aceites que danan difusor ultrasonico",
+  "secondaryKeywords": [
+    "puedo usar aceite almendras difusor",
+    "polipropileno pp difusor",
+    "aceites espesos difusor"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aceites que danan difusor ultrasonico\" en español.",
+  "amazonBrandsModels": [
+    "Boles d'Olor Bruma Cotonet",
+    "Puressentiel I'conic"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor piezoeléctrico ultrasónico (2.4 MHz)",
+    "coverage": "15 - 40 m²",
+    "estimatedMonthlyCost": "4 - 9 €/$ en aceites AEQT o brumas hidrosolubles",
+    "petSafety": "Evitar aceites sintéticos o fenoles cerca de mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca viertas aceites vegetales portadores (almendras dulces, jojoba, coco o oliva), aceites de masaje ni esencias aceitosas para velas en un difusor ultrasónico: sus triglicéridos no se volatilizan, engrasan el disco piezoeléctrico de 2.4 MHz y anulan la cavitación. Tampoco uses resinas espesas sin diluir (mirra, benjuí, vetiver) ni aceites cítricos ricos en limoneno en depósitos que no sean de polipropileno certificado (PP #5).",
+  "comparisonTable": {
+    "caption": "Compatibilidad química de cada sustancia con el disco ultrasónico y la cubeta",
+    "headers": [
+      "Tipo de aceite o esencia",
+      "Efecto en disco y agua",
+      "Riesgo en plástico no-PP",
+      "Alternativa segura"
+    ],
+    "rows": [
+      [
+        "Portadores vegetales (almendra, jojoba, coco)",
+        "Flotan, engrasan el disco y frenan la niebla",
+        "Bajo en plástico; alto atasco térmico",
+        "Uso tópico o roll-on exclusivamente"
+      ],
+      [
+        "Resinas densas (mirra, benjuí, vetiver)",
+        "Sedimento gomoso en el fondo",
+        "Moderado; manchan juntas",
+        "Diluir 1:3 con cítrico/lavanda AEQT"
+      ],
+      [
+        "Cítricos con limoneno (limón, naranja)",
+        "Atomización rápida y limpia",
+        "Agrietan ABS o poliestireno",
+        "Usar solo cubeta PP #5"
+      ],
+      [
+        "Brumas hidrosolubles de difusor",
+        "Dispersión uniforme sin residuos",
+        "Nulo en depósitos aptos",
+        "Ideales para olor hogar limpio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Boles d'Olor Bruma Cotonet",
+      "badge": "Fórmula Hidrosoluble Segura",
+      "bestFor": "Quienes buscan aroma a ropa limpia sin residuos grasos en la cubeta",
+      "technology": "Esencia hidrosoluble formulada para brumizadores ultrasónicos",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "12 - 16 €/$ (50 ml)",
+      "keySpecs": [
+        "Frasco de 50 ml con gotero",
+        "Mezcla soluble sin película grasa",
+        "Apta para depósitos PP"
+      ],
+      "pros": [
+        "No apelmaza el transductor piezoeléctrico",
+        "Cubeta fácil de aclarar entre aromas"
+      ],
+      "cons": [
+        "Fragancia ambiental formulada, no aceite esencial AEQT",
+        "Exige renovar el agua si queda parada varios días"
+      ],
+      "analysis": "Muchos fallos prematuros ocurren al usar aceites pensados para quemadores de vela dentro de un aparato ultrasónico. Las brumas de Boles d'Olor, como Cotonet, están diseñadas para dispersarse homogéneamente en agua sin formar película oleosa sobre la cerámica ni atacar el polipropileno. Con unas gotas en depósitos de 300 a 500 ml obtienes una difusión estable reduciendo la necesidad de limpiezas con alcohol.",
+      "queryES": "boles dolor bruma ambients cotonet",
+      "queryUS": "boles dolor mist diffuser fragrance cotonet"
+    },
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Cubeta PP #5 Resistente",
+      "bestFor": "Difusión diaria de aceites esenciales AEQT puros y cítricos",
+      "technology": "Ultrasónico 2.4 MHz con depósito en polipropileno de alta densidad",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "35 - 45 €/$",
+      "keySpecs": [
+        "Depósito PP #5 resistente a terpenos",
+        "Acabado en madera de haya",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Soporta aceites cítricos con limoneno sin agrietarse",
+        "Boca accesible para limpiar el disco en segundos"
+      ],
+      "cons": [
+        "Capacidad compacta para sesiones de más de 5 horas",
+        "La madera exterior requiere secar gotas rápido"
+      ],
+      "analysis": "El Puressentiel I'conic demuestra por qué la calidad del polímero interior importa tanto como el aceite elegido. Su cubeta en polipropileno certificado resiste sin enturbiarse los monoterpenos agresivos del limón o la mandarina AEQT. Además, su acceso directo facilita retirar restos de maderas como cedro antes de que se adhieran a las paredes.",
+      "queryES": "puressentiel iconic difusor ultrasonico",
+      "queryUS": "puressentiel ultrasonic essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aceites-vegetales-portadores-bloquean-niebla",
+      "heading": "Por qué los aceites portadores (almendras, jojoba o coco) bloquean la niebla",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico no hierve el líquido; su transductor vibra a 2.4 millones de veces por segundo para romper el agua en gotículas frías de 3 a 5 micras. Solo las moléculas volátiles y ligeras de un aceite esencial puro logran viajar dentro de esa nube.",
+        "Los aceites vegetales base —almendras dulces, jojoba, oliva, argán o coco fraccionado— están compuestos por triglicéridos pesados que no se evaporan. Al flotar formando una película espesa, amortiguan la vibración del disco cerámico, cortan el caudal de niebla y recalientan el oscilador electrónico."
+      ],
+      "bullets": [
+        "Evita también aceites de masaje corporal o capilares, aunque indiquen aroma de lavanda.",
+        "Las esencias económicas de vela suelen llevar aceite mineral o parafina líquida: nunca las uses en ultrasonidos."
+      ]
+    },
+    {
+      "id": "resinas-y-aceites-espesos-que-obstruyen",
+      "heading": "Resinas y aceites muy viscosos: mirra, benjuí, vetiver y sándalo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en aromaterapia auténtica existen extractos demasiado densos para trabajar en solitario dentro de un ultrasónico. El absoluto de benjuí, la oleorresina de vainilla, la mirra, el vetiver y el sándalo de la India contienen sesquiterpenos pesados que precipitan al fondo.",
+        "Esas gotas se adhieren al transductor como un barniz pegajoso que apaga la columna de vapor. Si quieres disfrutar de notas resinosas sin dañar el equipo, utilízalas siempre acompañadas de aceites más fluidos."
+      ],
+      "callout": {
+        "label": "Dilución Segura",
+        "text": "Mezcla 1 gota de vetiver, mirra o sándalo con 3 gotas de aceite esencial ligero (bergamota, naranja dulce o lavanda AEQT) antes de añadirlos al agua; los terpenos fluidos dispersan la resina."
+      }
+    },
+    {
+      "id": "plastico-pp-5-frente-a-limoneno-y-abs",
+      "heading": "Polipropileno (PP #5) frente al limoneno de los aceites cítricos",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites esenciales de limón, naranja, pomelo o bergamota concentran hasta un 90 % de d-limoneno, un disolvente natural capaz de atacar plásticos rígidos como el ABS, el policarbonato o el poliestireno. En depósitos sin certificar provoca microfisuras opacas, deforma la tapa y desprende aditivos.",
+        "Revisa la base de la cubeta buscando el triángulo con el número 5 y las siglas PP. El polipropileno es químicamente inerte frente a terpenos y ésteres a temperatura ambiente, protegiendo tanto la salud del aire como la vida útil del difusor."
+      ],
+      "bullets": [
+        "Canela corteza, clavo (eugenol) y orégano también degradan juntas de silicona si quedan estancados varios días."
+      ]
+    },
+    {
+      "id": "como-recuperar-un-difusor-obstruido",
+      "heading": "Cómo limpiar un disco obstruido por aceite espeso o portador",
+      "level": 2,
+      "paragraphs": [
+        "Si el equipo dejó de nebulizar tras usar un aceite graso, desenchúfalo y vacía el depósito por el lado opuesto a la rejilla de ventilación. Humedece un bastoncillo con alcohol isopropílico o etílico de 70-96° y limpia con suavidad el disco cerámico hasta eliminar toda película aceitosa.",
+        "Después, llena la cubeta con agua tibia y dos gotas de lavavajillas neutro, aclara bien con agua filtrada y seca al aire. Jamás raspes la cerámica con cuchillas ni estropajos porque alterarías su frecuencia de 2.4 MHz."
+      ]
+    },
+    {
+      "id": "alternativas-segun-aroma",
+      "heading": "Alternativas recomendadas según el tipo de fragancia",
+      "level": 2,
+      "paragraphs": [
+        "Para uso diario en ultrasónicos elige aceites esenciales 100 % puros AEQT o brumas hidrosolubles específicas. Si prefieres notas densas de vainilla, ámbar o resinas sin vigilar residuos, opta por mikados de fibra 0 % alcohol o un nebulizador de vidrio por efecto Venturi que limpies periódicamente con alcohol."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para proteger tu difusor",
+    "paragraphs": [
+      "Comprueba siempre que el frasco indique aceite esencial puro o bruma hidrosoluble para difusor, verifica el sello PP #5 en el depósito y limpia el disco con un bastoncillo y alcohol una vez al mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner aceite de almendras o coco si solo echo dos gotas?",
+      "answer": "No es recomendable ni en dosis mínimas. Los aceites vegetales fijos no se evaporan por ultrasonidos: flotan, cubren el disco piezoeléctrico, reducen la niebla y generan suciedad pegajosa en la cubeta."
+    },
+    {
+      "question": "¿Sirve el perfume personal diluido en agua dentro del difusor?",
+      "answer": "No conviene usarlo. Las colonias llevan fijadores pesados, colorantes y mucho alcohol que resecan las juntas de silicona e irritan las vías respiratorias al atomizarse en frío."
+    },
+    {
+      "question": "¿Qué ocurre si difundo aceite de limón puro todos los días?",
+      "answer": "En una cubeta certificada PP #5 no causará daños siempre que vacíes el agua sobrante cada pocos días. En plástico ABS genérico, el limoneno terminará agrietando o enturbiando las paredes."
+    },
+    {
+      "question": "¿Funcionan los aceites espesos en un nebulizador sin agua?",
+      "answer": "Incluso los nebulizadores de vidrio por efecto Venturi pueden taponarse con mirra o benjuí puros; conviene mezclarlos con cítricos fluidos y limpiar la ampolla con alcohol tras cada diez sesiones."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "vida-util-disco-piezoelectrico-difusor-ultrasonico",
+    "air-wick-essential-mist"
+  ]
+}

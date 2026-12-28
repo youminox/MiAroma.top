@@ -1,0 +1,220 @@
+{
+  "id": 280,
+  "slug": "guia-aromatizacion-bodas-y-eventos-privados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromatización de Bodas y Eventos: Cómo Crear un Recuerdo Olfativo",
+  "metaDescription": "Planificación técnica por m², alquiler vs compra de nebulizadores portátiles y selección de notas florales o amaderadas para salones.",
+  "primaryKeyword": "aromatizacion bodas y eventos",
+  "secondaryKeywords": [
+    "perfumar salon boda",
+    "marketing olfativo eventos",
+    "difusor fiestas grandes"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizacion bodas y eventos\" en español.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "JCloud HVAC Commercial"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío comercial / HVAC (1-3 micras)",
+    "coverage": "80 - 300+ m² por máquina según altura",
+    "estimatedMonthlyCost": "40 - 120 €/$ por evento (alquiler o aceite pro)",
+    "petSafety": "Usar fragancias IFRA sin alérgenos agresivos cerca de comida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1016,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aromatizar una boda o evento privado exige calcular el volumen cúbico del espacio (superficie y techos de 4 a 6 metros), usar nebulizadores en frío sin agua de grado comercial —nunca difusores ultrasónicos domésticos ni velas aromáticas en mesas— y zonificar con precisión: notas frescas en bienvenida, cero perfume en el banquete y maderas cálidas en barra libre.",
+  "comparisonTable": {
+    "caption": "Planificación olfativa por zonas de una boda o evento privado",
+    "headers": [
+      "Zona del evento",
+      "Superficie / Altura",
+      "Equipo y ciclo",
+      "Familia olfativa",
+      "Regla operativa"
+    ],
+    "rows": [
+      [
+        "Ceremonia / Recepción",
+        "60 - 150 m²",
+        "Nebulizador frío 20-30 %",
+        "Azahar, té blanco, bergamota",
+        "Activar 45 min antes"
+      ],
+      [
+        "Cóctel exterior / Porche",
+        "Puntos focales",
+        "2 portátiles sin agua en altura",
+        "Higo verde, cítricos, menta",
+        "A barlovento, lejos de comida"
+      ],
+      [
+        "Salón de banquete",
+        "150 - 400 m² (4-6 m)",
+        "APAGADO sobre mesas",
+        "Neutro sin perfume",
+        "Respetar cata de platos y vino"
+      ],
+      [
+        "Barra libre y discoteca",
+        "100 - 250 m²",
+        "Nebulizador HVAC 50-60 %",
+        "Sándalo, ámbar, cedro",
+        "Neutralizar sudor y copas"
+      ],
+      [
+        "Aseos y tocador",
+        "15 - 30 m²",
+        "Difusor autónomo medio",
+        "Algodón limpio, eucalipto suave",
+        "Mantener frescor continuo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air",
+      "badge": "Estándar Eventos Elegantes",
+      "bestFor": "Recepciones, ceremonias y fiestas de 100 a 180 m²",
+      "technology": "Nebulización seca por aire frío en torre",
+      "coverageArea": "100 - 180 m²",
+      "priceRange": "150 - 220 €/$",
+      "keySpecs": [
+        "Niebla seca ultrafina sin residuos húmedos",
+        "Programación horaria digital o por app",
+        "Torre metálica discreta fácil de ocultar"
+      ],
+      "pros": [
+        "Cero humedad sobre manteles, trajes o altavoces",
+        "Cubre salas enteras donde equipos domésticos fallan",
+        "Encendido programado por tramos horarios del evento"
+      ],
+      "cons": [
+        "Requiere aceites formulados sin agua para nebulización",
+        "Inversión mayor para uso puntual sin reventa"
+      ],
+      "analysis": "En salones de 100 a 180 m² con techos altos y puertas abiertas, los difusores domésticos son ineficaces. El Scentiment Air emplea aire frío a presión para atomizar aceites en una niebla seca invisible que flota durante horas sin mojar tejidos, permitiendo programar mayor potencia antes de llegar los invitados y bajar el caudal durante el cóctel.",
+      "queryES": "scentiment difusor profesional frio",
+      "queryUS": "scentiment cold air waterless diffuser"
+    },
+    {
+      "name": "JCloud HVAC Commercial",
+      "badge": "Mejor Potencia / Coste",
+      "bestFor": "Salones grandes de hasta 300 m² y wedding planners",
+      "technology": "Nebulizador comercial autónomo o conectable a HVAC",
+      "coverageArea": "150 - 300 m²",
+      "priceRange": "110 - 170 €/$",
+      "keySpecs": [
+        "Botella comercial de 300-500 ml",
+        "Conexión libre o a conductos de aire",
+        "Control Bluetooth por horarios y porcentaje"
+      ],
+      "pros": [
+        "Cuesta menos que un alquiler profesional de fin de semana",
+        "Reparto homogéneo al acoplarlo al aire acondicionado",
+        "Autonomía sobrada para toda la jornada"
+      ],
+      "cons": [
+        "Estética industrial para ocultar tras cortinas o columnas",
+        "Exige permiso de la finca para acoplar a conductos"
+      ],
+      "analysis": "Para aromatizar grandes banquetes sin pagar cuotas de alquiler repetidas, el JCloud HVAC Commercial ofrece potencia profesional a precio de equipo propio. Su compresor impulsa niebla seca en modo autónomo o directamente por tubo en la climatización, cubriendo hasta 300 m² desde una botella de 300 ml gestionada por Bluetooth.",
+      "queryES": "jcloud difusor hvac comercial",
+      "queryUS": "jcloud hvac scent air machine bluetooth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "neurociencia-recuerdo-olfativo-boda",
+      "heading": "Por qué el aroma fija el recuerdo de una boda más que la decoración",
+      "level": 2,
+      "paragraphs": [
+        "El nervio olfativo conecta de forma directa con la amígdala y el hipocampo, centros cerebrales de la emoción y la memoria. Asociar una fragancia sutil de azahar, higo o sándalo al día de tu boda hace que reencontrar esa nota años después reactive el recuerdo emocional al instante.",
+        "El secreto del éxito es la discreción: los invitados deben percibir un ambiente limpio y coherente con las flores sin notar jamás un chorro artificial."
+      ]
+    },
+    {
+      "id": "calculo-volumen-techos-altos-vs-domesticos",
+      "heading": "Por qué fallan los difusores ultrasónicos y velas en salones de 200 m²",
+      "level": 2,
+      "paragraphs": [
+        "Repartir varios difusores ultrasónicos domésticos en un salón de banquetes con techos de cinco metros no funciona: la bruma pesada de agua cae a menos de dos metros de cada aparato.",
+        "Solo la nebulización seca en frío (1 a 3 micras sin agua) tiene flotabilidad para llenar volúmenes cúbicos grandes (m² × altura). Un salón de 200 m² por 5 metros suma 1,000 m³ y requiere al menos una máquina comercial encendida 45-60 minutos antes de abrir puertas."
+      ],
+      "bullets": [
+        "Usa siempre velas sin perfume en las mesas de cena; reserva el aroma para puntos técnicos estratégicos."
+      ]
+    },
+    {
+      "id": "zonificacion-ceremonia-banquete-barra",
+      "heading": "Zonificación inteligente: dónde perfumar y dónde apagar en el banquete",
+      "level": 2,
+      "paragraphs": [
+        "El 80 % del gusto depende del olfato retronasal. Difundir vainilla o flores intensas sobre las mesas de comida arruina la cata de vinos y platos delicados.",
+        "Apaga el sistema en el comedor principal durante el menú manteniendo solo vestíbulo y aseos. Al arrancar la barra libre, sube el ciclo al 50-60 % con notas amaderadas o de ámbar que mantengan el aire fresco."
+      ],
+      "callout": {
+        "label": "Aromas por Temporada",
+        "text": "En primavera-verano funcionan mejor neroli, té blanco, higo y cedro ligero; en otoño-invierno, sándalo, cuero suave, cardamomo y ámbar."
+      }
+    },
+    {
+      "id": "alquiler-profesional-vs-compra-equipos",
+      "heading": "Alquiler a empresa de marketing olfativo vs compra de equipos propios",
+      "level": 2,
+      "paragraphs": [
+        "Alquilar servicio profesional para una boda ronda entre 250 y 600 €/$ incluyendo instalación oculta y retirada. Si el recinto es sencillo, comprar uno o dos nebulizadores comerciales de 120-200 €/$ con 100 ml de aceite IFRA sale más barato, permite probar el aroma semanas antes y conserva el equipo para casa o reventa."
+      ]
+    },
+    {
+      "id": "alergias-seguridad-ifra-permisos-finca",
+      "heading": "Normativa IFRA, invitados sensibles y coordinación con la finca",
+      "level": 2,
+      "paragraphs": [
+        "Verifica con el maître dónde hay enchufes ocultos tras cortinajes o columnas. Utiliza únicamente aceites con certificado IFRA libres de ftalatos y evita esencias irritantes como canela corteza, manteniendo porcentajes moderados para respetar a personas asmáticas o embarazadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación técnica antes de tu evento",
+    "paragraphs": [
+      "Calcula los metros cúbicos de cada zona, prueba la fragancia en casa cuatro semanas antes, apaga cualquier difusión sobre las mesas durante el banquete y confía en nebulizadores secos como Scentiment Air o JCloud HVAC."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto aceite consume un evento de 8 horas para 150 invitados?",
+      "answer": "En ciclo intermitente medio (30 s activo y 90 s pausa), una máquina comercial gasta de 1,5 a 3 ml por hora. Un frasco de 100 ml cubre sobradamente toda la boda con dos unidades."
+    },
+    {
+      "question": "¿Se puede aromatizar una boda al aire libre en jardín abierto?",
+      "answer": "En exteriores abiertos el viento disipa el aroma al instante. Concentra difusores portátiles sin agua en zonas semiacotadas como pérgolas, entrada del pasillo nupcial, barra de cóctel y carpa de baile."
+    },
+    {
+      "question": "¿Con cuánta antelación elegir el perfume del evento?",
+      "answer": "Elige y prueba las muestras de cuatro a seis semanas antes, especialmente si deseas regalar pequeños mikados o velas personalizadas a los invitados con el mismo aroma."
+    },
+    {
+      "question": "¿Sirven ambientadores automáticos de aerosol en un salón grande?",
+      "answer": "No. Emiten chasquidos molestos, dejan microgotas húmedas cercanas y carecen de proyección para techos de cuatro o cinco metros."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromas-para-dormir-profundo-higiene-sueno",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": 41,
+  "slug": "aromatizacion-para-personas-con-asma-alergias-migranas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromatización Segura si Tienes Asma, Rinitis Alérgica o Migrañas",
+  "metaDescription": "Cómo reducir compuestos orgánicos volátiles (COV), evitar aerosoles agresivos y elegir sistemas de baja carga química en el hogar.",
+  "primaryKeyword": "ambientadores para personas con asma y alergias",
+  "secondaryKeywords": [
+    "difusor alergicos",
+    "aromas sin dolor de cabeza",
+    "ambientador sin quimicos fuertes"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"ambientadores para personas con asma y alergias\" en español.",
+  "amazonBrandsModels": [
+    "Pura 4 Smart",
+    "Ona Gel Pro"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aire seco programable o gel neutralizador sin COV",
+    "coverage": "15 - 35 m² con control de intensidad",
+    "estimatedMonthlyCost": "10 - 18 €/$ según programación",
+    "petSafety": "Variable según fragancia; elegir recambios certificados IFRA"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes asma, rinitis alérgica o migrañas, evita aerosoles presurizados, inciensos, velas de parafina y difusores ultrasónicos continuos que elevan la humedad y los ácaros. Prioriza geles neutralizadores neutros, filtración HEPA H13 con carbón activo o difusores inteligentes programables (como Pura 4) al nivel mínimo (1-2/10) con recambios certificados por IFRA sin ftalatos ni almizcles sintéticos.",
+  "comparisonTable": {
+    "caption": "Impacto respiratorio y carga de COV por sistema ambiental",
+    "headers": [
+      "Sistema / Tecnología",
+      "COV y PM2.5",
+      "Humedad añadida",
+      "Riesgo de migraña / crisis",
+      "Veredicto"
+    ],
+    "rows": [
+      [
+        "Aerosol presurizado",
+        "Muy Alta (propelentes)",
+        "Baja",
+        "Muy Alto",
+        "Evitar por completo"
+      ],
+      [
+        "Velas parafina / Incienso",
+        "Crítica (hollín, benceno)",
+        "Nula",
+        "Crítico en asma",
+        "Evitar por completo"
+      ],
+      [
+        "Ultrasónico continuo",
+        "Media",
+        "Alta (+5-15 % HR)",
+        "Medio-Alto (ácaros/moho)",
+        "Solo ciclos de 15 min"
+      ],
+      [
+        "Difusor inteligente (Pura 4)",
+        "Baja y dosificada",
+        "Nula",
+        "Bajo en nivel 1-2",
+        "Apto con horario corto"
+      ],
+      [
+        "Gel neutro (Ona Pro)",
+        "Muy Baja",
+        "Nula",
+        "Mínimo",
+        "Ideal sin perfumar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pura 4 Smart Fragrance Diffuser",
+      "badge": "Dosificación Exacta por App",
+      "bestFor": "Emitir ráfagas al 10-20 % de potencia con apagado programado",
+      "technology": "Evaporación térmica controlada sin aerosol",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "50 - 65 €/$",
+      "keySpecs": [
+        "Intensidad regulable 1 a 10",
+        "Doble vial con chip NFC",
+        "Fórmulas sin ftalatos ni formaldehído",
+        "Temporizador y modo ausente"
+      ],
+      "pros": [
+        "Evita emisión continua las 24 horas",
+        "No añade humedad al ambiente",
+        "Recambios conformes a normas IFRA"
+      ],
+      "cons": [
+        "Usa cartuchos propietarios",
+        "Requiere Wi-Fi 2.4 GHz"
+      ],
+      "analysis": "La emisión continua al 100 % es la principal causa de cefalea en enchufables clásicos. Pura 4 regula térmicamente la salida desde la app para activarse al nivel 1 o 2 sobre 10 solo 30 minutos al llegar a casa, evitando propelentes, vapor de agua y saturación trigeminal.",
+      "queryES": "Pura 4 difusor inteligente hogar",
+      "queryUS": "Pura 4 Smart Fragrance Diffuser"
+    },
+    {
+      "name": "Ona Gel Pro",
+      "badge": "Neutralizador Neutro Sin Perfume",
+      "bestFor": "Eliminar olores de cocina o humedad con migraña crónica",
+      "technology": "Adsorción molecular en gel pasivo",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "18 - 30 €/$",
+      "keySpecs": [
+        "Tarro 732 g / 1 L",
+        "Versión Pro casi inodora",
+        "Sin alcohol ni propelentes",
+        "Duración 4-8 semanas"
+      ],
+      "pros": [
+        "No enmascara olores con perfume",
+        "Captura moléculas olorosas",
+        "Cero emisión PM2.5"
+      ],
+      "cons": [
+        "No deja estela decorativa",
+        "Dura menos frente a corrientes"
+      ],
+      "analysis": "En migrañas con aura o hiperreactividad bronquial severa, cualquier perfume dulce dispara dolor. Ona Gel Pro emplea compuestos neutrales suspendidos en gel que estabilizan moléculas de olor sin saturar las fosas nasales ni elevar la humedad.",
+      "queryES": "Ona Gel Pro neutralizador olores",
+      "queryUS": "Ona Gel Pro odor neutralizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-trigemino-cov-y-asma",
+      "heading": "Por qué los ambientadores disparan migrañas y crisis asmáticas",
+      "level": 2,
+      "paragraphs": [
+        "La reacción ante fragancias en personas con asma, rinitis o migraña suele ser una hiperreactividad neurogénica directa. Compuestos orgánicos volátiles (COV) como limoneno oxidado, acetaldehído, ftalatos y propelentes estimulan los receptores TRPA1 y TRPV1 del nervio trigémino.",
+        "Esta activación libera neuropéptidos inflamatorios (sustancia P y CGRP) que provocan vasodilatación meníngea —desencadenando migraña— o broncoconstricción y tos seca en minutos."
+      ],
+      "bullets": [
+        "Ozonización secundaria: terpenos cítricos y de pino reaccionan con el ozono interior generando formaldehído.",
+        "Aerosoles presurizados: impulsan microgotas directamente hacia los bronquiolos.",
+        "Saturación cerrada: niveles > 300-500 µg/m³ de COV disparan cefaleas en perfiles sensibles."
+      ],
+      "callout": {
+        "label": "Nota Médica",
+        "text": "En asma moderada o grave, el aire más saludable es el aire inodoro filtrado; limita cualquier fragancia a pruebas cortas en salas amplias."
+      }
+    },
+    {
+      "id": "ingredientes-a-evitar-etiqueta-ifra",
+      "heading": "Sustancias a evitar y qué garantiza el estándar IFRA",
+      "level": 2,
+      "paragraphs": [
+        "La palabra parfum en envases genéricos puede ocultar decenas de fijadores sintéticos. Prioriza fabricantes con hojas de seguridad (SDS) y cumplimiento vigente de la Asociación Internacional de Fragancias (IFRA).",
+        "Recuerda que natural tampoco significa inocuo en asma: eucalipto, menta piperita, pino y canela puros son broncoirritantes potentes."
+      ],
+      "bullets": [
+        "Evitar siempre: ftalatos (DEP, DBP), parabenos, almizcles nitrados, formaldehído, benceno y tolueno.",
+        "Vigilar alérgenos declarables: linalol, eugenol, citral, cumarina y d-limoneno.",
+        "Notas mejor toleradas en microdosis: té blanco suave, manzanilla o algodón limpio sin almizcle pesado."
+      ]
+    },
+    {
+      "id": "humedad-acaros-y-difusores-ultrasonicos",
+      "heading": "El problema de los difusores ultrasónicos con ácaros y moho",
+      "level": 2,
+      "paragraphs": [
+        "Aportar vapor frío constante en personas alérgicas a ácaros (Dermatophagoides) o mohos (Alternaria, Aspergillus) resulta contraproducente, porque los ácaros proliferan por encima del 55 % de humedad relativa.",
+        "Si el vaso ultrasónico no se limpia tras cada sesión, el transductor piezoeléctrico de 2.4 MHz aerosoliza bacterias y esporas del agua estancada."
+      ],
+      "bullets": [
+        "Controla un higrómetro para mantener la humedad entre 40 % y 50 %.",
+        "Usa agua destilada y desinfecta con vinagre blanco cada 3 sesiones.",
+        "Prefiere sistemas secos programables si vives en climas húmedos."
+      ]
+    },
+    {
+      "id": "protocolo-prueba-tolerancia-en-hogar",
+      "heading": "Cómo testar un aroma en casa sin provocar dolor de cabeza",
+      "level": 2,
+      "paragraphs": [
+        "No estrenes recambios en el dormitorio antes de acostarte. Prueba la fragancia de día en un salón mayor de 25 m² con ventilación disponible.",
+        "Configura el equipo al 10-20 % durante 15 minutos; si tras media hora no sientes pesadez frontal ni picor nasal, el perfil resulta tolerable."
+      ],
+      "bullets": [
+        "Umbral sutil: el aroma debe notarse solo al entrar, nunca tras 5 minutos dentro.",
+        "Dormitorio limpio: ventila 20 minutos antes de dormir.",
+        "Apoyo HEPA H13 + carbón activo para capturar polen y exceso de COV."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Limita cualquier aromatización al recibidor y mantén dormitorios y zonas de estudio completamente libres de fragancias."
+      }
+    },
+    {
+      "id": "eliminar-olores-sin-perfumar",
+      "heading": "Estrategia sin perfume: neutralizar olores de raíz",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de enmascarar olores de cocina, calzado o baño con espráis, elimina las moléculas en origen mediante adsorción física y renovación de aire.",
+        "Un purificador con al menos 1 kg de carbón activado granular retiene COV en minutos, mientras los geles neutros y sacos de bambú trabajan en silencio."
+      ],
+      "bullets": [
+        "Extractor de cocina 10 minutos antes y 15 después de cocinar.",
+        "Bicarbonato sódico y vinagre blanco sin perfume para desagües.",
+        "Sustitución semestral de filtros de carbón activo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir sistemas de baja carga química",
+    "paragraphs": [
+      "Descarta ambientadores sin certificación IFRA ni garantía libre de ftalatos. Con alergias severas, prioriza filtración HEPA H13 con carbón activo o geles neutros; si buscas una nota puntual en el salón, elige un difusor con regulación fina y apagado automático."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Las velas de cera de soja son seguras con asma?",
+      "answer": "Generan menos residuos petroquímicos que la parafina, pero toda llama abierta emite partículas PM2.5 y gases irritantes. Conviene sustituirlas por una lámpara calentadora sin llama o prescindir de velas en espacios cerrados."
+    },
+    {
+      "question": "¿Un difusor ultrasónico empeora la alergia al polvo?",
+      "answer": "Sí puede agravarla si funciona horas seguidas y sube la humedad por encima del 55 %, favoreciendo ácaros y moho. Úsalo máximo 15 minutos en estancias amplias con agua destilada."
+    },
+    {
+      "question": "¿Qué familias aromáticas causan menos migrañas?",
+      "answer": "Las notas herbáceas muy suaves y limpias —té blanco ligero, manzanilla romana o lavanda verdadera en microdosis— se toleran mejor que vainillas dulces, jazmín intenso, canela o cítricos sintéticos."
+    },
+    {
+      "question": "¿Por qué me dan cefalea los ambientadores de coche?",
+      "answer": "El interior del vehículo mide apenas 2-3 m³ y supera 45 °C al sol, multiplicando la evaporación de disolventes. Utiliza bolsas de carbón activo bajo el asiento en lugar de frascos colgantes."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "como-hacer-que-tu-casa-huela-a-hotel-cinco-estrellas",
+    "air-wick-essential-mist"
+  ]
+}

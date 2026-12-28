@@ -1,0 +1,214 @@
+{
+  "id": 136,
+  "slug": "por-que-una-vela-aromatica-no-huele-al-encenderla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Por Qué una Vela Huele Mucho Apagada Pero Nada al Encenderla",
+  "metaDescription": "Diferencia entre cold throw y hot throw, tamaño del diámetro respecto a la estancia, corrientes de aire y cómo mejorar su proyección.",
+  "primaryKeyword": "por que mi vela aromatica no huele",
+  "secondaryKeywords": [
+    "vela no desprende olor encendida",
+    "hot throw velas",
+    "truco vela huela mas"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"por que mi vela aromatica no huele\" en español.",
+  "amazonBrandsModels": [
+    "Candle Warmer Lamp Altura Ajustable",
+    "Yankee Candle Clean Cotton Large Jar"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión por capilaridad (mecha) vs Fusión térmica halógena",
+    "coverage": "10 - 35 m² según diámetro del vaso y número de mechas",
+    "estimatedMonthlyCost": "8 - 22 €/$ según horas de encendido",
+    "petSafety": "Vigilar hollín, aceites esenciales tóxicos en gatos y distancia de colas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1221,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que una vela huela intensa en frío (cold throw) y apenas proyecte aroma al encenderla (hot throw) suele deberse a cuatro factores físicos: el diámetro de la piscina de cera fundida es insuficiente para los metros cuadrados de la habitación, la mecha larga incinera los compuestos volátiles en la llama, existen corrientes de aire que dispersan el vapor aromático o sufrimos fatiga olfativa tras permanecer en la sala.",
+  "comparisonTable": {
+    "caption": "Diagnóstico técnico de proyección aromática según causa y solución",
+    "headers": [
+      "Síntoma observado",
+      "Causa física o química",
+      "Impacto en el hot throw",
+      "Solución práctica"
+    ],
+    "rows": [
+      [
+        "Huele fuerte apagada, nada encendida",
+        "Carga superficial alta o mala unión cera-esencia",
+        "Evaporación rápida sin proyección en piscina",
+        "Lámpara calentadora o quemar mínimo 2 h"
+      ],
+      [
+        "Se forma hoyo estrecho en el centro",
+        "Efecto túnel por sesión inicial menor a 90 min",
+        "Superficie de evaporación reducida > 60 %",
+        "Rodear borde con aluminio 45 min"
+      ],
+      [
+        "Llama alta, humo negro y olor tostado",
+        "Mecha larga (> 6 mm) quema la fragancia",
+        "Destrucción térmica de notas de salida",
+        "Cortar mecha a 4-5 mm siempre"
+      ],
+      [
+        "Solo huele al entrar desde fuera",
+        "Adaptación olfativa + corrientes HVAC",
+        "Ceguera sensorial en 15 minutos",
+        "Alejar de ventanas y rejillas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Mejor Solución para Hot Throw",
+      "bestFor": "Velas con poca proyección por llama, eliminación de hollín y uso sin fuego",
+      "technology": "Lámpara calentadora halógena (GU10 50 W) con dimmer",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "28 - 42 €/$",
+      "keySpecs": [
+        "Bombilla halógena GU10 de 50 W con calor superior",
+        "Mástil telescópico para tarros de hasta 17 cm",
+        "Temporizador de 2, 4 y 8 horas",
+        "Regulador de intensidad térmica integrado"
+      ],
+      "pros": [
+        "Libera la fragancia sin quemar notas volátiles en la llama",
+        "Corrige velas con efecto túnel nivelando toda la superficie",
+        "Cero humo, hollín ni riesgo de fuego en dormitorios"
+      ],
+      "cons": [
+        "Requiere enchufe cercano",
+        "Conviene retirar la cera superficial agotada tras varios ciclos"
+      ],
+      "analysis": "Una lámpara calentadora con bombilla halógena GU10 de 50 W resuelve el límite físico de la combustión: en lugar de incinerar la fragancia en la llama, funde de manera uniforme los primeros 1,5 cm de cera a unos 65-75 °C. Al formar una piscina completa de pared a pared en 20 minutos, multiplica el hot throw incluso en velas de soja suaves.",
+      "queryES": "lampara calentadora velas altura ajustable temporizador",
+      "queryUS": "candle warmer lamp height adjustable timer dimmer"
+    },
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Referencia en Gran Formato",
+      "bestFor": "Salones de 20-35 m² que necesitan tarro ancho y larga autonomía",
+      "technology": "Cera mezclada de alta carga aromática en tarro ancho (623 g)",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "24 - 34 €/$",
+      "keySpecs": [
+        "Peso neto de 623 g (110-150 horas)",
+        "Diámetro amplio (> 9,5 cm) para piscina extensa",
+        "Mecha de algodón calibrada sin plomo",
+        "Notas frescas de ozono y algodón limpio"
+      ],
+      "pros": [
+        "Proyección olfativa muy estable gracias a su mezcla de ceras",
+        "El cuello del tarro estabiliza la temperatura de la piscina",
+        "Compatible con tapas metálicas illuma-lid anti-corrientes"
+      ],
+      "cons": [
+        "Requiere sesiones de 3 horas al estrenarse para evitar túnel",
+        "Tamaño pesado si se mueve con frecuencia"
+      ],
+      "analysis": "La Yankee Candle Clean Cotton en formato tarro grande demuestra cómo la geometría del envase define el rendimiento. Al superar los 9,5 cm de diámetro interno y combinar parafina refinada con aceites de alto punto de inflamación, genera una piscina líquida extensa capaz de perfumar salones medianos sin agotar las notas altas el primer día.",
+      "queryES": "yankee candle clean cotton tarro grande",
+      "queryUS": "yankee candle clean cotton large jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cold-throw-vs-hot-throw-diferencia-fisica",
+      "heading": "Cold throw vs hot throw: por qué engañan la nariz en frío",
+      "level": 2,
+      "paragraphs": [
+        "En perfumería de velas se distinguen dos parámetros: el cold throw (intensidad en frío, apagada) y el hot throw (proyección térmica al fundirse). En frío percibimos las moléculas más volátiles acumuladas bajo la tapa a temperatura ambiente (20-24 °C).",
+        "Al encender la mecha, la fragancia debe viajar por capilaridad y evaporarse desde la piscina líquida caliente. Si la vela tiene exceso de solventes ligeros o una cera mal curada, la capa superior libera su olor antes de estrenarse y apenas queda carga aromática estable para proyectarse en caliente."
+      ]
+    },
+    {
+      "id": "diametro-piscina-cera-y-tamano-estancia",
+      "heading": "El error más común: proporción entre el vaso y los m² de la sala",
+      "level": 2,
+      "paragraphs": [
+        "La proyección de una vela no depende de la altura de la llama, sino de los centímetros cuadrados de su piscina fundida. Un vaso estrecho de 7 cm con una mecha está calibrado para baños o despachos de hasta 12 m².",
+        "En un salón abierto de 30 m², la concentración por metro cúbico cae por debajo del umbral olfativo humano. Para estancias grandes necesitas vasos de al menos 10 a 13 cm con dos o tres mechas."
+      ],
+      "bullets": [
+        "8 a 14 m²: 1 mecha en vaso de 7 a 8,5 cm.",
+        "15 a 28 m²: 2 mechas o tarro de 9,5 a 11 cm.",
+        "30 a 45 m²: 3 mechas (> 13 cm) o lámpara calentadora."
+      ]
+    },
+    {
+      "id": "tipo-cera-soja-parafina-y-temperatura-curado",
+      "heading": "Cera de soja vs parafina: punto de fusión y tiempo de curado",
+      "level": 2,
+      "paragraphs": [
+        "La parafina refinada funde entre 52 y 60 °C y ofrece un hot throw muy expansivo. En cambio, la cera de soja 100 % natural funde más bajo (46-52 °C) y retiene con más fuerza las moléculas de fragancia, dando aromas más discretos sin hollín.",
+        "Además, las velas vegetales requieren un curado de 10 a 14 días tras su fabricación para que el aceite se integre en la matriz cristalina. Si se encienden antes o sufrieron calor en el envío, su proyección disminuye."
+      ],
+      "callout": {
+        "label": "Regla de la Primera Hora",
+        "text": "En el primer encendido mantén la vela encendida hasta que la cera derretida toque todo el borde del cristal (2 a 3 horas). Así evitas la memoria de quemado en túnel y conservas la máxima superficie de evaporación."
+      }
+    },
+    {
+      "id": "corrientes-aire-hvac-y-altura-de-la-mecha",
+      "heading": "Corrientes de aire, climatización y longitud de mecha",
+      "level": 2,
+      "paragraphs": [
+        "Colocar la vela bajo un split de aire acondicionado o junto a una ventana abierta desvía el penacho ascendente antes de que el aroma llene la estancia y provoca quemado irregular.",
+        "Cuando la mecha supera 6 o 7 mm, la llama alcanza temperaturas excesivas e incinera las moléculas aromáticas delicadas (cítricos y florales) en lugar de volatilizarlas suavemente desde la cera líquida."
+      ]
+    },
+    {
+      "id": "fatiga-olfativa-y-como-rescatar-una-vela",
+      "heading": "Ceguera olfativa y 4 pasos para recuperar una vela apagada",
+      "level": 2,
+      "paragraphs": [
+        "Tras 15 minutos en la misma habitación, los receptores olfativos reducen su respuesta neural para evitar saturación. Salir cinco minutos al exterior confirma de inmediato si la sala está perfumada.",
+        "Si el aroma sigue siendo nulo, aplica una rutina de rescate: recorta la mecha a 4-5 mm, nivela el túnel con papel aluminio y considera fundir la capa superior con una lámpara calentadora halógena."
+      ],
+      "bullets": [
+        "Recorta la mecha a 4-5 mm antes de cada encendido.",
+        "Sitúa el tarro a media altura en zona central sin corrientes.",
+        "Limita las sesiones a 2-4 horas para no oxidar la esencia.",
+        "Usa lámpara GU10 si la vela solo libera aroma en frío."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué una vela de soja huele menos que una de parafina?",
+      "answer": "La cera de soja funde a menor temperatura (46-52 °C frente a 55-60 °C de la parafina) y retiene más las moléculas aromáticas. Ofrece una combustión más limpia y gradual, pero menor alcance en salas grandes salvo con doble mecha."
+    },
+    {
+      "question": "¿Puedo añadir gotas de aceite esencial directamente a una vela encendida?",
+      "answer": "No es seguro verter aceite esencial sobre cera caliente con llama encendida. Muchos aceites tienen puntos de inflamación bajos (45-50 °C) y pueden avivar la llama, provocar salpicaduras o ensuciar la mecha."
+    },
+    {
+      "question": "¿Cuánto tarda una vela en empezar a perfumar una habitación?",
+      "answer": "Con llama tradicional necesita entre 30 y 45 minutos para formar una piscina líquida ancha. Con una lámpara calentadora halógena de 50 W empieza a proyectar en unos 15-20 minutos."
+    },
+    {
+      "question": "¿Qué hago si mi vela hizo un túnel profundo y ya no proyecta olor?",
+      "answer": "Rodea el borde del vaso con papel aluminio dejando una abertura central de 4 cm para la llama. En 45 minutos el calor reflejado derretirá las paredes duras y nivelará la superficie."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "woodwick-fireside-hourglass",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "id": 271,
+  "slug": "levoit-dual-200s-smart",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Levoit Dual 200S Smart: Humidificador y Difusor de Aromas 2-en-1",
+  "metaDescription": "Probamos el Levoit Dual 200S de 3 litros con relleno superior y app VeSync: cómo funciona con aceites esenciales directo en la base.",
+  "primaryKeyword": "levoit dual 200s smart",
+  "secondaryKeywords": [
+    "levoit dual 200s opiniones",
+    "humidificador con aceites esenciales",
+    "levoit vesync aroma"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir levoit dual 200s smart en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Levoit Dual 200S",
+    "Levoit Classic 300S",
+    "Cecotec PureAroma 550 Connected"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2-en-1 (humidificador 3 L + difusor directo en base)",
+    "coverage": "15 - 27 m²",
+    "estimatedMonthlyCost": "4 - 9 €/$ en aceites esenciales",
+    "petSafety": "Apto con dilución baja (4-6 gotas/3 L) y aceites AEQT seguros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1552,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Levoit Dual 200S Smart es un humidificador ultrasónico de 3 litros con llenado superior que admite aceites esenciales directamente en su cámara base de polipropileno, sin almohadillas de recambio. Cubre estancias de hasta 27 m², trabaja por debajo de 28 dB con 25 horas de autonomía e integra higróstato automático, programación horaria y control por voz mediante la app VeSync.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Levoit Dual 200S Smart frente a sus alternativas en Amazon",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Levoit Dual 200S",
+        "Ultrasónico 2-en-1 + Wi-Fi VeSync (base directa)",
+        "15 - 27 m²",
+        "3 L; hasta 25 h (220 ml/h máx.)",
+        "Dormitorios y despachos con aire seco"
+      ],
+      [
+        "Levoit Classic 300S",
+        "Ultrasónico gran caudal + esponja aroma",
+        "25 - 47 m²",
+        "6 L; hasta 60 h (300 ml/h máx.)",
+        "Salones amplios en invierno seco"
+      ],
+      [
+        "Cecotec PureAroma 550 Connected",
+        "Difusor ultrasónico puro + Bluetooth y app",
+        "20 - 30 m²",
+        "500 ml; hasta 12 h (30-45 ml/h)",
+        "Aroma intenso sin subir la humedad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Levoit Dual 200S",
+      "badge": "Mejor 2-en-1 con Llenado Superior",
+      "bestFor": "Dormitorios y estudios de 15 a 27 m² con aire seco",
+      "technology": "Ultrasónico 2-en-1 con higróstato inteligente",
+      "coverageArea": "15 - 27 m²",
+      "priceRange": "50 - 65 €/$",
+      "keySpecs": [
+        "Depósito 3 L llenado superior",
+        "Hasta 25 horas en nivel bajo",
+        "Ruido <= 28 dB (modo Sleep)",
+        "App VeSync + Alexa / Google"
+      ],
+      "pros": [
+        "Admite aceites puros en la cámara base sin esponjas desechables",
+        "Tapa superior ancha para rellenar con jarra y limpiar a mano",
+        "Modo Auto con higróstato para estabilizar entre 40 % y 60 %"
+      ],
+      "cons": [
+        "Caudal alto que exige alejar la boquilla de muebles de madera",
+        "Requiere limpieza semanal si alternas aceites cítricos o resinas",
+        "Solo compatible con Wi-Fi de 2.4 GHz"
+      ],
+      "analysis": "El Levoit Dual 200S resuelve el punto débil habitual de los humidificadores domésticos: la imposibilidad de añadir aceites esenciales sin dañar el depósito o depender de almohadillas propietarias. Su cámara inferior en polipropileno admite entre 5 y 10 gotas directamente sobre el agua de la base, mientras el tanque superior de 3 litros alimenta el transductor piezoeléctrico. En dormitorios de 18 m², su Modo Auto estabiliza la humedad en torno al 50 % con un rumor por debajo de 28 dB y pantalla apagada. La boquilla giratoria de 360 grados dirige la bruma lejos de cortinas y paredes.",
+      "queryES": "levoit dual 200s smart humidificador",
+      "queryUS": "levoit dual 200s smart humidifier diffuser"
+    },
+    {
+      "name": "Levoit Classic 300S",
+      "badge": "Mayor Autonomía para Salones",
+      "bestFor": "Salones diáfanos de 25 a 47 m² con calefacción fuerte",
+      "technology": "Humidificador ultrasónico con bandeja de aroma lateral",
+      "coverageArea": "25 - 47 m²",
+      "priceRange": "75 - 95 €/$",
+      "keySpecs": [
+        "Depósito de 6 litros",
+        "Autonomía hasta 60 horas",
+        "Gaveta con almohadilla aromática",
+        "Sensor de humedad VeSync"
+      ],
+      "pros": [
+        "Duplica capacidad y cobertura con recargas muy espaciadas",
+        "Aísla los aceites del tanque mediante esponja trasera",
+        "Caudal de 300 ml/h para recuperar estancias muy secas"
+      ],
+      "cons": [
+        "Aroma mucho más tenue que el Dual 200S al evaporar desde fieltro",
+        "Exige reponer o recortar almohadillas periódicamente",
+        "Volumen grande para mesitas de noche pequeñas"
+      ],
+      "analysis": "El Levoit Classic 300S prioriza la capacidad de humidificación sobre la intensidad del perfume. Sus 6 litros y caudal de hasta 300 ml/h resultan superiores cuando buscas aliviar garganta seca o proteger tarimas en salones amplios de hasta 47 m². No obstante, su sistema aromático usa una bandeja lateral con almohadilla de fieltro atravesada por aire frío; protege el tanque principal, pero entrega una fragancia sutil y suma el gasto recurrente de esponjas si cambias de esencia a menudo.",
+      "queryES": "levoit classic 300s humidificador",
+      "queryUS": "levoit classic 300s smart humidifier"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Mejor Enfoque Solo Aroma",
+      "bestFor": "Salas de 20 a 30 m² donde prima el aroma sin elevar mucho la humedad",
+      "technology": "Difusor ultrasónico puro de 500 ml con Wi-Fi y altavoz",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "35 - 48 €/$",
+      "keySpecs": [
+        "Depósito 500 ml sin BPA",
+        "Temporizador hasta 12 horas",
+        "App móvil Tuya y pantalla",
+        "Altavoz Bluetooth + LED 7 colores"
+      ],
+      "pros": [
+        "Concentra el aceite en 500 ml logrando mayor intensidad por gota",
+        "No dispara la humedad ambiental en climas costeros húmedos",
+        "Precio económico con altavoz integrado"
+      ],
+      "cons": [
+        "Sin higróstato ni capacidad real para humidificar aire seco",
+        "Estética plástica menos sobria que la gama Levoit",
+        "App menos refinada que VeSync"
+      ],
+      "analysis": "El Cecotec PureAroma 550 Connected apuesta por la densidad olfativa en lugar de la humidificación. Su vaso de 500 ml libera de 30 a 45 ml/h de bruma fría, suficiente para perfumar un salón de 25 m² toda la tarde con 5 o 6 gotas sin provocar condensación en ventanas en zonas húmedas. Carece de sensor de humedad y exige rellenado diario, pero ofrece mayor potencia aromática por mililitro evaporado y un precio inferior.",
+      "queryES": "cecotec purearoma 550 connected",
+      "queryUS": "smart essential oil diffuser 500ml wifi"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-2-en-1-llenado-superior",
+      "heading": "Arquitectura 2-en-1 del Levoit Dual 200S: aceite directo en la cámara base",
+      "level": 2,
+      "paragraphs": [
+        "Muchos humidificadores prohíben aceites esenciales porque los terpenos atacan el plástico ABS o el policarbonato, provocando grietas. El Levoit Dual 200S separa la reserva superior de 3 litros de la cubeta inferior donde vibra el transductor piezoeléctrico, moldeada en polipropileno de alta densidad resistente a esencias puras.",
+        "Al retirar el tanque superior o rellenarlo desde su tapa ancha con una jarra, aplicas de 5 a 10 gotas en la cámara base. Al mezclarse directamente con el agua sobre el disco ultrasónico, dispersa las moléculas aromáticas con mucha más presencia que los modelos con esponja lateral."
+      ],
+      "bullets": [
+        "Llenado superior cómodo sin voltear tanques pesados que gotean.",
+        "Cero recambios de fieltro: ahorro anual de 10 a 18 €/$ en consumibles.",
+        "Boquilla de 360 grados para alejar el chorro de muebles y cortinas."
+      ],
+      "callout": {
+        "label": "Advertencia Química",
+        "text": "Vierte el aceite solo en la cubeta inferior, nunca dentro del tanque superior de 3 litros, y no superes 10 gotas por sesión."
+      }
+    },
+    {
+      "id": "cobertura-real-caudal-y-ruido-db",
+      "heading": "Cobertura real hasta 27 m², caudal de bruma y ruido en dB",
+      "level": 2,
+      "paragraphs": [
+        "Levoit declara hasta 27 m² de cobertura gracias a una salida máxima de 220 ml/h. En dormitorios cerrados de 14 a 22 m², sube la humedad relativa de un 32 % invernal a un 48 % en menos de noventa minutos con bruma fría homogénea.",
+        "El ventilador interno y el transductor se mantienen por debajo de 28 dB en nivel bajo y unos 26 dB en modo nocturno. Produce un susurro continuo sin gorgoteos metálicos mientras apaga todas las luces LED para respetar la melatonina."
+      ],
+      "bullets": [
+        "Nivel bajo (~100 ml/h): hasta 25 horas continuas para noches completas.",
+        "Nivel medio (~160 ml/h): ideal en despachos de 15-20 m².",
+        "Nivel alto (~220 ml/h): recuperación rápida tras ventilar."
+      ]
+    },
+    {
+      "id": "vesync-higrostato-y-automatizacion",
+      "heading": "App VeSync, higróstato automático y rutinas por voz",
+      "level": 2,
+      "paragraphs": [
+        "La aplicación VeSync (Wi-Fi 2.4 GHz) permite ajustar caudal, programar horarios semanales, activar voz con Alexa o Google Assistant y consultar la humedad relativa medida por el sensor integrado en tiempo real.",
+        "Su mejor baza es el Modo Auto: estableces un objetivo del 50 % y el equipo modula o detiene la salida al alcanzarlo, evitando superar el 65 % y frenando ácaros o moho en paredes frías."
+      ],
+      "bullets": [
+        "Incluye modo Plant Care para mantener estables plantas de interior.",
+        "Alertas automáticas en la app para recordar la limpieza antical."
+      ],
+      "callout": {
+        "label": "Ubicación del Sensor",
+        "text": "Sitúa el equipo a 60 cm del suelo y separado de muros fríos para que el higróstato mida el aire real de la sala."
+      }
+    },
+    {
+      "id": "consumo-mensual-agua-y-aceites",
+      "heading": "Consumo mensual en luz, agua y aceites esenciales",
+      "level": 2,
+      "paragraphs": [
+        "Con 24 W de potencia, ocho horas diarias suponen 5,8 kWh al mes (menos de 1,20 €/$). El gasto real depende del agua y los aceites: en 3 litros conviene añadir de 5 a 8 gotas solo en los momentos en que desees perfumar.",
+        "Un frasco de 10 ml de aceite esencial quimiotipado (AEQT) rinde unas 200 gotas, cubriendo entre 25 y 35 sesiones aromáticas por un coste mensual aproximado de 4 a 8 €/$."
+      ],
+      "bullets": [
+        "Usa agua destilada o filtrada para evitar polvo mineral blanco sobre muebles.",
+        "Sin cartuchos ni cápsulas propietarias cerradas."
+      ]
+    },
+    {
+      "id": "mantenimiento-antical-y-seguridad-mascotas",
+      "heading": "Limpieza semanal antical y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Al mezclar aceites en la cubeta inferior, vacía y limpia cada 5 o 7 días el tanque y la base con agua tibia y un chorro de vinagre blanco durante 15 minutos, cepillando suavemente el disco piezoeléctrico.",
+        "Con perros, gatos o bebés, úsalo solo con agua pura la mayor parte del día y limita los aceites a sesiones de 30 minutos con puerta abierta. Excluye fenoles y cetonas como árbol del té o clavo en hogares con gatos por su déficit de glucuronil transferasa."
+      ],
+      "bullets": [
+        "No sumerjas la base ni mojes la rejilla inferior de ventilación.",
+        "Seca el depósito si va a permanecer guardado más de 48 horas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre el Levoit Dual 200S, el Classic 300S y un difusor puro",
+    "paragraphs": [
+      "Elige el Levoit Dual 200S Smart si la calefacción reseca tu dormitorio por debajo del 40 % y buscas perfumar habitaciones de hasta 27 m² con buena intensidad sin comprar almohadillas. Su llenado superior y el higróstato VeSync lo hacen muy práctico para uso diario.",
+      "Sube al Classic 300S de 6 litros si tu salón supera los 35 m² y priorizas espaciar recargas, o baja a un difusor puro de 500 ml como el Cecotec PureAroma 550 si vives en costa húmeda y no quieres sumar humedad extra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se echan los aceites esenciales en el tanque de 3 litros del Levoit Dual 200S?",
+      "answer": "No. Debes añadir entre 5 y 10 gotas directamente en la cámara base inferior donde está el transductor, no en el depósito superior de agua limpia."
+    },
+    {
+      "question": "¿Es obligatorio usar agua destilada en el Levoit Dual 200S?",
+      "answer": "No es obligatorio, pero sí muy recomendable en zonas de agua dura para evitar polvo calcáreo blanco sobre muebles y alargar la vida del disco ultrasónico."
+    },
+    {
+      "question": "¿Molesta el ruido o la luz del Levoit Dual 200S al dormir?",
+      "answer": "No. En modo Sleep trabaja por debajo de 28 dB con un susurro constante y apaga por completo los indicadores luminosos de la carcasa."
+    },
+    {
+      "question": "¿Funciona sin conectar el Wi-Fi ni la app VeSync?",
+      "answer": "Sí. El panel táctil frontal permite encenderlo, cambiar los tres niveles de bruma y activar el modo automático sin depender del teléfono."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "pranarom-difusor-joy",
+    "air-wick-essential-mist"
+  ]
+}

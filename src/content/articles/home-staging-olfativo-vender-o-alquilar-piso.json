@@ -1,0 +1,212 @@
+{
+  "id": 108,
+  "slug": "home-staging-olfativo-vender-o-alquilar-piso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Home Staging Olfativo: Qué Aromas Ayudan a Vender una Vivienda",
+  "metaDescription": "Por qué los aromas simples (cítricos limpios, té blanco, lino) generan confianza en visitas inmobiliarias frente a perfumes pesados sospechosos.",
+  "primaryKeyword": "home staging olfativo vender piso",
+  "secondaryKeywords": [
+    "aroma visitas inmobiliaria",
+    "como perfumar piso para vender",
+    "trucos olor casa limpia"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"home staging olfativo vender piso\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Rituals The Ritual of Sakura"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Lámpara catalítica pre-visita + mikado de baja intensidad",
+    "coverage": "30 - 90 m² (piso completo por zonas)",
+    "estimatedMonthlyCost": "8 - 18 €/$ durante la campaña de venta",
+    "petSafety": "Retirar difusores intensos si los compradores visitan con alergias"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El home staging olfativo busca que la vivienda huela a aire limpio, nunca a ambientador evidente. Tras ventilar y neutralizar desagües, armarios y textiles, los perfiles más seguros en visitas inmobiliarias son cítricos limpios, té blanco, lino fresco y maderas suaves, aplicados 30 minutos antes en dosis baja para no despertar sospechas de humedades o tabaco oculto.",
+  "comparisonTable": {
+    "caption": "Estrategia olfativa recomendada según estado del inmueble y tipo de visita",
+    "headers": [
+      "Estado de la vivienda",
+      "Aroma recomendado",
+      "Sistema ideal",
+      "Anticipación / Dosis",
+      "Qué evitar siempre"
+    ],
+    "rows": [
+      [
+        "Piso vacío sin luz ni muebles",
+        "Té blanco o lino limpio",
+        "Mikado de 100-200 ml con 3-4 varillas",
+        "Colocar 24 h antes en recibidor",
+        "Vainilla densa o aerosoles en el aire"
+      ],
+      [
+        "Vivienda habitada con mascotas/cocina",
+        "Neutro + cítricos secos (bergamota)",
+        "Lámpara catalítica + ventilación",
+        "20 min de uso, 45 min antes de visita",
+        "Sprays florales encima de olor a comida"
+      ],
+      [
+        "Piso reformado o de lujo",
+        "Té blanco, cedro suave o flor de cerezo",
+        "Bruma seca o mikado de gama media-alta",
+        "Intensidad sutil (1-2 puntos clave)",
+        "Mezclar aromas distintos por cuarto"
+      ],
+      [
+        "Apartamento pequeño o estudio",
+        "Limón verde, verbena o algodón",
+        "Difusor breve o 2 varillas de fibra",
+        "Apagar 20 min antes de entrar",
+        "Saturar un espacio de < 35 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Neutralización Real Pre-Visita",
+      "bestFor": "Pisos habitados, fumadores previos o viviendas con olor a cerrado",
+      "technology": "Lámpara catalítica sin llama (quemador cerámico) + recambio",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "30 - 45 €/$",
+      "keySpecs": [
+        "Incluye lámpara de vidrio transparente y recambio neutro/fresco",
+        "Ciclos rápidos de 20 minutos sin cables",
+        "Purifica y elimina olores en vez de cubrirlos",
+        "Estética neutra fácil de retirar antes de fotos"
+      ],
+      "pros": [
+        "Borra olores a tabaco, cocina o cerrado antes de que llegue el comprador",
+        "Compatible con recambio 100 % neutro sin perfume si prefieres olor cero",
+        "Muy rápida de usar entre visitas consecutivas"
+      ],
+      "cons": [
+        "Requiere encenderla y apagarla manualmente 45 minutos antes",
+        "No puede dejarse desatendida en pisos vacíos"
+      ],
+      "analysis": "En home staging lo primero es limpiar el aire sin dejar estela artificial. El cofre Maison Berger Essential admite líquido neutro puro o fragancia ligera para destruir moléculas de tabaco, humedad superficial o comida en 20 minutos. Al retirarlo antes de la visita, la estancia transmite sensación de casa ventilada.",
+      "queryES": "maison berger cofre essential lampara catalitica",
+      "queryUS": "maison berger essential catalytic lamp gift set"
+    },
+    {
+      "name": "Rituals The Ritual of Sakura",
+      "badge": "Aroma Sutil de Gama Media-Alta",
+      "bestFor": "Recibidores y baños de pisos vacíos o recién reformados",
+      "technology": "Mikado decorativo con varillas de madera/fibra en base alcohólica suave",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "25 - 35 €/$ (250 ml)",
+      "keySpecs": [
+        "Notas limpias de leche de arroz y flor de cerezo",
+        "Frasco cerámico blanco minimalista",
+        "Sin cables ni electricidad requerida",
+        "Intensidad modulable retirando varillas"
+      ],
+      "pros": [
+        "Estética impecable para fotografías inmobiliarias y visitas",
+        "Perfil floral suave y cremoso percibido como vivienda cuidada",
+        "Funciona solo durante semanas en inmuebles deshabitados"
+      ],
+      "cons": [
+        "Con todas las varillas puestas puede ser intenso en baños pequeños",
+        "Precio superior al de un mikado básico de supermercado"
+      ],
+      "analysis": "En pisos vacíos sin electricidad, un mikado cuidado aporta imagen y aroma sutil. The Ritual of Sakura ofrece frasco cerámico blanco fotogénico y fragancia suave de flor de cerezo y leche de arroz. Colocando solo 3 o 4 varillas se consigue una estela limpia en recibidores o baños sin saturar.",
+      "queryES": "rituals the ritual of sakura mikado 250ml",
+      "queryUS": "rituals the ritual of sakura fragrance sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "psicologia-olfato-y-desconfianza-perfumes-pesados",
+      "heading": "Por qué un perfume pesado despierta sospechas en una visita inmobiliaria",
+      "level": 2,
+      "paragraphs": [
+        "En los primeros diez segundos tras entrar, el olfato activa alertas en el comprador: un piso que huele a aire fresco invita a fijarse en la luz y la reforma.",
+        "Cuando se percibe vainilla densa, pino agresivo o varios enchufes perfumando cada cuarto, el visitante suele sospechar humedades ocultas, tuberías viejas, tabaco o mascotas."
+      ],
+      "callout": {
+        "label": "Dato Clave de Visita",
+        "text": "En home staging el objetivo nunca es que el visitante diga 'qué bien huele este ambientador', sino que piense 'qué casa tan fresca y bien mantenida' sin identificar la fuente."
+      }
+    },
+    {
+      "id": "paso-previo-neutralizar-focos-ocultos-olor",
+      "heading": "Paso previo obligatorio: neutralizar desagües, armarios y textiles",
+      "level": 2,
+      "paragraphs": [
+        "Perfumar sobre un foco activo es el error número uno en portales y visitas. Antes de elegir cualquier difusor, revisa los puntos críticos que suelen pasar desapercibidos al propietario acostumbrado al olor diario de su vivienda.",
+        "En pisos vacíos, los sifones de duchas y fregaderos se secan en dos semanas y dejan subir olor de alcantarilla; basta verter un litro de agua y un chorro de limpiador enzimático en cada desagüe 24 horas antes. Abre también puertas de armarios empotrados, limpia el cubo de basura, lava fundas de cojines y recoge camas o areneros de mascotas."
+      ],
+      "bullets": [
+        "Ventila con corrientes cruzadas al menos 20 minutos antes de cada bloque de visitas.",
+        "Retira ambientadores de coche, varitas viejas oxidadas y restos de velas quemadas."
+      ]
+    },
+    {
+      "id": "cuatro-familias-olfativas-ganadoras-home-staging",
+      "heading": "Los 4 aromas simples que generan confianza: cítricos, té blanco, lino y maderas",
+      "level": 2,
+      "paragraphs": [
+        "Diversos estudios aplicados de marketing sensorial inmobiliario coinciden en que las fragancias simples y unidimensionales facilitan la toma de decisiones mejor que las mezclas complejas de perfumería de autor. Cuando el cerebro no tiene que descifrar diez notas distintas, evalúa el espacio con menos fatiga.",
+        "Apuesta por cuatro familias probadas: cítricos limpios (limón, bergamota o pomelo blanco, asociados a higiene y luminosidad), té blanco (elegante, acuoso y neutro), lino o algodón fresco (sin excesos jabonosos sintéticos) y maderas suaves como cedro blanco en salones amplios. Evita olores gastronómicos fuertes como repostería o café hervido si no corresponden al momento real, ya que hoy muchos compradores los detectan como truco artificial."
+      ]
+    },
+    {
+      "id": "elegir-sistema-segun-piso-vacio-o-habitado",
+      "heading": "Qué sistema usar en un piso vacío frente a una vivienda habitada",
+      "level": 2,
+      "paragraphs": [
+        "En pisos habitados, enciende la lámpara catalítica 20 minutos y apágala 40 minutos antes de la cita, o usa un difusor ultrasónico breve con 3 gotas de limón o bergamota.",
+        "En viviendas vacías sin luz, un mikado discreto con 3 varillas en el recibidor y otro en el baño mantiene un fondo constante. Evita enchufes económicos que recalientan la esencia."
+      ]
+    },
+    {
+      "id": "reglas-dosificacion-tiempos-y-personas-sensibles",
+      "heading": "Tiempos de aplicación, un solo aroma por vivienda y cuidado con alergias",
+      "level": 2,
+      "paragraphs": [
+        "Mantén una sola firma olfativa concentrada en la entrada; mezclar lavanda en dormitorios y brisa marina en el salón resulta confuso en el pasillo.",
+        "Apaga cualquier difusión activa 20-30 minutos antes de la cita para no desencadenar migrañas o alergias en compradores sensibles."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona el famoso truco de hornear pan o hacer café antes de una visita?",
+      "answer": "Hace años era un recurso habitual, pero hoy muchos compradores lo reconocen como puesta en escena y el olor a café o bollería puede chocar si el piso está vacío o en reforma. Resulta mucho más efectivo y profesional lograr un ambiente neutro con notas muy ligeras de té blanco o cítrico limpio."
+    },
+    {
+      "question": "¿Con cuánta antelación debo aromatizar antes de que llegue el comprador?",
+      "answer": "Ventila durante 15-20 minutos, cierra las ventanas y aplica una difusión suave (lámpara catalítica 20 minutos o difusor ultrasónico breve) entre 30 y 45 minutos antes de la cita. Al llegar la visita, el equipo debe estar apagado para que solo quede un rastro sutil."
+    },
+    {
+      "question": "¿Qué hago si el piso lleva meses cerrado y huele a tubería seca?",
+      "answer": "Echa agua en todos los desagües (fregadero, bañera, bidé y sumideros) para rellenar los sifones, limpia con producto enzimático, ventila a fondo y haz un ciclo con lámpara catalítica neutra. Nunca pongas un mikado sobre un sifón seco porque el olor a alcantarilla seguirá presente."
+    },
+    {
+      "question": "¿Cuántos difusores debo poner en un piso de 80 metros cuadrados?",
+      "answer": "Con un único punto sutil en el recibidor o el salón es suficiente para no saturar. Si quieres reforzar el baño principal, coloca allí un mikado con solo 2 o 3 varillas utilizando exactamente la misma fragancia o ninguna."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "guia-completa-marketing-olfativo-negocios",
+    "air-wick-essential-mist"
+  ]
+}

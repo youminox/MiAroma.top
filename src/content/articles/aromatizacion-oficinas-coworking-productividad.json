@@ -1,0 +1,220 @@
+{
+  "id": 124,
+  "slug": "aromatizacion-oficinas-coworking-productividad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromatización de Oficinas y Coworkings: Productividad sin Molestias",
+  "metaDescription": "Cómo elegir notas ligeras de romero, limón y té verde con ciclos suaves para mejorar la concentración respetando a empleados sensibles.",
+  "primaryKeyword": "aromatizacion de oficinas productividad",
+  "secondaryKeywords": [
+    "aroma oficina trabajo",
+    "difusor coworking",
+    "marketing olfativo despacho"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizacion de oficinas productividad\" en español.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "Stadler Form Mia"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío programada (zonas abiertas) o ultrasónico <26 dB (despachos)",
+    "coverage": "15 - 150 m² según equipo",
+    "estimatedMonthlyCost": "8 - 25 €/$ en aceites suaves y ciclos laborales",
+    "petSafety": "Entorno laboral: dosis bajas IFRA respetando alergias o migrañas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1051,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La aromatización eficaz en oficinas y coworkings combina notas limpias de limón, romero (rico en 1,8-cineol) o té verde mediante nebulización en frío sin agua programada en ciclos suaves (15 s activo y 120-180 s de pausa solo en horario laboral). El objetivo es mantener un umbral sutil por debajo de la saturación para favorecer el foco sin provocar migrañas ni molestias respiratorias.",
+  "comparisonTable": {
+    "caption": "Notas olfativas y tecnologías recomendadas según zona de oficina o coworking",
+    "headers": [
+      "Zona",
+      "Superficie",
+      "Tecnología",
+      "Notas ideales",
+      "Ciclo / Precaución"
+    ],
+    "rows": [
+      [
+        "Open space / Coworking",
+        "50 - 150 m²",
+        "Nebulizador frío Venturi con reloj",
+        "Té verde, bergamota, bambú",
+        "15 s ON / 120-180 s OFF (09:00-18:00)"
+      ],
+      [
+        "Despacho privado",
+        "10 - 25 m²",
+        "Ultrasónico compacto (<26 dB)",
+        "Limón, romero cineol, menta suave",
+        "2-3 gotas / 100 ml en bloques de 2 h"
+      ],
+      [
+        "Sala de reuniones",
+        "20 - 40 m²",
+        "Nebulizador programable bajo",
+        "Pomelo, cedro ligero",
+        "Activar 15 min antes; apagar en uso"
+      ],
+      [
+        "Recepción",
+        "15 - 45 m²",
+        "Aire frío independiente",
+        "Té blanco, madera limpia",
+        "Umbral discreto de bienvenida"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air",
+      "badge": "Estándar Salas Abiertas",
+      "bestFor": "Zonas compartidas de coworking y recepciones de 40-120 m²",
+      "technology": "Nebulización en seco por aire frío (efecto Venturi) sin agua con app",
+      "coverageArea": "40 - 120 m²",
+      "priceRange": "90 - 150 €/$",
+      "keySpecs": [
+        "Gotículas secas <5 micras",
+        "Programación lunes a viernes",
+        "Ajuste fino ON/OFF por segundos",
+        "Sin depósito de agua"
+      ],
+      "pros": [
+        "Cero humedad cerca de ordenadores",
+        "Se apaga solo noches y festivos",
+        "Reparto homogéneo en techos altos"
+      ],
+      "cons": [
+        "Mayor inversión inicial",
+        "Requiere aceites de baja viscosidad"
+      ],
+      "analysis": "En oficinas medianas y coworkings, los difusores ultrasónicos con agua suelen fracasar porque nadie limpia los depósitos cada semana y generan humedad continua junto a monitores, regletas y documentación impresa. Scentiment Air resuelve ese mantenimiento atomizando esencia pura en seco mediante efecto Venturi: fragmenta la fragancia en partículas menores de cinco micras que permanecen suspendidas horas sin mojar muebles ni equipos. Además, su aplicación permite programar ráfagas mínimas únicamente de lunes a viernes en horario de trabajo, apagándose noches y fines de semana.",
+      "queryES": "scentiment air difusor frio wifi",
+      "queryUS": "scentiment air cold air diffuser"
+    },
+    {
+      "name": "Stadler Form Mia",
+      "badge": "Mejor Despacho Individual",
+      "bestFor": "Despachos cerrados y teletrabajo de 10-20 m²",
+      "technology": "Difusor ultrasónico silencioso (<26 dB)",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "28 - 40 €/$",
+      "keySpecs": [
+        "Depósito de 100 ml",
+        "Ruido menor a 26 dB",
+        "Diseño mate sin luces LED llamativas",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Inaudible en videollamadas",
+        "Estética sobria de escritorio",
+        "Consumo mínimo de aceite"
+      ],
+      "cons": [
+        "Exige agua filtrada y limpieza semanal",
+        "Alcance limitado a salas pequeñas"
+      ],
+      "analysis": "Para un despacho individual o cabina de videoconferencias, Stadler Form Mia destaca por su silencio operativo inferior a 26 dB y la ausencia total de luces decorativas llamativas que distraen en reuniones. Su depósito de 100 ml permite añadir apenas dos o tres gotas de limón o romero cineol en agua filtrada durante sesiones enfocadas de tres o cuatro horas. El indicador luminoso apunta hacia abajo de forma discreta y se apaga automáticamente al agotarse el agua, integrándose en escritorios sobrios.",
+      "queryES": "stadler form mia difusor aromas",
+      "queryUS": "stadler form mia aroma diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "neurociencia-olfativa-concentracion-error",
+      "heading": "Notas que favorecen la concentración frente a aromas que adormecen",
+      "level": 2,
+      "paragraphs": [
+        "El bulbo olfativo conecta de forma directa con la amígdala y el hipocampo, modulando el estado de alerta cognitiva en cuestión de segundos. Ensayos ergonómicos clásicos en oficinas japonesas (Takasago) documentaron caídas claras en errores de mecanografía al difundir concentraciones suaves de limón y romero frente a aire neutro.",
+        "El 1,8-cineol del romero y el limoneno cítrico despejan la fatiga mental vespertina, mientras el té verde y la bergamota atenúan el estrés sin provocar somnolencia. Por el contrario, notas densas de vainilla dulce, lavanda cargada o maderas pesadas reducen el ritmo de trabajo en áreas operativas."
+      ],
+      "bullets": [
+        "Mañana (09:00-13:00): limón, pomelo o té verde para activar el entorno sin estridencias.",
+        "Tarde (15:00-18:00): romero cineol suave o menta muy diluida para sostener el foco."
+      ]
+    },
+    {
+      "id": "regla-umbral-discreto-sensibilidad",
+      "heading": "La regla del umbral discreto para respetar alergias y migrañas",
+      "level": 2,
+      "paragraphs": [
+        "Si un trabajador percibe un perfume evidente tras veinte minutos sentado, la dosis es excesiva. La aromatización laboral busca sensación de aire limpio al entrar, nunca protagonismo aromático.",
+        "Elige siempre fragancias certificadas IFRA sin ftalatos y habilita zonas libres de difusión para personas con asma, rinitis o migraña."
+      ],
+      "bullets": [
+        "No mezcles ambientadores distintos en recepción, aseos y sala común.",
+        "Recoge feedback anónimo durante la primera semana de prueba."
+      ]
+    },
+    {
+      "id": "tecnologia-seco-vs-ultrasonico-oficina",
+      "heading": "Nebulización en seco frente a ultrasónicos cerca de ordenadores",
+      "level": 2,
+      "paragraphs": [
+        "Colocar difusores ultrasónicos húmedos junto a monitores, teclados y regletas eleva la humedad local y genera polvo mineral blanco si se utiliza agua dura del grifo. Por encima de 35 m², un nebulizador por aire frío como Scentiment Air situado en un punto alto ofrece partículas secas más uniformes.",
+        "Si optas por un ultrasónico en despacho individual, colócalo sobre un posavasos impermeable lejos de salidas de ventilación directa de portátiles y renueva el agua a diario para evitar biopelícula."
+      ],
+      "callout": {
+        "label": "Distancia de Seguridad",
+        "text": "Sitúa cualquier difusor al menos a 1,5 m de detectores ópticos de humo y a más de 60 cm de equipos informáticos."
+      }
+    },
+    {
+      "id": "programacion-ciclos-fatiga-olfativa",
+      "heading": "Ciclos intermitentes para evitar la fatiga olfativa y ahorrar esencia",
+      "level": 2,
+      "paragraphs": [
+        "La emisión continua satura los receptores olfativos humanos en menos de treinta minutos, provocando que el equipo deje de notarlo mientras las visitas reciben una nube cargada al entrar. Programa microimpulsos de 10-20 segundos seguidos de 120-180 segundos de pausa únicamente de lunes a viernes en horario laboral."
+      ]
+    },
+    {
+      "id": "ventilacion-antes-de-aromatizar-salas",
+      "heading": "Renovación de aire y CO₂: el aroma nunca sustituye la ventilación",
+      "level": 2,
+      "paragraphs": [
+        "El sopor tras una hora de reunión suele deberse a dióxido de carbono por encima de 1.000-1.200 ppm, no a falta de olor fresco. Garantiza primero renovación mecánica o ventilación cruzada cada dos horas y aleja la salida del difusor de las rejillas de retorno de climatización para que la fragancia recorra la sala."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para implantar un aroma en oficina",
+    "paragraphs": [
+      "Haz una prueba piloto de siete días al 20-30 % de potencia con té verde y bergamota o limón suave antes de fijar la rutina. En despachos individuales, un equipo silencioso como Stadler Form Mia con dos gotas en agua filtrada es suficiente."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor aroma para concentrarse?",
+      "answer": "Limón o bergamota combinados con un toque ligero de romero cineol aportan claridad mental y frescor limpio sin resultar dulces."
+    },
+    {
+      "question": "¿Pueden activar alarmas contra incendios?",
+      "answer": "No emiten humo, pero si apuntan justo debajo de un detector fotoeléctrico de techo la nube densa de microgotas puede dispersar el haz óptico. Mantén 1,5 m de separación."
+    },
+    {
+      "question": "¿Sirven los mikados de varillas en un coworking?",
+      "answer": "Solo para aseos o despachos menores de 15 m²; en salas amplias no alcanzan más allá de dos metros ni se apagan de noche."
+    },
+    {
+      "question": "¿Cuánto cuesta aromatizar una oficina de 80 m²?",
+      "answer": "Con un nebulizador frío en ciclos cortos de lunes a viernes, el gasto ronda los 12 a 25 €/$ mensuales en esencia."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "marketing-olfativo-clinicas-dentales-y-medicas",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 268,
+  "slug": "diferencia-neutralizar-vs-enmascarar-malos-olores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Neutralizar vs Enmascarar Malos Olores: La Química que Funciona",
+  "metaDescription": "Por qué pulverizar perfume sobre olor a humedad o mascota crea un ambiente pesado y cómo actúan enzimas, carbón activo y catálisis.",
+  "primaryKeyword": "neutralizar vs enmascarar malos olores",
+  "secondaryKeywords": [
+    "como funcionan neutralizadores olores",
+    "por que no funciona ambientador",
+    "quimica eliminacion olores"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"neutralizar vs enmascarar malos olores\" en español.",
+  "amazonBrandsModels": [
+    "Ona Gel Pro",
+    "Maison Berger Neutro Air Pur"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Encapsulación molecular, catálisis térmica y adsorción",
+    "coverage": "15 - 50 m² según medio activo",
+    "estimatedMonthlyCost": "6 - 16 €/$ según carga orgánica del espacio",
+    "petSafety": "Preferir fórmulas sin aerosoles propulsores ni fenoles"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Enmascarar un mal olor libera fragancias intensas para saturar temporalmente tus receptores nasales sin tocar la molécula causante del hedor. Neutralizar, en cambio, altera, atrapa o destruye los compuestos orgánicos volátiles (COV) —como amoníaco, sulfuro de hidrógeno o ácido butírico— mediante encapsulación molecular, oxidación catalítica a 500 °C, enzimas biológicas o adsorción en carbón activo, despejando el aire antes de perfumar.",
+  "comparisonTable": {
+    "caption": "Mecanismos reales de eliminación de olores frente al enmascaramiento",
+    "headers": [
+      "Mecanismo",
+      "Acción química o física",
+      "Eficacia real",
+      "Olor objetivo",
+      "Duración / Mantenimiento"
+    ],
+    "rows": [
+      [
+        "Enmascaramiento (spray común)",
+        "Superpone perfume denso sin alterar el COV",
+        "Temporal (15-45 min)",
+        "Ninguno; mezcla olores",
+        "Exige re-aplicación continua"
+      ],
+      [
+        "Encapsulación (ricinoleato / terpenos)",
+        "Enlaza o aloja el gas volátil dejándolo inerte",
+        "Alta en fase gaseosa",
+        "Humo, basura y mascotas",
+        "Gel continuo 30-60 días"
+      ],
+      [
+        "Catálisis térmica (lámpara catalítica)",
+        "Oxida moléculas orgánicas a ~500 °C sin llama",
+        "Muy alta en 20-30 min",
+        "Fritura, tabaco y humedad",
+        "Sesiones de 20-30 min"
+      ],
+      [
+        "Adsorción (carbón activo / zeolitas)",
+        "Atrapa gases en microporos por superficie activa",
+        "Alta en espacios cerrados",
+        "Areneros, zapatos y armarios",
+        "Sustituir o reactivar cada 60 días"
+      ],
+      [
+        "Enzimático (bacterias / proteasas)",
+        "Digiere materia orgánica incrustada en fibras",
+        "Definitiva en origen",
+        "Orina, vómito y sudor",
+        "Aplicación puntual en mancha"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ona Gel Pro",
+      "badge": "Referencia en Neutralización Molecular",
+      "bestFor": "Cuartos de basura, sótanos, zonas de mascotas y olores persistentes en aire",
+      "technology": "Evaporación lenta en gel con terpenos neutralizantes",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "18 - 28 €/$",
+      "keySpecs": [
+        "Formato gel sin electricidad",
+        "Sin aerosol ni alcoholes irritantes",
+        "Fórmula profesional para hogar",
+        "Duración 4-8 semanas"
+      ],
+      "pros": [
+        "Reacciona en el aire con compuestos sulfurados y amoniacales sin empalagar",
+        "Acabado muy neutro frente a ambientadores dulces",
+        "Cero consumo eléctrico ni derrames líquidos"
+      ],
+      "cons": [
+        "El calor directo o corrientes fuertes deshidratan antes el gel",
+        "Colocar fuera del alcance bucal de mascotas y niños"
+      ],
+      "analysis": "Ona Gel Pro proviene del control industrial de olores adaptado al hogar. Sus agentes volátiles vegetales se enlazan en fase gaseosa con aminas, mercaptanos y ácidos grasos malolientes, elevando su peso molecular hasta neutralizar su volatilidad y dejar el aire limpio.",
+      "queryES": "ona gel pro neutralizador olores",
+      "queryUS": "ona gel pro odor neutralizer"
+    },
+    {
+      "name": "Maison Berger Neutro Air Pur",
+      "badge": "Referencia en Catálisis Sin Perfume",
+      "bestFor": "Cocinas abiertas, tabaco y hogares que rechazan fragancias añadidas",
+      "technology": "Combustión catalítica sin llama (alcohol isopropílico + platino)",
+      "coverageArea": "30 - 50 m²",
+      "priceRange": "18 - 25 €/$ (1 L)",
+      "keySpecs": [
+        "Fórmula 100 % sin fragancia",
+        "Requiere lámpara catalítica Berger",
+        "Sesiones de 20-30 min",
+        "Destruye COV y malos olores"
+      ],
+      "pros": [
+        "Destruye el olor a fritura o tabaco en minutos sin cubrirlo",
+        "No añade perfume si prefieres ambiente completamente neutro",
+        "Sirve para diluir otros recambios concentrados de la marca"
+      ],
+      "cons": [
+        "Requiere disponer de la lámpara catalítica con quemador",
+        "El quemador alcanza alta temperatura: vigilar con niños y gatos"
+      ],
+      "analysis": "El recambio Neutro Air Pur demuestra la diferencia entre destruir un olor y taparlo. Sin notas aromáticas añadidas, el quemador cerámico de platino oxida por catálisis térmica a unos 500 °C las moléculas orgánicas en suspensión, limpiando cocinas y salones en 20 minutos.",
+      "queryES": "maison berger neutro air pur 1 litro",
+      "queryUS": "maison berger pure air neutral 1l"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-enmascarar-empeora-el-ambiente",
+      "heading": "Por qué pulverizar perfume sobre un mal olor empeora el ambiente",
+      "level": 2,
+      "paragraphs": [
+        "El olor a humedad, tubería o perro mojado proviene de compuestos orgánicos volátiles como ácido sulfhídrico, amoníaco o aminas. Cuando rocías un spray floral o de vainilla encima, esas moléculas siguen intactas en el aire.",
+        "Se produce una adaptación olfativa cruzada temporal: el perfume satura tus receptores unos minutos, pero en cuanto decae —o al entrar alguien desde la calle— ambos olores coexisten, generando esa mezcla pesada de 'lavanda con fritura' o 'brisa marina con arenero'."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Nunca perfumas sobre aire viciado. Primero se neutraliza la molécula volátil o se limpia la fuente orgánica y solo después, si se desea, se añade una nota ligera."
+      }
+    },
+    {
+      "id": "encapsulacion-molecular-ricinoleato-y-ciclodextrinas",
+      "heading": "Encapsulación molecular: ricinoleato de zinc y ciclodextrinas",
+      "level": 2,
+      "paragraphs": [
+        "Los neutralizadores eficaces incorporan moléculas capturadoras. Las ciclodextrinas (anillos de oligosacáridos con cavidad hidrófoba) atrapan en su interior gases apolares impidiendo que estimulen el epitelio nasal.",
+        "Por su parte, el ricinoleato de zinc forma enlaces químicos estables con compuestos nitrogenados y azufrados (amoníaco, cebolla, ajo), anulando su volatilidad tanto en sprays textiles como en geles pasivos."
+      ]
+    },
+    {
+      "id": "oxidacion-catalitica-lampa-berger-y-ozono",
+      "heading": "Oxidación catalítica sin llama vs generadores de ozono",
+      "level": 2,
+      "paragraphs": [
+        "Ante olores intensos de fritura o tabaco, la catálisis térmica de las lámparas tipo Berger rompe las moléculas orgánicas al chocar contra el anillo de platino a 450-500 °C durante sesiones de 20 minutos.",
+        "Conviene diferenciarlo de los generadores domésticos de ozono (O3): aunque oxidan con fuerza, el ozono irrita vías respiratorias de personas y mascotas en espacios ocupados, por lo que en hogar resulta más segura la catálisis breve o la filtración con carbón activo."
+      ]
+    },
+    {
+      "id": "adsorcion-fisica-carbon-activo-y-limpieza-enzimatica",
+      "heading": "Carbón activo y enzimas cuando el olor nace de un tejido",
+      "level": 2,
+      "paragraphs": [
+        "Si el mal olor vuelve horas después de ventilar, existe un reservorio sólido emitiendo gases: alfombra, colchón o zapatero. En armarios y espacios cerrados, el carbón activo de coco adsorbe gases en millones de microporos.",
+        "Cuando hay orina, sudor o restos orgánicos en tapicerías, solo los limpiadores enzimáticos con bacterias y proteasas digieren la fuente biológica por completo. Evita la lejía sobre orina, pues refuerza el olor amoniacal residual."
+      ]
+    },
+    {
+      "id": "protocolo-practico-en-tres-pasos",
+      "heading": "Protocolo en 3 pasos para dejar cualquier estancia realmente neutra",
+      "level": 2,
+      "paragraphs": [
+        "Primero, realiza ventilación cruzada 10 minutos para bajar la carga de partículas. Segundo, aplica el método específico: enzimas en tejidos, carbón activo en muebles cerrados, o gel/catálisis para el aire.",
+        "Tercero, una vez recuperado el aire neutro, introduce si quieres un difusor suave. Necesitarás la mitad de fragancia y lograrás sensación auténtica de limpieza."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir neutralizador según el foco del olor",
+    "paragraphs": [
+      "Distingue si el olor flota en el aire (cocina, basura, humo) o está incrustado en fibras (sofá, calzado). Para aire continuo sin enchufe funciona un gel neutralizante; para olores puntuales de cocina, la lámpara catalítica con líquido neutro; y para manchas orgánicas, limpieza enzimática directa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué el ambientador huele bien 10 minutos y luego vuelve el mal olor?",
+      "answer": "Porque solo enmascara temporalmente los compuestos volátiles con notas de salida intensas. Al disiparse el perfume o adaptarse tu olfato, las moléculas del mal olor siguen presentes en la estancia."
+    },
+    {
+      "question": "¿El bicarbonato de sodio en un cuenco neutraliza una habitación entera?",
+      "answer": "No. Funciona bien por contacto directo sobre alfombras o en volúmenes muy cerrados como la nevera, pero carece de flujo de aire para depurar un salón de 25 m²."
+    },
+    {
+      "question": "¿Los aceites esenciales puros neutralizan olores o solo los tapan?",
+      "answer": "En su mayoría enmascaran, aunque cítricos como el limón ayudan ligeramente tras ventilar. No eliminan un foco persistente de orina, moho o desagüe por sí solos."
+    },
+    {
+      "question": "¿Es seguro usar geles neutralizadores o lámparas catalíticas con mascotas?",
+      "answer": "Los geles sin aerosoles ni fenoles son seguros colocados en altura fuera del alcance bucal. En lámparas catalíticas vigila la alta temperatura del quemador y usa recambio neutro con la puerta abierta."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "donde-colocar-difusor-en-casa-altura-y-corrientes",
+    "air-wick-essential-mist"
+  ]
+}

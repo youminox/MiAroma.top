@@ -1,0 +1,207 @@
+{
+  "id": 104,
+  "slug": "cuidar-velas-mecha-de-madera-woodwick-guia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Cuidar Velas con Mecha de Madera (WoodWick) para que No Se Apaguen",
+  "metaDescription": "Altura exacta de recorte (3 mm), eliminación del carbón frío con los dedos antes de encender y cómo mantener el sonido de chimenea constante.",
+  "primaryKeyword": "como cuidar vela mecha de madera",
+  "secondaryKeywords": [
+    "vela mecha madera se apaga",
+    "cortar mecha woodwick",
+    "mantener chisporroteo vela"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como cuidar vela mecha de madera\" en español.",
+  "amazonBrandsModels": [
+    "WoodWick Fireside Hourglass",
+    "WoodWick Ellipse Hearthwick"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión de mecha de madera tratada (Pluswick / Hearthwick)",
+    "coverage": "20 - 40 m² según tamaño del vaso",
+    "estimatedMonthlyCost": "12 - 22 €/$ según horas de encendido",
+    "petSafety": "Mantener fuera del alcance y ventilar tras el apagado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1211,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que una vela con mecha de madera (como WoodWick) se apague, mantén la mecha recortada a una altura exacta de 3 mm y retira con los dedos el borde negro carbonizado antes de cada encendido, siempre con la cera fría. En el primer uso deja que la piscina de cera líquida alcance todos los bordes del vaso (1 a 2 horas) para impedir que el efecto túnel ahogue la llama.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de problemas habituales en velas con mecha de madera",
+    "headers": [
+      "Síntoma Observado",
+      "Causa Física Real",
+      "Solución Correcta",
+      "Qué Evitar"
+    ],
+    "rows": [
+      [
+        "Se apaga tras 20-30 segundos",
+        "Carbón seco bloquea la capilaridad de la cera",
+        "Pellizcar borde negro frío dejando 3 mm de madera sana",
+        "Volver a encender sobre ceniza sin limpiar"
+      ],
+      [
+        "Llama muy baja y piscina hundida",
+        "Efecto túnel por sesiones cortas o exceso de cera líquida",
+        "Absorber 2-3 ml de cera sobrante con papel en caliente tras apagar",
+        "Cavar alrededor de la mecha con cuchillo"
+      ],
+      [
+        "Llama gigante con humo negro",
+        "Mecha superior a 5-6 mm o corriente de aire lateral",
+        "Apagar, enfriar y recortar a 3 mm con corta-mechas",
+        "Dejarla arder junto a ventanas abiertas"
+      ],
+      [
+        "No hace ruido de chimenea",
+        "Madera húmeda de cera excesiva o exceso de hollín",
+        "Limpiar la arista superior y asegurar piscina limpia",
+        "Mojar la mecha o soplar ceniza dentro de la cera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WoodWick Fireside Hourglass",
+      "badge": "Clásico Reloj de Arena Pluswick",
+      "bestFor": "Salones de 20-35 m² buscando chisporroteo constante y notas ahumadas de hogar",
+      "technology": "Mecha vertical de madera Pluswick en mezcla de cera de soja y parafina",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "24 - 34 €/$ (formato grande 609 g)",
+      "keySpecs": [
+        "Formato reloj de arena (Hourglass) de 609 g",
+        "Mecha patentada Pluswick Innovation",
+        "Tapa de madera hermética incluida",
+        "Hasta 110-130 horas de combustión total"
+      ],
+      "pros": [
+        "Chisporroteo nítido y estable si se respeta el recorte de 3 mm",
+        "Aroma intenso en frío y excelente proyección en caliente",
+        "El vaso acampanado protege bien la llama de corrientes leves"
+      ],
+      "cons": [
+        "Requiere sesiones mínimas de 90 minutos para derretir hasta el borde",
+        "Si descuidas el carbón negro, cuesta reavivar la llama en la segunda mitad"
+      ],
+      "analysis": "La WoodWick Fireside en formato Hourglass grande (609 g) combina notas ahumadas de ámbar y roble con una acústica clara de chimenea. Su mecha vertical Pluswick vaporiza cera de soja y parafina (~50 °C). Si limpias el borde carbonizado con los dedos antes de encender y respetas sesiones mínimas de 90 minutos, arde limpia hasta el fondo sin formar túneles.",
+      "queryES": "woodwick fireside vela grande mecha madera",
+      "queryUS": "woodwick fireside large hourglass candle"
+    },
+    {
+      "name": "WoodWick Ellipse Hearthwick",
+      "badge": "Llama Horizontal Panorámica",
+      "bestFor": "Mesas de centro y espacios amplios donde prima el efecto visual de chimenea",
+      "technology": "Mecha ancha horizontal Hearthwick Flame en vaso elíptico",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "28 - 38 €/$ (453 g)",
+      "keySpecs": [
+        "Mecha horizontal alargada Hearthwick",
+        "Piscina de fusión rápida de extremo a extremo",
+        "Hasta 50 horas de duración total",
+        "Tapa de madera para conservar la fragancia"
+      ],
+      "pros": [
+        "Forma la piscina líquida completa en unos 45-60 minutos",
+        "Menor probabilidad de efecto túnel gracias al ancho de la llama",
+        "Sonido de leña crepitando más continuo y envolvente"
+      ],
+      "cons": [
+        "Consumo horario de cera más rápido que el formato Hourglass",
+        "Más sensible a corrientes de aire por su boca abierta y ancha"
+      ],
+      "analysis": "El formato Ellipse Hearthwick de WoodWick reduce el efecto túnel gracias a su mecha plana ancha, capaz de fundir toda la superficie elíptica en menos de una hora. Como contrapartida física, consume los 453 g de cera en unas 50 horas y exige alejarla de ventanas abiertas o ventiladores para que la llama no ahúme el vidrio.",
+      "queryES": "woodwick ellipse hearthwick vela mecha madera",
+      "queryUS": "woodwick ellipse hearthwick flame candle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-capilaridad-mecha-de-madera",
+      "heading": "Por qué se apaga una vela con mecha de madera: física de la capilaridad",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la mecha de algodón trenzado, una mecha de madera es una lámina rígida porosa. Su llama se alimenta de cera líquida que asciende por los microcanales capilares hasta la zona de vaporización.",
+        "Cuando la madera quemada forma carbón seco en el borde o la cera fundida supera la altura libre, el flujo capilar se corta en segundos y la vela se ahoga tras encender."
+      ]
+    },
+    {
+      "id": "regla-3-mm-limpieza-carbon-frio",
+      "heading": "La regla de los 3 mm y cómo retirar el carbón con los dedos en frío",
+      "level": 2,
+      "paragraphs": [
+        "La altura óptima para una mecha Pluswick es de **3 mm** (1/8 de pulgada). Si supera los 5 mm genera hollín negro; por debajo de 2 mm la piscina líquida la ahoga.",
+        "Con la cera completamente fría, pellizca suavemente con los dedos o un pañuelo el filo negro quebradizo para desprender la ceniza muerta y dejar la madera sana visible."
+      ],
+      "bullets": [
+        "En mechas nuevas (primer encendido), no suele hacer falta cortar nada si ya vienen a 3-4 mm de fábrica.",
+        "Si tras pellizcar el carbón la madera sana sigue superando los 4 mm, recórtala en recto con unas tijeras específicas o un corta-mechas plano."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Inclina ligeramente el vaso al acercar el mechero o una cerilla larga y prende un extremo de la mecha dejando que la llama avance horizontalmente por toda la madera; aguanta la llama 5-8 segundos para precalentar la cera sólida de la base."
+      }
+    },
+    {
+      "id": "evitar-efecto-tunel-y-ahogamiento-cera",
+      "heading": "Cómo evitar el efecto túnel y rescatar una mecha ahogada en cera",
+      "level": 2,
+      "paragraphs": [
+        "En el primer encendido la cera marca su «memoria térmica». Déjala arder entre 1 y 2 horas hasta fundir de borde a borde; si la apagas antes, excavará un túnel central.",
+        "Si la mecha quedó enterrada bajo cera líquida, derrite la capa superior, apágala y absorbe 2-3 ml de cera sobrante con una servilleta enrollada hasta descubrir 3 mm de madera."
+      ]
+    },
+    {
+      "id": "mantener-chisporroteo-sonido-chimenea",
+      "heading": "Cómo mantener el sonido constante de chimenea y evitar el humo",
+      "level": 2,
+      "paragraphs": [
+        "El chisporroteo proviene de micro-bolsas y humedad residual en la madera tratada al calentarse la cera. Si suena poco, retira el exceso de carbón o cera alrededor.",
+        "No la mantengas encendida más de 3-4 horas seguidas para evitar sobrecalentar el vidrio y apágala con su tapa para no esparcir humo."
+      ]
+    },
+    {
+      "id": "alternativa-sin-llama-lampara-calentadora",
+      "heading": "Cuándo conviene usar una lámpara calentadora sobre velas de madera",
+      "level": 2,
+      "paragraphs": [
+        "Si la mecha se rompió al ras o prefieres eliminar la llama viva junto a niños y mascotas, puedes aprovechar el vaso con una lámpara calentadora GU10 superior.",
+        "El foco funde la superficie de cera sin combustión ni hollín, aunque perderás el sonido crepitante de la madera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi vela WoodWick nueva se apaga sola a los pocos segundos?",
+      "answer": "Suele ocurrir por encenderla de forma demasiado breve sin dar tiempo a que la cera sólida comience a fundirse en la base de la madera, o por intentar prender una mecha con restos carbonizados de un uso anterior. Limpia el borde negro en frío y mantén la llama del encendedor entre 5 y 8 segundos sobre la arista de madera."
+    },
+    {
+      "question": "¿Debo cortar la mecha de madera con tijeras cada vez que la uso?",
+      "answer": "No hace falta usar tijeras en cada sesión si no ha crecido la madera sana. En la mayoría de los casos basta con pellizcar suavemente el filo negro quebradizo con los dedos o un pañuelo cuando la vela esté fría, manteniendo una altura libre total de unos 3 mm."
+    },
+    {
+      "question": "¿Qué hago si la mecha de madera está tan corta que la cera la cubre?",
+      "answer": "Puedes rescatarla derritiendo la superficie unos minutos (o con un secador de pelo a potencia suave si ni siquiera prende), apagándola y empapando una servilleta de papel con un poco de cera líquida excedente hasta descubrir de nuevo unos 3 mm de mecha limpia."
+    },
+    {
+      "question": "¿Es normal que el borde del tarro quede con un poco de cera sin fundir al principio?",
+      "answer": "En vasos acampanados como el Hourglass grande, las paredes tardan entre 90 y 120 minutos en recibir suficiente calor lateral para derretir todo el diámetro. Conforme baja el nivel en sesiones posteriores, el propio calor contenido dentro del cristal termina limpiando las paredes."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "ashleigh-burwood-twinkle-star",
+    "air-wick-essential-mist"
+  ]
+}

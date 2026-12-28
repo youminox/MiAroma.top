@@ -1,0 +1,225 @@
+{
+  "id": 88,
+  "slug": "cuando-cambiar-mecha-piedra-lampara-catalitica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cuándo Cambiar la Piedra Catalítica y Cómo Limpiarla si No Enciende",
+  "metaDescription": "Señales de quemador obstruido (olor a alcohol crudo o apagado a los 5 min), baño de rescate con líquido Neutro Air Pur y vida útil de 200 usos.",
+  "primaryKeyword": "cuando cambiar mecha lampara catalitica",
+  "secondaryKeywords": [
+    "piedra lampe berger no se mantiene encendida",
+    "limpiar quemador catalitico",
+    "duracion mecha maison berger"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuando cambiar mecha lampara catalitica\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Quemador Air Pur 3C",
+    "Maison Berger Neutro Air Pur"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Catálisis sin llama a ~450 °C con piedra cerámica platinada",
+    "coverage": "20 - 40 m² por sesión de 20-30 min",
+    "estimatedMonthlyCost": "8 - 15 €/$ en recambios + 1 quemador/año",
+    "petSafety": "Apagar llama tras 2 min y ventilar tras la sesión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1110,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cambia el quemador (piedra y mecha de algodón) de una lámpara catalítica tras unos 200 encendidos o un año de uso frecuente, o antes si la cerámica está agrietada. Si simplemente se apaga a los 5 minutos de soplar la llama o desprende olor a alcohol crudo sin perfumar, los poros están obstruidos y suelen recuperarse con un baño de 30 minutos en líquido Neutro Air Pur.",
+  "comparisonTable": {
+    "caption": "Diagnóstico del quemador catalítico: rescate con Neutro vs. cambio",
+    "headers": [
+      "Síntoma",
+      "Causa Probable",
+      "Solución",
+      "¿Cambiar?"
+    ],
+    "rows": [
+      [
+        "Se apaga a los 3-5 minutos",
+        "Poros obstruidos por resinas",
+        "Baño 30 min en Neutro + encendido 20 min",
+        "No (rescatar primero)"
+      ],
+      [
+        "Olor a alcohol crudo sin perfume",
+        "Catálisis incompleta o exceso perfume",
+        "2 sesiones solo con Neutro Air Pur",
+        "Solo si no mejora"
+      ],
+      [
+        "No prende o humea negro",
+        "Mecha húmeda de agua o aceite graso",
+        "Secado 24 h + purga en Neutro",
+        "Sí si usaste parafina"
+      ],
+      [
+        "Cerámica rota o > 200 usos",
+        "Catalizador de platino agotado",
+        "Sustituir por Air Pur 3C nuevo",
+        "Sí, obligatorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Quemador Air Pur 3C",
+      "badge": "Recambio Oficial 200 Usos",
+      "bestFor": "Lámparas Maison Berger con pérdida térmica, grietas o mecha endurecida",
+      "technology": "Piedra cerámica con catalizador de platino y mecha de algodón",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "14 - 20 €/$",
+      "keySpecs": [
+        "Vida útil estimada de 200 usos o 1 año",
+        "Alcanza ~450 °C en el anillo exterior",
+        "Versiones corta (botellas bajas) y estándar"
+      ],
+      "pros": [
+        "Devuelve la potencia purificante y difusión en 2 minutos",
+        "Estable incluso con ligeras corrientes de aire"
+      ],
+      "cons": [
+        "Requiere líquidos hidroalcohólicos catalíticos compatibles",
+        "Se arruina si se moja con agua del grifo o aceites puros"
+      ],
+      "analysis": "El quemador Air Pur 3C concentra la reacción térmica que destruye olores de humo y cocina sin llama abierta. Su anillo exterior con recubrimiento catalítico mantiene ~450 °C tras soplar la llama durante 20-30 minutos. Cuando supera los 200 ciclos o presenta fisuras, sustituirlo recupera al instante la difusión limpia. Verifica antes la altura del frasco para elegir mecha estándar o corta.",
+      "queryES": "maison berger quemador mecha air pur 3c",
+      "queryUS": "maison berger replacement wick burner air pur"
+    },
+    {
+      "name": "Maison Berger Neutro Air Pur",
+      "badge": "Baño de Limpieza",
+      "bestFor": "Desatascar quemadores obstruidos, purgar entre aromas y diluir perfumes",
+      "technology": "Alcohol isopropílico purificado y agua desmineralizada sin perfume",
+      "coverageArea": "Limpieza y dilución",
+      "priceRange": "14 - 19 €/$",
+      "keySpecs": [
+        "Botella de 500 ml o 1 L sin fragancia",
+        "Disuelve hollín y resinas de la cerámica",
+        "Permite rebajar aromas intensos al 50 %"
+      ],
+      "pros": [
+        "Rescata piedras aparentemente muertas en un solo remojo",
+        "Evita mezclas raras al cambiar de fragancia"
+      ],
+      "cons": [
+        "Olor breve a alcohol limpio al usarlo solo",
+        "No apto para difusores ultrasónicos ni velas"
+      ],
+      "analysis": "Tener líquido Neutro Air Pur evita tirar quemadores a mitad de vida útil. Al carecer de colorantes y aceites esenciales, asciende por capilaridad limpiando la mecha de algodón y disolviendo depósitos carbonizados en la piedra porosa. También permite purificar el aire sin perfume tras cocinar o suavizar fragancias intensas.",
+      "queryES": "maison berger neutro air pur 500ml",
+      "queryUS": "maison berger neutral essence lamp refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-piedra-catalitica-por-que-falla",
+      "heading": "Por qué se obstruye la piedra catalítica y se detiene la catálisis",
+      "level": 2,
+      "paragraphs": [
+        "Una lámpara catalítica usa dos minutos de llama abierta únicamente para llevar el anillo cerámico exterior a 450-500 °C. Al soplar la llama, la mecha succiona alcohol isopropílico por capilaridad y el catalizador mantiene la oxidación sin fuego.",
+        "Cuando empleas líquidos baratos con aceites grasos, dejas el frasco destapado sin apagador o alternas aromas dulces sin purgar, los microporos se taponan con hollín. Sin flujo constante de combustible, la piedra cae por debajo de 300 °C y se apaga."
+      ],
+      "bullets": [
+        "Duración normal: ~200 encendidos o 12 meses.",
+        "Error fatal: añadir aceites esenciales puros o aceite de parafina."
+      ],
+      "callout": {
+        "label": "Advertencia Crítica",
+        "text": "Nunca laves la piedra ni la mecha con agua del grifo o jabón: la cal sella los microporos y el algodón mojado deja de prender."
+      }
+    },
+    {
+      "id": "senales-inequivocas-cambio-vs-limpieza",
+      "heading": "5 señales para distinguir entre limpieza necesaria y recambio nuevo",
+      "level": 2,
+      "paragraphs": [
+        "Observa el comportamiento del quemador durante los cinco primeros minutos tras soplar la llama. Una piedra sucia prende bien pero se enfría rápido; una piedra agotada presenta desgaste físico o pérdida del platino."
+      ],
+      "bullets": [
+        "Se enfría a los 4-6 minutos: atasco recuperable con Neutro.",
+        "Huele a alcohol crudo sin perfumar: catálisis interrumpida por suciedad.",
+        "Mecha acartonada o deshilachada: conviene reemplazar el conjunto.",
+        "Cerámica agrietada o corona suelta: cambio inmediato por seguridad.",
+        "Más de 200 usos sin recuperar temperatura tras el baño: catalizador agotado."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-rescate-neutro",
+      "heading": "Paso a paso: cómo rescatar la piedra con líquido Neutro Air Pur",
+      "level": 2,
+      "paragraphs": [
+        "Este baño de inmersión recupera la mayoría de quemadores atascados. Hazlo lejos de llamas y sobre una superficie protegida usando un vaso estrecho de cristal."
+      ],
+      "bullets": [
+        "1. Retira el quemador frío del frasco y sécalo suavemente con papel.",
+        "2. Sumerge piedra y cuello de la mecha en Neutro Air Pur durante 20-30 minutos (tapa el vaso para que no evapore).",
+        "3. Coloca el quemador en una botella cargada solo con Neutro y espera 20 minutos con el apagador puesto.",
+        "4. Enciende exactamente 2 minutos, sopla la llama y deja funcionar 30 minutos para quemar restos.",
+        "5. Tapa con el apagador hermético hasta enfriar antes de volver a tu perfume."
+      ]
+    },
+    {
+      "id": "mantenimiento-preventivo-llegar-200-usos",
+      "heading": "Mantenimiento preventivo para exprimir los 200 encendidos",
+      "level": 2,
+      "paragraphs": [
+        "Coloca siempre el tapón apagador al terminar: dejar la piedra al aire evapora el alcohol y deja los residuos espesos incrustados en la fibra. Además, limita las sesiones a 20-30 minutos en salas de 25 m².",
+        "Realiza una sesión de 15 minutos con Neutro cada cuatro o cinco recargas si usas fragancias amaderadas o dulces."
+      ],
+      "callout": {
+        "label": "Almacenaje Largo",
+        "text": "Si no vas a usar la lámpara en más de un mes, devuelve el líquido sobrante a su botella y guarda el quemador seco en bolsa hermética."
+      }
+    },
+    {
+      "id": "que-hacer-si-la-llama-no-prende-o-humea",
+      "heading": "Por qué una mecha nueva no enciende o saca humo negro",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar un Air Pur 3C nuevo en un frasco vacío, espera siempre 20 minutos con el apagador puesto para que el algodón absorba el líquido hasta arriba; encender en seco quema la mecha.",
+        "Si la llama supera los 10 cm y humea negro, tápala enseguida con el capuchón metálico sin soplar fuerte y revisa que el líquido sea específico para catálisis."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para cuidar tu quemador catalítico",
+    "paragraphs": [
+      "Usa siempre recambios hidroalcohólicos catalíticos y ten a mano Neutro Air Pur para purgar entre aromas o rebajar fragancias fuertes. Al comprar repuesto tras el año de uso, comprueba la altura de tu frasco para elegir mecha estándar o corta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo limpiar la piedra con alcohol de farmacia de 96°?",
+      "answer": "No es recomendable. El alcohol sanitario lleva desnaturalizantes amargos y agua que dejan película sobre el platino, reduciendo la temperatura catalítica y generando mal olor."
+    },
+    {
+      "question": "¿Cuántos minutos debo dejar la llama antes de soplarla?",
+      "answer": "Entre 2 y 3 minutos exactos. Menos tiempo no alcanza los 400 °C mínimos; más de 4 minutos sobrecalienta la corona y consume líquido innecesariamente."
+    },
+    {
+      "question": "¿Puedo mezclar aceites esenciales puros en el líquido Neutro?",
+      "answer": "No. Las ceras y grasas de los aceites puros obstruyen irreversiblemente la piedra cerámica en pocos usos y pueden provocar llamaradas."
+    },
+    {
+      "question": "¿Por qué baja el nivel del frasco aunque la lámpara esté apagada?",
+      "answer": "El apagador hermético no está bien encajado o el collarín queda flojo, permitiendo que el alcohol isopropílico se evapore a través de la mecha."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "como-usar-lampara-calentadora-velas-candle-warmer",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "id": 197,
+  "slug": "velas-cera-de-soja-natural-sin-parafina",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Velas de Cera de Soja 100% Natural Sin Parafina: Mejores Opciones",
+  "metaDescription": "Ventajas reales de la cera de soja y coco frente a la parafina petroquímica y selección de velas limpias con mechas de algodón o madera.",
+  "primaryKeyword": "velas cera de soja natural",
+  "secondaryKeywords": [
+    "velas no toxicas hogar",
+    "velas sin parafina amazon",
+    "vela soja organica duradera"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir velas cera de soja natural en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Chesapeake Bay Candle Soja",
+    "Voluspa Cera de Coco",
+    "P.F. Candle Co. Teakwood & Tobacco",
+    "Mrs. Meyer's Vela Soja"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión lenta en cera vegetal (soja / coco)",
+    "coverage": "15 - 35 m²",
+    "estimatedMonthlyCost": "10 - 20 €/$ según horas de encendido",
+    "petSafety": "Menor hollín petroquímico en aire interior; vigilar siempre la llama abierta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1545,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las velas de cera de soja 100 % natural y las mezclas vegetales con coco arden entre un 30 % y un 50 % más lento que la parafina petroquímica, funden a menor temperatura (45-52 °C) y generan mucho menos hollín negro en paredes y textiles. Al comprar en Amazon, verifica que la etiqueta declare cera 100 % vegetal sin 'soy blend' opacos y mecha de algodón o madera sin núcleo metálico.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores velas de cera vegetal sin parafina en Amazon",
+    "headers": [
+      "Modelo / Marca",
+      "Base de cera y mecha",
+      "Duración",
+      "Cobertura",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "P.F. Candle Co. Teakwood & Tobacco",
+        "100 % soja + algodón",
+        "40 - 50 h (204 g)",
+        "15 - 25 m²",
+        "Pureza total de soja y aroma amaderado"
+      ],
+      [
+        "Voluspa Cera de Coco",
+        "Coco y albaricoque + algodón",
+        "50 - 100 h según tarro",
+        "25 - 40 m²",
+        "Salones amplios que exigen alta proyección"
+      ],
+      [
+        "Chesapeake Bay Candle Soja",
+        "Mezcla soja + algodón sin plomo",
+        "50 h aprox. (250 g)",
+        "15 - 25 m²",
+        "Calidad-precio y notas tipo spa"
+      ],
+      [
+        "Mrs. Meyer's Vela Soja",
+        "Soja y colza + algodón",
+        "35 h (139 g)",
+        "10 - 18 m²",
+        "Cocinas y baños con frescura botánica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "P.F. Candle Co. Teakwood & Tobacco",
+      "badge": "Ganador 100 % Soja Artesanal",
+      "bestFor": "Dormitorios, despachos y salones de 15-25 m² con gusto por notas cálidas",
+      "technology": "Combustión limpia en cera 100 % soja estadounidense",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "22 - 28 €/$",
+      "keySpecs": [
+        "Tarro ámbar de 204 g (7.2 oz)",
+        "Mecha de algodón 100 % sin núcleo metálico",
+        "Aceites libres de ftalatos",
+        "40 a 50 horas reales"
+      ],
+      "pros": [
+        "Fórmula transparente 100 % soja sin parafina oculta",
+        "Quemado parejo sin hollín si recortas la mecha a 5 mm",
+        "Aroma equilibrado a madera de teca, cuero y naranja"
+      ],
+      "cons": [
+        "Proyección moderada en salones muy diáfanos (>35 m²)",
+        "Precio por gramo superior a opciones básicas"
+      ],
+      "analysis": "La P.F. Candle Co. Teakwood & Tobacco es el referente cuando buscas una vela de cera de soja auténtica sin mezclas opacas de parafina. Vertida en pequeños lotes en California, emplea cera de soja de punto de fusión bajo y mecha de algodón calibrada al diámetro del tarro ámbar. Forma una piscina líquida completa en unas dos horas y media y mantiene una combustión estable durante 40 a 50 horas sin ennegrecer el vidrio. No invade estancias enormes, pero brilla en dormitorios y salones acogedores con notas cálidas de teca, pimienta negra y tabaco dulce sin ftalatos.",
+      "queryES": "pf candle co teakwood tobacco vela soja",
+      "queryUS": "pf candle co teakwood and tobacco soy candle"
+    },
+    {
+      "name": "Voluspa Cera de Coco",
+      "badge": "Mejor Proyección en Salones Grandes",
+      "bestFor": "Salones abiertos de 25-40 m² que buscan aroma intenso sin parafina",
+      "technology": "Cera vegetal patentada de coco y albaricoque sin parafina",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "24 - 40 €/$",
+      "keySpecs": [
+        "Cera de coco sin parafina ni ftalatos",
+        "Tarros desde 113 g hasta 2-3 mechas",
+        "Envases de cristal tallado reutilizables",
+        "Hasta 100 horas en formato grande"
+      ],
+      "pros": [
+        "La cera de coco retiene más fragancia y proyecta mejor que la soja sola",
+        "Superficie cremosa con mínimo hollín",
+        "Gran variedad de fragancias complejas"
+      ],
+      "cons": [
+        "Precio elevado en formatos de varias mechas",
+        "Punto de fusión bajo: alejar del sol directo en verano"
+      ],
+      "analysis": "Si probaste velas 100 % soja y sentiste poca intensidad en un salón grande, las Voluspa de cera de coco resuelven ese límite sin recurrir jamás a la parafina. Combinan aceite de coco hidrogenado con ceras vegetales como el albaricoque para sostener cargas aromáticas altas con notable proyección en caliente (hot throw). Arden de manera limpia y pareja dejando el cristal prácticamente impecable al respetar el recorte de mecha. En versiones de dos mechas o lata ancha cubren hasta 40 m² con facilidad, aunque en meses cálidos conviene guardarlas en zona fresca.",
+      "queryES": "voluspa vela cera de coco",
+      "queryUS": "voluspa coconut wax candle"
+    },
+    {
+      "name": "Chesapeake Bay Candle Soja",
+      "badge": "Mejor Calidad-Precio Ambiental",
+      "bestFor": "Uso habitual en dormitorios, lectura y baños de 15-25 m²",
+      "technology": "Mezcla de cera de soja con aceites esenciales",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "14 - 20 €/$",
+      "keySpecs": [
+        "Vaso esmerilado con tapa de madera",
+        "Alrededor de 50 horas (250 g)",
+        "Mecha de algodón sin plomo",
+        "Aromas relajantes tipo spa"
+      ],
+      "pros": [
+        "Precio competitivo para un vaso de 250 g",
+        "Perfiles suaves pensados para descanso",
+        "Tapa protectora contra polvo entre encendidos"
+      ],
+      "cons": [
+        "No todas las ediciones indican porcentaje exacto de soja",
+        "Intensidad sutil, poco invasiva"
+      ],
+      "analysis": "La colección Mind & Body de Chesapeake Bay Candle ofrece un punto medio práctico para encender velas a diario sin disparar el gasto. Su cera de mezcla de soja arde de forma pausada unas 50 horas en el tarro mediano, filtrando luz cálida por el cristal esmerilado. Sus aromas —como Stillness & Purity o Balance & Harmony— apuestan por aceites esenciales limpios y relajantes antes que perfumes dulces pesados, funcionando muy bien en baños y dormitorios. Conviene verificar siempre la variante sin parafina y mantener la primera encendida dos horas para evitar efecto túnel.",
+      "queryES": "chesapeake bay candle vela soja mind and body",
+      "queryUS": "chesapeake bay candle soy wax blend"
+    },
+    {
+      "name": "Mrs. Meyer's Vela Soja",
+      "badge": "Ideal para Cocinas y Uso Diario",
+      "bestFor": "Cocinas, despachos y baños de 10-18 m² buscando frescura botánica",
+      "technology": "Cera vegetal de soja y colza libre de ftalatos",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "11 - 16 €/$",
+      "keySpecs": [
+        "Tarro reciclable de 139 g (4.9 oz)",
+        "35 horas de quemado uniforme",
+        "Origen vegetal sin parafina",
+        "Notas herbales limpias (limón verbena, albahaca, lavanda)"
+      ],
+      "pros": [
+        "Buen coste por hora en formato compacto",
+        "Aromas frescos eficaces tras cocinar",
+        "Disponibilidad continua en Amazon ES y US"
+      ],
+      "cons": [
+        "Solo cubre habitaciones pequeñas o medianas",
+        "La tapa metálica se calienta si se cierra recién apagada"
+      ],
+      "analysis": "La Mrs. Meyer's Vela de Soja traslada el enfoque botánico de sus limpiadores a una vela vegetal accesible y libre de parafina petroquímica. Combina cera de soja y otros aceites vegetales con una mecha de algodón ajustada al vaso de 139 gramos, logrando unas 35 horas de combustión uniforme casi sin restos en los bordes. Fragancias como Lemon Verbena o Basil destacan en cocinas y aseos para despejar olores cotidianos sin caer en vainillas pesadas. Su alcance ronda los 18 m², pero resulta ideal para rotar aromas cada mes.",
+      "queryES": "mrs meyers vela cera soja",
+      "queryUS": "mrs meyers clean day soy candle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "parafina-vs-cera-soja-coco",
+      "heading": "Cera de soja y coco frente a la parafina: diferencias físicas y químicas",
+      "level": 2,
+      "paragraphs": [
+        "La parafina deriva del refinado del petróleo, funde entre 52 °C y 60 °C y se consume rápido; además, si la mecha no está bien calibrada o hay corriente de aire, produce hollín negro rico en carbono y trazas volátiles irritantes.",
+        "La cera de soja 100 % hidrogenada y la cera de coco son triglicéridos vegetales renovables que funden entre 45 °C y 52 °C. Esta temperatura inferior alarga la combustión entre un 30 % y un 50 % por gramo, reduce drásticamente el hollín en techos y paredes y libera el aroma de forma progresiva."
+      ],
+      "bullets": [
+        "Al fundir a menor temperatura, una salpicadura accidental de cera vegetal tibia quema mucho menos que la parafina.",
+        "La cera de soja derramada se limpia de telas o mesas con agua caliente y jabón lavavajillas, sin raspar."
+      ]
+    },
+    {
+      "id": "trampa-soy-blend-etiquetado",
+      "heading": "Cómo detectar mezclas engañosas de 'soy blend' antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "El etiquetado permite anunciar una vela como 'con cera de soja' o 'soy wax blend' aunque contenga apenas un 15 % o 20 % vegetal y un 80 % de parafina. En Amazon conviene leer siempre la ficha técnica completa.",
+        "Desconfía de velas muy baratas con colores flúor intensos y superficie brillante como el plástico: la soja pura luce tono crema mate o marfil natural."
+      ],
+      "callout": {
+        "label": "Dato de Fabricación",
+        "text": "Si observas pequeñas zonas blanquecinas o aspecto cristalino al enfriarse ('frosting'), es señal inequívoca de cera de soja 100 % pura sin aditivos petroquímicos."
+      }
+    },
+    {
+      "id": "mechas-algodon-trenzado-vs-madera",
+      "heading": "Mechas de algodón trenzado vs madera: seguridad y recorte",
+      "level": 2,
+      "paragraphs": [
+        "Elige mechas de algodón trenzado sin blanquear o madera natural FSC. Aunque los núcleos de plomo están prohibidos en UE y EE. UU., algunas importaciones baratas aún usan hilos metálicos de zinc que generan ceniza oscura.",
+        "Las mechas de madera aportan un crepitar suave muy agradable, pero exigen retirar el borde negro carbonizado antes de cada nuevo encendido para que no se apaguen."
+      ],
+      "bullets": [
+        "Recorta la mecha a 5 mm (1/4 de pulgada) antes de cada uso para evitar llamas altas y humo.",
+        "Si aparece una bolita carbonizada en la punta ('mushrooming'), recórtala en frío."
+      ]
+    },
+    {
+      "id": "evitar-efecto-tunel-y-aprovechar-cera",
+      "heading": "Cómo evitar el efecto túnel y no desperdiciar el 30 % de la vela",
+      "level": 2,
+      "paragraphs": [
+        "La cera de soja posee memoria térmica: si la apagas a los 30 minutos en el primer uso, seguirá excavando un pozo estrecho en sesiones posteriores dejando cera pegada al cristal.",
+        "En el primer encendido déjala arder de 2 a 3 horas seguidas (aproximadamente una hora por cada 2,5 cm de diámetro) hasta formar una piscina líquida homogénea de borde a borde."
+      ]
+    },
+    {
+      "id": "alternativas-sin-llama-hogares-mascotas",
+      "heading": "Seguridad con mascotas y uso con lámparas calentadoras sin llama",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar parafina por soja o coco mejora la calidad del aire que respiran perros, gatos y niños, aunque toda llama abierta implica riesgo de vuelco si un animal salta a la estantería.",
+        "Una opción muy práctica en hogares con mascotas es colocar estas velas de soja bajo una lámpara calentadora con bombilla halógena GU10: fundes la cera superior sin fuego, humo ni consumo de mecha."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu vela vegetal según los metros cuadrados",
+    "paragraphs": [
+      "Para dormitorios o baños de hasta 20 m² basta un vaso de 140 a 220 g con una sola mecha y cera 100 % soja. Para salones amplios de 25 a 40 m², elige mezclas vegetales de soja y coco con doble mecha o tarros superiores a 350 g para duplicar la superficie de evaporación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué mi vela de cera de soja pura queda rugosa tras apagarse?",
+      "answer": "Es normal: la soja pura cristaliza al enfriarse rápido creando un acabado grumoso o manchas blancas llamadas frosting. No perjudica el aroma ni las horas de uso y confirma ausencia de estabilizantes petroquímicos."
+    },
+    {
+      "question": "¿Las velas de cera de soja huelen menos que las de parafina?",
+      "answer": "En salones muy grandes pueden sentirse algo más suaves porque funden a menor temperatura y admiten alrededor de un 8-10 % de fragancia. Las fórmulas de soja combinada con cera de coco igualan la proyección sin emitir humo negro."
+    },
+    {
+      "question": "¿Cuánto dura realmente una vela de soja de 200 gramos?",
+      "answer": "Con mecha recortada a 5 mm y sin corrientes de aire, una vela de 200 g de soja ofrece entre 40 y 50 horas reales, frente a 25-32 horas en velas equivalentes de parafina."
+    },
+    {
+      "question": "¿Cómo apagar una vela de soja sin generar humo?",
+      "answer": "Evita soplar. Usa un apagavelas de campana o sumerge brevemente la mecha en la cera líquida con unas pinzas y enderézala al momento: cero humo y mecha lista para el siguiente encendido."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "quemadores-mechas-repuesto-lampara-catalitica",
+    "air-wick-essential-mist"
+  ]
+}

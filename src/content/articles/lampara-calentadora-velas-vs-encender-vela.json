@@ -1,0 +1,252 @@
+{
+  "id": 255,
+  "slug": "lampara-calentadora-velas-vs-encender-vela",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Lámpara Calentadora de Velas vs Encender Vela Tradicional",
+  "metaDescription": "Comparamos duración real en horas, intensidad de aroma, ausencia de hollín y seguridad doméstica para saber si merece comprar un candle warmer.",
+  "primaryKeyword": "lampara calentadora vs encender vela",
+  "secondaryKeywords": [
+    "candle warmer merece la pena",
+    "derretir vela con lampara vs fuego",
+    "cuanto dura vela con calentador"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): ayudar al comprador a evaluar y elegir lampara calentadora vs encender vela en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Candle Warmer Lamp Altura Ajustable",
+    "Yankee Candle Clean Cotton Large Jar",
+    "WoodWick Fireside Hourglass"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Fusión superior halógena GU10 (35-50W) vs Combustión por mecha",
+    "coverage": "20 - 35 m² (mayor alcance inicial en calentador regulable)",
+    "estimatedMonthlyCost": "8 - 18 €/$ al mes (ahorro de hasta 40-50 % en consumo de cera)",
+    "petSafety": "Mucho más segura sin llama abierta, hollín ni riesgo por colas curiosas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-05",
+  "publishedAt": "2027-04-05",
+  "updatedAt": "2027-04-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1594,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La lámpara calentadora de velas (candle warmer) supera a encender la mecha en seguridad, limpieza y aprovechamiento: elimina por completo el humo y el hollín negro en paredes, evita el efecto túnel y libera más fragancia en menos tiempo al fundir toda la superficie de cera de golpe. Encender la vela tradicional solo gana en ambiente nocturno de llama viva, portabilidad sin enchufe y si disfrutas del crepitar de mechas de madera como WoodWick.",
+  "comparisonTable": {
+    "caption": "Comparativa directa: Lámpara calentadora halógena (Candle Warmer) vs Encendido tradicional con fuego",
+    "headers": [
+      "Factor clave",
+      "Lámpara calentadora (GU10 50W)",
+      "Encender vela con mecha"
+    ],
+    "rows": [
+      [
+        "Mecanismo de difusión",
+        "Calor infrarrojo superior desde arriba (55-70 °C)",
+        "Combustión directa de mecha y cera (llama >800 °C)"
+      ],
+      [
+        "Intensidad y rapidez de aroma",
+        "Muy alta en 15-20 min (fusión uniforme del diámetro)",
+        "Progresiva: tarda 45-60 min en crear piscina completa"
+      ],
+      [
+        "Duración de la vela",
+        "Hasta un 40-50 % más de horas de uso (requiere vaciar capa superior)",
+        "Consumo estándar fijo (110-150 h en tarro grande)"
+      ],
+      [
+        "Humo, hollín y calidad de aire",
+        "Cero hollín, cero humo al apagar y cero monóxido",
+        "Genera algo de hollín y olor a mecha quemada al apagar"
+      ],
+      [
+        "Efecto túnel en el tarro",
+        "Nulo: nivela incluso velas ya tunelizadas",
+        "Frecuente si se apaga antes de 2-3 horas seguidas"
+      ],
+      [
+        "Seguridad con niños y mascotas",
+        "Alta (sin fuego vivo; bombilla caliente en altura)",
+        "Baja-media (exige vigilancia constante ante vuelcos)"
+      ],
+      [
+        "Autonomía / temporizador",
+        "Temporizador automático 2h / 4h / 8h + dimmer",
+        "Manual: obliga a recordar apagarla antes de dormir"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Ganador En Seguridad y Rendimiento",
+      "bestFor": "Salones, dormitorios y oficinas de 20-35 m² con velas en tarro de todo tamaño",
+      "technology": "Lámpara calentadora superior con bombilla halógena GU10 de 50W y dimmer",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "32 - 48 €/$",
+      "keySpecs": [
+        "Mástil telescópico ajustable (10-18 cm)",
+        "Regulador de intensidad de 4 niveles",
+        "Temporizador automático 2h / 4h / 8h",
+        "Incluye 2 bombillas halógenas GU10 50W"
+      ],
+      "pros": [
+        "Se adapta tanto a tarros bajos tipo Bath & Body Works como a tarros altos Yankee Candle",
+        "El temporizador de 2-4 horas permite irse a dormir sin riesgo de incendio",
+        "Derrite la cera de forma plana rescatando velas que tenían efecto túnel"
+      ],
+      "cons": [
+        "Necesita toma de corriente cercana y ocupa espacio fijo en la mesilla",
+        "La cera no se evapora: cada 3-5 usos debes retirar la capa superior ya sin olor"
+      ],
+      "analysis": "Una lámpara calentadora con mástil ajustable y dimmer halógeno transforma la rentabilidad de las velas. Su bombilla GU10 de 50W proyecta calor dirigido sobre los primeros 1,5-2 cm del tarro sin consumir la cera por combustión. Regulando altura e intensidad adaptas la fusión a soja o parafina, y su temporizador 2h/4h/8h aporta seguridad nocturna sin hollín ni manchas.",
+      "queryES": "lampara calentadora velas altura ajustable temporizador",
+      "queryUS": "candle warmer lamp adjustable height timer dimmer"
+    },
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar",
+      "badge": "Vela Ideal Para Calentador",
+      "bestFor": "Usuarios de lámpara calentadora que buscan máxima carga aromática en tarro alto",
+      "technology": "Tarro de vidrio de 623 g de parafina refinada con mecha de algodón",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "24 - 32 €/$",
+      "keySpecs": [
+        "Peso neto de 623 g (22 oz)",
+        "110 - 150 horas con llama (más de 200 h con lámpara)",
+        "Aroma fresco a algodón, flores blancas y limón",
+        "Boca ancha apta para foco GU10"
+      ],
+      "pros": [
+        "Su alta carga de fragancia en parafina proyecta una intensidad notable bajo lámpara",
+        "Elimina el clásico problema de túnel estrecho que a veces sufre este formato con fuego",
+        "Cero hollín negro en la boca del cristal de vidrio"
+      ],
+      "cons": [
+        "Si la enciendes con mecha requiere sesiones mínimas de 3 horas para fundir hasta el borde",
+        "Su altura de ~17 cm exige una lámpara de mástil regulable (no cabe en modelos fijos bajos)"
+      ],
+      "analysis": "El tarro clásico de 623 g de Yankee Candle (como Clean Cotton) demuestra por qué una lámpara calentadora merece la pena. Con llama, su única mecha tarda casi una hora en abrir piscina y puede hacer túnel si la apagas pronto. Bajo el foco regulable, la corona superior se funde en 20 minutos, proyecta aroma limpio de limón y algodón sin hollín y supera las 200 horas reales.",
+      "queryES": "yankee candle clean cotton tarro grande",
+      "queryUS": "yankee candle clean cotton large jar"
+    },
+    {
+      "name": "WoodWick Fireside Hourglass",
+      "badge": "Ganadora Experiencia Sensorial Con Fuego",
+      "bestFor": "Salones acogedores donde se busca el sonido real de chimenea con mecha de madera",
+      "technology": "Mezcla de soja y parafina con mecha patente Pluswick de madera",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "28 - 36 €/$",
+      "keySpecs": [
+        "Tarro reloj de arena de 609 g",
+        "Mecha de madera natural crepitante",
+        "Notas de ámbar, vetiver y almizcle ahumado",
+        "Hasta 130 horas de combustión"
+      ],
+      "pros": [
+        "El sonido real de hoguera de la mecha de madera no lo replica ninguna lámpara",
+        "Fusión rápida y homogénea al ser una mezcla blanda con soja",
+        "También funciona muy bien bajo lámpara si algún día quieres modo sin fuego"
+      ],
+      "cons": [
+        "Si solo usas lámpara calentadora, pierdes el atractivo principal del crepitar",
+        "La mecha de madera produce algo más de humo si hay corrientes de aire cercanas"
+      ],
+      "analysis": "La WoodWick Fireside (609 g) es la gran excepción donde encender la mecha conserva un atractivo único: su mecha de madera Pluswick produce un crepitar real de chimenea que ninguna bombilla imita. Su mezcla de soja y parafina funde rápido hasta en 40 m², y además permite uso híbrido: fuego cuando estás delante y lámpara para rescatar el fondo sin riesgo.",
+      "queryES": "woodwick fireside vela grande reloj arena",
+      "queryUS": "woodwick fireside large hourglass candle"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-calor-superior-vs-combustion",
+      "heading": "Física de la difusión: fusión halógena superior frente a combustión por mecha",
+      "level": 2,
+      "paragraphs": [
+        "Con mecha tradicional, la llama supera los 800 °C, quemando parte del perfume y generando algo de hollín. La lámpara calentadora usa una bombilla halógena GU10 (35W-50W; las LED no generan calor suficiente) que funde la superficie entre 55 y 70 °C sin combustión.",
+        "Al licuar todo el diámetro del tarro desde el minuto 15, libera la fragancia más rápido y con mayor fidelidad al aroma en frío."
+      ]
+    },
+    {
+      "id": "intensidad-aroma-y-duracion-real-horas",
+      "heading": "Intensidad real del aroma y cuántas horas dura la vela con cada método",
+      "level": 2,
+      "paragraphs": [
+        "En una sala de 25 m², el calentador llena el espacio en menos de 20 minutos frente a los 45-60 minutos de una mecha única.",
+        "Al no quemarse la cera, dura un 40-50 % más: cada 20-30 horas de uso, cuando la capa superior de 1,5 cm pierde olor, basta absorberla con papel o verterla en caliente para descubrir cera intacta debajo."
+      ],
+      "callout": {
+        "label": "Detalle Que Pocos Cuentan",
+        "text": "En un candle warmer la cera no desaparece por arte de magia: solo se evaporan los compuestos aromáticos volátiles. Si no retiras periódicamente los primeros 1-2 cm de cera agotada cada 4 o 5 sesiones, el tarro dejará de oler aunque siga derritiéndose."
+      }
+    },
+    {
+      "id": "hollin-seguridad-hogar-mascotas",
+      "heading": "Calidad del aire interior: hollín, benceno, niños y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las velas de soja con mecha recortada a 5 mm sueltan algo de humo al apagarlas. La lámpara elimina por completo el hollín y las manchas en paredes.",
+        "En casas con niños o mascotas, suprimir la llama abierta y sumar temporizador (2h/4h/8h) evita accidentes y olvidos nocturnos."
+      ]
+    },
+    {
+      "id": "que-velas-funcionan-mejor-en-calentador",
+      "heading": "Qué velas rinden mejor en lámpara y errores frecuentes al comprarla",
+      "level": 2,
+      "paragraphs": [
+        "Casi cualquier vela en tarro de vidrio resistente al calor funciona bien bajo una lámpara halógena, pero destacan dos puntos técnicos clave antes de comprar:",
+        "Evita modelos de altura fija muy bajos si usas tarros altos de más de 15 cm, y comprueba siempre que la bombilla incluida sea halógena GU10 y no una bombilla LED decorativa que jamás derretirá la cera."
+      ],
+      "bullets": [
+        "Altura libre mínima recomendable: entre 14 y 18 cm regulables desde la base hasta el foco.",
+        "Velas de columna sin vaso: NO las pongas directamente bajo la lámpara sin un recipiente contenedor, pues se derramarían por la mesa.",
+        "Regulador dimmer: imprescindible para velas blandas de soja pura, que funden a menor temperatura (~48-54 °C) que la parafina (~58-65 °C)."
+      ]
+    },
+    {
+      "id": "coste-mensual-electricidad-vs-velas",
+      "heading": "Balance económico: gasto eléctrico de la bombilla frente a ahorro en velas",
+      "level": 2,
+      "paragraphs": [
+        "Una lámpara calentadora con bombilla de 50W al 100 % durante 3 horas diarias consume 0,15 kWh al día, es decir, menos de 1,10 €/$ mensuales en la factura eléctrica (y alrededor de 0,65 €/$ si usas el dimmer al 60-70 %).",
+        "En contraste, una vela artesanal o de marca cuesta entre 18 y 35 €/$: al alargar su vida aromática útil un 40-50 % y rescatar velas con la mecha ahogada o tunelizada, una lámpara de 35-45 €/$ suele amortizarse en apenas tres o cuatro tarros grandes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tu consumo mensual y tipo de vela",
+    "paragraphs": [
+      "Elige una lámpara calentadora con mástil ajustable, regulador dimmer y temporizador si consumes velas de tarro habitualmente, tienes mascotas o niños en casa, trabajas en un despacho donde no puedes vigilar una llama o quieres exprimir hasta la última gota de fragancia de tus velas caras sin hollín.",
+      "Quédate con el encendido tradicional —o alterna ambos métodos— si utilizas velas de pilar sin recipiente, prefieres no depender de un enchufe en mesas de centro o buscas específicamente la experiencia sensorial del fuego vivo y el crepitar de una mecha de madera."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿De verdad dura más una vela con lámpara calentadora que encendiéndola?",
+      "answer": "Sí, suele rendir entre un 40 % y un 50 % más de horas de aroma aprovechable. Al no existir combustión, la cera no se quema como combustible y solo se libera la fragancia volátil; además aprovechas los últimos centímetros del fondo donde muchas mechas se apagan solas."
+    },
+    {
+      "question": "¿Qué hago con la cera derretida cuando deja de oler en el calentador?",
+      "answer": "Espera a que la capa superior (1 a 1,5 cm) esté líquida o tibia, apaga la lámpara y absorbe esa capa con dos hojas de papel de cocina (o viértela con cuidado en un recipiente desechable). Debajo aparecerá la cera intacta cargada de perfume lista para la siguiente sesión."
+    },
+    {
+      "question": "¿Puedo usar luego la mecha si ya he derretido la vela con lámpara varias veces?",
+      "answer": "Sí, siempre que no hayas dejado deslizar la mecha fuera de su centro metálico mientras toda la vela estaba licuada en profundidad. Por eso conviene ajustar el dimmer para fundir solo los primeros 1,5 a 2 cm superiores y mantener firme la base del tarro."
+    },
+    {
+      "question": "¿Sirve cualquier bombilla de casa o tiene que ser especial?",
+      "answer": "Debe ser una bombilla halógena (normalmente casquillo GU10 de 35W o 50W) compatible con regulador dimmer. Las bombillas LED estándar consumen poco pero apenas irradian calor hacia abajo, por lo que nunca lograrían fundir la cera de la vela."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "velas-yankee-candle-y-woodwick-guia-marca",
+    "air-wick-essential-mist"
+  ]
+}

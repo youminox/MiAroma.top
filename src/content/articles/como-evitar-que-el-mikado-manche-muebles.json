@@ -1,0 +1,216 @@
+{
+  "id": 196,
+  "slug": "como-evitar-que-el-mikado-manche-muebles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "Cómo Evitar que un Mikado Manche o Dañe Muebles de Madera",
+  "metaDescription": "Uso de bandejas de travertino, cristal o cerámica bajo el frasco, control de goteo al voltear varillas y protección de acabados lacados.",
+  "primaryKeyword": "evitar que mikado manche mueble",
+  "secondaryKeywords": [
+    "bandeja para mikado",
+    "anillo liquido mikado madera",
+    "proteger mueble ambientador"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"evitar que mikado manche mueble\" en español.",
+  "amazonBrandsModels": [
+    "Rituals The Ritual of Sakura",
+    "Boles d'Olor Mikado Cotonet"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Difusión pasiva por capilaridad (varillas de ratán o fibra)",
+    "coverage": "10 - 25 m²",
+    "estimatedMonthlyCost": "3 - 8 €/$ en recambios de 100-200 ml",
+    "petSafety": "Mantener fuera del alcance de mascotas y niños: solventes y aceites concentrados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "5 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que un ambientador mikado manche o levante el barniz de un mueble de madera, coloca debajo una bandeja impermeable de cristal, cerámica esmaltada o metal lacado con topes de silicona. Nunca apoyes el frasco directo sobre superficies lacadas, barnizadas o piedra porosa sin sellar, voltea siempre las varillas sobre el lavabo y seca el cuello de la botella antes de devolverla.",
+  "comparisonTable": {
+    "caption": "Seguridad de los materiales de bandeja bajo un mikado",
+    "headers": [
+      "Material de la bandeja",
+      "Impermeabilidad",
+      "Riesgo en madera",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Cristal templado o borosilicato",
+        "100 % impermeable",
+        "Nulo con topes silicona",
+        "Óptimo; limpieza fácil con alcohol"
+      ],
+      [
+        "Cerámica esmaltada o porcelana",
+        "100 % en zona vidriada",
+        "Muy bajo",
+        "Excelente en cómodas y baños"
+      ],
+      [
+        "Travertino o mármol sellado",
+        "Media si lleva sellador",
+        "Alto si es porosa sin sellar",
+        "Solo con tratamiento oleófugo"
+      ],
+      [
+        "Corcho o madera natural",
+        "Baja ante glicoles",
+        "Medio-alto si traspasa",
+        "Usar solo bajo plato de vidrio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rituals The Ritual of Sakura",
+      "badge": "Frasco Pesado y Estable",
+      "bestFor": "Recibidores y salones donde importa la estabilidad frente a vuelcos",
+      "technology": "Difusión pasiva con varillas de madera natural (250 ml)",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "28 - 35 €/$",
+      "keySpecs": [
+        "Vidrio grueso de base ancha",
+        "Duración aproximada de 3 meses",
+        "Compatible con recambios oficiales"
+      ],
+      "pros": [
+        "Centro de gravedad bajo que reduce riesgo de vuelco",
+        "Cuello estrecho que frena derrames al manipularlo"
+      ],
+      "cons": [
+        "Al contener 250 ml, un goteo sin bandeja daña lacas rápido",
+        "Varillas largas que no deben rozar paredes pintadas"
+      ],
+      "analysis": "El mikado Rituals The Ritual of Sakura destaca por su botella de vidrio pesado y base ancha, reduciendo vuelcos accidentales frente a frascos altos estrechos. Su fórmula emplea solventes portadores de evaporación lenta capaces de atacar acabados lacados si gotean al girar los palitos, por lo que conviene apoyarlo siempre sobre un platito de cerámica esmaltada o cristal.",
+      "queryES": "rituals the ritual of sakura mikado 250ml",
+      "queryUS": "rituals the ritual of sakura fragrance sticks"
+    },
+    {
+      "name": "Boles d'Olor Mikado Cotonet",
+      "badge": "Varillas de Fibra Limpias",
+      "bestFor": "Estanterías estrechas y cómodas con recambios frecuentes",
+      "technology": "Difusión pasiva con varillas de fibra sintética (100 ml)",
+      "coverageArea": "10 - 18 m²",
+      "priceRange": "12 - 17 €/$",
+      "keySpecs": [
+        "Envase compacto de 100 ml",
+        "Varillas de fibra de absorción uniforme",
+        "Aroma limpio a algodón recién lavado"
+      ],
+      "pros": [
+        "Las varillas de fibra apenas requieren volteo y gotean menos",
+        "Formato compacto práctico para repisas estrechas"
+      ],
+      "cons": [
+        "Menor peso propio ante golpes o mascotas curiosas",
+        "Requiere secar bien el cuello tras verter el repuesto"
+      ],
+      "analysis": "El Boles d'Olor Mikado Cotonet combina un frasco de 100 ml con varillas de fibra sintética. Frente al ratán tradicional, la fibra mantiene canales uniformes sin necesitar volteos semanales, reduciendo el momento crítico de goteo sobre el mobiliario. Aun así, úsalo sobre posavasos impermeable y rellena el frasco siempre encima del fregadero.",
+      "queryES": "boles d olor mikado cotonet 100ml",
+      "queryUS": "reed diffuser cotton clean linen fiber sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-solvente-mikado-ataca-barniz",
+      "heading": "Por qué el líquido del mikado levanta el barniz y la laca",
+      "level": 2,
+      "paragraphs": [
+        "El daño a los muebles no viene solo del aceite aromático, sino del solvente portador que permite ascender la fragancia por las varillas: éteres de glicol como el DPM (dipropilenglicol metil éter), alcohol etílico o bases oleosas sintéticas.",
+        "Estos solventes actúan como decapantes suaves sobre barnices de nitrocelulosa, goma laca, ceras naturales y lacados mates o satinados. Si una gota queda atrapada bajo el vidrio durante horas, reblandece la película del acabado hasta levantarla."
+      ],
+      "bullets": [
+        "Maderas aceitadas, enceradas o con barniz al agua sufren marcas en menos de 15 minutos.",
+        "Los lacados de poliuretano resisten más, pero acaban hinchándose si el líquido queda estancado."
+      ]
+    },
+    {
+      "id": "efecto-anillo-liquido-sin-rotura",
+      "heading": "El anillo líquido misterioso: por qué mancha aunque el frasco esté intacto",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios encuentran un cerco húmedo bajo el mikado pensando que el cristal tiene una grieta. Casi siempre se debe a fluencia capilar y escurrimiento por el cuello tras girar las varillas saturadas.",
+        "Microgotas invisibles resbalan por el exterior del cuello y bajan por la pared del frasco hasta formar un anillo exacto en la base. También sucede cuando una varilla inclinada roza la pared o una cortina y transfiere perfume por contacto."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Mantén las varillas separadas al menos 15 cm de paredes pintadas o papel tapiz: cualquier roce continuo crea una mancha grasa difícil de cubrir."
+      }
+    },
+    {
+      "id": "elegir-bandeja-travertino-cristal-ceramica",
+      "heading": "Bandejas de cristal, cerámica o travertino: cuál protege de verdad",
+      "level": 2,
+      "paragraphs": [
+        "La barrera más segura bajo el mikado es una bandeja con ligero borde elevado en vidrio templado, porcelana esmaltada o metal lacado. Estos materiales son no porosos y bloquean por completo el paso de solventes hacia la madera.",
+        "Con las bandejas de piedra natural como travertino, pizarra o mármol sin tratar ocurre un fallo habitual: al ser rocas porosas, absorben las gotas de aceite, se oscurecen por dentro y pueden transmitir la humedad oleosa hacia abajo."
+      ],
+      "bullets": [
+        "Si usas travertino o mármol, aplica sellador oleófugo para piedra o coloca encima un disco de vidrio.",
+        "Pega cuatro topes de silicona bajo platos de cerámica para evitar microarañazos al desplazarlos."
+      ]
+    },
+    {
+      "id": "protocolo-seguro-voltear-varillas",
+      "heading": "Protocolo paso a paso para voltear varillas sin gotear",
+      "level": 2,
+      "paragraphs": [
+        "Ocho de cada diez cercos en aparadores ocurren en los diez segundos en que giras las varillas encima del propio mueble. Lleva siempre el frasco completo al lavabo o fregadero antes de manipularlas.",
+        "Saca el manojo sobre papel absorbente, dale la vuelta sin sacudir, vuelve a insertarlo y seca con papel limpio tanto el cuello como la base de cristal antes de devolverlo a su bandeja."
+      ],
+      "bullets": [
+        "Con varillas de fibra sintética basta voltear cada 15 a 20 días; con ratán natural, cada 7 a 10 días."
+      ]
+    },
+    {
+      "id": "actuacion-si-ya-cayo-liquido",
+      "heading": "Qué hacer si el mikado ya goteó sobre la madera",
+      "level": 2,
+      "paragraphs": [
+        "Si ves líquido fresco, presiona de inmediato con papel absorbente sin arrastrar el paño para no extender el solvente sobre más barniz. Deja ventilar la superficie durante 24 horas.",
+        "Si quedó un halo blanco superficial sin que la laca se haya arrugado, suele ser humedad o alcohol atrapado que mejora suavemente con cera de carnauba o aceite de nuez. Si el acabado se ablandó o levantó, requiere lijado fino y barniz compatible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas diarias al colocar mikados en casa",
+    "paragraphs": [
+      "Apoya todo mikado sobre una bandeja impermeable de al menos 12 cm de diámetro, lejos de corrientes bruscas y bordes de paso. Revisa la base una vez al mes para limpiar posible condensación antes de que rebase el borde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un posavasos de corcho o madera bajo el mikado?",
+      "answer": "No como barrera única. Tanto el corcho como la madera absorben los solventes del mikado y los traspasan al mueble inferior. Úsalos únicamente debajo de un platito impermeable de vidrio o cerámica esmaltada."
+    },
+    {
+      "question": "¿Gotean menos las varillas de fibra que las de ratán?",
+      "answer": "Sí. La fibra prensada difunde de forma constante sin taparse tan rápido, por lo que apenas necesita volteos cada dos o tres semanas frente al giro semanal que pide el ratán natural."
+    },
+    {
+      "question": "¿Por qué una bandeja de travertino se mancha con el mikado?",
+      "answer": "El travertino es piedra caliza con poros abiertos. Sin un sellador oleófugo aplicado previamente, absorbe las esencias y glicoles creando manchas permanentes que pueden traspasar a la cómoda."
+    },
+    {
+      "question": "¿Cómo quitar un anillo blanco dejado por un mikado en madera barnizada?",
+      "answer": "Seca sin frotar y ventila 24 horas. Si solo hay opacidad superficial sin laca levantada, prueba puliendo suave con cera natural de madera. Si el barniz está blando o descascarillado, toca lijar fino y rebarnizar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "flores-de-sola-y-ceramica-porosa-difusion-pasiva",
+    "air-wick-essential-mist"
+  ]
+}

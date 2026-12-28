@@ -1,0 +1,240 @@
+{
+  "id": 267,
+  "slug": "pranarom-difusor-pop",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Pranarôm Pop: Análisis del Difusor Compacto de Entrada",
+  "metaDescription": "Evaluamos el Pranarôm Pop: difusor robusto y sencillo ideal para iniciarse en la aromaterapia con aceites quimiotipados en estancias pequeñas.",
+  "primaryKeyword": "pranarom difusor pop",
+  "secondaryKeywords": [
+    "pranarom pop opiniones",
+    "difusor pranarom barato",
+    "pranarom despacho"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir pranarom difusor pop en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pranarôm Pop",
+    "Pranarôm Joy",
+    "InnoGear 150ml"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico compacto con cable USB",
+    "coverage": "10 - 20 m²",
+    "estimatedMonthlyCost": "3 - 6 €/$ en aceites esenciales AEQT",
+    "petSafety": "Apto con aceites seguros en sesiones de 15-30 min y puerta abierta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "7 min de lectura",
+  "wordCount": 1314,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pranarôm Pop es un difusor ultrasónico compacto de entrada con alimentación USB, diseñado para despachos, mesillas y habitaciones de 10 a 20 m² con aceites esenciales quimiotipados (AEQT). Sobresale por su plástico polipropileno resistente a terpenos y su simplicidad de uso avalada por laboratorio farmacéutico, frente a un depósito contenido (~100 ml) y ausencia de temporizadores largos o conectividad Wi-Fi.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pranarôm Pop frente a Pranarôm Joy e InnoGear 150ml",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pranarôm Pop",
+        "Ultrasónico USB compacto (polipropileno AEQT)",
+        "10 - 20 m²",
+        "~100 ml; 3-4 h continuo / 6-8 h intermitente",
+        "Escritorios, despachos y dormitorios pequeños"
+      ],
+      [
+        "Pranarôm Joy",
+        "Ultrasónico sobremesa 220V (acabado decorativo)",
+        "20 - 30 m²",
+        "~150-200 ml; hasta 6 h continuo",
+        "Salones pequeños y mesillas decorativas"
+      ],
+      [
+        "InnoGear 150ml",
+        "Ultrasónico económico PP (adaptador AC)",
+        "15 - 25 m²",
+        "150 ml; 4 h continuo / 6-8 h intermitente",
+        "Uso básico diario con presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Pop",
+      "badge": "Ganador Fiabilidad en Escritorio",
+      "bestFor": "Despachos, mesas de estudio y dormitorios de 10-20 m² que usan AEQT puros",
+      "technology": "Ultrasónico en frío con toma USB y depósito PP",
+      "coverageArea": "10 - 20 m²",
+      "priceRange": "25 - 35 €/$",
+      "keySpecs": [
+        "Alimentación USB 5V",
+        "Modo continuo e intermitente",
+        "Luz LED discreta apagable",
+        "Corte automático sin agua"
+      ],
+      "pros": [
+        "Polipropileno testado por Pranarôm frente a aceites cítricos y resinas",
+        "Tamaño mínimo ideal junto al portátil sin invadir el escritorio",
+        "Control directo de un botón sin complicaciones"
+      ],
+      "cons": [
+        "Alcance limitado a estancias de máximo 20 m²",
+        "Exige rellenar con frecuencia en difusión continua",
+        "Necesita cargador USB de pared aparte si no se conecta al PC"
+      ],
+      "analysis": "El Pranarôm Pop es la puerta de entrada del laboratorio belga a la difusión ultrasónica diaria. Frente a clones genéricos, su fortaleza reside en la tolerancia química del depósito y la estabilidad del disco piezoeléctrico: soporta mezclas cítricas o balsámicas frecuentes sin fisuras. Conectado por USB en un despacho de 12 m², genera una bruma vertical fina que no humedece papeles cercanos y permite alternar entre difusión continua o intermitente con luz LED apagable.",
+      "queryES": "pranarom difusor pop",
+      "queryUS": "pranarom ultrasonic diffuser compact"
+    },
+    {
+      "name": "Pranarôm Joy",
+      "badge": "Mejor Estética y Mayor Alcance en la Marca",
+      "bestFor": "Dormitorios principales y salas de estar de hasta 30 m²",
+      "technology": "Ultrasónico en frío con adaptador de corriente AC",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "45 - 60 €/$",
+      "keySpecs": [
+        "Acabado decorativo de sobremesa",
+        "Mayor caudal que el Pop",
+        "Iluminación ambiental cálida",
+        "Parada automática"
+      ],
+      "pros": [
+        "Columna de bruma más densa para habitaciones de 20 a 30 m²",
+        "Materiales exteriores más cuidados para lucir en el salón",
+        "Mayor autonomía entre recargas de agua"
+      ],
+      "cons": [
+        "Precio casi doble frente al Pranarôm Pop",
+        "Menos portátil al depender de enchufe de pared"
+      ],
+      "analysis": "Dentro del catálogo doméstico de Pranarôm, el Joy da un salto en presencia decorativa y caudal respecto al Pop. Mientras el Pop rinde en escritorios por USB, el Joy luce mejor sobre cómodas o mesillas amplias donde sus acabados integran la difusión en la decoración y cubren veladas largas sin rellenar a mitad de tarde.",
+      "queryES": "pranarom difusor joy",
+      "queryUS": "pranarom joy ultrasonic diffuser"
+    },
+    {
+      "name": "InnoGear 150ml",
+      "badge": "Alternativa Económica de Enchufe",
+      "bestFor": "Presupuestos ajustados que buscan 150 ml y enchufe incluido",
+      "technology": "Ultrasónico 2.4 MHz con depósito PP",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "15 - 22 €/$",
+      "keySpecs": [
+        "Depósito de 150 ml",
+        "Adaptador AC incluido",
+        "7 colores LED regulables",
+        "Modo intermitente 30s"
+      ],
+      "pros": [
+        "Incluye fuente de alimentación AC en la caja por menor precio",
+        "Algo más de capacidad frente a modelos mini USB",
+        "Muy silencioso en el modo intermitente"
+      ],
+      "cons": [
+        "Acabado plástico más ligero y menos refinado",
+        "Control de juntas inferior al de marcas farmacéuticas"
+      ],
+      "analysis": "El InnoGear 150ml lidera entre los compactos económicos de Amazon porque incluye adaptador de corriente y algo más de cubeta por menos dinero. Comparado con el Pranarôm Pop, pierde la versatilidad USB y el respaldo químico de un laboratorio aromaterápico, pero gana autonomía bruta lejos de ordenadores.",
+      "queryES": "innogear difusor aceites esenciales 150ml",
+      "queryUS": "innogear 150ml essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-compacto-y-alimentacion-usb",
+      "heading": "Diseño del Pranarôm Pop: portabilidad USB y construcción para AEQT",
+      "level": 2,
+      "paragraphs": [
+        "Pranarôm diseñó el modelo Pop para quien trabaja frente al ordenador, estudia o viaja y busca difundir aceites esenciales quimiotipados sin cargar con bases voluminosas ni depender de enchufes libres. Ocupa en superficie lo mismo que una taza mediana.",
+        "Su punto fuerte está bajo la tapa: la cubeta y la junta del transductor emplean polipropileno denso capaz de resistir aceites ricos en limoneno (limón, mandarina, naranja dulce) o cineol (ravintsara, eucalipto radiata) sin reblandecerse ni agrietarse como ocurre en difusores genéricos económicos."
+      ],
+      "callout": {
+        "label": "Consejo de Alimentación",
+        "text": "Si conectas el Pranarôm Pop a un cargador USB antiguo menor de 1 amperio (1 A), la altura de la niebla baja. Usa un puerto USB moderno o adaptador de 5V / 1A-2A para lograr el caudal nominal completo."
+      }
+    },
+    {
+      "id": "cobertura-real-y-modos-de-difusion",
+      "heading": "Cobertura real en m², caudal de niebla y modos continuo vs intermitente",
+      "level": 2,
+      "paragraphs": [
+        "Con unos 100 ml de capacidad y toma USB de 5V, el Pranarôm Pop no compite con equipos de salón de 500 ml. Cubre de forma efectiva entre 10 y 20 m², rindiendo especialmente bien en despachos, dormitorios individuales, baños amplios o cabinas pequeñas.",
+        "Incluye modo continuo (3 a 4 horas por carga) y modo intermitente por intervalos, que estira el agua hasta 6 u 8 horas sin saturar el aire. Para jornadas de teletrabajo o estudio, el modo intermitente mantiene fresco el estímulo olfativo sin condensar humedad sobre pantallas o cuadernos."
+      ]
+    },
+    {
+      "id": "nivel-de-ruido-e-iluminacion-nocturna",
+      "heading": "Nivel de ruido en dB y comportamiento de la luz LED en dormitorio",
+      "level": 2,
+      "paragraphs": [
+        "En uso nocturno sobre mesilla, la vibración piezoeléctrica a 2.4 MHz es casi imperceptible; solo se escucha un leve murmullo del microventilador por debajo de los 25 dB. Cuando el depósito está por agotarse actúa el corte automático de seguridad.",
+        "La luz LED integrada aporta un halo ambiental suave y puede apagarse de forma independiente mientras sigue difundiendo, un detalle decisivo frente a difusores USB baratos cuya luz permanece fija toda la noche."
+      ]
+    },
+    {
+      "id": "consumo-mensual-y-mantenimiento-pranarom-pop",
+      "heading": "Consumo mensual en aceites, electricidad y limpieza del transductor",
+      "level": 2,
+      "paragraphs": [
+        "Su cubeta compacta exige dosis pequeñas: entre 3 y 5 gotas por llenado bastan para una sesión completa. Con una sesión diaria de 3 horas, un frasco de 10 ml (unas 200 gotas) dura entre 40 y 65 días, situando el gasto mensual en 3 a 6 €/$ según el aceite elegido.",
+        "Vacía el agua sobrante al terminar y seca con microfibra suave. Cada 10 o 15 usos limpia el disco cerámico con un bastoncillo humedecido en vinagre blanco diluido o alcohol isopropílico para retirar cal y residuos oleosos."
+      ],
+      "bullets": [
+        "Gasto eléctrico mínimo: ~5 W por USB equivalen a menos de 0.15 €/$ al mes.",
+        "Usa agua filtrada o destilada en zonas con más de 150 ppm de cal."
+      ]
+    },
+    {
+      "id": "cuando-elegir-pranarom-pop-y-cuando-descartarlo",
+      "heading": "Veredicto técnico: cuándo comprar el Pranarôm Pop y cuándo subir de gama",
+      "level": 2,
+      "paragraphs": [
+        "El Pranarôm Pop acierta de lleno si quieres un difusor de entrada fiable, portátil y químicamente seguro para estancias de hasta 20 m². Brilla en escritorios con mezclas de concentración (limón, menta piperita, romero cineol) o en dormitorios pequeños con lavanda verdadera.",
+        "Descartalo si pretendes perfumar un salón abierto de 35 m² o más, si quieres programar 8 horas continuas sin rellenar agua o si vives en costa húmeda donde conviene un nebulizador en frío sin agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar al comprar tu Pranarôm Pop y elegir sus primeros aceites",
+    "paragraphs": [
+      "Comprueba antes de comprar si la caja incluye adaptador de pared o solo cable USB, y mide la estancia: hasta 20 m² el Pop rinde óptimo; por encima, salta al Pranarôm Joy o a un depósito de 400-500 ml.",
+      "Elige aceites esenciales quimiotipados (AEQT) puros en vez de esencias sintéticas: gastarás menos gotas, protegerás el transductor y evitarás disolventes innecesarios."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Pranarôm Pop funciona sin cable con batería recargable?",
+      "answer": "No, no lleva batería interna. Debe permanecer conectado mediante su cable USB a un ordenador, una batería externa (power bank) o un adaptador de pared de 5V mientras difunde."
+    },
+    {
+      "question": "¿Cuántas gotas de aceite esencial hay que poner en el Pranarôm Pop?",
+      "answer": "Para su depósito de unos 100 ml bastan 3 a 5 gotas por llenado. Añadir más deja película grasa sobre el disco y puede provocar saturación olfativa en habitaciones pequeñas."
+    },
+    {
+      "question": "¿Se puede apagar la luz LED mientras sigue saliendo bruma?",
+      "answer": "Sí, permite mantener la difusión con la luz apagada de forma independiente para usarlo en el dormitorio por la noche sin molestias visuales."
+    },
+    {
+      "question": "¿Sirve el Pranarôm Pop para un salón de 30 o 35 metros cuadrados?",
+      "answer": "Se queda corto. Más allá de 20-22 m² la niebla se diluye cerca del equipo; para salones conviene un depósito de 300-500 ml o un nebulizador en frío sin agua."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "difusores-con-luz-cromoterapia-dormitorio",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "id": 43,
+  "slug": "como-arreglar-efecto-tunel-velas-aromaticas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Arreglar el Efecto Túnel en Velas Aromáticas (y Evitar que Pase)",
+  "metaDescription": "La regla de la primera quemada (memoria de la cera), el truco del papel de aluminio y cómo una lámpara calentadora nivela cualquier tarro.",
+  "primaryKeyword": "como arreglar efecto tunel vela",
+  "secondaryKeywords": [
+    "vela se quema por el centro",
+    "truco papel aluminio vela",
+    "primera quemada vela"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como arreglar efecto tunel vela\" en español.",
+  "amazonBrandsModels": [
+    "Candle Warmer Lamp Altura Ajustable",
+    "Yankee Candle Clean Cotton Large Jar"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión controlada o lámpara halógena superior (GU10)",
+    "coverage": "15 - 30 m²",
+    "estimatedMonthlyCost": "8 - 20 €/$ según horas de encendido",
+    "petSafety": "Lámpara sin llama reduce riesgo de incendio y hollín"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para arreglar el efecto túnel en una vela ya hundida, rodea el borde superior del tarro con una cúpula de papel de aluminio dejando una abertura central de 3 cm y enciéndela 60 a 90 minutos hasta fundir toda la superficie de borde a borde. Si el pozo es profundo o la mecha quedó ahogada, usa una lámpara calentadora superior (Candle Warmer) 1 o 2 horas para nivelar la cera sin llama.",
+  "comparisonTable": {
+    "caption": "Métodos para recuperar una vela con efecto túnel",
+    "headers": [
+      "Método",
+      "Profundidad",
+      "Tiempo",
+      "Ventaja",
+      "Precaución"
+    ],
+    "rows": [
+      [
+        "Cúpula papel aluminio",
+        "1 - 2,5 cm",
+        "60 - 90 min",
+        "Gratis y refleja calor al borde",
+        "Tarro muy caliente al retirar"
+      ],
+      [
+        "Lámpara calentadora (50 W)",
+        "2 - 5 cm",
+        "60 - 120 min",
+        "Nivela sin llama ni hollín",
+        "Absorber exceso si tapa la mecha"
+      ],
+      [
+        "Recorte con cuchara tibia",
+        "> 4 cm",
+        "10 min",
+        "Libera mecha ahogada al instante",
+        "Aprovecha recortes en quemador"
+      ],
+      [
+        "Primera quemada preventiva",
+        "0 cm (nueva)",
+        "2 - 4 horas",
+        "Evita la memoria de túnel",
+        "Recortar mecha a 5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Candle Warmer Lamp Altura Ajustable",
+      "badge": "Solución Sin Llama",
+      "bestFor": "Nivelar velas hundidas y duplicar su duración aromática",
+      "technology": "Fusión superior por bombilla halógena GU10 (35-50 W)",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "30 - 45 €/$",
+      "keySpecs": [
+        "Mástil regulable en altura",
+        "Dimmer de 4 intensidades",
+        "Temporizador 2 / 4 / 8 h",
+        "2 bombillas GU10 50 W"
+      ],
+      "pros": [
+        "Corrige túneles profundos en una sesión",
+        "Cero hollín negro ni humo",
+        "Ahorra hasta un 30 % de cera"
+      ],
+      "cons": [
+        "Consume 35-50 W encendida",
+        "Exige retirar capa gastada cada 5 usos"
+      ],
+      "analysis": "Una lámpara calentadora resuelve el túnel por física térmica: irradia calor infrarrojo uniforme sobre toda la boca del tarro en lugar de depender de una llama central. En 60 a 90 minutos funde las paredes duras nivelando la cera por completo, sin humo y con temporizador seguro.",
+      "queryES": "lampara calentadora de velas altura ajustable temporizador",
+      "queryUS": "candle warmer lamp adjustable height timer"
+    },
+    {
+      "name": "Yankee Candle Clean Cotton Large Jar (623 g)",
+      "badge": "Tarro Grande de Referencia",
+      "bestFor": "Aprender la regla de la primera quemada en vasos anchos",
+      "technology": "Cera parafina con mecha única de algodón",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "24 - 32 €/$",
+      "keySpecs": [
+        "Tarro ancho de 623 g",
+        "110 - 150 horas nominales",
+        "Tapa de vidrio hermética",
+        "Mecha algodón centrada"
+      ],
+      "pros": [
+        "Gran proyección aromática",
+        "Ideal con lámpara calentadora",
+        "La tapa conserva los aceites"
+      ],
+      "cons": [
+        "Hace túnel si se apaga antes de 3 h",
+        "Exige recortar mecha a 5 mm"
+      ],
+      "analysis": "Los tarros altos de gran diámetro como el Yankee Candle de 623 g sufren túnel si se encienden solo media hora. Necesitan 3 a 4 horas en su primer encendido para que la piscina líquida toque el vidrio; combinados con recorte de mecha o lámpara calentadora se aprovechan al 100 %.",
+      "queryES": "Yankee Candle Clean Cotton vela grande 623g",
+      "queryUS": "Yankee Candle Clean Cotton large jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-efecto-tunel-y-memoria-cera",
+      "heading": "Por qué aparece el efecto túnel y qué es la memoria de la cera",
+      "level": 2,
+      "paragraphs": [
+        "El efecto túnel ocurre cuando la llama funde únicamente el centro alrededor de la mecha, cavando un pozo vertical mientras deja un anillo sólido pegado al cristal que desperdicia hasta la mitad del perfume.",
+        "La cera posee memoria térmica: si en la primera quemada apagas el tarro antes de que la piscina líquida llegue a la pared, en los siguientes usos la llama seguirá ese camino blando vertical."
+      ],
+      "bullets": [
+        "Regla del diámetro: quema 1 hora por cada 2,5 cm de diámetro en el primer encendido.",
+        "Mecha corta o descentrada: no irradia calor suficiente hacia los bordes.",
+        "Corrientes de aire: desvían la llama y crean túneles asimétricos."
+      ],
+      "callout": {
+        "label": "Física de la Combustión",
+        "text": "Espera a tener una piscina líquida de 0,8 a 1,2 cm de profundidad tocando todo el cristal antes de apagar la vela."
+      }
+    },
+    {
+      "id": "metodo-1-papel-aluminio-paso-a-paso",
+      "heading": "Método 1: el truco del papel de aluminio paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Es la técnica más práctica para túneles de 1 a 2,5 cm cuando la mecha arde bien. El aluminio actúa como reflector devolviendo el calor hacia el anillo exterior frío.",
+        "Corta una tira de 30 x 10 cm, dóblala para darle rigidez y rodéala sobre la boca del tarro formando una cúpula."
+      ],
+      "bullets": [
+        "Deja una abertura central de 3-4 cm sobre la llama para permitir la entrada de oxígeno.",
+        "Vigila la vela encendida entre 60 y 90 minutos sin corrientes de aire.",
+        "Retira el aluminio con guantes o paño seco al ver la superficie nivelada."
+      ]
+    },
+    {
+      "id": "metodo-2-lampara-calentadora-y-rescate-mecha",
+      "heading": "Método 2: lámpara calentadora y rescate de mecha ahogada",
+      "level": 2,
+      "paragraphs": [
+        "Si el pozo supera los 3 cm, el aluminio no basta y la cera fundida suele ahogar la mecha. Una lámpara calentadora halógena funde todo el bloque desde arriba de forma homogénea.",
+        "Si la mecha ya quedó cubierta por líquido y se apaga sola, reduce primero el nivel de cera fundida antes de reencender."
+      ],
+      "bullets": [
+        "Usa la lámpara calentadora 90 minutos hasta alisar el pozo por completo.",
+        "Con la llama apagada y la cera líquida, absorbe 4-5 mm con una esquina de papel absorbente hasta liberar la mecha.",
+        "En frío, raspa el anillo sobrante con una cuchara templada para un quemador de esencias."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Nunca viertas cera líquida por el fregadero: solidifica dentro del sifón y atasca las tuberías."
+      }
+    },
+    {
+      "id": "prevencion-primera-quemada-y-recorte-mecha",
+      "heading": "Cómo prevenir el túnel desde el primer encendido",
+      "level": 2,
+      "paragraphs": [
+        "Antes de estrenar una vela grande, asegúrate de disponer de 2,5 a 4 horas seguidas; para ratos de 30 minutos conviene usar formatos pequeños o lámpara calentadora.",
+        "Recortar la mecha regula la temperatura: muy larga produce hollín negro, y demasiado corta impide fundir el borde."
+      ],
+      "bullets": [
+        "Recorta la mecha a 5 mm antes de cada encendido.",
+        "Apaga con campana o sumergiendo la mecha en cera y enderezándola sin soplar.",
+        "En tarros > 9 cm de ancho, elige modelos de doble o triple mecha."
+      ]
+    },
+    {
+      "id": "cera-soja-vs-parafina-tendencia-tunel",
+      "heading": "Cera de soja frente a parafina y coco al quemar",
+      "level": 2,
+      "paragraphs": [
+        "La parafina funde más rápido (46-54 °C) y alcanza pronto el cristal, aunque genera más hollín si se descuida la mecha.",
+        "La cera 100 % de soja quema más lenta y fría, exigiendo hasta 4 horas en la primera sesión y sufriendo túnel antes en estancias por debajo de 19 °C."
+      ],
+      "bullets": [
+        "Soja + coco: combustión equilibrada y menor memoria rígida.",
+        "Cera de abeja: punto de fusión alto (62-64 °C), requiere mechas gruesas.",
+        "Evita apoyar tarros sobre mármol helado o junto a ventanas frías."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir velas y accesorios",
+    "paragraphs": [
+      "En tarros mayores de 8 cm busca doble mecha y ten a mano cortamechas y apagavelas. Si sueles encender velas menos de una hora al día, una lámpara calentadora con temporizador evita el túnel y aprovecha el 100 % del perfume."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo dejo puesto el papel de aluminio en la vela?",
+      "answer": "Entre 45 y 90 minutos bastan para fundir y nivelar el anillo lateral. No superes 3 horas seguidas con el aluminio puesto para evitar que el cristal se sobrecaliente."
+    },
+    {
+      "question": "¿Sirve el secador de pelo para arreglar el efecto túnel?",
+      "answer": "Solo nivela irregularidades mínimas superficiales, pero en pozos profundos el aire caliente salpica cera líquida sobre el vidrio y la mesa. El aluminio o la lámpara calentadora son más limpios."
+    },
+    {
+      "question": "¿Por qué hace túnel aunque la deje encendida 4 horas?",
+      "answer": "Si tras 4 horas sin corrientes el borde sigue duro, la mecha instalada es demasiado fina para ese diámetro o la cera tiene un punto de fusión alto. Úsala con lámpara calentadora para aprovecharla."
+    },
+    {
+      "question": "¿Es peligroso encender una vela con un túnel muy profundo?",
+      "answer": "Sí, porque las paredes altas pueden colapsar sobre la llama o recalentar la base del vidrio. Nivela la superficie antes o pásala a una lámpara sin llama."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "maison-berger-vs-ashleigh-burwood",
+    "air-wick-essential-mist"
+  ]
+}

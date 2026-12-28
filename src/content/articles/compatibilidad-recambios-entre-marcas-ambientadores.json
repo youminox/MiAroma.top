@@ -1,0 +1,237 @@
+{
+  "id": 146,
+  "slug": "compatibilidad-recambios-entre-marcas-ambientadores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ambientadores-electricos",
+  "title": "Compatibilidad de Recambios entre Air Wick, Ambi Pur, Glade y Mercadona",
+  "metaDescription": "Qué botellas y sprays encajan de verdad entre marcas, cuáles gotean por distinta rosca y cómo identificar los compatibles seguros.",
+  "primaryKeyword": "compatibilidad recambios ambientadores electricos",
+  "secondaryKeywords": [
+    "recambios compatibles air wick",
+    "recambio bosque verde en air wick",
+    "rosca recambios electricos"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"compatibilidad recambios ambientadores electricos\" en español.",
+  "amazonBrandsModels": [
+    "Air Wick Freshmatic Max",
+    "Glade Automatic Spray"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Enchufables de resistencia PTC (19-20 ml) y sprays automáticos (250-269 ml)",
+    "coverage": "15 - 35 m² según equipo receptor",
+    "estimatedMonthlyCost": "3 - 7 €/$ con marca blanca o pack ahorro",
+    "petSafety": "Precaución media: fragancias IFRA concentradas; ventilar y evitar fuga líquida"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1176,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La compatibilidad entre recambios varía según el sistema: en aerosoles automáticos de 250 ml las latas de Air Wick Freshmatic, Glade Automatic Spray y Bosque Verde (Mercadona) suelen compartir diámetro de cuerpo, aunque cambia la altura de la válvula actuadora. En enchufables líquidos de 19-20 ml, la rosca de Air Wick es incompatible con Ambi Pur 3Volution (triple carril) y con la mayoría de Glade actuales; forzar el cuello provoca fugas sobre la resistencia caliente.",
+  "comparisonTable": {
+    "caption": "Matriz real de compatibilidad física entre difusores y recambios comerciales",
+    "headers": [
+      "Difusor Receptor",
+      "Recambio Air Wick",
+      "Recambio Glade",
+      "Recambio Ambi Pur",
+      "Bosque Verde (Mercadona)"
+    ],
+    "rows": [
+      [
+        "Air Wick Eléctrico (enchufe 20 ml)",
+        "100 % nativo (rosca + muesca)",
+        "No compatible (rosca distinta)",
+        "Incompatible (sistema 3 cámaras)",
+        "Solo versiones antiguas de cuello estrecho; riesgo de holgura"
+      ],
+      [
+        "Ambi Pur 3Volution (enchufe)",
+        "Incompatible",
+        "Incompatible",
+        "100 % nativo (carril triple)",
+        "Incompatible"
+      ],
+      [
+        "Glade Enchufable Líquido",
+        "No encaja (distinto paso)",
+        "100 % nativo",
+        "Incompatible",
+        "Incompatible sin fuga"
+      ],
+      [
+        "Air Wick Freshmatic Max (spray)",
+        "100 % nativo (250 ml)",
+        "Encaje físico posible; altura de boquilla variable",
+        "No fabrica latas automáticas equivalentes",
+        "Compatible en modelos sin lector óptico (revisar altura)"
+      ],
+      [
+        "Air Wick Essential Mist (sin agua)",
+        "Solo recambios Essential Mist 20 ml",
+        "Incompatible",
+        "Incompatible",
+        "Incompatible (mecha y densidad distintas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Air Wick Freshmatic Max",
+      "badge": "Estándar más Extendido en Spray",
+      "bestFor": "Pasillos y baños de 20-35 m² con latas económicas",
+      "technology": "Aerosol automático programable a pilas (2x AA)",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "12 - 19 €/$ (aparato + lata)",
+      "keySpecs": [
+        "Temporizador de 9, 18 y 36 min",
+        "Disparo manual instantáneo",
+        "Latas estándar de 250 ml",
+        "Hasta 60 días de autonomía"
+      ],
+      "pros": [
+        "Amplia oferta de packs ahorro en Amazon",
+        "Carcasa sin lectores ópticos en versiones clásicas",
+        "Neutralización rápida de olores en baño"
+      ],
+      "cons": [
+        "Chasquido de disparo audible en dormitorios",
+        "Latas genéricas pueden quedar 2 mm bajas"
+      ],
+      "analysis": "El Air Wick Freshmatic Max es el referente al comparar recambios de aerosol automático. Su leva superior presiona la válvula de la lata de 250 ml cada 9, 18 o 36 minutos. Los modelos clásicos sin lector óptico aceptan latas genéricas si el vástago alinea con el martillo, aunque en revisiones recientes conviene comprobar la altura exacta de la boquilla.",
+      "queryES": "air wick freshmatic max ambientador automatico recambio",
+      "queryUS": "air wick freshmatic ultra automatic spray starter kit"
+    },
+    {
+      "name": "Glade Automatic Spray",
+      "badge": "Rival Directo en Latas de 269 ml",
+      "bestFor": "Salones y pasillos de 20-35 m² con aromas florales",
+      "technology": "Dispensador aerosol automático a pilas (2x AA)",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "13 - 20 €/$ (kit completo)",
+      "keySpecs": [
+        "Intervalos de 9, 18 y 36 min",
+        "Botón frontal boost manual",
+        "Recambios de 269 ml",
+        "Carcasa estrecha decorativa"
+      ],
+      "pros": [
+        "Latas de 269 ml con buena duración diaria",
+        "Diseño discreto para estanterías",
+        "Cambio lateral sencillo"
+      ],
+      "cons": [
+        "Boquilla con ángulo distinto a Air Wick",
+        "Gasta pilas si la lata no asienta en la pestaña"
+      ],
+      "analysis": "Glade Automatic Spray utiliza un chasis estilizado pensado para latas de 269 ml, muy comunes en Amazon España y Estados Unidos. Aunque el diámetro metálico del bote coincide casi con el de Air Wick Freshmatic y Bosque Verde, la corona plástica superior presenta tolerancias distintas. Al intercambiar marcas, comprueba que el gatillo presione el centro de la válvula y no el collarín.",
+      "queryES": "glade automatic spray ambientador automatico",
+      "queryUS": "glade automatic spray starter kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-encajan-roscas-enchufables",
+      "heading": "Por qué las roscas de los enchufables líquidos no son universales",
+      "level": 2,
+      "paragraphs": [
+        "En los ambientadores de pared (19-20 ml), cada marca diseña un paso de rosca, anillo de bloqueo y altura de mecha propios para asegurar la distancia exacta respecto a la resistencia térmica.",
+        "Air Wick usa cuello roscado con pestañas de clic; Glade emplea un encaje de presión y giro corto; y Ambi Pur 3Volution utiliza un bloque rígido de tres depósitos guiados por carriles."
+      ],
+      "bullets": [
+        "Paso de rosca: 0,5 mm de diferencia impide que la junta haga tope.",
+        "Mecha porosa: debe centrarse en el anillo PTC (55-70 °C) sin rozar paredes.",
+        "Altura del vástago: si sobresale, choca con la carcasa y condensa perfume hacia el enchufe."
+      ]
+    },
+    {
+      "id": "recambio-bosque-verde-en-air-wick-realidad",
+      "heading": "Recambio Bosque Verde (Mercadona) en Air Wick: cuándo encaja y cuándo gotea",
+      "level": 2,
+      "paragraphs": [
+        "En generaciones antiguas de enchufables Air Wick, el cuello de Bosque Verde llegaba a enroscar parcialmente, pero los rediseños con muescas de seguridad cambiaron esa tolerancia.",
+        "Si un recambio no hace tope firme, la vibración de la red o el peso del vidrio aflojan el frasco y el calor dilata el plástico provocando microfugas."
+      ],
+      "callout": {
+        "label": "Señal de Alerta",
+        "text": "Si notas gotitas aceitosas acumuladas en la base del enchufe o manchas amarillas en el rodapié bajo el aparato, desenchufa de inmediato: la junta no sella o la mecha está tocando una pared fría que condensa el vapor."
+      }
+    },
+    {
+      "id": "compatibilidad-sprays-automaticos-250ml",
+      "heading": "Compatibilidad real en aerosoles automáticos (Freshmatic, Glade y marcas blancas)",
+      "level": 2,
+      "paragraphs": [
+        "Los dispensadores de spray automático son más permisivos que los enchufables porque no tienen resistencia térmica ni rosca estanca: solo una leva que presiona una válvula estándar.",
+        "Las latas de 250 ml de Air Wick Freshmatic Max, Glade (269 ml) y Bosque Verde miden cerca de 65 mm de diámetro; el punto crítico es la altura hasta la boquilla."
+      ],
+      "bullets": [
+        "Boquilla descentrada: algunas marcas blancas pulverizan contra el plástico frontal de la tapa.",
+        "Lectores ópticos: modelos recientes detectan una banda en la lata original y bloquean genéricos.",
+        "Diferencia de altura: si la lata queda 2 mm corta, el martillo no abre la válvula."
+      ]
+    },
+    {
+      "id": "essential-mist-y-difusores-sin-agua-incompatibilidad",
+      "heading": "Por qué nunca debes meter recambios de enchufe en Air Wick Essential Mist",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos miden 20 ml, un recambio líquido de enchufe no sirve en Air Wick Essential Mist. Sus discos piezoeléctricos microperforados exigen una viscosidad y tensión superficial específicas.",
+        "Los líquidos para resistencia térmica llevan disolventes más densos que obstruyen la malla ultrasónica en horas, dejando el difusor sin bruma."
+      ]
+    },
+    {
+      "id": "checklist-seguridad-y-ahorro-seguro",
+      "heading": "Cómo ahorrar en recambios sin poner en riesgo enchufes ni muebles",
+      "level": 2,
+      "paragraphs": [
+        "Ahorrar en recambios tiene sentido respetando cada tecnología: forzar botellas incompatibles acaba dañando barnices de muebles o enchufes de pared.",
+        "Antes de comprar cajas múltiples, verifica en frío que la rosca cierre firme o prueba una sola lata."
+      ],
+      "bullets": [
+        "En enchufables térmicos, usa packs ahorro originales o pásate a un difusor ultrasónico con agua.",
+        "En sprays automáticos, comprueba el ángulo del chorro con la tapa abierta.",
+        "Nunca cortes pestañas de seguridad del frasco: evitan derrames por vibración."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para acertar con tus recambios y evitar fugas",
+    "paragraphs": [
+      "Si el gasto mensual en enchufables propietarios (5-8 €/$) te resulta alto, la opción más rentable es cambiar a un difusor ultrasónico con agua compatible con aceites puros o brumas de 50 ml.",
+      "Si prefieres comodidad directa, mantén la marca nativa en enchufes térmicos y limita las pruebas compatibles a latas de aerosol."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo rellenar un bote vacío de Air Wick o Ambi Pur con aceite esencial y agua?",
+      "answer": "No es seguro. Los enchufables calientan la mecha entre 55 y 70 °C para bases anhidras; añadir agua con aceite genera hervores, obstruye la mecha y provoca fugas hacia el enchufe."
+    },
+    {
+      "question": "¿Sirven los recambios de Glade en el aparato de Air Wick Freshmatic?",
+      "answer": "En modelos Freshmatic antiguos sin sensor óptico suele entrar por diámetro, aunque cambia ligeramente el ángulo de la boquilla. En versiones nuevas con detector de corona, otra marca no dispara."
+    },
+    {
+      "question": "¿Por qué gotea un recambio compatible aunque parezca haber enroscado bien?",
+      "answer": "Ocurre cuando la rosca no sella la junta superior o la mecha roza la chimenea plástica. Al calentarse, el vapor condensa arriba y resbala por el exterior del frasco."
+    },
+    {
+      "question": "¿Qué sistema tiene los recambios más baratos a lo largo de un año?",
+      "answer": "El menor coste diario lo ofrece un difusor ultrasónico con agua (0,08-0,15 €/$ al día con aceites puros o brumas de 50 ml), seguido por multipacks de spray automático en ciclo de 36 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "glade-sense-and-spray",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

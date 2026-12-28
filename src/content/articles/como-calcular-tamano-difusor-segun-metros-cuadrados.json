@@ -1,0 +1,215 @@
+{
+  "id": 230,
+  "slug": "como-calcular-tamano-difusor-segun-metros-cuadrados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Cómo Calcular el Difusor Exacto según los Metros Cuadrados y Techo",
+  "metaDescription": "Fórmula práctica de volumen en m³, altura de techos, corrientes de aire y tabla orientativa para no quedarse corto ni sobredimensionar.",
+  "primaryKeyword": "calcular difusor segun metros cuadrados",
+  "secondaryKeywords": [
+    "difusor para 50 metros cuadrados",
+    "cobertura difusor ultrasonico",
+    "caudal nebulizador m2"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"calcular difusor segun metros cuadrados\" en español.",
+  "amazonBrandsModels": [
+    "Cecotec PureAroma 550 Connected",
+    "Scentiment Air"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Cálculo volumétrico en m³ (ultrasónicos 2.4 MHz vs aire frío Venturi)",
+    "coverage": "De 10 m² (25 m³) hasta 100+ m² (300+ m³)",
+    "estimatedMonthlyCost": "6 - 25 €/$ según volumen de aire y sistema",
+    "petSafety": "No sobredimensionar cuartos pequeños donde duerman gatos o perros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No basta con mirar los metros cuadrados del suelo: multiplica largo × ancho × altura del techo para calcular los metros cúbicos (m³) y añade margen si el espacio es diáfano o tiene climatización. Hasta 60 m³ (24 m² estándar) basta un ultrasónico de 100-300 ml; entre 60 y 110 m³ conviene un depósito de 500 ml a 25-35 ml/h; y desde 120 m³ (50+ m² o techos altos) hace falta un nebulizador de aire frío sin agua.",
+  "comparisonTable": {
+    "caption": "Tamaño y tecnología recomendados según m², volumen en m³ y altura de techo",
+    "headers": [
+      "Superficie",
+      "Techo 2,5 m",
+      "Techo 3,5 m",
+      "Tecnología ideal",
+      "Capacidad / Caudal"
+    ],
+    "rows": [
+      [
+        "10 - 20 m²",
+        "25 - 50 m³",
+        "35 - 70 m³",
+        "Ultrasónico compacto",
+        "100 - 200 ml (15-20 ml/h)"
+      ],
+      [
+        "20 - 35 m²",
+        "50 - 87,5 m³",
+        "70 - 122,5 m³",
+        "Ultrasónico grande",
+        "400 - 550 ml (25-35 ml/h)"
+      ],
+      [
+        "35 - 60 m²",
+        "87,5 - 150 m³",
+        "122,5 - 210 m³",
+        "Nebulizador aire frío",
+        "Botella directa 10-120 ml"
+      ],
+      [
+        "60 - 120 m²",
+        "150 - 300 m³",
+        "210 - 420 m³",
+        "Aire frío / HVAC",
+        "120-500 ml programable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Estándar para 25-35 m²",
+      "bestFor": "Salones domésticos estándar con techo de 2,5 m",
+      "technology": "Ultrasónico 2.4 MHz de 500 ml con app",
+      "coverageArea": "25 - 30 m² (60 - 85 m³)",
+      "priceRange": "32 - 45 €/$",
+      "keySpecs": [
+        "Depósito de 500 ml",
+        "Caudal de salida de 25 ml/h",
+        "Cobertura recomendada de 30 m²"
+      ],
+      "pros": [
+        "Larga autonomía sin rellenar agua a diario",
+        "Emisión equilibrada de 25 ml/h para estancias medias",
+        "Temporizador cómodo desde aplicación móvil"
+      ],
+      "cons": [
+        "Insuficiente en lofts de más de 40 m² o techos altos",
+        "Exige agua filtrada para evitar cal en el disco"
+      ],
+      "analysis": "Con un depósito de 500 ml y un caudal de 25 ml/h, el Cecotec PureAroma 550 Connected ejemplifica el techo real de un ultrasónico doméstico: rinde de forma uniforme hasta 30 m² (unos 75 m³). En salones más amplios o abiertos, su bruma húmeda precipita antes de alcanzar la zona opuesta.",
+      "queryES": "cecotec purearoma 550 connected difusor",
+      "queryUS": "500ml ultrasonic aroma diffuser smart app"
+    },
+    {
+      "name": "Scentiment Air",
+      "badge": "Potencia para Techos Altos y +50 m²",
+      "bestFor": "Salones diáfanos, lofts y recepciones de hasta 90 m²",
+      "technology": "Nebulización en frío de aire seco sin agua",
+      "coverageArea": "45 - 93 m² (hasta 1.000 sq ft)",
+      "priceRange": "95 - 140 €/$",
+      "keySpecs": [
+        "Botella de recambio de 120 ml",
+        "Cobertura cercana a 93 m² (1.000 pies²)",
+        "Control de ciclos por trabajo y pausa"
+      ],
+      "pros": [
+        "Microgotas secas que flotan durante horas en plantas abiertas",
+        "Sin humedad añadida ni polvo blanco calcáreo",
+        "Programación fina para ajustar la intensidad real"
+      ],
+      "cons": [
+        "Precio inicial superior al de un ultrasónico básico",
+        "Requiere aceites formulados para atomización seca"
+      ],
+      "analysis": "Por encima de los 100 m³ de volumen hace falta pasar a nebulización seca de aire frío. El Scentiment Air atomiza fragancia desde botellas de 120 ml en partículas de apenas unas micras que permanecen en suspensión aérea cubriendo hasta unos 93 m² sin mojar superficies.",
+      "queryES": "scentiment difusor aire frio sin agua",
+      "queryUS": "scentiment air 2 waterless diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-volumen-m3-vs-metros-cuadrados",
+      "heading": "La fórmula exacta: calcula en m³ y no solo en m²",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes calculan la cobertura suponiendo un techo estándar de 2,5 m y cuatro paredes cerradas. Si tu salón mide 35 m² pero tiene techos de 3,8 m, el volumen de aire sube de 87,5 m³ a 133 m³ (+52 %).",
+        "Aplica esta fórmula: Largo (m) × Ancho (m) × Altura (m) = Volumen en m³. Divide el resultado entre 2,5 para saber a cuántos metros cuadrados equivalentes reales corresponde tu estancia."
+      ],
+      "callout": {
+        "label": "Ejemplo Práctico",
+        "text": "Un salón de 40 m² con techo de 3,5 m suma 140 m³ de aire: equivale a un piso estándar de 56 m², donde un ultrasónico de 300 ml se queda corto."
+      }
+    },
+    {
+      "id": "factor-corrientes-aire-hvac-y-puertas",
+      "heading": "Corrientes de aire, escaleras abiertas y climatización",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con cocina abierta, pasillos sin puerta o escaleras hacia una planta superior, la convección térmica arrastra el aroma hacia arriba. Lo mismo sucede con aire acondicionado por conductos o microventilación continua.",
+        "Cuando el espacio está comunicado o tiene climatización forzada, multiplica tu volumen en m³ por un factor de 1,3 a 1,5 antes de elegir capacidad, o divide la difusión en dos puntos."
+      ],
+      "bullets": [
+        "Habitación cerrada: multiplicar volumen × 1,0.",
+        "Salón-comedor abierto o pasillo comunicado: × 1,3.",
+        "Doble altura o hueco de escalera abierto: × 1,5 a 1,8."
+      ]
+    },
+    {
+      "id": "capacidad-deposito-vs-caudal-ml-hora",
+      "heading": "Capacidad del depósito (ml) frente a caudal de salida (ml/h)",
+      "level": 2,
+      "paragraphs": [
+        "Comprar un ultrasónico de 500 ml o 1 litro no duplica la distancia a la que llega el olor respecto a uno de 200 ml: el tamaño del tanque solo determina cuántas horas aguanta sin rellenarse.",
+        "La cobertura real depende del caudal de emisión en mililitros por hora (ml/h) del transductor de 2.4 MHz. Para cubrir 25-35 m² busca al menos 25-35 ml/h de salida, o pasa a nebulización en seco."
+      ]
+    },
+    {
+      "id": "peligros-de-subdimensionar-y-sobredimensionar",
+      "heading": "Errores de quedarse corto o pasarse de potencia",
+      "level": 2,
+      "paragraphs": [
+        "Subdimensionar lleva a echar el doble de gotas en un depósito pequeño, creando una nube espesa alrededor del mueble que daña plásticos sin perfumar lejos. Sobredimensionar —como poner un nebulizador de 90 m² en un cuarto de 12 m²— dispara los terpenos en suspensión y puede irritar mucosas.",
+        "Extrema la cautela si convives con gatos, ya que carecen de la enzima hepática glucuronil transferasa para metabolizar muchos compuestos esenciales en espacios cerrados."
+      ]
+    },
+    {
+      "id": "estrategia-dos-difusores-vs-uno-central",
+      "heading": "Cuándo conviene poner dos difusores medianos en lugar de uno grande",
+      "level": 2,
+      "paragraphs": [
+        "En salones en forma de L o plantas alargadas, un único aparato en un extremo obliga a forzar la potencia. Colocar dos difusores ultrasónicos medios en zonas opuestas logra un aroma homogéneo con menos ruido y menor consumo de aceite."
+      ],
+      "bullets": [
+        "Espacio cuadrado abierto (45-80 m²): un nebulizador de aire frío sin agua.",
+        "Planta en L o estancias comunicadas: dos ultrasónicos medianos.",
+        "Dormitorios de 12-18 m²: un ultrasónico compacto al mínimo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué difusor necesito para un salón de 50 metros cuadrados?",
+      "answer": "Un salón de 50 m² con techo de 2,5 m tiene 125 m³ de aire. Un solo ultrasónico doméstico se queda corto; elige un nebulizador sin agua de aire frío (cobertura 60-90 m²) o combina dos ultrasónicos de 500 ml en extremos opuestos."
+    },
+    {
+      "question": "¿Cuántas gotas de aceite pongo según la capacidad del tanque?",
+      "answer": "Como referencia segura, usa 2-3 gotas por cada 100 ml en dormitorios pequeños (15 m²) y entre 8 y 12 gotas en depósitos de 400-500 ml para salones de 25-35 m²."
+    },
+    {
+      "question": "¿Dónde colocar el difusor para maximizar la cobertura?",
+      "answer": "Sitúalo sobre una superficie estable a 70-120 cm del suelo, alejado de ventanas abiertas, rejillas de aire acondicionado o radiadores que desvíen la pluma aromática."
+    },
+    {
+      "question": "¿Puedo usar un difusor potente de aire frío en un dormitorio pequeño?",
+      "answer": "Solo si permite programar ráfagas muy cortas (5-10 segundos cada varios minutos) y mínimo caudal; de lo contrario saturará el cuarto y el zumbido de la bomba molestará al dormir."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "scent-zoning-decoracion-aromatica-por-estancias",
+    "air-wick-essential-mist"
+  ]
+}

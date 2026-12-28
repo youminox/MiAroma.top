@@ -1,0 +1,231 @@
+{
+  "id": 128,
+  "slug": "difusor-sin-agua-deja-residuo-aceitoso-en-muebles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "¿Deja Residuo Aceitoso un Nebulizador Sin Agua? Causas y Solución",
+  "metaDescription": "Cuándo un nebulizador mal regulado o con boquilla sucia produce gotas gruesas que caen sobre muebles y cómo verificar una niebla seca real.",
+  "primaryKeyword": "nebulizador sin agua deja residuo aceitoso",
+  "secondaryKeywords": [
+    "nebulizador gotea aceite",
+    "manchas aceite difusor aire frio",
+    "microgotas secas nebulizador"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"nebulizador sin agua deja residuo aceitoso\" en español.",
+  "amazonBrandsModels": [
+    "Puressentiel I'conic",
+    "JCloud Waterless USB-C"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío por efecto Venturi (microgotas 1-5 micras)",
+    "coverage": "20 - 120 m² según potencia de bomba",
+    "estimatedMonthlyCost": "15 - 35 €/$ en aceites puros o fragancias HVAC",
+    "petSafety": "Alto riesgo en mascotas si hay deposición oleosa sobre suelos o pelaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "5 min de lectura",
+  "wordCount": 1150,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un nebulizador sin agua en buen estado atomiza el aceite mediante efecto Venturi en partículas secas de 1 a 5 micras que permanecen en suspensión sin mojar ni manchar. Si aparecen gotas o una película aceitosa alrededor, existe un fallo: boquilla obstruida por resinas, uso de aceites portadores grasos (almendras, coco, jojoba), deflector de vidrio mal colocado o exceso de flujo bajo una balda a menos de 50 cm.",
+  "comparisonTable": {
+    "caption": "Tamaño de partícula y riesgo real de manchas según estado del nebulizador",
+    "headers": [
+      "Condición del equipo / aceite",
+      "Tamaño medio de gota",
+      "Comportamiento en el aire",
+      "Riesgo en muebles",
+      "Acción correctora"
+    ],
+    "rows": [
+      [
+        "Venturi limpio + aceite esencial puro",
+        "1 - 5 micras (niebla seca)",
+        "Flota por movimiento browniano y se evapora",
+        "Nulo (> 60 cm despeje)",
+        "Mantenimiento mensual con alcohol"
+      ],
+      [
+        "Boquilla semiobstruida con resina",
+        "15 - 40 micras",
+        "Gota pesada que cae en un radio de 30-50 cm",
+        "Alto (cerco pegajoso)",
+        "Limpiar microinyector con alcohol 96°"
+      ],
+      [
+        "Aceite con portador vegetal o DPG",
+        "No volátil",
+        "Se condensa al enfriarse sin evaporarse",
+        "Crítico (mancha permanente)",
+        "Usar solo AEQT o base para aire frío"
+      ],
+      [
+        "Sin tapón deflector en vidrio Pyrex",
+        "50+ micras (espray grueso)",
+        "Proyección directa vertical de microgotas",
+        "Muy alto",
+        "Recolocar capuchón reductor superior"
+      ],
+      [
+        "Potencia máxima bajo estante bajo",
+        "Coalescencia > 20 micras",
+        "Choca contra madera fría y gotea",
+        "Alto en barnices",
+        "Bajar ciclo (15 s ON / 120 s OFF)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Nebulizador Pyrex con Deflector",
+      "bestFor": "Salones de hasta 60-80 m² que exigen niebla seca real sin goteo",
+      "technology": "Nebulización en frío en cámara de vidrio soplado",
+      "coverageArea": "40 - 80 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Cámara atomizadora de vidrio Pyrex desmontable",
+        "Tapón deflector anti-gotas gruesas integrado",
+        "Regulador progresivo de intensidad",
+        "Temporizador de apagado automático a 1 hora"
+      ],
+      "pros": [
+        "El vidrio permite ver al instante si hay resina atascada",
+        "Su capuchón superior devuelve al fondo las gotas grandes",
+        "Cero plásticos en contacto con aceites cítricos puros"
+      ],
+      "cons": [
+        "Vidrio frágil frente a golpes o caídas",
+        "Requiere limpieza periódica para conservar la niebla fina"
+      ],
+      "analysis": "En los nebulizadores tradicionales de vidrio como el Puressentiel I'conic, la física es transparente: la microbomba inyecta aire a presión por un tubo capilar y choca la mezcla contra la pared curva de Pyrex, dejando escapar únicamente la fracción de 1 a 3 micras por el cuello del tapón superior. Cuando se limpia con alcohol tras usar aceites densos, no deja residuo alguno sobre muebles.",
+      "queryES": "puressentiel iconic difusor nebulizador",
+      "queryUS": "puressentiel nebulizer glass diffuser"
+    },
+    {
+      "name": "JCloud Waterless USB-C",
+      "badge": "Compacto Portátil Sin Agua",
+      "bestFor": "Despachos, coches y espacios de 15-40 m² con frascos estándar de 10-15 ml",
+      "technology": "Atomizador sin agua roscado directo a botella",
+      "coverageArea": "15 - 40 m²",
+      "priceRange": "30 - 45 €/$",
+      "keySpecs": [
+        "Compatible con roscas estándar de 10 ml y 15 ml",
+        "3 niveles de ciclo intermitente programable",
+        "Batería recargable por USB-C",
+        "Cabezal desmontable para limpieza rápida"
+      ],
+      "pros": [
+        "Sin depósito intermedio: enroscas el frasco directo",
+        "Ciclos pausados que evitan saturar la mesa de trabajo",
+        "Fácil de transportar entre oficina y coche"
+      ],
+      "cons": [
+        "Si se vuelca con el frasco puesto puede derramar aceite líquido",
+        "La boquilla plástica superior requiere limpieza más frecuente con cítricos"
+      ],
+      "analysis": "Los mini nebulizadores directos a botella como el JCloud Waterless USB-C comprimen todo el sistema Venturi en un cabezal de 3 cm. Si se ajusta al nivel 1 o 2 (ráfagas cortas con pausas de 1 a 2 minutos) y se usan aceites esenciales ligeros, la bruma asciende seca y desaparece en el aire sin manchar el escritorio.",
+      "queryES": "jcloud difusor sin agua usb-c",
+      "queryUS": "jcloud waterless essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-niebla-seca-efecto-venturi",
+      "heading": "Por qué una niebla seca de 1 a 5 micras no debería mojar tus muebles",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un spray doméstico de gatillo (que expulsa gotas de 50 a 150 micras que caen por gravedad en segundos), un nebulizador sin agua emplea una bomba de aire comprimido y un inyector Venturi para fragmentar el aceite esencial puro en microgotas de 1 a 5 micras.",
+        "Con ese diámetro tan pequeño, la velocidad de sedimentación es despreciable frente a las corrientes térmicas de la habitación: los compuestos aromáticos volátiles se evaporan en fase gaseosa a los pocos centímetros de salir de la boquilla, llenando la estancia sin humedecer papel, textiles ni maderas."
+      ],
+      "callout": {
+        "label": "Prueba del Papel",
+        "text": "Coloca un folio blanco a 35 cm en horizontal frente a la salida durante 5 minutos: si aparecen puntos húmedos o translúcidos, la boquilla está produciendo gotas fuera de rango."
+      }
+    },
+    {
+      "id": "causa-1-aceites-portadores-y-esencias-viscosas",
+      "heading": "Causa #1: Usar aceites portadores vegetales o esencias hidrosolubles densas",
+      "level": 2,
+      "paragraphs": [
+        "El error más dañino para los muebles es usar aceite de masaje, aceites diluidos en almendras, jojoba o coco, o esencias para difusor ultrasónico.",
+        "Los aceites vegetales no se evaporan a temperatura ambiente: el Venturi los atomiza en microgotas grasas que caen formando un cerco pegajoso."
+      ],
+      "bullets": [
+        "Usa únicamente aceites esenciales puros (AEQT) o aceites de fragancia formulados de forma específica para nebulización en frío (waterless / HVAC).",
+        "Desconfía de botellas etiquetadas como 'aroma para quemador o humidificador' con aspecto muy espeso."
+      ]
+    },
+    {
+      "id": "causa-2-boquilla-obstruida-y-capuchon-ausente",
+      "heading": "Causa #2: Inyector sucio por resinas o ausencia del tapón deflector",
+      "level": 2,
+      "paragraphs": [
+        "Los aceites ricos en resinas (benjuí, mirra, sándalo, vetiver, pachulí o naranja dulce oxidada) dejan una película pegajosa en el estrecho inyector Venturi.",
+        "Al perder velocidad el chorro de aire, salen gotas de 20 a 40 micras. En nebulizadores de vidrio, quitar el capuchón superior también proyecta gotas gruesas sobre la mesa."
+      ],
+      "bullets": [
+        "Realiza un ciclo corto de 5 minutos con 2 ml de alcohol isopropílico o etanol de 96° cada 15-20 días para disolver resinas internas.",
+        "Revisa el estado del pequeño tubo de succión de silicona o PTFE: si está endurecido o fisurado, aspira aire falso y escupe gotas."
+      ]
+    },
+    {
+      "id": "causa-3-ciclo-continuo-y-distancia-superficies",
+      "heading": "Causa #3: Colocación bajo estantes y exceso de ciclo intermitente",
+      "level": 2,
+      "paragraphs": [
+        "Si colocas un nebulizador dentro de una estantería con menos de 40 cm libres arriba, el chorro impacta contra la balda antes de evaporarse y condensa gotas sobre lacas o barnices."
+      ],
+      "bullets": [
+        "Mantén al menos 60-80 cm de espacio vertical despejado sobre la boca de salida.",
+        "Configura ciclos intermitentes acordes a los m² (por ejemplo, 15 s encendido / 90 s apagado en habitaciones de 20 m²)."
+      ]
+    },
+    {
+      "id": "como-limpiar-mancha-aceite-sin-danar-barniz",
+      "heading": "Cómo limpiar si ya manchó la madera y protocolo preventivo",
+      "level": 2,
+      "paragraphs": [
+        "Si ves un halo aceitoso reciente en madera, absorbe con papel sin frotar (los terpenos cítricos disuelven el barniz), pasa microfibra húmeda con jabón neutro y seca al instante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para nebulizar sin riesgo sobre mobiliario",
+    "paragraphs": [
+      "Sitúa el nebulizador sobre una bandeja pequeña de cerámica o pizarra en una zona despejada con al menos 60 cm libres hacia arriba. Usa aceites esenciales puros ligeros o cargas HVAC oficiales, ajusta ciclos intermitentes suaves y purga el inyector con alcohol una vez al mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Por qué gotea aceite por la parte superior mi difusor sin agua?",
+      "answer": "Casi siempre ocurre por tener el tubo capilar parcialmente taponado con aceite oxidado o por haber retirado la pieza deflectora superior. Purga la cámara con 2 ml de alcohol de 96° durante 3 minutos y verifica que el cabezal esté bien encajado."
+    },
+    {
+      "question": "¿Puedo poner el nebulizador encima de un mueble de madera maciza?",
+      "answer": "Sí, siempre que no haya una balda justo encima y uses una pequeña posavasos de piedra, vidrio o cerámica debajo para proteger la madera de posibles gotas accidentales al cambiar o desenroscar el frasco."
+    },
+    {
+      "question": "¿Qué aceites ensucian más rápido el nebulizador y aumentan el goteo?",
+      "answer": "Los aceites muy viscosos y oscuros como pachulí, vetiver, sándalo, mirra o benjuí, así como cítricos prensados en frío con ceras naturales. Si los utilizas, mézclalos al 10-20 % con aceites fluidos como lavanda, eucalipto o bergamota."
+    },
+    {
+      "question": "¿Es normal que el aceite esencial de limón estropee la pintura del mueble si cae una gota?",
+      "answer": "Sí. El limoneno y otros terpenos puros son disolventes orgánicos capaces de reblandecer barnices acrílicos, laca y ciertos plásticos si permanecen en contacto líquido durante varios minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "aromaplan-dap-101-bluetooth",
+    "air-wick-essential-mist"
+  ]
+}

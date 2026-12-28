@@ -1,0 +1,223 @@
+{
+  "id": 286,
+  "slug": "marketing-olfativo-despachos-abogados-y-consultorias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Aromatización de Despachos de Abogados, Notarías y Consultorías",
+  "metaDescription": "Qué notas sobrias (cedro, bergamota, cuero suave, té blanco) proyectan seriedad y confianza en salas de juntas sin resultar invasivas.",
+  "primaryKeyword": "aroma para despachos profesionales",
+  "secondaryKeywords": [
+    "perfume despacho profesional",
+    "olor sala de reuniones",
+    "marketing olfativo bufete"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aroma para despachos profesionales\" en español.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "AromaPlan DAP-101"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío Venturi (sin agua) y ultrasonido cerámico 2.4 MHz",
+    "coverage": "15 - 35 m² (despacho) / 50 - 120 m² (recepción y juntas)",
+    "estimatedMonthlyCost": "8 - 22 €/$ al mes en aceites o fragancias IFRA",
+    "petSafety": "Uso en oficina sin mascotas; respetar límites IFRA y ventilación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-20",
+  "publishedAt": "2027-04-20",
+  "updatedAt": "2027-04-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para perfumar un despacho de abogados, notaría o consultoría sin saturar al cliente, emplea notas secas y estructuradas —cedro del Atlas, vetiver, té blanco, bergamota sin furocumarinas y cuero suave— dosificadas por debajo del umbral de fatiga olfativa. Instala un nebulizador en frío Venturi programable (sin agua) en recepciones y salas de juntas, o un difusor ultrasónico de cerámica discreto en despachos individuales, con ciclos intermitentes y ventilación constante.",
+  "comparisonTable": {
+    "caption": "Familias olfativas recomendadas por zona en bufetes, notarías y consultorías",
+    "headers": [
+      "Zona",
+      "Notas Clave",
+      "Tecnología",
+      "Ciclo / Dosis",
+      "Objetivo"
+    ],
+    "rows": [
+      [
+        "Recepción",
+        "Té blanco, bergamota, cedro",
+        "Nebulizador frío programable",
+        "15 s activo / 120 s pausa",
+        "Calma inicial y orden"
+      ],
+      [
+        "Sala de juntas",
+        "Cedro del Atlas, romero, limón",
+        "Nebulizador frío baja potencia",
+        "10 s activo / 180 s pausa",
+        "Claridad y enfoque"
+      ],
+      [
+        "Despacho privado",
+        "Cuero suave, vetiver, sándalo",
+        "Ultrasónico cerámica 2.4 MHz",
+        "2-3 gotas / 70 ml",
+        "Solidez y discreción"
+      ],
+      [
+        "Archivo / pasillo",
+        "Cítrico seco o pino ligero",
+        "Difusión pasiva corta",
+        "Solo horario laboral",
+        "Neutralizar papel cerrado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Estética Discreta para Despacho",
+      "bestFor": "Despachos privados de 15 a 30 m² con mobiliario sobrio",
+      "technology": "Ultrasónico 2.4 MHz con porcelana mate",
+      "coverageArea": "15 - 35 m²",
+      "priceRange": "95 - 125 €/$",
+      "keySpecs": [
+        "Depósito 70 ml (3,5-7 h)",
+        "Cubierta cerámica mate",
+        "Modo intermitente 7 h",
+        "LED tenue opcional"
+      ],
+      "pros": [
+        "Estética sobria sin plásticos brillantes ni luces RGB",
+        "Modo intermitente ideal para sesiones de mañana y tarde",
+        "Encaja en despachos directivos de madera o mármol"
+      ],
+      "cons": [
+        "Depósito de 70 ml requiere rellenado diario",
+        "Alejar al menos 80 cm de expedientes en papel"
+      ],
+      "analysis": "El Vitruvi Stone Diffuser evita la apariencia de electrodoméstico en un despacho jurídico gracias a su cubierta de porcelana mate y su depósito de 70 ml. Trabaja a 2.4 MHz con ciclo intermitente de hasta 7 horas, ideal para estancias de 15 a 30 m² lejos de pilas documentales.",
+      "queryES": "Vitruvi Stone Diffuser difusor ceramica",
+      "queryUS": "Vitruvi Stone Diffuser ceramic"
+    },
+    {
+      "name": "AromaPlan DAP-101",
+      "badge": "Profesional para Recepción y Juntas",
+      "bestFor": "Recepciones y salas de reuniones de 45 a 120 m² sin vapor",
+      "technology": "Nebulización en frío Venturi sin agua",
+      "coverageArea": "45 - 130 m²",
+      "priceRange": "110 - 165 €/$",
+      "keySpecs": [
+        "Micropartículas secas sin agua",
+        "App Bluetooth con horario semanal",
+        "Consumo 7,5 - 10 W",
+        "Apto para frascos fluidos o HVAC"
+      ],
+      "pros": [
+        "Cero condensación junto a mesas de juntas o equipos",
+        "Programación automática Lunes-Viernes",
+        "Cobertura estable sin recambios diarios de agua"
+      ],
+      "cons": [
+        "Ligero zumbido durante las pulsaciones de aire",
+        "Exige aceites fluidos para evitar obstrucción"
+      ],
+      "analysis": "En recepciones y salas de juntas amplias, el AromaPlan DAP-101 prescinde del agua mediante efecto Venturi, proyectando micropartículas secas que no humedecen contratos ni pantallas. Su calendario Bluetooth automatiza ráfagas breves de lunes a viernes en horario de oficina.",
+      "queryES": "AromaPlan DAP-101 difusor sin agua profesional",
+      "queryUS": "AromaPlan DAP-101 waterless cold air diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-olfativa-confianza-juridica",
+      "heading": "Arquitectura olfativa: qué notas comunican rigor y calma",
+      "level": 2,
+      "paragraphs": [
+        "Quien acude a una notaría, asesoría o bufete suele llegar con presión ante una firma o litigio. Las notas golosas (vainilla, caramelo) o florales intensas restan seriedad percibida y saturan rápido.",
+        "La pirámide idónea combina maderas secas (cedro del Atlas, ciprés, sándalo), hojas limpias (té blanco), vetiver o un acorde suave de cuero limpio, rematado con bergamota FCF (libre de furocumarinas) para aportar sensación inmediata de orden."
+      ],
+      "bullets": [
+        "Salida (15-20 %): bergamota FCF o limón prensado en frío.",
+        "Corazón (40 %): té blanco, salvia esclarea o lavanda fina.",
+        "Fondo (40 %): cedro del Atlas, vetiver o cuero seco."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Si un cliente comenta el perfume nada más cruzar la puerta, la dosis es excesiva. En un despacho, el aroma debe percibirse como aire limpio."
+      }
+    },
+    {
+      "id": "nebulizacion-seca-vs-ultrasonido-documentos",
+      "heading": "Nebulización seca Venturi frente a ultrasonidos junto a documentos",
+      "level": 2,
+      "paragraphs": [
+        "En una oficina abundan el papel notarial, impresoras y portátiles. Un ultrasónico emite gotas de 3 a 5 micras que precipitan en un radio de 50 cm y pueden ondular documentos si se ubica mal.",
+        "En zonas comunes conviene la nebulización seca sin agua (1-2 micras en suspensión); reserva los ultrasónicos pequeños para despachos privados, siempre a más de 80 cm de equipos y archivos y rellenos con agua destilada."
+      ]
+    },
+    {
+      "id": "programacion-horaria-y-ventilacion-cruzada",
+      "heading": "Programación horaria y control de fatiga olfativa",
+      "level": 2,
+      "paragraphs": [
+        "Tras veinte minutos continuos, el personal deja de percibir el aroma por adaptación neuronal. Subir la potencia solo provoca incomodidad o dolor de cabeza en clientes recién llegados.",
+        "Programa pulsos cortos de 10-15 segundos cada 2-3 minutos en recepción y pausa el equipo al mediodía o cuando haya poca renovación de aire."
+      ],
+      "bullets": [
+        "Arranca 20 minutos antes de abrir al público.",
+        "Reduce caudal durante reuniones largas con puerta cerrada."
+      ]
+    },
+    {
+      "id": "cumplimiento-ifra-alergenos-y-politica-sin-humo",
+      "heading": "Criterios IFRA, sensibilidad respiratoria y cero combustión",
+      "level": 2,
+      "paragraphs": [
+        "Usa únicamente aceites esenciales quimiotipados (AEQT) o fragancias conformes a normas IFRA con ficha SDS. Descarta velas e incienso combustible: incumplen normativas contra incendios, emiten partículas PM2.5 y agravan cuadros de asma.",
+        "Evita fenoles irritantes (clavo, canela corteza) en espacios compartidos y mantén al menos una sala de reuniones libre de fragancia para visitantes sensibles."
+      ]
+    },
+    {
+      "id": "mantenimiento-operativo-y-coste-mensual",
+      "heading": "Mantenimiento rápido y gasto mensual realista",
+      "level": 2,
+      "paragraphs": [
+        "Purgar la boquilla del nebulizador cada 30 días durante diez minutos con alcohol isopropílico al 99 % disuelve resinas de cedro o sándalo sin ensuciar escritorios.",
+        "Una recepción de 60 m² en ciclos conservadores consume 25-40 ml al mes (12-22 €/$), frente a 5-10 ml mensuales en un despacho individual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para implantar el aroma del bufete",
+    "paragraphs": [
+      "Realiza una prueba de diez días en recepción antes de extender el sistema a todo el despacho, recoge impresiones al cierre de la primera semana y conserva en recepción las fichas de seguridad IFRA de las esencias elegidas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor olor para una sala de juntas donde se negocian acuerdos?",
+      "answer": "Las mezclas de cedro blanco, té blanco y un toque ligero de bergamota o limón favorecen la concentración y la sensación de higiene sin distraer ni resultar pesadas tras varias horas de reunión."
+    },
+    {
+      "question": "¿Se puede conectar el difusor al aire acondicionado por conductos?",
+      "answer": "Sí, nebulizadores como el AromaPlan DAP-101 admiten acople a conductos HVAC aguas abajo del filtro principal, siempre ajustado con un técnico para evitar impregnación de aislamientos."
+    },
+    {
+      "question": "¿Por qué evitar mikados grandes sobre el mostrador de recepción?",
+      "answer": "Evaporan sin control con las corrientes de la puerta, presentan riesgo de vuelco sobre contratos o teclados y pierden intensidad de forma desigual tras las primeras semanas."
+    },
+    {
+      "question": "¿Cuánto cuesta al mes aromatizar un despacho de 80 m²?",
+      "answer": "Con un nebulizador programado de lunes a viernes en ciclos de 15 s activo y 120-150 s pausa, el consumo ronda 30-40 ml mensuales de esencia (15-22 €/$) más menos de 2 €/$ de luz."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "guia-aromatizacion-bodas-y-eventos-privados",
+    "air-wick-essential-mist"
+  ]
+}

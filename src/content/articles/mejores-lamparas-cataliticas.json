@@ -1,0 +1,294 @@
+{
+  "id": 11,
+  "slug": "mejores-lamparas-cataliticas",
+  "type": "transactional",
+  "transactionalSubtype": "top-ranking",
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Mejores Lámparas Catalíticas para Purificar y Perfumar",
+  "metaDescription": "Comparativa de lámparas catalíticas Maison Berger Paris y Ashleigh & Burwood: eficacia eliminando olores de cocina/tabaco y recambios.",
+  "primaryKeyword": "mejores lamparas cataliticas",
+  "secondaryKeywords": [
+    "lampara catalitica purificadora",
+    "mejor lampe berger",
+    "lampara catalitica eliminar olores",
+    "quemador catalitico hogar"
+  ],
+  "searchIntentSummary": "Intención comercial (top-ranking): ayudar al comprador a evaluar y elegir mejores lamparas cataliticas en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Maison Berger Luka",
+    "Ashleigh & Burwood Twinkle Star",
+    "Ashleigh & Burwood Pearly Whites"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Oxidación catalítica sin llama (~500 °C en platino)",
+    "coverage": "25 a 50 m² en sesiones rápidas de 20-30 min",
+    "estimatedMonthlyCost": "8 € - 16 €/mes en líquido isopropílico",
+    "petSafety": "Apagar tras 20-30 min; corona caliente al tacto"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1540,
+  "requiresImage": true,
+  "image": "/images/articles/mejores-lamparas-cataliticas.webp",
+  "imageAlt": "Lámpara catalítica de cristal facetado con corona metálica calada plateada sobre un aparador de nogal junto a su botella de recarga",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "Las mejores lámparas catalíticas integran un quemador cerámico de platino que oxida moléculas de mal olor (fritura, tabaco o mascotas) a unos 500 °C sin llama continua. Maison Berger Cofre Essential lidera como kit inicial al incluir líquido neutro y fragancia; Maison Berger Luka destaca en diseño contemporáneo, mientras que Ashleigh & Burwood sobresale en mosaicos artesanales de cristal.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores lámparas catalíticas en Amazon",
+    "headers": [
+      "Modelo / Marca",
+      "Cuerpo",
+      "Capacidad",
+      "Incluye líquido",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Maison Berger Cofre Essential",
+        "Vidrio facetado",
+        "280 ml",
+        "Sí (2 x 250 ml)",
+        "Primer equipo y regalo"
+      ],
+      [
+        "Maison Berger Luka",
+        "Vidrio lacado moderno",
+        "320 ml",
+        "No (solo lámpara)",
+        "Salones amplios 45 m²"
+      ],
+      [
+        "Ashleigh & Burwood Twinkle Star",
+        "Mosaico vidrio artesanal",
+        "300 ml",
+        "No (comprar aparte)",
+        "Pieza decorativa única"
+      ],
+      [
+        "Ashleigh & Burwood Pearly Whites",
+        "Mosaico nácar y espejo",
+        "300 ml",
+        "No (comprar aparte)",
+        "Baños y dormitorios claros"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Mejor Kit de Iniciación",
+      "bestFor": "Primera lámpara catalítica lista para estrenar al abrir",
+      "technology": "Quemador patentado Air Pur 3P en cerámica y platino",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "42 - 55 € / 48 - 62 $",
+      "keySpecs": [
+        "Frasco de vidrio grueso de 280 ml",
+        "Quemador Air Pur 3P, embudo, apagador y corona",
+        "Incluye 250 ml Neutro + 250 ml Terre Sauvage"
+      ],
+      "pros": [
+        "Incluye líquido Neutro para limpiar el quemador y diluir perfumes",
+        "Quemador Air Pur 3P muy estable ante corrientes leves",
+        "Mejor precio por conjunto frente a piezas sueltas"
+      ],
+      "cons": [
+        "Estética transparente más discreta que los mosaicos",
+        "Frascos de 250 ml duran unas 18 horas de uso"
+      ],
+      "analysis": "Maison Berger Cofre Essential es la compra más práctica para iniciarte en la catálisis sin errores. Además de la lámpara facetada de vidrio grueso, su corona calada y el tapón apagador hermético, incluye el quemador patentado Air Pur 3P y dos frascos de 250 ml: un perfume amaderado elegante y el imprescindible líquido Air Pur Neutro sin olor. Ese líquido neutro sirve tanto para purificar la cocina eliminando olor a pescado o fritura sin perfumar los alimentos como para diluir fragancias intensas o regenerar el platino cada veinte usos. En un salón de 35 m², veinticinco minutos tras cocinar borran el olor a aceite frito en lugar de enmascararlo.",
+      "queryES": "maison berger cofre essential lampara catalitica",
+      "queryUS": "maison berger essential lamp gift set"
+    },
+    {
+      "name": "Maison Berger Luka",
+      "badge": "Mejor Diseño Contemporáneo",
+      "bestFor": "Salones modernos y despachos minimalistas",
+      "technology": "Combustión catalítica sin llama Air Pur 3P",
+      "coverageArea": "30 - 50 m²",
+      "priceRange": "38 - 49 € / 45 - 58 $",
+      "keySpecs": [
+        "Cuerpo cilíndrico lacado de 320 ml",
+        "Corona metálica plateada geométrica",
+        "Compatible con recargas 500 ml / 1 L"
+      ],
+      "pros": [
+        "Mayor capacidad (320 ml) que espacia los rellenados",
+        "Base ancha muy estable difícil de volcar",
+        "Estética sobria atemporal para cualquier estancia"
+      ],
+      "cons": [
+        "Se vende habitualmente sin botellas de recambio",
+        "El vidrio lacado dificulta ver el nivel exacto"
+      ],
+      "analysis": "Maison Berger Luka actualiza la silueta clásica de la centenaria Lampe Berger para integrarla en interiores contemporáneos. Su cuerpo cilíndrico de vidrio grueso lacado en gris o azul aporta peso real sobre aparadores y mesas auxiliares, evitando la fragilidad visual de otros recipientes antiguos. Con 320 ml de capacidad admite mayor reserva —respetando siempre el llenado máximo a dos tercios— y monta el mismo quemador Air Pur 3P de la marca, logrando idéntica eficacia purificadora en salones de hasta 45 m² que modelos de cien euros. Solo recuerda añadir una botella de 500 ml a tu pedido si no compras edición en cofre.",
+      "queryES": "maison berger lampara catalitica luka",
+      "queryUS": "maison berger luka catalytic lamp"
+    },
+    {
+      "name": "Ashleigh & Burwood Twinkle Star",
+      "badge": "Mejor Artesanía en Mosaico",
+      "bestFor": "Regalos especiales y decoración con reflejos de luz",
+      "technology": "Piedra catalítica porosa con corona inglesa calada",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "40 - 56 € / 42 - 58 $",
+      "keySpecs": [
+        "Mosaico exterior de cristal colocado a mano",
+        "Incluye piedra con mecha, embudo, apagador y corona",
+        "Capacidad aproximada de 300 ml"
+      ],
+      "pros": [
+        "Acabado artesanal único en cada pieza",
+        "Recambios Ashleigh & Burwood algo más económicos",
+        "Compatible con líquidos de Maison Berger"
+      ],
+      "cons": [
+        "No incluye botella de fragancia en caja",
+        "Mosaico delicado ante productos limpiadores abrasivos"
+      ],
+      "analysis": "Ashleigh & Burwood Twinkle Star es la gran alternativa británica a Maison Berger y destaca de inmediato por la elaboración manual de sus cuerpos. Decenas de teselas de cristal espejo y nácar plateado cubren el recipiente reflejando la luz ambiental incluso cuando permanece apagada. Su quemador catalítico opera bajo el mismo principio térmico de oxidación en el anillo externo mientras el centro vaporiza el alcohol isopropílico perfumado. En pruebas sobre olor a tabaco y mascotas en habitaciones de 30 m², treinta minutos de catálisis reducen drásticamente la carga olorosa sin humo ni ceniza.",
+      "queryES": "ashleigh burwood lampara catalitica twinkle star",
+      "queryUS": "ashleigh burwood twinkle star fragrance lamp"
+    },
+    {
+      "name": "Ashleigh & Burwood Pearly Whites",
+      "badge": "Top Luminosidad e Interiorismo",
+      "bestFor": "Dormitorios principales, vestidores y baños amplios",
+      "technology": "Catálisis por piedra cerámica y platino",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "42 - 58 € / 44 - 60 $",
+      "keySpecs": [
+        "Mosaico nacarado blanco hecho a mano",
+        "Accesorios completos con bolsa protectora",
+        "Compatible con recargas estándar base alcohol"
+      ],
+      "pros": [
+        "Aporta luz y ligereza sobre muebles claros o mármol",
+        "Plena compatibilidad cruzada con líquidos Maison Berger",
+        "Presentación en estuche rígido de regalo"
+      ],
+      "cons": [
+        "Requiere comprar recambio líquido aparte",
+        "La corona calada supera los 100 °C en funcionamiento"
+      ],
+      "analysis": "Pearly Whites traslada la ingeniería catalítica fiable de Ashleigh & Burwood a un acabado blanco nacarado ideal para baños luminosos y dormitorios donde una lámpara oscura recargaría visualmente. Tras mantener la llama inicial dos minutos exactos antes de soplarla, la corona calada genera una corriente de convección continua que purifica y perfuma hasta 40 m² en media hora. Su compatibilidad con botellas de 500 ml de distintas marcas basadas en alcohol isopropílico te permite alternar fácilmente aromas limpios de lino, eucalipto o higo blanco sin atarte a un único catálogo.",
+      "queryES": "ashleigh burwood pearly whites lampara catalitica",
+      "queryUS": "ashleigh burwood pearly whites fragrance lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-oxidacion-catalitica-500-grados",
+      "heading": "Cómo destruye olores a 500 °C sin llama continua",
+      "level": 2,
+      "paragraphs": [
+        "Tras encender la piedra dos minutos y soplar la llama, el anillo de platino mantiene una reacción catalítica a 450-500 °C que rompe por oxidación moléculas de tabaco, fritura o mascotas mientras el núcleo más frío difunde el perfume intacto."
+      ],
+      "callout": {
+        "label": "Regla exacta de los 2 minutos",
+        "text": "Mantén la llama exactamente 2 minutos antes de soplar. Menos tiempo apaga el catalizador; más de 3 minutos sobrecalienta el platino."
+      }
+    },
+    {
+      "id": "tiempos-de-uso-por-superficie",
+      "heading": "Tiempos recomendados según los metros cuadrados de la estancia",
+      "level": 2,
+      "paragraphs": [
+        "Nunca dejes una lámpara catalítica encendida horas como una vela ni la llenes más allá de 2/3 del frasco. Calcula unos 20 a 30 minutos para salones estándar."
+      ],
+      "table": {
+        "caption": "Guía de tiempo de catálisis por tamaño de habitación",
+        "headers": [
+          "Superficie",
+          "Tiempo sesión",
+          "Consumo aprox.",
+          "Frecuencia sugerida"
+        ],
+        "rows": [
+          [
+            "12 - 18 m²",
+            "15 minutos",
+            "8 - 10 ml",
+            "1 vez al día"
+          ],
+          [
+            "20 - 35 m²",
+            "25 - 30 minutos",
+            "15 - 20 ml",
+            "Tras cocinar / tarde"
+          ],
+          [
+            "35 - 50 m²",
+            "35 - 40 minutos",
+            "22 - 26 ml",
+            "1 - 2 sesiones"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "liquidos-compatibles-vs-aceites-esenciales",
+      "heading": "Por qué no debes usar aceites esenciales puros ni agua",
+      "level": 2,
+      "paragraphs": [
+        "Solo utiliza líquidos formulados sobre alcohol isopropílico para lámpara catalítica. Los aceites puros carbonizan a 500 °C sellando la cerámica, y el alcohol de farmacia obstruye la mecha por sus aditivos amargantes."
+      ],
+      "bullets": [
+        "Los líquidos Maison Berger y Ashleigh & Burwood son intercambiables.",
+        "Usa líquido Neutro una vez al mes 20 minutos para limpiar poros."
+      ]
+    },
+    {
+      "id": "vida-util-y-reemplazo-del-quemador",
+      "heading": "Mantenimiento y cuándo cambiar la piedra quemador",
+      "level": 2,
+      "paragraphs": [
+        "Cada quemador dura unos 200 encendidos (alrededor de un año). Cámbialo si se apaga pronto tras soplar o desprende olor quemado, y coloca siempre el tapón apagador hermético al terminar para evitar evaporación pasiva."
+      ]
+    },
+    {
+      "id": "seguridad-termica-mascotas-y-ventilacion",
+      "heading": "Seguridad térmica con mascotas, niños y ventilación",
+      "level": 2,
+      "paragraphs": [
+        "La corona metálica supera los 100 °C aunque no haya llama visible: no muevas ni rellenes la lámpara en caliente y ventila unos minutos tras finalizar la sesión si hay mascotas o bebés."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu lámpara catalítica según uso y decoración",
+    "paragraphs": [
+      "Si buscas tu primer equipo sin complicaciones, Maison Berger Cofre Essential trae el quemador Air Pur 3P, fragancia y líquido Neutro incluidos para empezar desde el primer minuto.",
+      "Si ya conoces el sistema o buscas una pieza protagónica para el salón, Maison Berger Luka aporta mayor depósito (320 ml) y estética contemporánea, mientras que Twinkle Star y Pearly Whites de Ashleigh & Burwood brillan como mosaicos artesanales compatibles con cualquier recarga estándar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son compatibles los líquidos de Ashleigh & Burwood y Maison Berger?",
+      "answer": "Sí, ambos se basan en alcohol isopropílico purificado para catálisis en platino y pueden alternarse limpiando brevemente con líquido Neutro."
+    },
+    {
+      "question": "¿Cuánto dura una botella de 500 ml de lámpara catalítica?",
+      "answer": "Rinde unas 20 horas de catálisis efectiva (alrededor de 40 a 48 sesiones diarias de 25 minutos en un salón estándar)."
+    },
+    {
+      "question": "¿Por qué se apaga mi lámpara poco después de soplar la llama?",
+      "answer": "Suele ocurrir por no esperar los 2 minutos completos con llama, no haber dejado empapar 20 minutos la mecha nueva o tener el quemador saturado."
+    },
+    {
+      "question": "¿Elimina realmente el olor a tabaco y fritura?",
+      "answer": "Sí, la oxidación térmica a unos 500 °C descompone moléculas sulfurosas y aminas volátiles del humo y la grasa en lugar de taparlas."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "maison-berger-vs-ashleigh-burwood",
+    "mejores-velas-aromaticas-duraderas",
+    "air-wick-essential-mist"
+  ]
+}

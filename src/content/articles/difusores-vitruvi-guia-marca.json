@@ -1,0 +1,289 @@
+{
+  "id": 293,
+  "slug": "difusores-vitruvi-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Difusores Vitruvi: Stone vs Move vs Stay y Guía de Compra",
+  "metaDescription": "Analizamos toda la línea minimalista de Vitruvi (cerámica Stone, inalámbrico Move y gran formato Stay) para decidir si compensa la inversión.",
+  "primaryKeyword": "difusores vitruvi",
+  "secondaryKeywords": [
+    "vitruvi comparativa",
+    "vitruvi difusores opiniones",
+    "vitruvi amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir difusores vitruvi en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "Vitruvi Move Cordless",
+    "Vitruvi Stay Diffuser"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico de alta frecuencia (2,5 - 3,0 MHz) en cerámica o metal",
+    "coverage": "35 - 65 m² según modelo (500 a 700 sq ft)",
+    "estimatedMonthlyCost": "10 - 20 €/$ en aceites esenciales puros AEQT",
+    "petSafety": "Apto con precaución: usar aceites seguros y buena ventilación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1478,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Vitruvi fabrica los difusores ultrasónicos más icónicos en diseño interior, sustituyendo el plástico efecto madera por porcelana mate (Stone) o metal anodizado (Move y Stay). El Vitruvi Stone (70 ml, hasta ~45 m²) destaca en dormitorios; Move Cordless añade batería y base USB-C para prescindir de cables; y Stay (90 ml, 18 h en intervalo) cubre salones de hasta ~65 m². Su principal contra es el precio frente al tamaño de depósito.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama Vitruvi y alternativa cerámica económica",
+    "headers": [
+      "Modelo / Criterio",
+      "Material y Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Vitruvi Stone Diffuser",
+        "Porcelana mate; ultrasónico 2,5 MHz",
+        "Hasta 45 m²",
+        "70 ml; 4 h continuas / 8 h intervalo",
+        "Dormitorios y diseño minimalista"
+      ],
+      [
+        "Vitruvi Move Cordless",
+        "Metal mate + batería; 3,0 MHz",
+        "Hasta 45 m²",
+        "65 ml; 4 h / 8 h intervalo (USB-C)",
+        "Estantes sin enchufe y baños"
+      ],
+      [
+        "Vitruvi Stay Diffuser",
+        "Metal mate grande; 3,0 MHz",
+        "Hasta 65 m²",
+        "90 ml; 6 h / 12 h / 18 h intervalo",
+        "Salones amplios y lofts"
+      ],
+      [
+        "InnoGear Cerámico 150ml",
+        "Cerámica artesanal; 2,4 MHz",
+        "20 - 30 m²",
+        "150 ml; 4-6 h / 8-10 h intervalo",
+        "Presupuesto ajustado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Icono de Diseño en Porcelana",
+      "bestFor": "Dormitorios, estudios y decoración nórdica",
+      "technology": "Ultrasónico 2,5 MHz con cubierta de porcelana mate",
+      "coverageArea": "30 - 45 m²",
+      "priceRange": "110 - 135 €/$",
+      "keySpecs": [
+        "Porcelana mate artesanal",
+        "Depósito 70 ml sin BPA",
+        "4 h continuas / 8 h intervalo",
+        "Luz LED cálida inferior opcional"
+      ],
+      "pros": [
+        "Estética escultórica indistinguishable de una pieza cerámica",
+        "Sin luces RGB estridentes",
+        "Bruma fina vertical que no humedece libros"
+      ],
+      "cons": [
+        "Precio elevado para 70 ml",
+        "Exige rellenado tras cada sesión",
+        "Cubierta pesada frágil ante caídas"
+      ],
+      "analysis": "El Vitruvi Stone es el difusor de cabecera en decoración minimalista y revistas de interiorismo. Su cilindro de 18 cm de alto y 8,7 cm de diámetro oculta una cubeta de polipropileno sin BPA de 70 ml bajo porcelana mate mineral con textura táctil artesanal. Trabaja a 2,5 millones de vibraciones por segundo con dos programas sencillos: 4 horas continuas u 8 horas en modo intermitente antes del corte automático de seguridad. Prescinde de mandos o aplicaciones móviles para priorizar peso sólido sobre madera, silencio estructural y una proyección vertical limpia que no humedece libros cercanos en estancias de hasta 45 m².",
+      "queryES": "vitruvi stone diffuser difusor ceramica",
+      "queryUS": "vitruvi stone essential oil diffuser"
+    },
+    {
+      "name": "Vitruvi Move Cordless",
+      "badge": "Mejor Portátil Sin Cables",
+      "bestFor": "Mesas centrales, baños y baldas sin enchufe",
+      "technology": "Ultrasónico 3,0 MHz con batería y base USB-C",
+      "coverageArea": "30 - 45 m²",
+      "priceRange": "150 - 180 €/$",
+      "keySpecs": [
+        "Batería interna recargable",
+        "Base Dock-and-Go USB-C (1-2 h)",
+        "Depósito 65 ml en metal mate",
+        "4 h continuas / 8 h intervalo"
+      ],
+      "pros": [
+        "Cero cables visibles sobre mesas o estanterías",
+        "Carga rápida en base o cable directo",
+        "Carcasa metálica más resistente que porcelana"
+      ],
+      "cons": [
+        "Inversión muy alta",
+        "Un ciclo completo por carga",
+        "Tanque pequeño de 65 ml"
+      ],
+      "analysis": "Move resuelve cómo perfumar mesas de comedor, islas de cocina o estanterías flotantes sin tomas de corriente cercanas. Sustituye la porcelana por metal mate ligero más resistente a traslados e integra una batería de litio con plataforma Dock-and-Go USB-C que recupera la carga completa en una o dos horas. Con depósito de 65 ml y transductor a 3,0 MHz, rinde un ciclo íntegro de 4 horas continuas u 8 horas intermitentes por carga, manteniendo la silueta limpia de la marca con total libertad de ubicación por toda la vivienda.",
+      "queryES": "vitruvi move difusor inalambrico",
+      "queryUS": "vitruvi move cordless diffuser"
+    },
+    {
+      "name": "Vitruvi Stay Diffuser",
+      "badge": "Mejor para Salones Amplios",
+      "bestFor": "Salones abiertos y cocinas de hasta 65 m²",
+      "technology": "Ultrasónico 3,0 MHz con triple temporizador",
+      "coverageArea": "45 - 65 m²",
+      "priceRange": "155 - 190 €/$",
+      "keySpecs": [
+        "Depósito ampliado 90 ml",
+        "Programas 6 h / 12 h / 18 h",
+        "Cuerpo alto metálico (22,5 cm)",
+        "Sensor de seguridad al quitar tapa"
+      ],
+      "pros": [
+        "Hasta 18 h en modo intervalo",
+        "Mayor potencia de dispersión en salas abiertas",
+        "Corte automático si retiras la cubierta"
+      ],
+      "cons": [
+        "Requiere cable permanente",
+        "90 ml siguen siendo modestos frente a 500 ml",
+        "Precio cercano a nebulizadores sin agua"
+      ],
+      "analysis": "Stay amplía el formato Vitruvi hasta 22,5 cm de altura en aluminio mate para responder en salones diáfanos y cocinas abiertas donde Stone se queda corto. Sube el tanque interno a 90 ml y combina el disco de 3,0 MHz con tres programas de funcionamiento (6 horas continuas, 12 horas o 18 horas en intervalo), además de un sensor de seguridad que corta la bruma si retiras la cubierta exterior. Aunque 90 ml parecen contenidos, su micro-atomización eficiente alcanza hasta 65 m² durante toda la jornada laboral.",
+      "queryES": "vitruvi stay difusor grande",
+      "queryUS": "vitruvi stay diffuser"
+    },
+    {
+      "name": "InnoGear Cerámico 150ml",
+      "badge": "Alternativa Cerámica Económica",
+      "bestFor": "Estética cerámica gastando menos de 40 €/$",
+      "technology": "Ultrasónico 2,4 MHz bajo cerámica artesanal",
+      "coverageArea": "20 - 30 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Depósito 150 ml",
+        "4-6 h continuas / 8-10 h intervalo",
+        "Tapa interna antirruido",
+        "LED cálido independiente"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que Stone",
+        "Doble capacidad de agua (150 ml)",
+        "Salida vertical tipo chimenea"
+      ],
+      "cons": [
+        "Acabado de base más sencillo",
+        "Menor alcance en salas > 30 m²",
+        "Sin versión portátil inalámbrica"
+      ],
+      "analysis": "Comparar Vitruvi frente al InnoGear Cerámico 150 ml ayuda a valorar la compra con objetividad. Por unos 33 €/$, InnoGear ofrece también una cubierta de cerámica auténtica sobre tanque libre de BPA y el doble de capacidad de agua (150 ml) con tapa intermedia antirruido de goteo. Vitruvi justifica su sobreprecio en la finura de la porcelana mate, ausencia de uniones plásticas visibles y mayor alcance en salas de 45 a 65 m², pero en dormitorios de hasta 25 m² InnoGear cumple sobradamente por mucho menos.",
+      "queryES": "innogear difusor ceramica 150ml",
+      "queryUS": "innogear ceramic essential oil diffuser 150ml"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-vitruvi-cuesta-mas",
+      "heading": "Por qué los difusores Vitruvi cuestan entre 110 y 180 €/$",
+      "level": 2,
+      "paragraphs": [
+        "Pagar cuatro veces más por un Vitruvi no responde a un depósito gigante, sino a materiales nobles y calibración acústica. La porcelana mate de Stone y el aluminio mate de Move y Stay no amarillean con el sol ni vibran como carcasas huecas.",
+        "Están concebidos como objetos arquitectónicos permanentes sin luces RGB de colores, por lo que compensan únicamente cuando la integración estética pesa tanto como el aroma."
+      ],
+      "bullets": [
+        "Iluminación discreta en blanco cálido o apagado total.",
+        "Embalaje sólido muy valorado para regalos de hogar."
+      ]
+    },
+    {
+      "id": "stone-vs-move-vs-stay-diferencias-tecnicas",
+      "heading": "Stone vs Move vs Stay: qué cambia en depósito, frecuencia y alcance",
+      "level": 2,
+      "paragraphs": [
+        "Stone trabaja a 2,5 MHz con 70 ml para dormitorios y estudios de hasta 45 m² (4 u 8 h). Move baja a 65 ml pero sube a 3,0 MHz e integra batería con base USB-C para moverlo sin cables.",
+        "Stay mantiene los 3,0 MHz en torre metálica de 22,5 cm con 90 ml y triple temporizador de hasta 18 horas, pensado para salas abiertas de hasta 65 m²."
+      ],
+      "bullets": [
+        "Stone: porcelana fija; Move: metal portátil sin cables; Stay: gran cobertura 18 h."
+      ],
+      "callout": {
+        "label": "Dato Técnico",
+        "text": "La frecuencia de 2,5-3,0 MHz genera una pluma fina vertical que rinde hasta 45-65 m² pese al tamaño compacto del tanque."
+      }
+    },
+    {
+      "id": "capacidad-pequena-y-dosificacion-aceites",
+      "heading": "El mito de los depósitos pequeños: cuántas gotas usar y gasto mensual",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 70-90 ml parecen escasos frente a tanques de 500 ml, renovar el agua en cada uso evita residuos oxidados de aceites estancados varios días.",
+        "En Stone o Move bastan 8 a 15 gotas según intensidad deseada, suponiendo un gasto mensual de 10 a 20 €/$ en aceites puros AEQT sin cartuchos propietarios."
+      ],
+      "bullets": [
+        "Usa agua filtrada o destilada para proteger el transductor frente a la cal."
+      ]
+    },
+    {
+      "id": "limpieza-porcelana-mate-y-errores-comunes",
+      "heading": "Cómo limpiar la cerámica mate y evitar manchas de aceite esencial",
+      "level": 2,
+      "paragraphs": [
+        "La porcelana mate sin esmalte brillante puede absorber gotas de aceites oscuros o cítricos puros si caen por fuera al rellenar. Retira siempre la cubierta cerámica antes de dosificar.",
+        "Limpia el depósito interno de polipropileno cada semana con un bastoncillo y vinagre blanco suave, y pasa solo un paño húmedo con jabón neutro por el exterior."
+      ],
+      "callout": {
+        "label": "Consejo de Mantenimiento",
+        "text": "Vacía siempre la cubeta por el lado opuesto a la salida de aire para impedir filtraciones al ventilador."
+      }
+    },
+    {
+      "id": "cuando-no-comprar-vitruvi",
+      "heading": "Cuándo NO compensa comprar un Vitruvi y qué alternativas mirar",
+      "level": 2,
+      "paragraphs": [
+        "Vitruvi no es la compra adecuada si buscas humidificar habitaciones secas (70 ml aportan humedad mínima), si necesitas automatización por Alexa o si quieres perfumar locales de más de 80 m².",
+        "Para domótica económica funciona mejor un Asakuki Smart WiFi 500 ml; para intensidad máxima sin agua en salas grandes, un nebulizador Venturi ofrece mayor potencia."
+      ],
+      "bullets": [
+        "Control manual físico en toda la gama, sin Wi-Fi ni mando a distancia."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar entre Stone, Move y Stay según tu casa",
+    "paragraphs": [
+      "Elige Vitruvi Stone si tienes enchufe cerca y buscas porcelana auténtica en dormitorios o recibidores. Opta por Move Cordless únicamente si vas a moverlo a mesas centrales o baños sin toma de corriente.",
+      "Reserva Vitruvi Stay para salones diáfanos de más de 40 m² donde necesites sesiones continuas o intermitentes de 12 a 18 horas sin recargar a media tarde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Vitruvi Stone es realmente de cerámica o plástico pintado?",
+      "answer": "La cubierta exterior es porcelana mate artesanal auténtica, mientras el depósito interior es polipropileno libre de BPA para resistir el contacto continuo con aceites esenciales puros."
+    },
+    {
+      "question": "¿Cuánto dura la batería del Vitruvi Move entre cargas?",
+      "answer": "Una carga completa en 1 a 2 horas por USB-C cubre un ciclo completo de su depósito de 65 ml: 4 horas en flujo continuo o hasta 8 horas en modo intermitente."
+    },
+    {
+      "question": "¿Admite aceites esenciales de cualquier marca?",
+      "answer": "Sí, funciona con cualquier aceite esencial puro del mercado. Evita únicamente aceites vehiculares grasos o fragancias muy densas que puedan obstruir el transductor."
+    },
+    {
+      "question": "¿Qué modelo Vitruvi hace menos ruido para dormir?",
+      "answer": "Todos trabajan de forma muy silenciosa por debajo de 26-28 dB, aunque Stone suele preferirse en mesillas porque la porcelana pesada amortigua mejor las vibraciones."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "difusores-cecotec-purearoma-guia-marca",
+    "air-wick-essential-mist"
+  ]
+}

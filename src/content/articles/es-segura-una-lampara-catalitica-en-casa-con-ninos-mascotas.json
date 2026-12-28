@@ -1,0 +1,218 @@
+{
+  "id": 182,
+  "slug": "es-segura-una-lampara-catalitica-en-casa-con-ninos-mascotas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Seguridad de las Lámparas Catalíticas: Ventilación, Calor y Mascotas",
+  "metaDescription": "Temperatura real de la corona metálica (450 °C en el quemador), por qué no usar líquidos caseros y precauciones con niños y animales.",
+  "primaryKeyword": "seguridad lampara catalitica casa",
+  "secondaryKeywords": [
+    "es toxica lampara catalitica",
+    "peligros lampe berger",
+    "usar catalitica con mascotas"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"seguridad lampara catalitica casa\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Ashleigh & Burwood Twinkle Star"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Combustión catalítica sin llama (piedra cerámica con platino a 450 °C)",
+    "coverage": "25 - 45 m² en ciclos de 20-30 min",
+    "estimatedMonthlyCost": "5 - 10 €/$ en recambios originales",
+    "petSafety": "Precaución alta: operar sin mascotas en la estancia y ventilar tras el ciclo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 1166,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lámpara catalítica es segura en casa si se opera bajo cuatro reglas: mantener siempre colocada la corona metálica protectora sobre la piedra (que alcanza entre 400 y 450 °C en su anillo externo), usar exclusivamente recambios comerciales de alcohol isopropílico purificado, limitar la catálisis a 20-30 minutos por sesión y mantener fuera de la habitación a niños pequeños, gatos y especialmente aves hasta ventilar.",
+  "comparisonTable": {
+    "caption": "Evaluación de riesgos y medidas preventivas al usar lámparas catalíticas en el hogar",
+    "headers": [
+      "Factor de riesgo",
+      "Magnitud técnica",
+      "Qué puede ocurrir",
+      "Medida de control segura"
+    ],
+    "rows": [
+      [
+        "Temperatura del quemador",
+        "400 - 450 °C en anillo exterior; ~200 °C en centro",
+        "Quemadura grave al contacto directo sin protección",
+        "Colocar siempre la tulipa metálica calada y ubicar en altura"
+      ],
+      [
+        "Líquido inflamable",
+        "Alcohol isopropílico >90 % (punto de inflamación ~12 °C)",
+        "Riesgo de incendio si se vuelca abierto o se rellena en caliente",
+        "Rellenar al 2/3 máximo lejos de llamas y nunca sobre piedra caliente"
+      ],
+      [
+        "Mezclas caseras",
+        "Etanol doméstico, colonias o aceites puros",
+        "Llamarada incontrolada y emisión de aldehídos irritantes",
+        "Usar solo recambios formulados (Maison Berger, Ashleigh & Burwood)"
+      ],
+      [
+        "Mascotas y niños",
+        "Exposición térmica + compuestos orgánicos volátiles",
+        "Intoxicación por ingestión accidental o estrés respiratorio en aves/gatos",
+        "Usar apagador hermético, sacar aves/gatos y ventilar tras 25 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Quemador Certificado ISO",
+      "bestFor": "Hogares que priorizan estabilidad de vidrio grueso y seguridad mecánica",
+      "technology": "Catálisis por piedra Air Pur System 3C con corona calada",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "30 - 42 €/$",
+      "keySpecs": [
+        "Corona metálica protectora resistente",
+        "Tapón apagador hermético ajustado",
+        "Vidrio grueso de base ancha antivuelco",
+        "Incluye líquido Neutro y fragancia inicial"
+      ],
+      "pros": [
+        "Base estable que dificulta vuelcos accidentales sobre muebles",
+        "Quemador de cerámica porosa con encendido rápido en 2 minutos",
+        "Incluye embudo para trasvasar el alcohol sin derrames"
+      ],
+      "cons": [
+        "La corona protectora también se calienta mucho al tacto durante el uso",
+        "No cuenta con cierre infantil en el tapón apagador superior"
+      ],
+      "analysis": "El Cofre Essential de Maison Berger integra el quemador Air Pur System 3C, calibrado para mantener ~450 °C en su anillo externo sin llama ni hollín tras el encendido inicial de 2 minutos. Su base ancha de vidrio grueso reduce el riesgo de vuelco y el tapón hermético corta la reacción al instante.",
+      "queryES": "maison berger cofre essential lampara catalitica",
+      "queryUS": "maison berger lampe berger essential gift set"
+    },
+    {
+      "name": "Ashleigh & Burwood Twinkle Star",
+      "badge": "Corona Decorativa Protectora",
+      "bestFor": "Estancias medianas con buen control de la temperatura superficial",
+      "technology": "Catálisis sin llama con piedra de platino-cerámica",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Corona pesada ventilada de seguridad",
+        "Cuerpo artesanal de mosaico grueso",
+        "Apagador metálico de encaje firme",
+        "Compatible con líquidos catalíticos estándar"
+      ],
+      "pros": [
+        "La corona calada protege eficazmente frente al contacto accidental lateral",
+        "Peso elevado que reduce el riesgo de desplazamiento",
+        "Excelente estanqueidad al colocar el tapón de cierre"
+      ],
+      "cons": [
+        "El vidrio mosaico requiere evitar golpes secos contra esquinas",
+        "No incluye líquido en muchos kits básicos"
+      ],
+      "analysis": "La lámpara Twinkle Star de Ashleigh & Burwood destaca por su peso elevado y una corona metálica calada robusta que envuelve la piedra catalítica incandescente. Este escudo físico evita contactos laterales accidentales con la zona de 450 °C siempre que repose sobre una superficie nivelada y firme.",
+      "queryES": "ashleigh burwood lampara catalitica",
+      "queryUS": "ashleigh and burwood fragrance lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "temperatura-real-quemador-y-riesgo-termico",
+      "heading": "Temperatura real de la piedra (450 °C) y por qué la corona es obligatoria",
+      "level": 2,
+      "paragraphs": [
+        "Aunque opera sin llama visible tras soplar a los 2 minutos, la oxidación catalítica del alcohol isopropílico eleva el anillo exterior de platino hasta 400-450 °C, mientras el centro ronda los 200 °C.",
+        "La corona calada metálica actúa como barrera térmica obligatoria: jamás enciendas la lámpara sin ella ni rellenes el depósito antes de que enfríe por completo."
+      ],
+      "bullets": [
+        "Apoya la lámpara sobre cerámica, piedra o metal, lejos de cortinas y estantes bajos.",
+        "Espera al menos 20 minutos tras tapar con el apagador antes de abrir o rellenar."
+      ]
+    },
+    {
+      "id": "peligro-liquidos-caseros-alcohol-aceites",
+      "heading": "Por qué jamás debes usar líquidos caseros, alcohol de 96° ni aceites puros",
+      "level": 2,
+      "paragraphs": [
+        "Intentar fabricar líquido casero con alcohol de 96°, alcohol de quemar, agua o aceites esenciales puros provoca llamaradas incontroladas por su punto de inflamación inadecuado.",
+        "Además, los aceites puros polimerizan a 450 °C, obstruyen la piedra porosa en pocos usos y liberan aldehídos irritantes como acroleína."
+      ],
+      "callout": {
+        "label": "Regla de Oro",
+        "text": "Emplea solo recambios comerciales de alcohol isopropílico purificado para catálisis y seca cualquier gota derramada antes de encender."
+      }
+    },
+    {
+      "id": "ninos-en-casa-ingestión-y-vuelcos",
+      "heading": "Precauciones específicas si hay niños pequeños en casa",
+      "level": 2,
+      "paragraphs": [
+        "Con niños pequeños el peligro es doble: quemaduras en la corona caliente e ingestión accidental del alcohol isopropílico perfumado al 90 %, que resulta tóxico.",
+        "Coloca la lámpara por encima de 1,50 metros durante los 25 minutos de uso y guarda las botellas cerradas fuera de su alcance."
+      ]
+    },
+    {
+      "id": "mascotas-perros-gatos-y-aves",
+      "heading": "Uso con perros, gatos y aves: dónde está el límite real",
+      "level": 2,
+      "paragraphs": [
+        "Las aves domésticas poseen sacos aéreos muy sensibles a los volátiles: nunca enciendas la lámpara en la misma estancia que canarios, periquitos o loros.",
+        "Los gatos metabolizan mal fenoles y ciertos terpenos por su déficit hepático de glucuroniltransferasa. Opera la lámpara 20-25 minutos a puerta cerrada sin animales dentro, tápala y ventila 10 minutos antes de abrirles paso."
+      ],
+      "bullets": [
+        "Con mascotas sensibles, prioriza líquido Neutro sin perfume.",
+        "Si notas estornudos, lagrimeo o huida del animal, ventila y suspende esa fragancia."
+      ]
+    },
+    {
+      "id": "ventilacion-y-tiempos-maximos-catálisis",
+      "heading": "Tiempos máximos de encendido y ventilación recomendada",
+      "level": 2,
+      "paragraphs": [
+        "Una sesión de 20 minutos basta para cuartos de 20-30 m² y 30 minutos para salones de hasta 45 m². Dejarla horas encendida desperdicia líquido y sobrecarga el aire interior.",
+        "Tras colocar el apagador sólido, el aroma perdura de 2 a 4 horas y una ventilación breve renueva el oxígeno sin perder frescor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist de seguridad antes de cada encendido",
+    "paragraphs": [
+      "Comprueba que el depósito esté lleno entre un tercio y dos tercios (nunca hasta el cuello), limpia cualquier gota derramada, enciende 2 minutos exactos, sopla la llama con suavidad y coloca de inmediato la corona protectora calada.",
+      "Tras 25 minutos, retira la corona sujetándola por la base fría o con un paño, pon el tapón apagador hermético hasta el fondo y vuelve a colocar la corona encima para resguardar el conjunto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es tóxico respirar una lámpara catalítica encendida en un piso cerrado?",
+      "answer": "En condiciones normales de uso (recambio certificado, dosis de 20-30 minutos y estancia mínima de 15-20 m²) no resulta tóxica para adultos sanos, pues la catálisis oxida alcohol isopropílico en dióxido de carbono y vapor de agua. Sin embargo, el uso continuo en cuartos pequeños sin ventilar o con líquidos no originales sí eleva compuestos orgánicos volátiles irritantes."
+    },
+    {
+      "question": "¿Se puede dejar encendida toda la noche mientras dormimos?",
+      "answer": "No. Por seguridad térmica y calidad del aire interior, nunca debes dormir ni salir de casa con una lámpara catalítica en funcionamiento. Aunque no haya llama abierta, el quemador sigue a 450 °C y consume alcohol inflamable; apágala siempre con el tapón sólido tras 20-30 minutos."
+    },
+    {
+      "question": "¿Qué hago si un niño o perro bebe líquido de recambio?",
+      "answer": "No provoques el vómito ni des leche o aceite. Retira la botella para mostrar la composición exacta y llama de inmediato al Servicio de Información Toxicológica (915 620 420 en España) o al centro de toxicología / veterinario de urgencias de tu país indicando ingestión de alcohol isopropílico perfumado."
+    },
+    {
+      "question": "¿Puedo encenderla con el líquido Neutro si tengo mascotas sensibles?",
+      "answer": "Sí, el líquido Neutro carece de perfume añadido y reduce drásticamente el riesgo de irritación olfativa frente a esencias cargadas. Aun así, conviene mantener la puerta cerrada durante la catálisis para evitar accidentes térmicos o ingestión y ventilar brevemente antes de dejar pasar al animal."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "calentadores-electricos-wax-melts-cera",
+    "air-wick-essential-mist"
+  ]
+}

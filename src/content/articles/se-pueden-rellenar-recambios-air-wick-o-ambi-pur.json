@@ -1,0 +1,215 @@
+{
+  "id": 60,
+  "slug": "se-pueden-rellenar-recambios-air-wick-o-ambi-pur",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ambientadores-electricos",
+  "title": "¿Se Pueden Rellenar los Recambios de Air Wick o Ambi Pur? Riesgos",
+  "metaDescription": "Por qué las mechas de cerámica/fibra se saturan, qué ocurre si pones aceites inflamables en resistencias térmicas y alternativas más baratas.",
+  "primaryKeyword": "rellenar recambios air wick ambi pur",
+  "secondaryKeywords": [
+    "recargar bote air wick",
+    "reutilizar frasco ambipur",
+    "alternativa barata recambios electricos"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"rellenar recambios air wick ambi pur\" en español.",
+  "amazonBrandsModels": [
+    "Air Wick Essential Mist",
+    "Asakuki 500ml Premium"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación térmica (enchufe) vs. micro-piezo sin agua",
+    "coverage": "10 - 35 m²",
+    "estimatedMonthlyCost": "4 - 7 €/$ recambios vs. 2 - 4 €/$ ultrasónico",
+    "petSafety": "No mezclar solventes caseros ni calentar terpenos sin control"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque es posible forzar el cuello de algunos frascos de Air Wick o Ambi Pur, rellenarlos es inseguro e ineficaz. Sus mechas de fibra prensada o cerámica quedan colapsadas tras un ciclo por calor, y verter aceites esenciales puros o mezclas con alcohol sobre resistencias eléctricas continuas genera riesgo de sobrecalentamiento, fugas hacia el enchufe o taponamiento definitivo en difusores piezoeléctricos.",
+  "comparisonTable": {
+    "caption": "Riesgos técnicos al rellenar frascos eléctricos con mezclas caseras",
+    "headers": [
+      "Mezcla casera",
+      "Enchufe térmico (Ambi Pur / Air Wick)",
+      "Micro-piezo frío (Essential Mist)",
+      "Riesgo"
+    ],
+    "rows": [
+      [
+        "Agua + aceite esencial",
+        "Separación de fases y oxidación eléctrica",
+        "La cal sella la microrejilla metálica",
+        "Alto"
+      ],
+      [
+        "Alcohol + aceite esencial",
+        "Volatilización brusca sobre resistencia a 65-85 °C",
+        "Daña juntas plásticas y sella mecha",
+        "Muy Alto (inflamable)"
+      ],
+      [
+        "Aceite esencial 100 % puro",
+        "Quema notas y carboniza la mecha",
+        "No atomiza por alta viscosidad",
+        "Alto (humo / avería)"
+      ],
+      [
+        "Suavizante diluido",
+        "Gelifica los poros de la mecha en 48 h",
+        "Inutiliza el disco vibrante",
+        "Alto (residuo)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Air Wick Essential Mist",
+      "badge": "Bajo Consumo Sin Enchufe",
+      "bestFor": "Reducir gasto mensual en baños o pasillos sin manipular líquidos",
+      "technology": "Micro-nebulización fría por piezoeléctrico a pilas (3x AA)",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "Recambios sellados de 20 ml",
+        "Ciclo 8h activo / 16h reposo",
+        "Hasta 45 días en nivel 1"
+      ],
+      "pros": [
+        "Pausa diaria de 16 horas que casi duplica la duración del frasco",
+        "No calienta ni degrada notas frescas"
+      ],
+      "cons": [
+        "No admite rellenos caseros por calibración del disco",
+        "Requiere cambiar 3 pilas AA cada 2-3 meses"
+      ],
+      "analysis": "Si intentas rellenar cartuchos para gastar menos, el Air Wick Essential Mist ataca el problema de raíz sin riesgos eléctricos. Su temporizador 8h/16h hace que un bote de 20 ml en nivel mínimo supere los 40 días reales, bajando el coste a unos 4 €/$ mensuales con multipacks en Amazon y sin manchas térmicas en pared.",
+      "queryES": "air wick essential mist difusor recambio pack",
+      "queryUS": "air wick essential mist refills multipack"
+    },
+    {
+      "name": "Asakuki 500ml Premium",
+      "badge": "Alternativa Rellenable Real",
+      "bestFor": "Gastar menos de 3 €/$ al mes usando tus propios aceites esenciales",
+      "technology": "Difusor ultrasónico por agua (2.4 MHz)",
+      "coverageArea": "25 - 40 m²",
+      "priceRange": "24 - 34 €/$",
+      "keySpecs": [
+        "Cubeta abierta de 500 ml sin BPA",
+        "Temporizador 1h / 3h / 6h / continuo",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Diseñado para rellenar libremente con agua y gotas de aceite",
+        "Costo mínimo por sesión con aceites AEQT"
+      ],
+      "cons": [
+        "Requiere limpieza semanal contra cal y biopelícula",
+        "Añade ligera humedad ambiental"
+      ],
+      "analysis": "Para personalizar aromas gastando céntimos, forzar frascos cerrados es contraproducente. El Asakuki 500ml Premium cuesta como dos recambios de marca y acepta cualquier aceite esencial quimiotipado diluido en agua. Cinco gotas en sus 500 ml perfuman hasta 35 m² durante horas con corte automático de seguridad.",
+      "queryES": "asakuki difusor 500ml aceites esenciales",
+      "queryUS": "asakuki 500ml essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "saturacion-mecha-ceramica-fibra",
+      "heading": "Por qué las mechas de cerámica o fibra se saturan tras el primer ciclo",
+      "level": 2,
+      "paragraphs": [
+        "Los recambios de Air Wick enchufables y Ambi Pur 3Volution montan mechas de celulosa prensada o cerámica porosa calibradas para solventes ligeros (éteres de glicol e isoparafinas desodorizadas).",
+        "Tras 30-60 días junto a la resistencia caliente, los fijadores pesados y pigmentos se polimerizan en la punta y taponan los poros. Aunque rellenes la botella, el líquido nuevo apenas logra ascender."
+      ],
+      "bullets": [
+        "Ambi Pur 3Volution sella sus tres cámaras por ultrasonidos; abrirlo rompe la estanqueidad.",
+        "Al sacar el cuello en Air Wick se deforma la junta tórica y el aceite gotea hacia las clavijas."
+      ]
+    },
+    {
+      "id": "riesgos-aceites-inflamables-resistencias",
+      "heading": "Riesgo térmico e inflamable con aceites puros o alcohol en enchufes",
+      "level": 2,
+      "paragraphs": [
+        "Un ambientador de enchufe mantiene una resistencia PTC entre 60 °C y 85 °C las 24 horas. Las fórmulas oficiales se diseñan con punto de inflamación elevado (por encima de 75-90 °C) para convivir con tensión de 220V o 120V.",
+        "En cambio, los aceites cítricos ricos en limoneno o mezclas con alcohol etílico tienen puntos de inflamación bajos (13-50 °C). Calentarlos en una carcasa cerrada libera vapores irritantes, carboniza la mecha y puede provocar cortocircuitos si hay condensación."
+      ],
+      "callout": {
+        "label": "Advertencia Eléctrica",
+        "text": "Jamás pongas suavizante textil, alcohol ni agua oxigenada en un difusor de pared: corroen los terminales de cobre y degradan el plástico aislante."
+      }
+    },
+    {
+      "id": "que-pasa-en-essential-mist",
+      "heading": "Qué ocurre si rellenas un bote de Air Wick Essential Mist",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el Essential Mist difunde en frío, su cabezal emplea una placa piezoeléctrica microperforada calibrada a una viscosidad exacta.",
+        "El agua del grifo aporta cal que sella los microagujeros en horas, mientras el aceite esencial puro resulta demasiado denso para atomizar y termina quemando el circuito oscilador."
+      ],
+      "bullets": [
+        "Fallo clásico: el LED azul parpadea, suena el disparo pero no sale bruma."
+      ]
+    },
+    {
+      "id": "alternativas-baratas-legales-seguras",
+      "heading": "Alternativas más baratas y seguras para bajar de 4 €/$ al mes",
+      "level": 2,
+      "paragraphs": [
+        "Sin manipular cartuchos sellados, existen tres maneras probadas de recortar el presupuesto anual de aromatización:"
+      ],
+      "bullets": [
+        "1. Usa un difusor ultrasónico abierto (Asakuki o Cecotec): un frasco de 10 ml de aceite dura más de 40 sesiones.",
+        "2. Compra multipacks de 6 recambios originales en Amazon para rebajar un 35-45 % el precio unitario.",
+        "3. Conecta el ambientador de enchufe a un temporizador horario (3-5 €/$) para que opere solo 6 horas al día."
+      ]
+    },
+    {
+      "id": "seguridad-hogar-mascotas-mantenimiento",
+      "heading": "Calidad del aire interior, alergias y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Sobrecalentar aceites sin formular genera subproductos oxidados irritantes. En casas con gatos —cuyo hígado carece de glucuronil transferasa para metabolizar terpenos— o perros pequeños, usa únicamente difusión fría diluida con ventilación o recambios certificados IFRA."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo ahorrar en recambios eléctricos sin comprometer la seguridad",
+    "paragraphs": [
+      "Conserva los frascos sellados en baños o pasillos comprando packs de ahorro y apoyándote en un enchufe temporizado. Si prefieres elegir fragancias cada día gastando lo mínimo, invierte una vez en un difusor ultrasónico lavable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Son compatibles los recambios de Air Wick y Ambi Pur entre sí?",
+      "answer": "No. Cambian el diámetro del cuello, la altura de la mecha, las guías plásticas y la temperatura de la resistencia. Forzar un frasco distinto suele provocar derrames o sobrecalentamiento."
+    },
+    {
+      "question": "¿Qué contienen exactamente los recambios originales de enchufe?",
+      "answer": "Combinan fragancias certificadas IFRA con disolventes portadores de baja volatilidad —principalmente éteres de glicol e isoparafinas purificadas— calibrados para evaporar de forma estable y segura ante el calor continuo."
+    },
+    {
+      "question": "¿Puedo poner líquido de mikado dentro de un recambio eléctrico?",
+      "answer": "No conviene: los líquidos de mikado llevan alto contenido en alcohol y resinas densas que se evaporan demasiado rápido al calentarse, manchan la pared y obstruyen la mecha en días."
+    },
+    {
+      "question": "¿Cómo duplicar la duración de un recambio oficial de Ambi Pur o Air Wick?",
+      "answer": "Déjalo en la posición mínima, aléjalo de radiadores o ventanas abiertas y enchúfalo a un temporizador programado únicamente para las horas en que estás en casa."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "mejores-difusores-inteligentes-wifi-app",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

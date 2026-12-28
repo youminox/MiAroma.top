@@ -1,0 +1,212 @@
+{
+  "id": 246,
+  "slug": "como-hacer-wax-melts-de-soja-caseros-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "velas-y-lamparas-cataliticas",
+  "title": "Cómo Hacer Wax Melts de Cera de Soja Caseros: Proporción y Temperatura",
+  "metaDescription": "Temperatura exacta de vertido de fragancia (65 °C), porcentaje máximo de carga aromática (8–10%) y curado de 7 días para máxima proyección.",
+  "primaryKeyword": "como hacer wax melts caseros de soja",
+  "secondaryKeywords": [
+    "receta cera aromatica casera",
+    "porcentaje esencia cera soja",
+    "moldes wax melts hogar"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como hacer wax melts caseros de soja\" en español.",
+  "amazonBrandsModels": [
+    "Candle Warmers Etc Cerámico",
+    "Lagunamoon Set 20"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Cera de soja vegetal en fundidor eléctrico sin mecha",
+    "coverage": "15 - 30 m² por pastilla de 12 - 15 g",
+    "estimatedMonthlyCost": "3 - 7 €/$ fabricando lotes al 8 - 10 %",
+    "petSafety": "Evitar fenoles y terpenos concentrados cerca de gatos; ventilar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1167,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer wax melts de cera de soja caseros con buena proyección, funde cera de soja de alto punto de fusión (50–56 °C, grado pilar o tart) al baño María hasta 78–80 °C. Deja enfriar a 65 °C para incorporar entre un 8 % y un 10 % de fragancia liposoluble, mezcla suavemente dos minutos y vierte en moldes de silicona a 55–58 °C. Cura las pastillas en tarro hermético durante 7 días antes de fundirlas.",
+  "comparisonTable": {
+    "caption": "Tipos de cera para fabricar wax melts caseros según punto de fusión y desmoldado",
+    "headers": [
+      "Tipo de Cera",
+      "Punto de Fusión",
+      "Carga Máxima",
+      "Desmoldado",
+      "Proyección (Hot Throw)"
+    ],
+    "rows": [
+      [
+        "Soja para moldes (Pillar / Tart)",
+        "50 - 56 °C",
+        "8 - 10 %",
+        "Limpio sin pegarse",
+        "Alta tras 7 - 14 días de curado"
+      ],
+      [
+        "Soja para vaso (Container)",
+        "45 - 49 °C",
+        "8 - 10 %",
+        "Blando; se adhiere al molde",
+        "Media con menor duración"
+      ],
+      [
+        "Soja 80 % + cera de abeja 20 %",
+        "54 - 58 °C",
+        "7 - 9 %",
+        "Rígido y satinado",
+        "Media con nota melífera"
+      ],
+      [
+        "Mezcla soja + coco",
+        "48 - 52 °C",
+        "9 - 10 %",
+        "Firme tras refrigerar 15 min",
+        "Muy alta y rápida liberación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Candle Warmers Etc Cerámico",
+      "badge": "Fundidor Eléctrico Seguro",
+      "bestFor": "Fundir wax melts caseros a temperatura controlada sin llama ni hollín",
+      "technology": "Placa calefactora cerámica eléctrica",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "20 - 32 €/$",
+      "keySpecs": [
+        "Estabilidad térmica ~70 °C sin quemar la esencia",
+        "Cuenco superior extraíble fácil de limpiar",
+        "Interruptor con indicador LED",
+        "Cero combustión ni hollín"
+      ],
+      "pros": [
+        "Evita volatilizar las notas de salida en una hora como ocurre con velas de té",
+        "Mucho más seguro en hogares con niños o mascotas",
+        "Limpieza rápida en frío empujando la pastilla sólida"
+      ],
+      "cons": [
+        "Necesita toma de corriente cercana",
+        "Tarda unos 15 minutos en fundir pastillas gruesas"
+      ],
+      "analysis": "Un fundidor eléctrico cerámico de Candle Warmers Etc aporta el control térmico exacto que exige la cera de soja artesanal. Frente a un quemador de vela de té, cuya llama supera los 100 °C en la base y quema la fragancia antes de tiempo, la placa eléctrica mantiene unos 70 °C constantes y prolonga cada pastilla de 15 g hasta 10 o 12 horas útiles.",
+      "queryES": "candle warmers etc fundidor electrico cera ceramico",
+      "queryUS": "candle warmers etc ceramic wax warmer"
+    },
+    {
+      "name": "Lagunamoon Set 20",
+      "badge": "Set para Lotes de Prueba",
+      "bestFor": "Testear recetas pequeñas de 100 g combinando notas amaderadas, cítricas y florales",
+      "technology": "Aceites aromáticos concentrados para ceras",
+      "coverageArea": "15 - 25 m² según dosis",
+      "priceRange": "15 - 24 €/$",
+      "keySpecs": [
+        "20 frascos ámbar de 5 ml (100 ml totales)",
+        "Incluye sándalo, vainilla, lavanda y cítricos",
+        "Protección frente a luz UV",
+        "Dosificador cómodo para lotes de ensayo"
+      ],
+      "pros": [
+        "Permite probar veinte perfiles distintos sin comprar envases de litro",
+        "Buena integración en cera de soja a 65 °C",
+        "Ideal para anotar porcentajes y curado por aroma"
+      ],
+      "cons": [
+        "Frascos de 5 ml escasos para tandas grandes de 500 g",
+        "Los cítricos pierden intensidad antes que las maderas"
+      ],
+      "analysis": "El estuche de 20 fragancias de Lagunamoon resulta práctico para formular tandas experimentales de 100 g de cera (8 a 10 g de fragancia). Te permite evaluar el rendimiento real tras siete días de curado antes de invertir en formatos profesionales mayores.",
+      "queryES": "lagunamoon set 20 aceites aromaticos velas",
+      "queryUS": "lagunamoon fragrance oils set 20"
+    }
+  ],
+  "sections": [
+    {
+      "id": "elegir-cera-soja-adecuada-moldes",
+      "heading": "Qué cera de soja elegir para desmoldar sin grietas ni residuos",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al hacer pastillas aromáticas caseras es usar cera de soja diseñada para velas en vaso. Su punto de fusión ronda los 45–49 °C, por lo que queda demasiado blanda y se pega a la silicona al intentar extraerla.",
+        "Necesitas cera de soja tipo pilar o tart con punto de fusión entre 50 °C y 56 °C. Si solo dispones de soja blanda, endurece la fórmula mezclando un 80 % de soja con un 20 % de cera de abeja filtrada o cera de coco firme."
+      ],
+      "bullets": [
+        "Comprueba el punto de fusión en ficha técnica: 50–56 °C para moldes sueltos.",
+        "Pesa cera y fragancia siempre en báscula digital con precisión de 0,1 g."
+      ]
+    },
+    {
+      "id": "proporcion-exacta-carga-aromatica",
+      "heading": "Porcentaje de esencia en cera de soja: la regla del 8 % al 10 %",
+      "level": 2,
+      "paragraphs": [
+        "La red de triglicéridos de la cera de soja admite como máximo entre un 8 % y un 10 % de fragancia en peso (80 a 100 g por cada kilo de cera). Superar el 10–12 % no duplica el aroma: provoca exudación o 'sudado' de gotas aceitosas sobre la pastilla al enfriar.",
+        "Ese exceso de aceite libre mancha los envases y supone riesgo de inflamación si utilizas quemadores con vela de té abierta."
+      ],
+      "callout": {
+        "label": "Fórmula rápida de ensayo",
+        "text": "Para 180 g de cera al 9 %, pesa 164 g de cera de soja pilar y 16 g de fragancia liposoluble. Jamás uses esencias hidrosolubles base agua en cera fundida: no se mezclan y salpican al calentarse."
+      }
+    },
+    {
+      "id": "temperaturas-clave-fusion-vertido",
+      "heading": "Control térmico paso a paso: fusión (80 °C), esencia (65 °C) y molde (56 °C)",
+      "level": 2,
+      "paragraphs": [
+        "Derrite la cera al baño María hasta alcanzar 78–80 °C para borrar la memoria cristalina previa. Retira del fuego y espera a que el termómetro baje exactamente a 65 °C antes de verter la fragancia.",
+        "Por encima de 75 °C las notas cítricas o herbales se evaporan; por debajo de 55 °C el aceite no se liga con la grasa. Remueve despacio dos minutos sin batir aire y vierte en moldes de silicona templados cuando marque 55–58 °C."
+      ]
+    },
+    {
+      "id": "curado-7-dias-almacenamiento",
+      "heading": "Por qué esperar 7 días de curado multiplica el aroma al fundir",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la pastilla endurezca en cuatro horas, la cristalización polimórfica de la cera de soja tarda días en estabilizar los ésteres aromáticos. Fundir el mismo día ofrece un olor pobre y fugaz.",
+        "Guarda los wax melts en tarros de cristal herméticos o bolsas de polipropileno barrera a 18–22 °C durante 7 a 14 días. Cumplido el curado, el hot throw se vuelve uniforme y duradero."
+      ]
+    },
+    {
+      "id": "uso-seguro-limpieza-mascotas",
+      "heading": "Uso seguro, limpieza del quemador y convivencia con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Coloca una sola pastilla de 12–15 g en seco en el plato del fundidor eléctrico. Cada carga rinde entre 8 y 14 horas repartidas en sesiones de 2–3 horas; cuando deje de oler, absorbe la cera líquida con algodón o retírala entera tras templar 45 segundos la base.",
+        "Mantén el aparato lejos del alcance de niños y mascotas. En casas con gatos, evita fragancias ricas en aceites esenciales fenólicos o terpenos concentrados (árbol de té, eucalipto, pino, clavo) y ventila diariamente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar aceites esenciales puros en lugar de aceites de fragancia?",
+      "answer": "Sí al 6–8 %, pero tienen menor persistencia térmica que las fragancias IFRA para velas. Cítricos y menta se volatilizan rápido en caliente, mientras cedro, pachulí o lavandín resisten mejor en cera de soja."
+    },
+    {
+      "question": "¿Por qué aparecen manchas blancas (frosting) en la superficie?",
+      "answer": "El frosting es recristalización natural de la cera de soja pura y no altera el aroma. Para reducirlo, añade la esencia a 65 °C, vierte a 56 °C en moldes templados y no enfríes en nevera."
+    },
+    {
+      "question": "¿Cuántas veces se reutiliza una pastilla de wax melt?",
+      "answer": "Una pastilla casera de 15 g al 8–10 % ofrece de 3 a 5 encendidos de unas 2 a 3 horas cada uno. La cera no se consume; cuando pierda el olor, sustitúyela por una nueva."
+    },
+    {
+      "question": "¿Se puede añadir agua junto con la pastilla en el quemador?",
+      "answer": "Nunca. El agua y la cera son inmiscibles; si superan los 100 °C en un quemador con llama, el agua atrapada bajo la cera hierve de golpe y puede proyectar cera caliente. Úsalos siempre en seco."
+    }
+  ],
+  "relatedSlugs": [
+    "maison-berger-lampara-catalitica-cofre",
+    "mejores-lamparas-calentadoras-de-velas",
+    "mejores-lamparas-cataliticas",
+    "cuanto-dura-botella-500ml-lampara-catalitica",
+    "air-wick-essential-mist"
+  ]
+}

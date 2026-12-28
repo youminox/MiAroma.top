@@ -1,0 +1,222 @@
+{
+  "id": 298,
+  "slug": "vitruvi-stone-vs-vitruvi-move",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Vitruvi Stone vs Vitruvi Move: Cerámica con Cable o Inalámbrico",
+  "metaDescription": "Duelo entre los dos difusores minimalistas de Vitruvi: acabados, autonomía de 4–8 h, facilidad de carga y cuál compensa en casa.",
+  "primaryKeyword": "vitruvi stone vs vitruvi move",
+  "secondaryKeywords": [
+    "vitruvi stone o move",
+    "comparativa difusores vitruvi",
+    "vitruvi inalambrico vs ceramica"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison): ayudar al comprador a evaluar y elegir vitruvi stone vs vitruvi move en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Vitruvi Stone Diffuser",
+    "Vitruvi Move Cordless"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico 2,4 MHz en porcelana mate vs aluminio inalámbrico",
+    "coverage": "25 - 45 m²",
+    "estimatedMonthlyCost": "8 - 18 €/$ en aceites esenciales AEQT",
+    "petSafety": "Precaución estándar con aceites puros en salas ventiladas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1333,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Vitruvi Stone Diffuser gana si buscas una escultura fija de porcelana mate artesanal, ligeramente más silenciosa (~24 dB) y más económica para mesillas o salones con enchufe oculto. El Vitruvi Move Cordless compensa la diferencia de precio si quieres eliminar cables en mesas centrales o baños con su carcasa metálica resistente a golpes, base de carga por contacto y misma autonomía de 4 h continuas u 8 h intermitentes.",
+  "comparisonTable": {
+    "caption": "Vitruvi Stone Diffuser frente a Vitruvi Move Cordless: especificaciones reales",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Vitruvi Stone Diffuser",
+        "Ultrasónico 2,4 MHz (porcelana mate + cable)",
+        "25 - 45 m²",
+        "Depósito 90 ml; 4 h continuo / 8 h intermitente",
+        "Mesillas fijas y decoración orgánica"
+      ],
+      [
+        "Vitruvi Move Cordless",
+        "Ultrasónico 2,4 MHz (aluminio mate + batería)",
+        "25 - 35 m²",
+        "Depósito ~100 ml; 4 h continuo / 8 h intermitente",
+        "Mesas de centro, baños y uso sin cables"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Ganador Estética y Silencio",
+      "bestFor": "Dormitorios y salones donde queda fijo como pieza cerámica",
+      "technology": "Ultrasónico en frío 2,4 MHz bajo cubierta de porcelana mate",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "115 - 135 €/$",
+      "keySpecs": [
+        "Cubierta exterior de porcelana mate",
+        "Depósito interior de 90 ml sin BPA",
+        "Modos 4 h continuas u 8 h intermitentes",
+        "Luz LED cálida inferior (~24 dB)"
+      ],
+      "pros": [
+        "Tacto artesanal de porcelana imposible de imitar con plástico o metal",
+        "Alimentación directa sin degradación de batería con los años",
+        "Más económico y ligeramente más silencioso que el Move"
+      ],
+      "cons": [
+        "La campana cerámica es frágil si cae al lavabo durante la limpieza",
+        "El cable de 24 V queda visible en mesas centrales",
+        "Depósito de 90 ml pequeño frente a modelos de 500 ml"
+      ],
+      "analysis": "El Vitruvi Stone Diffuser convirtió el difusor ultrasónico en objeto de diseño interior. Bajo su campana gruesa de porcelana mate esconde un vaso de polipropileno sin BPA de 90 ml y un transductor piezoeléctrico de 2,4 MHz muy silencioso (~24 dB) para habitaciones de 25 a 45 m². Ofrece dos programas claros: 4 horas continuas u 8 horas intermitentes con luz LED cálida inferior opcional. Al ir enchufado mediante adaptador de 24 V no sufre desgaste de celdas tras años de uso, aunque exige cuidado al retirar su cubierta cerámica para rellenar agua o limpiar el fondo.",
+      "queryES": "vitruvi stone difusor ceramica",
+      "queryUS": "vitruvi stone diffuser"
+    },
+    {
+      "name": "Vitruvi Move Cordless",
+      "badge": "Ganador Portabilidad Sin Cables",
+      "bestFor": "Quien mueve el difusor entre estancias o rechaza cables a la vista",
+      "technology": "Ultrasónico 2,4 MHz portátil con batería y base de carga",
+      "coverageArea": "25 - 35 m²",
+      "priceRange": "130 - 165 €/$",
+      "keySpecs": [
+        "Cuerpo de aluminio anodizado mate",
+        "Base de carga circular por contacto",
+        "4 h continuas / 8 h intermitentes",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Libertad total para colocarlo en mesas de comedor, escritorio o baño sin cables",
+        "Carcasa metálica mucho más resistente a golpes que la porcelana",
+        "Carga sin clavijas: basta apoyarlo en su plato circular"
+      ],
+      "cons": [
+        "Sobreprecio de unos 20-35 €/$ frente al Vitruvi Stone",
+        "La batería interna perderá capacidad tras varios años de uso",
+        "Sin certificación IP para dejarlo bajo lluvia exterior"
+      ],
+      "analysis": "El Vitruvi Move Cordless adapta las líneas minimalistas de la firma canadiense a un formato inalámbrico pensado para viajar del despacho al baño o a la mesa del comedor. Sustituye la porcelana quebradiza por aluminio anodizado mate resistente a golpes cotidianos y descansa sobre un plato de carga por contacto que lo mantiene listo. Al levantarlo entrega 4 horas continuas u 8 intermitentes (~27 dB) para espacios de 25-35 m², ganando en practicidad diaria sin cables a la vista a cambio de un precio superior y menor calidez cerámica.",
+      "queryES": "vitruvi move difusor inalambrico",
+      "queryUS": "vitruvi move cordless diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "porcelana-mate-vs-aluminio-anodizado",
+      "heading": "Materiales y resistencia: porcelana artesanal frente a metal anodizado",
+      "level": 2,
+      "paragraphs": [
+        "El Stone luce una cubierta gruesa de porcelana mate de tacto mineral que eleva cualquier estantería o cómoda, aunque obliga a manipular la campana con delicadeza al rellenar agua para evitar grietas.",
+        "El Move sustituye la cerámica por aluminio anodizado mate más ligero e inmune a golpes fortuitos, ideal si hay niños, mascotas o trasiego frecuente entre habitaciones."
+      ],
+      "bullets": [
+        "Stone: porcelana mate auténtica, mayor peso y fragilidad ante caídas.",
+        "Move: aluminio mate resistente, estética sobria y tacto sedoso."
+      ]
+    },
+    {
+      "id": "base-de-carga-vs-cable-fijo-24v",
+      "heading": "Base de carga por contacto frente a adaptador fijo de 24 V",
+      "level": 2,
+      "paragraphs": [
+        "En mesas de centro o islas de cocina, el cable colgante arruina la decoración; el Move resuelve esto dejando su plato de carga enchufado en un rincón y moviendo el cilindro libremente.",
+        "Sin embargo, en una mesilla con enchufe oculto detrás, el Stone conectado a 24 V nunca exige recordar recargas ni sufre envejecimiento de batería a largo plazo."
+      ],
+      "callout": {
+        "label": "Uso en Baño",
+        "text": "El Vitruvi Move es comodísimo en el cuarto de baño gracias a su batería, pero no tiene sellado impermeable: mantenlo alejado de chorros de ducha."
+      }
+    },
+    {
+      "id": "autonomia-cobertura-y-ruido-en-db",
+      "heading": "Autonomía de 4/8 horas, cobertura en m² y ruido en dB",
+      "level": 2,
+      "paragraphs": [
+        "Ambos ofrecen idénticos programas de 4 horas continuas u 8 horas intermitentes con depósitos muy similares (90 ml en Stone y ~100 ml en Move). El peso de la porcelana da al Stone una ligera ventaja acústica (~24 dB frente a ~27 dB del Move) y un alcance algo más constante en salones de hasta 40-45 m²."
+      ],
+      "bullets": [
+        "Programas idénticos: 4 h continuo / 8 h intermitente con corte automático.",
+        "Silencio: ~24 dB (Stone) vs ~27 dB (Move)."
+      ]
+    },
+    {
+      "id": "consumo-aceites-y-coste-por-litro",
+      "heading": "Consumo mensual en aceites esenciales y coste total",
+      "level": 2,
+      "paragraphs": [
+        "Ninguno ata a cartuchos propietarios: funcionan con 6 a 10 gotas de aceite esencial quimiotipado (AEQT) por carga (cumpliendo concentraciones seguras según estándares IFRA), lo que supone unos 8-18 €/$ mensuales según frecuencia y aceite elegido. La gran diferencia está en la compra inicial (115-135 €/$ el Stone vs 130-165 €/$ el Move), donde pagas diseño arquitectónico frente a modelos plásticos económicos.",
+        "En consumo eléctrico tampoco hay brecha relevante: ambos rondan los 12-15 W en funcionamiento activo o carga, lo que representa menos de 0,40 €/$ al mes en la factura eléctrica doméstica."
+      ],
+      "bullets": [
+        "Dosificación equilibrada en 90-100 ml: 6 a 10 gotas AEQT.",
+        "Sin suscripciones ni recambios cerrados de marca."
+      ]
+    },
+    {
+      "id": "limpieza-agua-destilada-y-mantenimiento",
+      "heading": "Limpieza semanal y cuidados del plato de carga",
+      "level": 2,
+      "paragraphs": [
+        "En ambos conviene usar agua filtrada o destilada para evitar incrustaciones de cal en el disco piezoeléctrico de 2,4 MHz y vaciar siempre la cubeta por el lado contrario a la rejilla de ventilación para proteger la electrónica. Limpiar cada semana con un paño suave y unas gotas de vinagre blanco diluido evita que los aceites cítricos opaquen la junta.",
+        "En el Move recuerda secar siempre la base metálica inferior y los pines de contacto tras rellenar en el grifo antes de apoyarlo sobre el plato cargador."
+      ]
+    },
+    {
+      "id": "veredicto-vitruvi-stone-o-move",
+      "heading": "¿Qué Vitruvi compensa comprar según tu rutina?",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Vitruvi Stone Diffuser si permanecerá fijo junto a un enchufe discreto y priorizas la porcelana artesanal, el silencio máximo y un precio menor. Elige el Vitruvi Move Cordless si valoras la libertad sin cables en mesas centrales o baños y prefieres un cuerpo metálico resistente a golpes."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir entre Vitruvi Stone y Vitruvi Move sin dudas",
+    "paragraphs": [
+      "Observa primero la ubicación prevista: si hay un enchufe escondido tras la mesilla o aparador, pagar el extra del Move no aporta ventaja práctica frente a la durabilidad indefinida sin batería del Stone.",
+      "Si el difusor irá en medio de una mesa despejada o viajará contigo del estudio al cuarto de baño cada día, la base de contacto del Move elimina el estorbo de los cables y protege el equipo frente a caídas accidentales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Vitruvi Move dura menos encendido que el Vitruvi Stone?",
+      "answer": "No por sesión: ambos entregan 4 horas continuas u 8 horas intermitentes con depósitos de 90-100 ml. La diferencia es que el Stone puede rellenarse seguido sin esperar recarga eléctrica."
+    },
+    {
+      "question": "¿Se puede usar el Vitruvi Move en una terraza exterior?",
+      "answer": "Solo de forma puntual en tardes secas y sin viento, ya que carece de certificación IP contra lluvia o rocío. Para terrazas cubiertas frecuentes resulta más adecuado un difusor IP44 como Stadler Form Sophie."
+    },
+    {
+      "question": "¿Por qué cuestan mucho más que un Asakuki de 500 ml?",
+      "answer": "Por los materiales y acabados: porcelana mate artesanal en el Stone y aluminio anodizado con base de carga en el Move. En capacidad bruta y caudal, un modelo plástico de 500 ml rinde más por un tercio del precio."
+    },
+    {
+      "question": "¿Cuál es más silencioso para la mesilla de noche?",
+      "answer": "El Vitruvi Stone es algo más silencioso (~24 dB frente a ~27 dB del Move) porque la porcelana absorbe mejor las microvibraciones y permite apagar su luz inferior cálida por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "difusores-innogear-guia-marca",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,219 @@
+{
+  "id": 216,
+  "slug": "ozonizador-domestico-riesgos-vs-purificador-carbon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "neutralizadores-y-espacios",
+  "title": "Ozonizadores Domésticos: Riesgos Reales vs Carbón Activo y Catálisis",
+  "metaDescription": "Por qué jamás debe usarse un generador de ozono con personas o mascotas presentes y qué alternativas seguras neutralizan olores en casa.",
+  "primaryKeyword": "ozonizador casa riesgos vs carbon activo",
+  "secondaryKeywords": [
+    "es peligroso el ozono en casa",
+    "alternativa segura ozonizador",
+    "quitar olores fuertes sin ozono"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"ozonizador casa riesgos vs carbon activo\" en español.",
+  "amazonBrandsModels": [
+    "Ona Gel Pro",
+    "Maison Berger Cofre Essential"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Adsorción en carbón activo y catálisis térmica sin ozono",
+    "coverage": "15 - 45 m² en estancias habitadas",
+    "estimatedMonthlyCost": "8 - 18 €/$ según carga de olores",
+    "petSafety": "100 % seguro en tecnologías sin O3; el ozono es tóxico para mascotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un ozonizador doméstico jamás debe funcionar con personas, bebés o mascotas dentro porque el ozono (O3) irrita los bronquios desde 0,05 a 0,10 ppm y reacciona con terpenos del aire formando formaldehído y partículas ultrafinas. Para eliminar olores persistentes con seguridad continua, elige purificadores con carbón activo microporoso, geles neutralizadores o lámparas catalíticas sin llama que actúan sin liberar gas oxidante respirable.",
+  "comparisonTable": {
+    "caption": "Ozonizador frente a tecnologías seguras en espacios habitados",
+    "headers": [
+      "Sistema / Tecnología",
+      "Mecanismo frente al olor",
+      "Uso con personas",
+      "Subproductos"
+    ],
+    "rows": [
+      [
+        "Generador de ozono (O3)",
+        "Oxidación agresiva por descarga",
+        "Prohibido; exige desalojo",
+        "Formaldehído y partículas PM"
+      ],
+      [
+        "Purificador carbón activo",
+        "Adsorción física (800-1500 m²/g)",
+        "Seguro 24 horas al día",
+        "Ninguno antes de saturarse"
+      ],
+      [
+        "Lámpara catalítica",
+        "Catálisis a 450 °C sin llama",
+        "Seguro con ventilación normal",
+        "Vapor de agua y CO2 mínimo"
+      ],
+      [
+        "Gel neutralizador (Ona)",
+        "Encapsulación molecular pasiva",
+        "Seguro en cuarto ventilado",
+        "Sin gas oxidante ni aerosol"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ona Gel Pro",
+      "badge": "Neutralizador Continuo Sin Ozono",
+      "bestFor": "Areneros de gatos, cubos de basura, zapateros y cuartos sin enchufe",
+      "technology": "Emulsión en gel con terpenos neutralizantes",
+      "coverageArea": "15 - 30 m² (1 litro)",
+      "priceRange": "18 - 26 €/$",
+      "keySpecs": [
+        "Sin propulsores presurizados",
+        "Evaporación pasiva continua",
+        "Neutraliza aminas y amoníaco",
+        "Duración de 4 a 8 semanas"
+      ],
+      "pros": [
+        "Elimina olores orgánicos fuertes sin emitir ozono",
+        "Funciona sin electricidad en cualquier rincón"
+      ],
+      "cons": [
+        "Aroma limpio intenso los primeros días",
+        "Se seca más rápido cerca de radiadores"
+      ],
+      "analysis": "Ona Gel Pro emplea una matriz polimérica que libera aceites técnicos capaces de unirse a moléculas malolientes de amoníaco y compuestos sulfurados, reduciendo su volatilidad sin recurrir a gases oxidantes. Resulta ideal junto a areneros, basureros o sótanos húmedos mientras convives con mascotas, evitando cualquier daño pulmonar.",
+      "queryES": "ona gel pro neutralizador olores",
+      "queryUS": "ona gel pro odor neutralizer"
+    },
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Mejor Para Olores de Cocina",
+      "bestFor": "Salones y cocinas abiertas tras cocinar pescado o frituras",
+      "technology": "Catálisis térmica sin llama con quemador de platino",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "35 - 48 €/$",
+      "keySpecs": [
+        "Quemador cerámico de platino",
+        "Alcohol isopropílico puro",
+        "Sesiones rápidas de 20-30 min",
+        "Incluye botella neutra"
+      ],
+      "pros": [
+        "Destruye moléculas de grasa y tabaco en 20 minutos",
+        "Cero emisión de ozono residual al ambiente"
+      ],
+      "cons": [
+        "Requiere encendido manual con llama de 2 minutos",
+        "Exige recambios específicos para no obstruir la piedra"
+      ],
+      "analysis": "El Cofre Essential de Maison Berger mantiene una oxidación catalítica localizada a unos 450 °C dentro de su piedra de platino sin llama abierta. Al circular el aire por convección sobre el quemador, los aldehídos de fritura y tabaco se descomponen localmente sin inundar la sala de ozono respirable.",
+      "queryES": "maison berger cofre essential lampara catalitica",
+      "queryUS": "maison berger essential gift set catalytic lamp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-actua-ozonizador-en-pulmones",
+      "heading": "Por qué el ozono doméstico daña los pulmones aunque prometa aire puro",
+      "level": 2,
+      "paragraphs": [
+        "Muchos anuncios confunden el ozono atmosférico que filtra rayos ultravioleta con el ozono troposférico producido en casa mediante descarga corona. En interiores, el O3 es un gas inestable que oxida el revestimiento húmedo de bronquios y alvéolos al primer contacto.",
+        "Agencias como EPA, OMS y NIOSH fijan el límite de exposición en 0,05 a 0,10 ppm. Un ozonizador doméstico de 5 a 10 g/h supera ese umbral en un cuarto de 15 m² en menos de diez minutos, causando tos, irritación y peligro grave para bebés, asmáticos, perros y gatos."
+      ],
+      "bullets": [
+        "Fatiga olfativa rápida: dejas de percibir su olor metálico aunque la concentración siga subiendo.",
+        "Mayor vulnerabilidad animal: gatos y aves sufren inflamación bronquial severa por su ritmo respiratorio."
+      ]
+    },
+    {
+      "id": "reacciones-secundarias-formaldehido-terpenos",
+      "heading": "Subproductos tóxicos: qué ocurre al mezclarse con fragancias y barnices",
+      "level": 2,
+      "paragraphs": [
+        "El ozono rara vez oxida los olores hasta dióxido de carbono inocuo. En viviendas reales con compuestos volátiles de barnices, detergentes o ambientadores cítricos, el O3 rompe los dobles enlaces de terpenos como el limoneno y el pineno.",
+        "Esa reacción secundaria genera en minutos formaldehído, radicales hidroxilo y partículas ultrafinas menores de 0,1 micras que permanecen horas en suspensión tras apagar el equipo."
+      ],
+      "callout": {
+        "label": "Advertencia Sanitaria",
+        "text": "Si ya tienes un ozonizador para choques tras obras, úsalo solo en la vivienda totalmente vacía (sin mascotas ni plantas) y ventila con corriente cruzada 60-90 minutos antes de entrar."
+      }
+    },
+    {
+      "id": "carbon-activo-adsorcion-fisica",
+      "heading": "Cómo atrapa olores el carbón activo microporoso y cuándo reemplazarlo",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la oxidación química agresiva, el carbón activo retiene gases por adsorción física dentro de un cartucho cerrado. La activación de cáscara de coco o bambú crea una red de microporos con 800 a 1.500 m² de superficie interna por gramo.",
+        "Al pasar el aire por el purificador, las moléculas olorosas quedan fijadas por fuerzas de Van der Waals sin liberar ningún gas nuevo. Eso sí, el filtro tiene límite: en hogares con tabaco o humedad debe cambiarse cada 4 a 6 meses antes de que sature."
+      ],
+      "bullets": [
+        "Fíjate en los gramos: evita láminas negras finas y busca lechos de carbón granular de 400 g o más."
+      ]
+    },
+    {
+      "id": "catalisis-termica-y-neutralizadores-moleculares",
+      "heading": "Catálisis sin llama y geles neutralizadores: alternativas reales en presencia humana",
+      "level": 2,
+      "paragraphs": [
+        "Para choques rápidos tras cocinar pescado o frituras, las lámparas catalíticas destruyen los compuestos grasos directamente sobre la cerámica caliente a 450 °C sin emitir ozono ni aerosoles químicos.",
+        "En puntos cerrados sin enchufe —cubos de basura, zapateros o areneros—, los geles de terpenos y sprays enzimáticos bloquean la presión de vapor de aminas y mercaptanos sin electricidad."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-quitar-olores-sin-riesgo",
+      "heading": "Protocolo en 4 pasos para erradicar olores persistentes de forma segura",
+      "level": 2,
+      "paragraphs": [
+        "Ningún aparato sustituye la limpieza del foco emisor. Antes de filtrar o catalizar el aire, elimina grasas, humedad o restos orgánicos en tejidos y desagües."
+      ],
+      "bullets": [
+        "Paso 1: lava textiles con percarbonato sódico y trata manchas animales con enzimas.",
+        "Paso 2: ventila 10 minutos con corriente cruzada y enciende un purificador HEPA + carbón activo.",
+        "Paso 3: aplica 20 minutos de lámpara catalítica tras cocinados intensos.",
+        "Paso 4: coloca gel neutralizador o carbón de bambú en armarios y areneros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas al comprar purificadores antiolores",
+    "paragraphs": [
+      "Comprueba en la ficha técnica que el purificador no incluya ionizador activo o permita apagarlo, pues algunos ionizadores producen trazas de ozono. Combina cartuchos reales de carbón peletizado para uso continuo con lámparas catalíticas o geles en focos concretos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los purificadores con ionizador producen ozono?",
+      "answer": "Muchos ionizadores de alto voltaje generan trazas de ozono como subproducto de la descarga eléctrica. En hogares con niños, asmáticos, gatos o aves conviene elegir purificadores mecánicos (HEPA + carbón) o modelos con función iónica desactivable."
+    },
+    {
+      "question": "¿Cuánto carbón activo necesita un filtro para quitar olor a tabaco o perro?",
+      "answer": "Las esponjas negras de 30 gramos apenas adsorben olores y se saturan en semanas. Para humo de tabaco o mascota en un salón de 25-40 m² necesitas un cilindro con al menos 400 a 1.000 gramos de carbón peletizado."
+    },
+    {
+      "question": "¿Cuándo tiene sentido usar un ozonizador doméstico?",
+      "answer": "Únicamente en tratamientos de choque dentro de espacios vacíos —como un coche sin ocupantes o un sótano deshabitado—, retirando mascotas y plantas y ventilando al menos una hora antes de regresar."
+    },
+    {
+      "question": "¿Se puede usar purificador de carbón y difusor de aromas juntos?",
+      "answer": "Si funcionan simultáneamente en la misma sala, el carbón activo atrapará las moléculas aromáticas del difusor y acortará la vida del filtro. Purifica primero tras cocinar y difunde aroma después en modo suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-neutralizadores-de-olores-mascotas-hogar",
+    "mejores-ambientadores-coche-larga-duracion",
+    "mejores-sprays-textiles-brumas-almohada",
+    "carbon-activo-de-bambu-como-funciona-y-recarga",
+    "air-wick-essential-mist"
+  ]
+}

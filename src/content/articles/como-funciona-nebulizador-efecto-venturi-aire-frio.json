@@ -1,0 +1,218 @@
+{
+  "id": 45,
+  "slug": "como-funciona-nebulizador-efecto-venturi-aire-frio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Cómo Funciona un Nebulizador Sin Agua por Efecto Venturi en Frío",
+  "metaDescription": "Explicación clara de la atomización de dos fluidos: cómo convierte aceite puro en partículas de 1–3 micras que flotan horas sin mojar.",
+  "primaryKeyword": "como funciona nebulizador efecto venturi",
+  "secondaryKeywords": [
+    "tecnologia aire frio aromas",
+    "difusion seca sin agua",
+    "que es nebulizacion en frio"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"como funciona nebulizador efecto venturi\" en español.",
+  "amazonBrandsModels": [
+    "Puressentiel I'conic",
+    "Scentiment Air"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío sin agua (atomización de dos fluidos por efecto Venturi)",
+    "coverage": "30 - 150 m² según microbomba y ciclos",
+    "estimatedMonthlyCost": "15 - 35 €/mes en aceite puro o fragancia anhidra",
+    "petSafety": "Alta concentración molecular: usar ciclos breves y ventilar con gatos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un nebulizador sin agua por efecto Venturi funciona mediante atomización de dos fluidos en frío: una microbomba impulsa aire comprimido por un estrechamiento que genera una caída de presión (depresión Venturi). Esa succión eleva el aceite puro por un capilar y lo rompe en una niebla seca de 1 a 3 micras capaz de flotar horas sin mojar muebles ni degradar el aroma.",
+  "comparisonTable": {
+    "caption": "Nebulización Venturi frente a otros sistemas de difusión",
+    "headers": [
+      "Sistema",
+      "Tamaño de partícula",
+      "Agua o calor",
+      "Pureza del aceite",
+      "Cobertura real"
+    ],
+    "rows": [
+      [
+        "Nebulizador Venturi (aire frío)",
+        "1 - 3 micras (seca)",
+        "No (aceite 100 % puro)",
+        "Máxima (sin oxidación)",
+        "40 - 150 m²"
+      ],
+      [
+        "Ultrasónico (2,4 MHz)",
+        "5 - 15 micras (húmeda)",
+        "Sí (98 % agua)",
+        "Alta, pero diluida",
+        "15 - 35 m²"
+      ],
+      [
+        "Mikado de fibra / ratán",
+        "Evaporación pasiva",
+        "Solvente portador",
+        "Media",
+        "8 - 18 m²"
+      ],
+      [
+        "Quemador de vela",
+        "Volatilización térmica",
+        "Sí (calor directo)",
+        "Baja (degrada terpenos)",
+        "12 - 25 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Puressentiel I'conic",
+      "badge": "Estándar en Aromaterapia Pura",
+      "bestFor": "Salones de 30 a 90 m² con aceites esenciales quimiotipados (AEQT)",
+      "technology": "Nebulización en frío Venturi en campana de vidrio soplado",
+      "coverageArea": "40 - 100 m²",
+      "priceRange": "55 - 75 €/$",
+      "keySpecs": [
+        "Vidrio y base de haya",
+        "3 niveles de caudal",
+        "Ciclos 2 min ON / 1 min OFF",
+        "Autoapagado tras 1 hora"
+      ],
+      "pros": [
+        "Permite ver el aceite y la micro-niebla en el vidrio",
+        "Conserva intactas todas las fracciones del aceite puro",
+        "Perfuma estancias grandes en minutos"
+      ],
+      "cons": [
+        "El vidrio exige limpieza cuidadosa",
+        "Zumbido leve perceptible en silencio total"
+      ],
+      "analysis": "El Puressentiel I'conic traslada la arquitectura clásica de laboratorio al salón doméstico. Su base aloja una bomba de membrana que inyecta aire filtrado hacia un inyector dentro de la campana de cristal. Con ciclos alternos automáticos de dos minutos encendido y uno en reposo, evita saturar el olfato y difunde aceites AEQT puros sin diluirlos en agua.",
+      "queryES": "Puressentiel difusor nebulizador Iconic cristal madera",
+      "queryUS": "Puressentiel glass nebulizer essential oil diffuser"
+    },
+    {
+      "name": "Scentiment Air",
+      "badge": "Difusión Seca Autónoma",
+      "bestFor": "Viviendas abiertas, Airbnb y oficinas de hasta 120 m²",
+      "technology": "Aire frío Venturi con botella roscada directa",
+      "coverageArea": "60 - 140 m²",
+      "priceRange": "120 - 170 €/$",
+      "keySpecs": [
+        "Botella directa 100 - 120 ml",
+        "Temporizador en segundos",
+        "Cuerpo metálico anodizado",
+        "Sin depósito abierto"
+      ],
+      "pros": [
+        "Autonomía de varias semanas por frasco",
+        "Control preciso de consumo en ml/h",
+        "Cero humedad añadida"
+      ],
+      "cons": [
+        "Mayor inversión inicial que el vidrio",
+        "Requiere aceites anhidros fluidos"
+      ],
+      "analysis": "Pensado para aromatización continua tipo boutique sin rellenos diarios, el Scentiment Air sustituye la campana de cristal por un cabezal Venturi roscado directamente a frascos de 100 ml. Su bomba trabaja en pulsos de 10 a 30 segundos con pausas de uno o dos minutos, logrando cobertura homogénea en salones amplios.",
+      "queryES": "Scentiment Air difusor aire frio sin agua",
+      "queryUS": "Scentiment Air waterless cold air diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-efecto-venturi-atomizacion-dos-fluidos",
+      "heading": "La física del efecto Venturi y la atomización de dos fluidos",
+      "level": 2,
+      "paragraphs": [
+        "Descrito por Giovanni Battista Venturi según el principio de Bernoulli, este fenómeno se produce cuando una corriente de aire atraviesa una tobera estrecha: su velocidad aumenta y su presión estática cae.",
+        "Una microbomba empuja aire por el inyector horizontal mientras un capilar vertical sumergido en el aceite desemboca en esa zona de baja presión. La depresión succiona el aceite y el chorro lo cizalla en millones de microgotas; al chocar contra la pared del vidrio o el separador interno, las gotas gruesas caen de vuelta al depósito y solo escapan las más finas."
+      ],
+      "bullets": [
+        "No usa resistencia térmica ni transductor piezoeléctrico de 2,4 MHz.",
+        "Opera con presiones de 15 a 40 kPa según el diseño de la boquilla.",
+        "Impulsa la fragancia lejos del equipo sin depender de corrientes cálidas."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si el nebulizador sopla aire pero deja de emitir bruma, casi nunca está averiada la bomba: suele haber resina seca taponando el microcapilar, soluble en minutos con alcohol."
+      }
+    },
+    {
+      "id": "particulas-1-a-3-micras-suspension-seca",
+      "heading": "Por qué las microgotas de 1 a 3 micras flotan horas sin mojar",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico con placa de 2,4 MHz genera una niebla húmeda de 5 a 15 micras cargada de agua que cae por gravedad en uno o dos metros, humedeciendo muebles cercanos.",
+        "La atomización Venturi produce partículas secas de 1 a 3 micras. A ese tamaño, el movimiento browniano y la convección del cuarto vencen a la gravedad: la bruma resulta casi invisible a medio metro, alcanza rincones lejanos y permanece horas en suspensión."
+      ]
+    },
+    {
+      "id": "integridad-quimica-aceites-esenciales-aeqt",
+      "heading": "Difusión en frío: integridad química de los aceites AEQT",
+      "level": 2,
+      "paragraphs": [
+        "Calentar un aceite por encima de 45–50 °C en quemadores de vela oxida rápidamente monoterpenos ligeros como el limoneno o el alfa-pineno, alterando su aroma.",
+        "Al difundir en frío y sin agua, el nebulizador preserva todas las notas —desde cítricos volátiles hasta sesquiterpenos densos— y elimina la posibilidad de formar biopelícula en agua estancada."
+      ]
+    },
+    {
+      "id": "viscosidad-aceites-errores-compatibilidad",
+      "heading": "Viscosidad de los aceites y líquidos prohibidos en el Venturi",
+      "level": 2,
+      "paragraphs": [
+        "El inyector mide entre 0,2 y 0,5 mm. Aceites fluidos como limón, naranja, eucalipto, menta o lavanda suben sin esfuerzo por el capilar.",
+        "Aceites resinosos muy densos (vetiver, sándalo puro, mirra o benjuí) obstruyen el conducto si se vierten puros: conviene diluirlos al 20–30 % dentro de otros aceites esenciales fluidos."
+      ],
+      "bullets": [
+        "Jamás añadas agua al depósito: oxida piezas metálicas e impide la succión correcta.",
+        "Evita aceites vegetales portadores (almendras, jojoba, coco), pues engrasan muebles y atascan la tobera.",
+        "Usa solo fragancias certificadas anhidras para aire frío."
+      ]
+    },
+    {
+      "id": "ciclos-consumo-mantenimiento-mascotas",
+      "heading": "Ciclos ideales, limpieza quincenal y seguridad en casa",
+      "level": 2,
+      "paragraphs": [
+        "Al expulsar aceite puro, nunca debe funcionar sin pausas ocho horas seguidas. Úsalo en sesiones de 15–20 minutos o en ciclos de 15 segundos activo y 90–120 segundos en pausa (consumo real de 0,3 a 0,9 ml/h).",
+        "Limpia el capilar cada 15 días funcionando 3 minutos con alcohol isopropílico o etanol 96°. Con gatos en casa, aplica dosis muy suaves y ventila, ya que su hígado carece de suficiente enzima glucuronil transferasa para metabolizar ciertos fenoles y terpenos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal el zumbido de un nebulizador por efecto Venturi?",
+      "answer": "Sí. Incluye una microbomba de aire comprimido que emite entre 32 y 42 dB, similar a un aireador de acuario pequeño. Es ideal para salones u oficinas, pero menos silencioso que un ultrasónico junto a la cama."
+    },
+    {
+      "question": "¿Cuánto dura un frasco de 100 ml en un nebulizador sin agua?",
+      "answer": "Con un uso doméstico de unas 2 horas diarias en pulsos intermitentes (15 s encendido y 90 s en pausa), gasta alrededor de 0,4 ml/h, de modo que un frasco de 100 ml dura entre 3 y 4 meses."
+    },
+    {
+      "question": "¿Por qué no sale columna blanca densa como en los de agua?",
+      "answer": "El penacho blanco visible de un difusor ultrasónico es vapor de agua frío. El Venturi expulsa únicamente aceite en microgotas secas de 1–3 micras, visibles solo como una tenue bruma en la boquilla."
+    },
+    {
+      "question": "¿Se pueden mezclar aceites espesos en un nebulizador Venturi?",
+      "answer": "Sí, siempre que no superen el 20–30 % de la mezcla y el resto sean aceites esenciales fluidos como cítricos, lavanda o pino. Después de usar resinas conviene limpiar la boquilla con alcohol."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "difusor-ultrasonico-vs-nebulizador-sin-agua",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "id": 53,
+  "slug": "cuantas-varillas-poner-en-mikado-segun-habitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mikados-y-varillas",
+  "title": "Cuántas Varillas Poner en un Mikado según los m² de la Habitación",
+  "metaDescription": "Tabla práctica de dosificación: de 3 varillas en un aseo de 4 m² hasta 10 varillas en un salón abierto para regular intensidad y gasto.",
+  "primaryKeyword": "cuantas varillas poner en mikado",
+  "secondaryKeywords": [
+    "regular intensidad mikado",
+    "numero palitos difusor varillas",
+    "ahorrar liquido mikado"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"cuantas varillas poner en mikado\" en español.",
+  "amazonBrandsModels": [
+    "Boles d'Olor Mikado Cotonet",
+    "Varillas Fibra Negra 3mm Pack 100"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Evaporación pasiva por capilaridad (varillas de fibra o ratán)",
+    "coverage": "4 - 45 m² ajustando el número de varitas y su grosor",
+    "estimatedMonthlyCost": "6 - 14 €/mes optimizando la dosificación",
+    "petSafety": "Colocar en balda alta estable para evitar ingestión o vuelco con mascotas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El número de varillas en un mikado depende directamente de los metros cuadrados: coloca 3 o 4 varillas en un aseo o recibidor de 4 a 8 m², entre 5 y 6 varillas en un dormitorio o despacho de 10 a 18 m², y de 7 a 10 varillas en un salón abierto de 25 a 40 m². Cada varilla extra multiplica la superficie de evaporación y reduce la duración total del frasco.",
+  "comparisonTable": {
+    "caption": "Dosificación recomendada de varillas según estancia, superficie y gasto mensual",
+    "headers": [
+      "Estancia y superficie",
+      "Varillas de fibra (3 mm)",
+      "Varillas de ratán natural",
+      "Frecuencia de giro",
+      "Duración estimada (100 ml)"
+    ],
+    "rows": [
+      [
+        "Aseo o baño pequeño (3 - 6 m²)",
+        "3 varillas",
+        "4 varillas",
+        "Cada 10 - 14 días",
+        "10 - 14 semanas"
+      ],
+      [
+        "Recibidor o vestidor (6 - 12 m²)",
+        "4 - 5 varillas",
+        "5 - 6 varillas",
+        "Cada 7 - 10 días",
+        "8 - 11 semanas"
+      ],
+      [
+        "Dormitorio o estudio (12 - 20 m²)",
+        "5 - 6 varillas",
+        "6 - 8 varillas",
+        "Cada 7 días (opcional)",
+        "6 - 9 semanas"
+      ],
+      [
+        "Salón o zona diáfana (25 - 40 m²)",
+        "7 - 10 varillas",
+        "8 - 12 varillas",
+        "Cada 4 - 5 días",
+        "4 - 6 semanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Boles d'Olor Mikado Cotonet",
+      "badge": "Capilaridad Equilibrada",
+      "bestFor": "Dormitorios, pasillos y salones medios que buscan aroma limpio sin saturar",
+      "technology": "Difusión pasiva por varillas con base hidroalcohólica perfumada",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "15 - 22 €/$ (200 ml)",
+      "keySpecs": [
+        "Frasco de vidrio de 200 ml",
+        "Incluye varillas de fibra de algodón/poliéster",
+        "Aroma algodón blanco y flores limpias",
+        "Compatible con botellas de recambio de 200/500 ml"
+      ],
+      "pros": [
+        "Permite modular muy bien entre 4 varillas en baño y 8 en salón",
+        "Fórmula limpia con buena subida capilar sin obstrucciones rápidas",
+        "Recambios económicos disponibles en envases grandes"
+      ],
+      "cons": [
+        "El formato de 200 ml queda justo para lofts mayores de 45 m²",
+        "Los palitos incluidos pierden eficacia al cambiar de fragancia"
+      ],
+      "analysis": "El Boles d'Olor Mikado Cotonet de 200 ml es un excelente punto de partida para comprobar cómo cambia la proyección al variar el número de varitas. Gracias a su mezcla equilibrada y a la baja viscosidad del líquido, con solo 4 o 5 varillas de fibra mantiene un olor fresco a ropa limpia en un dormitorio de 15 m² durante más de dos meses. Si se traslada a un salón comedor abierto, añadir hasta 8 varillas duplica la presencia ambiental sin necesidad de usar electricidad.",
+      "queryES": "Boles d Olor Mikado Cotonet 200 ml",
+      "queryUS": "Boles d Olor Cotonet reed diffuser"
+    },
+    {
+      "name": "Varillas Fibra Negra 3mm Pack 100",
+      "badge": "Recambio de Alto Rendimiento",
+      "bestFor": "Reponer varitas saturadas o ajustar el grosor y la altura en cualquier frasco",
+      "technology": "Fibra sintética microporosa uniforme de 3 mm",
+      "coverageArea": "Universal según cantidad instalada",
+      "priceRange": "6 - 10 €/$ (100 uds)",
+      "keySpecs": [
+        "Diámetro estándar de 3 mm x 20-25 cm",
+        "Microcanales homogéneos sin nudos",
+        "Compatibles con bases alcohólicas y aceitosas",
+        "Color negro decorativo que disimula tinciones"
+      ],
+      "pros": [
+        "Subida capilar un 30 % más rápida que el ratán convencional",
+        "No se taponan con facilidad ni requieren volteo diario",
+        "Permiten experimentar con 3, 5 u 8 varitas por menos de 1 euro el cambio"
+      ],
+      "cons": [
+        "Pueden consumir el líquido un poco antes si se ponen todas",
+        "Estética más moderna y menos orgánica que el bambú o ratán natural"
+      ],
+      "analysis": "Disponer de un paquete de varillas de fibra negra de 3 mm transforma por completo el rendimiento de cualquier mikado doméstico o comercial. A diferencia de los palitos de ratán natural —cuyos vasos vegetales irregulares pueden taponarse a las tres semanas con esencias algo densas—, la fibra extruida presenta canales internos uniformes de extremo a extremo. Renovar las varitas cada vez que rellenas el frasco evita que el polvo ambiental y los aceites oxidados bloqueen la evaporación.",
+      "queryES": "varillas fibra negra 3mm recambio mikado pack 100",
+      "queryUS": "black fiber reed diffuser sticks 3mm replacement"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principio-fisico-mas-varillas-mas-evaporacion",
+      "heading": "Por qué el número de varillas controla la intensidad y el consumo",
+      "level": 2,
+      "paragraphs": [
+        "Un ambientador mikado funciona mediante dos fenómenos físicos encadenados: la ascensión capilar del perfume a través de los poros internos del palito y la evaporación superficial hacia el aire de la estancia. No consume electricidad ni calienta la esencia, por lo que toda la potencia depende del área expuesta.",
+        "Cada varilla adicional que introduces en el cuello del frasco suma superficie húmeda en contacto con el aire. Pasar de 4 a 8 varillas en el mismo bote prácticamente duplica la proyección olfativa inmediata, pero también reduce a la mitad las semanas de duración del líquido."
+      ]
+    },
+    {
+      "id": "diferencia-entre-varillas-ratan-y-fibra",
+      "heading": "Ratán natural frente a varillas de fibra: no necesitan la misma cantidad",
+      "level": 2,
+      "paragraphs": [
+        "No todas las varitas rinden igual aunque midan lo mismo. El ratán natural posee microconductos vasculares de madera que se saturan con más facilidad y evaporan de forma algo más lenta y suave, ideal para dormitorios o personas sensibles.",
+        "Las varillas de fibra sintética (algodón prensado o poliéster poroso de 3 mm) distribuyen el líquido de manera uniforme hasta la punta y liberan hasta un 25-35 % más de aroma por unidad. Por eso, donde pondrías 8 palitos de ratán, suelen bastar 5 o 6 de fibra."
+      ],
+      "bullets": [
+        "Si un frasco incluye varillas muy gruesas (4-5 mm), usa 1 o 2 menos que con las finas de 2,5-3 mm.",
+        "No mezcles varillas viejas saturadas de polvo con líquido nuevo en un recambio.",
+        "Comprueba que las varillas sobresalgan al menos un tercio por encima del borde de la botella para favorecer el tiro de aire."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Empieza siempre con la mitad de las varillas incluidas en la caja, espera 24 horas a que se empapen por completo y añade de una en una solo si notas el olor demasiado suave."
+      }
+    },
+    {
+      "id": "como-ajustar-segun-ventilacion-y-temperatura",
+      "heading": "Factores ambientales que obligan a sumar o restar varillas",
+      "level": 2,
+      "paragraphs": [
+        "Los metros cuadrados no son el único dato que cuenta: la temperatura ambiente, la altura del techo y las corrientes de aire alteran la tasa de evaporación por hora tanto como el número de palitos.",
+        "En verano, por encima de 26 °C o cerca de una ventana batiente, el disolvente del mikado se evapora mucho más rápido; conviene retirar 2 varillas para que el frasco no se agote en tres semanas. En invierno, con poca ventilación o en recibidores fríos, añadir una varilla extra o girarlas cada semana compensa la menor volatilidad."
+      ]
+    },
+    {
+      "id": "cuando-dar-la-vuelta-a-las-varillas-sin-desperdiciar",
+      "heading": "Cada cuánto girar las varillas para mantener el olor sin gastar de más",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar un mikado nuevo, introduce las varillas elegidas, espera dos horas para que absorban el fondo y dales la vuelta una sola vez para humedecer la parte superior desde el primer día.",
+        "Después, evita voltearlas a diario: cada giro expone de golpe todo el tramo empapado y acelera el gasto hasta un 30 %. En baños y dormitorios basta girarlas cada 10 días; en salones grandes, una vez por semana es suficiente para reactivar las puntas secas."
+      ],
+      "bullets": [
+        "Coloca siempre papel absorbente debajo al girar las varitas para evitar gotas sobre madera barnizada o mármol.",
+        "Si el líquido restante pesa menos de 1 cm en el fondo, no añadas más varillas: es momento de rellenar con recambio o repuesto y cambiar los palitos."
+      ]
+    },
+    {
+      "id": "ubicacion-segura-y-eficiente-del-mikado",
+      "heading": "Dónde colocar el frasco según la estancia y seguridad con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Sitúa el difusor a media altura (entre 80 y 120 cm del suelo), en una zona de paso natural como la consola de entrada o una estantería lateral, pero nunca pegado a un radiador ni a pleno sol directo, donde los aceites se oxidan y pierden notas de salida.",
+        "Si convives con gatos o perros curiosos, recuerda que las varillas que sobresalen suelen llamar la atención para morderlas o volcar el frasco. Ubica el mikado en repisas altas inaccesibles y evita derrames sobre patas o pelaje."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner todas las varillas que vienen en la caja desde el primer día?",
+      "answer": "Puedes hacerlo en un salón amplio de más de 25 m², pero en baños o dormitorios pequeños suele provocar un olor excesivo y agotar el frasco en pocas semanas. Lo recomendable es empezar con 3 a 5 varillas y subir solo si hace falta."
+    },
+    {
+      "question": "¿Por qué mi mikado deja de oler si todavía queda medio frasco de líquido?",
+      "answer": "Normalmente ocurre por dos motivos: las puntas de las varillas se han obstruido con polvo ambiental y resina oxidada, o sufres adaptación olfativa al pasar mucho tiempo en la misma sala. Prueba a voltear las varitas o cámbialas por un juego nuevo."
+    },
+    {
+      "question": "¿Qué pasa si corto las varillas para hacerlas más bajas?",
+      "answer": "Al acortarlas reduces el área total de evaporación en el aire, por lo que el aroma se proyectará con menos intensidad y el frasco durará algo más. En frascos muy altos y estrechos puede quedar bien estéticamente si mantienes al menos 8-10 cm visibles fuera."
+    },
+    {
+      "question": "¿Es mejor poner un mikado de 200 ml con 8 varillas o dos de 100 ml con 4 varillas?",
+      "answer": "En salones largos en forma de L o superiores a 35 m², repartir dos frascos pequeños con 4 varillas en extremos opuestos logra una cobertura mucho más homogénea que concentrar un único frasco grande con todas las varillas juntas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mikados-duraderos-hogar",
+    "rituals-the-ritual-of-sakura-mikado",
+    "cristalinas-vs-la-casa-de-los-aromas",
+    "rituals-sakura-vs-boles-dolor-mikado",
+    "air-wick-essential-mist"
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "id": 233,
+  "slug": "aceites-esenciales-concentracion-oficina-estudio",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "aceites-y-fragancias",
+  "title": "Aceites Esenciales para Concentración y Teletrabajo: Romero y Limón",
+  "metaDescription": "Qué aceites estimulan la claridad mental sin resultar invasivos en despachos: romero cineol, limón, menta piperita y mezclas de enfoque.",
+  "primaryKeyword": "aceites esenciales concentracion oficina",
+  "secondaryKeywords": [
+    "aroma para estudiar mejor",
+    "aceite esencial oficina teletrabajo",
+    "fragancia productividad"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type): ayudar al comprador a evaluar y elegir aceites esenciales concentracion oficina en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Pranarôm Romero Cineol",
+    "Now Foods Menta Piperita",
+    "Plant Therapy Energy",
+    "Puressentiel Tonificante"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Aceites esenciales quimiotipados (AEQT) y sinergias en difusor 2.4 MHz",
+    "coverage": "10 - 25 m² en despachos y zonas de estudio",
+    "estimatedMonthlyCost": "3 - 6 €/$ al mes (3 a 5 gotas por sesión)",
+    "petSafety": "Precaución alta: menta, romero y cítricos son irritantes o tóxicos para gatos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1337,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los aceites esenciales más eficaces para concentración, estudio y teletrabajo son el romero quimiotipo 1,8-cineol (favorece la memoria de trabajo y el estado de alerta), el limón prensado en frío (despeja la fatiga mental con aroma limpio) y la menta piperita (reactiva la atención tras las comidas). En despachos de 10-20 m², basta difundir 3 a 5 gotas en bloques de 30 minutos para rendir sin fatiga olfativa.",
+  "comparisonTable": {
+    "caption": "Comparativa de aceites esenciales y sinergias para enfoque y oficina",
+    "headers": [
+      "Producto / Marca",
+      "Perfil químico clave",
+      "Efecto en oficina",
+      "Dosis despacho (15 m²)",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Pranarôm Romero Cineol (10 ml)",
+        "1,8-cineol + alfa-pineno (AEQT)",
+        "Claridad cognitiva y memoria",
+        "3 gotas + 2 de limón",
+        "Estudio y trabajo analítico"
+      ],
+      [
+        "Now Foods Menta Piperita (30 ml)",
+        "Mentol + mentona (vapor)",
+        "Despertar rápido antifatiga",
+        "1 - 2 gotas máximo",
+        "Bajón de tarde y mañanas"
+      ],
+      [
+        "Plant Therapy Energy (10/30 ml)",
+        "Naranja, pomelo, lima y menta",
+        "Ánimo despierto y limpio",
+        "4 - 5 gotas puras",
+        "Teletrabajo diario continuo"
+      ],
+      [
+        "Puressentiel Tonificante",
+        "Sinergia cítrica-herbal HEBBD",
+        "Estímulo constante suave",
+        "4 gotas en difusor",
+        "Mezcla lista de farmacia"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pranarôm Romero Cineol",
+      "badge": "Estándar de Concentración",
+      "bestFor": "Estudiantes, oposiciones y trabajo analítico profundo",
+      "technology": "Aceite esencial 100% puro quimiotipado (Rosmarinus officinalis qt cineol)",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "7 - 11 €/$",
+      "keySpecs": [
+        "Quimiotipo certificado 1,8-cineol",
+        "Frasco vidrio ámbar de 10 ml",
+        "Pureza AEQT por cromatografía"
+      ],
+      "pros": [
+        "Especifica el quimiotipo evitando el romero alcanfor más agresivo",
+        "Excelente sinergia con 2 gotas de limón",
+        "Perfil herbal limpio y penetrante"
+      ],
+      "cons": [
+        "Envase pequeño de 10 ml",
+        "Solo puede resultar algo medicinal para algunas personas"
+      ],
+      "analysis": "No todos los romeros sirven igual para trabajar: el romero alcanfor y el verbenona tienen usos muy distintos al romero cineol. Pranarôm certifica la especie exacta Rosmarinus officinalis qt cineol, rica en 1,8-cineol, molécula vinculada al estado de alerta y la precisión en tareas de memoria. Su aroma es verde y despejado sin asperezas. En un despacho de 12-18 m², combinar 3 gotas de Romero Cineol con 2 gotas de limón en el difusor suaviza el fondo herbal y transmite sensación inmediata de claridad.",
+      "queryES": "pranarom romero cineol aceite esencial",
+      "queryUS": "pranarom rosemary cineole essential oil"
+    },
+    {
+      "name": "Now Foods Menta Piperita",
+      "badge": "Mejor Rendimiento Precio/ml",
+      "bestFor": "Combatir la modorra de tarde con dosis mínimas",
+      "technology": "Aceite esencial 100% puro Mentha piperita destilado al vapor",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "9 - 14 €/$",
+      "keySpecs": [
+        "Formato económico de 30 ml (~750 gotas)",
+        "Pureza verificada en laboratorio",
+        "Aroma mentolado frío de alta potencia"
+      ],
+      "pros": [
+        "Relación cantidad-precio sobresaliente",
+        "Despeja al instante después de comer",
+        "Cunde muchísimo: basta 1-2 gotas"
+      ],
+      "cons": [
+        "Exceder 2 gotas irrita ojos en cuartos cerrados",
+        "Evitar al final del día si cuesta dormir"
+      ],
+      "analysis": "La menta piperita de Now Foods destaca por su bote de 30 ml y su concentración natural de mentol. Mientras los cítricos pierden fuerza pasada la primera hora en agua, la menta domina toda la sesión de trabajo con apenas una o dos gotas. Resulta ideal tras el almuerzo frente a la pantalla, pero exige moderación en estudios pequeños: cuatro gotas puras generan frío intenso en nariz y lagrimeo. Mezclada con romero o limón ofrece un equilibrio excelente.",
+      "queryES": "now foods menta piperita aceite esencial",
+      "queryUS": "now foods peppermint essential oil"
+    },
+    {
+      "name": "Plant Therapy Energy",
+      "badge": "Mejor Sinergia Lista",
+      "bestFor": "Teletrabajo diario sin hacer mezclas propias",
+      "technology": "Sinergia de naranja sanguina, menta, pomelo, eucalipto y limón",
+      "coverageArea": "12 - 25 m²",
+      "priceRange": "10 - 16 €/$",
+      "keySpecs": [
+        "Formulada por aromaterapeutas certificados",
+        "Informes GC/MS públicos por lote",
+        "Disponible en 10 ml y 30 ml"
+      ],
+      "pros": [
+        "Olor alegre sin toque medicinal",
+        "Apta para oficinas donde gustan cítricos limpios",
+        "Trazabilidad analítica transparente"
+      ],
+      "cons": [
+        "Los cítricos se evaporan tras 3-4 horas",
+        "Stock irregular puntual en Amazon España"
+      ],
+      "analysis": "Quien busca mejorar su escritorio sin comprar varios botes encuentra en Plant Therapy Energy una fórmula muy redonda. En lugar de abusar del eucalipto, prioriza naranja sanguina, pomelo, limón y lima sobre una base fresca de menta verde y eucalipto glóbulus. No huele a farmacia sino a aire renovado con chispa energética, ideal para jornadas largas o videollamadas. Con 4 gotas en difusor basta para cubrir 15 m² durante toda la mañana.",
+      "queryES": "plant therapy energy sinergia aceite esencial",
+      "queryUS": "plant therapy energy essential oil blend"
+    },
+    {
+      "name": "Puressentiel Tonificante",
+      "badge": "Fácil Compra Farmacia/Amazon",
+      "bestFor": "Despachos medianos que buscan frescor cítrico-herbal",
+      "technology": "Mezcla lista para difusión con aceites botánicos HEBBD",
+      "coverageArea": "15 - 25 m²",
+      "priceRange": "11 - 16 €/$",
+      "keySpecs": [
+        "Estándar botánico HEBBD",
+        "Frasco de 30 ml para difusión ambiental",
+        "Sin perfumes sintéticos ni propelentes"
+      ],
+      "pros": [
+        "Disponibilidad constante en Amazon y farmacias",
+        "Perfil olfativo agradable para la mayoría",
+        "Envase duradero de 30 ml"
+      ],
+      "cons": [
+        "Precio por ml algo mayor que aceites simples",
+        "Uso exclusivamente ambiental, no tópico"
+      ],
+      "analysis": "Puressentiel ofrece en su gama para difusión garantías constantes bajo estándar HEBBD. Su mezcla Tonificante combina aceites cítricos estimulantes con matices balsámicos suaves pensados para despejar cuartos cargados y combatir el cansancio intelectual. Frente a usar solo limón —que se apaga pronto—, aporta cuerpo medio en despachos de hasta 25 m² sin estridencias mentoladas, logrando consenso fácil si entra más gente a la sala.",
+      "queryES": "puressentiel mezcla difusion tonificante",
+      "queryUS": "puressentiel diffusing blend tonic"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-aromas-concentracion-cerebro",
+      "heading": "Qué moléculas ayudan realmente a la concentración y cuáles relajan",
+      "level": 2,
+      "paragraphs": [
+        "No cualquier aroma agradable sirve para estudiar. Los ésteres como el acetato de linalilo (lavanda o salvia) inducen relajación, mientras que para enfocarse convienen óxidos terpénicos como el 1,8-cineol (romero cineol), alcoholes refrescantes como el mentol (menta piperita) y monoterpenos cítricos como el d-limoneno (limón y pomelo).",
+        "Estas moléculas estimulan el estado de vigilia a través del bulbo olfativo sin provocar el nerviosismo de un exceso de cafeína."
+      ],
+      "bullets": [
+        "Romero qt cineol: apoya la memoria y el ritmo de lectura.",
+        "Limón: despeja la fatiga mental y la sensación de ambiente cargado.",
+        "Menta piperita: aporta alerta inmediata en dosis mínimas."
+      ]
+    },
+    {
+      "id": "recetas-exactas-para-difusor-estudio",
+      "heading": "Tres fórmulas probadas para cada tramo de la jornada laboral",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el mismo olor ocho horas satura el olfato en menos de 45 minutos. En un difusor de 150-300 ml situado a un metro del teclado, alterna estas mezclas de cinco gotas totales:"
+      ],
+      "bullets": [
+        "Mañana (orden mental): 3 gotas de Limón + 2 gotas de Romero Cineol.",
+        "Estudio profundo: 2 gotas de Romero Cineol + 2 de Pomelo + 1 de Menta.",
+        "Tarde tras comer: 2 gotas de Naranja Dulce + 2 de Limón + 1 de Menta."
+      ],
+      "callout": {
+        "label": "Regla de Ciclo 30/30",
+        "text": "Difunde 30 minutos y pausa 30 minutos. El cerebro responde mejor a estímulos olfativos intermitentes que a una nube continua."
+      }
+    },
+    {
+      "id": "oficina-compartida-vs-despacho-privado",
+      "heading": "Teletrabajo en casa vs oficina compartida: normas olfativas básicas",
+      "level": 2,
+      "paragraphs": [
+        "En un despacho privado puedes usar romero o menta con libertad, pero en oficinas compartidas cerca de un 15-20% de personas es sensible a notas herbales intensas. Si compartes sala, limítate a cítricos suaves o usa una piedra cerámica pasiva sobre tu mesa para no invadir los puestos contiguos."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-aceites-baratos-sinteticos",
+      "heading": "Por qué los aceites sintéticos baratos no sirven para enfoque",
+      "level": 2,
+      "paragraphs": [
+        "Los estuches económicos etiquetados como fragancias aromáticas imitan limón o menta con disolventes sintéticos y ftalatos. Carecen de moléculas botánicas activas y suelen resecar la garganta tras horas en cuartos cerrados. Comprueba siempre el nombre latino en la etiqueta, el método de extracción y evita lotes donde todas las esencias cuesten igual."
+      ]
+    },
+    {
+      "id": "seguridad-mascotas-y-ventilacion-despacho",
+      "heading": "Ventilación del despacho y precauciones con mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Ventilar 10 minutos cada media jornada evita que el CO₂ acumulado cause somnolencia. Además, recuerda que los gatos carecen de la enzima hepática glucuronil transferasa para metabolizar terpenos de menta, romero y cítricos: no difundas de forma continua con la puerta cerrada si tu mascota duerme en el estudio."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo montar tu kit básico de concentración sin gastar de más",
+    "paragraphs": [
+      "Con solo dos frascos individuales —un AEQT de Romero Cineol (10 ml) y un Limón prensado en frío (10-30 ml)— cubres la mayoría de combinaciones para estudio y teletrabajo por menos de 18 €/$ para cuatro o seis meses.",
+      "Si prefieres comodidad directa sin mezclar gotas, elige Plant Therapy Energy o Puressentiel Tonificante, revisando siempre la fecha de consumo preferente en cítricos (12-18 meses tras abrir)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor aceite esencial para estudiar y memorizar?",
+      "answer": "El romero quimiotipo 1,8-cineol es la referencia principal para tareas de memoria, lectura técnica y atención sostenida. Combinarlo con limón mejora el agrado olfativo y aporta frescor inmediato."
+    },
+    {
+      "question": "¿Cuántas gotas pongo en el difusor de mi escritorio?",
+      "answer": "Para un despacho de 10 a 16 m² bastan 3 a 5 gotas totales por cada 150-200 ml de agua. Con menta piperita pura, no pases de 1 o 2 gotas en la mezcla para evitar irritación ocular."
+    },
+    {
+      "question": "¿Es mejor difusor ultrasónico o inhalador personal para trabajar?",
+      "answer": "El difusor ultrasónico funciona muy bien en despachos privados en bloques de 30-45 minutos. En bibliotecas u oficinas compartidas, un inhalador nasal o piedra cerámica evita molestar a terceros."
+    },
+    {
+      "question": "¿Puedo difundir romero o menta si mi gato está en la oficina?",
+      "answer": "Extrema la precaución: tanto la menta piperita como el romero cineol y los cítricos son difíciles de metabolizar para los gatos. Evita difundirlos de continuo con el animal dentro o deja salida abierta y ventilación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-aceites-esenciales-para-difusor",
+    "difusores-y-aceites-pranarom-guia-marca",
+    "lagunamoon-vs-mayjam-vs-esslux",
+    "cuantos-ml-tiene-un-gotero-de-aceite-esencial",
+    "air-wick-essential-mist"
+  ]
+}

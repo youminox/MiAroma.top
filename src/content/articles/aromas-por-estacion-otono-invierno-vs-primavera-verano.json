@@ -1,0 +1,208 @@
+{
+  "id": 250,
+  "slug": "aromas-por-estacion-otono-invierno-vs-primavera-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Cómo Cambiar los Aromas de Tu Casa en Otoño-Invierno y Primavera-Verano",
+  "metaDescription": "Calendario olfativo anual: por qué el calor acelera la evaporación y qué familias aromáticas equilibran cada temperatura ambiental.",
+  "primaryKeyword": "aromas hogar segun estacion",
+  "secondaryKeywords": [
+    "aromas casa invierno",
+    "fragancias frescas verano hogar",
+    "decoracion olfativa estacional"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromas hogar segun estacion\" en español.",
+  "amazonBrandsModels": [
+    "WoodWick Fireside Hourglass",
+    "Rituals The Ritual of Mehr"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ajuste estacional entre ultrasónicos, mikados y velas/lámparas",
+    "coverage": "Adaptable de 15 a 60 m² modulando varillas y ciclos",
+    "estimatedMonthlyCost": "8 - 18 €/$ controlando evaporación estival",
+    "petSafety": "Reforzar ventilación en invierno con ventanas cerradas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 972,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Adaptar los aromas del hogar por estación obedece a la física de la evaporación y al confort térmico. En primavera-verano (24–32 °C), la presión de vapor dispara el consumo de mikados hasta un 40 %, por lo que conviene usar menos varillas y notas frescas ligeras (cítricos, té blanco, verbena, lino). En otoño-invierno (18–21 °C y calefacción seca), destacan moléculas de fondo densas (maderas, ámbar, especias) junto a difusores ultrasónicos o velas.",
+  "comparisonTable": {
+    "caption": "Calendario estacional de aromatización: condiciones ambientales, notas y dosis",
+    "headers": [
+      "Estación",
+      "Condición Ambiental",
+      "Familias Olfativas",
+      "Tecnología Ideal",
+      "Ajuste Práctico"
+    ],
+    "rows": [
+      [
+        "Otoño",
+        "17 - 22 °C, humedad media",
+        "Higo negro, sándalo, cedro, cardamomo",
+        "Lámpara catalítica y velas soja",
+        "Ciclos medios equilibrados"
+      ],
+      [
+        "Invierno",
+        "18 - 21 °C, aire seco (< 35 % HR)",
+        "Ámbar, vetiver ahumado, canela, abeto",
+        "Ultrasónico con agua + vela warmer",
+        "Subir sesiones; ventilar 10 min/día"
+      ],
+      [
+        "Primavera",
+        "20 - 25 °C, ventilación natural",
+        "Azahar, té verde, lavanda, algodón",
+        "Mikado de fibra y brumas frescas",
+        "5 - 6 varillas en horas de tarde"
+      ],
+      [
+        "Verano",
+        "25 - 32 °C, alta volatilidad",
+        "Bergamota, pomelo, verbena, menta suave",
+        "Nebulizador frío corto o mikado",
+        "Reducir a 3 - 4 varillas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "WoodWick Fireside Hourglass",
+      "badge": "Referente Otoño-Invierno",
+      "bestFor": "Tardes frías de otoño e invierno en salones de 25–38 m²",
+      "technology": "Vela soja-parafina con mecha de madera Pluswick",
+      "coverageArea": "25 - 38 m²",
+      "priceRange": "28 - 38 €/$",
+      "keySpecs": [
+        "Ámbar cálido, vetiver y maderas ahumadas",
+        "609 g de cera (110 - 130 horas)",
+        "Crepitación acústica suave",
+        "Vaso acampanado con tapa de madera"
+      ],
+      "pros": [
+        "Confort visual, sonoro y olfativo en tardes oscuras",
+        "Notas de fondo densas que rinden muy bien con aire frío",
+        "Cubre toda la temporada invernal en sesiones de 2 horas"
+      ],
+      "cons": [
+        "Resulta pesada en noches de verano por encima de 26 °C",
+        "Conviene ventilar brevemente tras apagarla"
+      ],
+      "analysis": "WoodWick Fireside ejemplifica una pirámide pensada para clima fresco: ámbar resinoso, vetiver seco y maderas ahumadas tienen baja volatilidad en frío y necesitan el calor de la mecha de madera para expandirse por salones amplios sin caer en dulzores empalagosos.",
+      "queryES": "woodwick fireside vela grande reloj de arena",
+      "queryUS": "woodwick fireside large hourglass candle"
+    },
+    {
+      "name": "Rituals The Ritual of Mehr",
+      "badge": "Versátil Primavera-Verano",
+      "bestFor": "Recibidores, baños y salones cálidos sin aporte de calor ni enchufes",
+      "technology": "Mikado decorativo con varillas (250 ml)",
+      "coverageArea": "15 - 28 m²",
+      "priceRange": "26 - 35 €/$",
+      "keySpecs": [
+        "Naranja dulce luminosa sobre madera de cedro",
+        "Frasco de 250 ml recargable",
+        "Autonomía media de 2,5 a 3 meses",
+        "Cero combustión ni calor estival"
+      ],
+      "pros": [
+        "Cítrico equilibrado con cedro que no huele a limpiador",
+        "Recambios disponibles para reducir envases",
+        "Intensidad regulable quitando varillas en julio y agosto"
+      ],
+      "cons": [
+        "Se evapora antes a más de 28 °C si se dejan todas las cañas",
+        "Pierde frescura si recibe sol directo junto a la ventana"
+      ],
+      "analysis": "The Ritual of Mehr equilibra la frescura de la naranja dulce con un fondo seco de cedro, logrando un mikado ideal para primavera y verano. Con temperaturas superiores a 26 °C basta colocar cuatro varillas para evitar evaporación excesiva y sostener casi tres meses de aroma limpio.",
+      "queryES": "rituals the ritual of mehr barritas aromaticas 250ml",
+      "queryUS": "rituals the ritual of mehr fragrance sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-temperatura-volatilidad",
+      "heading": "Por qué la temperatura ambiental cambia la intensidad de tu aroma",
+      "level": 2,
+      "paragraphs": [
+        "A mayor temperatura ambiente, crece la presión de vapor de las moléculas aromáticas y se acelera su difusión cinética. Un mikado discreto en enero a 19 °C puede volverse muy intenso en julio a 29 °C y consumirse un 40 % más rápido.",
+        "La calefacción invernal también desploma la humedad relativa por debajo del 35 %, resecando las mucosas; en esos meses, los difusores ultrasónicos con agua mejoran la percepción frente a la evaporación pasiva."
+      ],
+      "callout": {
+        "label": "Sol directo en verano",
+        "text": "Aleja siempre mikados y frascos de ventanas soleadas: la radiación UV oxida los terpenos cítricos en pocos días y acelera la pérdida de disolvente."
+      }
+    },
+    {
+      "id": "otono-invierno-notas-calidas",
+      "heading": "Otoño e invierno: maderas, resinas y especias de lenta evaporación",
+      "level": 2,
+      "paragraphs": [
+        "Con menos luz y temperaturas frescas buscamos moléculas pesadas de fondo: sándalo, cedro, ámbar, benjuí, vetiver, higo negro, cardamomo y abeto balsámico.",
+        "Al tener menor volatilidad natural en frío, rinden mejor en velas de cera de soja bajo lámpara calentadora, mechas de madera o nebulizadores de aire frío sin agua."
+      ]
+    },
+    {
+      "id": "primavera-verano-notas-frescas",
+      "heading": "Primavera y verano: cítricos prensados, té blanco y lino limpio",
+      "level": 2,
+      "paragraphs": [
+        "Con calor ambiental, las notas dulces pesadas generan bochorno. Conviene cambiar a notas de salida frescas: bergamota, pomelo, mandarina verde, verbena, flor de azahar, té blanco y eucalipto radiata.",
+        "Apuesta por tecnologías sin calor (ultrasónicos 2.4 MHz o mikados) reduciendo a 3 o 4 varillas y evitando colocar el difusor frente al chorro del aire acondicionado."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-cambio-temporada",
+      "heading": "Limpieza de depósitos y varillas al cambiar de estación",
+      "level": 2,
+      "paragraphs": [
+        "Nunca viertas un aceite estival fresco sobre restos oxidados de invierno. Limpia el vaso ultrasónico y el transductor cerámico con alcohol isopropílico o agua tibia jabonosa, y descalcifica con vinagre diluido si hubo agua corriente.",
+        "En mikados, estrena siempre varillas nuevas al cambiar de perfume: las cañas saturadas del aroma anterior mezclan olores y pierden capilaridad."
+      ]
+    },
+    {
+      "id": "mascotas-ventilacion-invierno-verano",
+      "heading": "Ventilación estacional y cuidado de mascotas en casa",
+      "level": 2,
+      "paragraphs": [
+        "En verano las ventanas abiertas diluyen rápidamente los compuestos volátiles, pero en invierno cerramos la vivienda para conservar calor y se acumulan más terpenos y fenoles.",
+        "Si convives con gatos o perros, reduce la dosis a la mitad durante los meses fríos, evita esencias fenólicas puras y ventila con corriente cruzada al menos 10 minutos cada día."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué los mikados se gastan mucho antes en verano?",
+      "answer": "La evaporación por capilaridad depende de la temperatura y las corrientes de aire. A 28–30 °C el portador pasa a gas mucho más rápido que a 19 °C; reduce a la mitad las varillas para alargar su vida."
+    },
+    {
+      "question": "¿Qué aroma funciona todo el año sin cambiar cada temporada?",
+      "answer": "El té blanco con madera de cedro, higo verde con sándalo suave o lino limpio con bergamota mantienen frescor en agosto y cuerpo confortable en enero."
+    },
+    {
+      "question": "¿Cuánto duran guardados los aceites esenciales de otra estación?",
+      "answer": "Los cítricos prensados en frío duran 12–18 meses en lugar oscuro y fresco antes de oxidarse; maderas y resinas como cedro, sándalo o vetiver conservan su calidad de 3 a 5 años."
+    },
+    {
+      "question": "¿Conviene encender velas aromáticas en verano?",
+      "answer": "En interiores cerrados durante olas de calor aportan temperatura extra y cargan el aire; es más agradable reservarlas para terrazas nocturnas y usar difusores fríos dentro de casa."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "como-calcular-tamano-difusor-segun-metros-cuadrados",
+    "air-wick-essential-mist"
+  ]
+}

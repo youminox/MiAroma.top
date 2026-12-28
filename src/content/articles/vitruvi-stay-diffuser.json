@@ -1,0 +1,242 @@
+{
+  "id": 213,
+  "slug": "vitruvi-stay-diffuser",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "difusores-ultrasonicos",
+  "title": "Vitruvi Stay Diffuser: Análisis para Salones y Espacios Abiertos",
+  "metaDescription": "Review del Vitruvi Stay de gran capacidad (hasta 18 h de difusión continua): cobertura en salones de 50–65 m², limpieza y comparativa.",
+  "primaryKeyword": "vitruvi stay diffuser",
+  "secondaryKeywords": [
+    "vitruvi stay opiniones",
+    "difusor grande diseño minimalista",
+    "vitruvi salon grande"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product): ayudar al comprador a evaluar y elegir vitruvi stay diffuser en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Vitruvi Stay Diffuser",
+    "Vitruvi Stone Diffuser",
+    "Cecotec PureAroma 550 Connected"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Transductor ultrasónico 2.4 MHz en frío (depósito 350 ml)",
+    "coverage": "45 - 65 m² (salones y lofts abiertos)",
+    "estimatedMonthlyCost": "4 - 8 €/$ en aceites esenciales + agua filtrada",
+    "petSafety": "Apto en estancias amplias con aceites seguros y ventilación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "7 min de lectura",
+  "wordCount": 1446,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Vitruvi Stay Diffuser es un difusor ultrasónico minimalista con carcasa de aluminio mate y depósito interno de 350 ml calibrado para salones abiertos de 45 a 65 m². Trabaja 8 horas en modo continuo o hasta 18 horas en modo intermitente sin rellenar agua, con luz LED cálida opcional y apagado automático, aunque su precio (160-190 €/$) triplica al de modelos plásticos funcionales.",
+  "comparisonTable": {
+    "caption": "Vitruvi Stay frente a Vitruvi Stone y Cecotec PureAroma 550 Connected",
+    "headers": [
+      "Modelo / Criterio",
+      "Tecnología y material",
+      "Cobertura",
+      "Autonomía máx.",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Vitruvi Stay Diffuser",
+        "Ultrasónico 350 ml, aluminio mate",
+        "45 - 65 m²",
+        "8 h continuas / 18 h intermitentes",
+        "Salones amplios y diseño minimalista"
+      ],
+      [
+        "Vitruvi Stone Diffuser",
+        "Ultrasónico 90 ml, porcelana mate",
+        "20 - 40 m²",
+        "4 h continuas / 8 h intermitentes",
+        "Dormitorios y estudios pequeños"
+      ],
+      [
+        "Cecotec PureAroma 550 Connected",
+        "Ultrasónico 500 ml, plástico + app Wi-Fi",
+        "30 - 45 m²",
+        "Hasta 12-15 h + programación app",
+        "Máxima autonomía y bajo precio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Vitruvi Stay Diffuser",
+      "badge": "Ganador Estética y Salones",
+      "bestFor": "Salones abiertos, lofts y recepciones de 45-65 m² con difusor a la vista",
+      "technology": "Ultrasónico 2.4 MHz en frío con camisa exterior de aluminio recubierto",
+      "coverageArea": "45 - 65 m²",
+      "priceRange": "160 - 190 €/$",
+      "keySpecs": [
+        "Depósito interno de 350 ml",
+        "8 h continuas / 18 h intermitentes",
+        "Carcasa de aluminio mate",
+        "Luz LED cálida inferior opcional"
+      ],
+      "pros": [
+        "Aluminio mate mucho más resistente y decorativo que el plástico",
+        "Cobertura real hasta 65 m² con columna de bruma estable",
+        "Hasta 18 horas de uso en ciclo intermitente sin rellenar"
+      ],
+      "cons": [
+        "Precio elevado frente a modelos funcionales como Cecotec",
+        "Sin Wi-Fi, aplicación móvil ni mando a distancia",
+        "Botón oculto en la base que obliga a inclinar o tantear el borde"
+      ],
+      "analysis": "El Vitruvi Stay Diffuser corrige la gran limitación del Vitruvi Stone en viviendas amplias: la capacidad del depósito. Mientras el Stone apenas carga 90 ml y se vacía en cuatro horas, el Stay sube hasta 350 ml bajo un cilindro sobrio de aluminio mate recubierto en polvo que resiste mejor golpes cotidianos y encaja en estanterías o mesas centrales sin parecer plástico barato. Su disco piezoeléctrico de 2,4 MHz genera una columna vertical densa que cubre salones abiertos de 45 a 65 m² en menos de veinte minutos sin humedecer alrededor. Carece de Wi-Fi, mando o luces RGB; solo ofrece botón de 8 horas continuas o 18 intermitentes y una luz cálida inferior apagable. Pagas claramente por diseño arquitectónico, silencio eléctrico y autonomía de jornada completa.",
+      "queryES": "vitruvi stay difusor salon grande",
+      "queryUS": "vitruvi stay diffuser large room"
+    },
+    {
+      "name": "Vitruvi Stone Diffuser",
+      "badge": "Icono Compacto de Cerámica",
+      "bestFor": "Dormitorios, despachos y baños de 20-35 m² con estética cerámica",
+      "technology": "Ultrasónico en frío con cubierta artesanal de porcelana mate",
+      "coverageArea": "20 - 40 m²",
+      "priceRange": "115 - 130 €/$",
+      "keySpecs": [
+        "Cubeta de 90 ml",
+        "4 h continuas / 8 h intermitentes",
+        "Porcelana mate hecha a mano",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Tacto único de porcelana mate muy decorativa en mesillas",
+        "Formato compacto fácil de ubicar en cuartos pequeños"
+      ],
+      "cons": [
+        "Solo 90 ml de capacidad, corto para salones abiertos",
+        "Cubierta cerámica pesada y frágil ante caídas al rellenar"
+      ],
+      "analysis": "Si te atrae la estética de la firma canadiense pero buscas algo más contenido para el dormitorio o el baño, el Vitruvi Stone Diffuser sigue siendo su pieza más icónica. Su campana de porcelana mate artesanal ofrece una textura mineral que ni siquiera el aluminio del Stay iguala y ocupa muy poco sobre una mesilla de noche. Sin embargo, su depósito de solo 90 ml limita la autonomía a 4 horas en flujo continuo o 8 horas en modo intermitente. En cuartos de 20 a 35 m² funciona con holgura durante la tarde o al acostarse, pero en salones diáfanos obliga a rellenar agua dos veces al día. Conviene elegirlo por estética en espacios pequeños, no para aromatizar plantas abiertas.",
+      "queryES": "vitruvi stone difusor ceramica",
+      "queryUS": "vitruvi stone ceramic diffuser"
+    },
+    {
+      "name": "Cecotec PureAroma 550 Connected",
+      "badge": "Mejor Alternativa Calidad-Precio",
+      "bestFor": "Presupuestos ajustados que priorizan 500 ml y control Wi-Fi por app",
+      "technology": "Ultrasónico 2.4 MHz de 500 ml con control móvil Wi-Fi",
+      "coverageArea": "30 - 45 m²",
+      "priceRange": "35 - 48 €/$",
+      "keySpecs": [
+        "Depósito XXL de 500 ml",
+        "App móvil Wi-Fi + temporizador 12 h",
+        "Luz LED 7 colores",
+        "Altavoz Bluetooth integrado"
+      ],
+      "pros": [
+        "Cuesta menos de un tercio que el Stay con mayor cubeta",
+        "Programación horaria remota desde el teléfono móvil"
+      ],
+      "cons": [
+        "Plástico imitación madera menos refinado de cerca",
+        "Pitidos de botón audibles al configurar"
+      ],
+      "analysis": "El Cecotec PureAroma 550 Connected pone en perspectiva el sobreprecio del Vitruvi Stay. Por menos de 45 €/$ ofrece un depósito aún mayor de 500 ml, temporizador programable desde app móvil Wi-Fi y caudal constante suficiente para salones medios de 30 a 45 m². En términos puramente funcionales de atomización ultrasónica rinde de forma muy parecida, permitiéndote encender el salón antes de llegar a casa. Su punto débil está en el acabado de polipropileno efecto madera y en los pitidos electrónicos de configuración, mucho menos discretos que el minimalismo mudo de Vitruvi. Es la alternativa racional si el difusor va en un rincón y priorizas funciones sobre materiales nobles.",
+      "queryES": "cecotec purearoma 550 connected difusor",
+      "queryUS": "asakuki 500ml smart wifi essential oil diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diseno-aluminio-mate-capacidad-350ml",
+      "heading": "Diseño en aluminio mate y depósito de 350 ml para estancias abiertas",
+      "level": 2,
+      "paragraphs": [
+        "Frente a la porcelana delicada del Stone, el Vitruvi Stay utiliza una carcasa exterior de aluminio con acabado en polvo mate disponible en tonos neutros, resistente a golpes ligeros y fácil de limpiar.",
+        "Bajo la cubierta retirable en una sola pieza se esconde una cubeta libre de BPA de 350 ml con boca ancha, muy cómoda para rellenar con jarra sin derrames."
+      ],
+      "bullets": [
+        "Tamaño equilibrado (~11,5 cm × 22 cm): destaca como objeto decorativo en aparadores.",
+        "Cable textil trenzado largo que disimula mejor la toma en muebles vistos."
+      ],
+      "callout": {
+        "label": "Consejo Práctico",
+        "text": "Al retirar la camisa metálica después de varias horas, sujétala dos segundos sobre el depósito para que caiga la condensación interior y no moje la madera."
+      }
+    },
+    {
+      "id": "cobertura-real-salones-modos-8h-18h",
+      "heading": "Cobertura real en salones de 50-65 m² y autonomía en modos 8 h / 18 h",
+      "level": 2,
+      "paragraphs": [
+        "Su alcance declarado ronda los 65 m² y en práctica rinde con solvencia en salones diáfanos de 45 a 60 m². La salida superior estrecha impulsa la bruma hacia arriba antes de dispersarla, evitando charcos en la mesa.",
+        "Incluye dos modos calibrados para cubrir toda la jornada:"
+      ],
+      "bullets": [
+        "Modo Continuo (8 horas): emisión constante (~40 ml/h) para perfumar rápido tras cocinar o recibir visitas.",
+        "Modo Intermitente (18 horas): alterna 30 s activo y 30 s en pausa, estirando los 350 ml día y medio."
+      ]
+    },
+    {
+      "id": "nivel-ruido-db-luz-nocturna",
+      "heading": "Nivel de ruido en dB e iluminación inferior ambiental",
+      "level": 2,
+      "paragraphs": [
+        "En uso real registra entre 26 y 30 dB a un metro: apenas un suave murmullo de agua sin pitidos ni zumbidos agudos, compatible con lectura, televisión o sueño.",
+        "Su aro LED cálido en la base proyecta un halo discreto sobre la superficie y puede apagarse de forma independiente para oscuridad total."
+      ]
+    },
+    {
+      "id": "limpieza-mantenimiento-aceites-compatibles",
+      "heading": "Mantenimiento del disco ultrasónico, agua recomendada y aceites",
+      "level": 2,
+      "paragraphs": [
+        "Para los 350 ml bastan 10 a 15 gotas de aceite esencial 100 % puro AEQT. Evita aceites vegetales portadores o fragancias densas que engrasan el disco piezoeléctrico.",
+        "Usa agua filtrada o mineral débil para evitar polvillo blanco y pasa un bastoncillo con alcohol o vinagre diluido sobre el transductor cada 7-10 usos."
+      ]
+    },
+    {
+      "id": "vale-la-pena-vitruvi-stay-frente-alternativas",
+      "heading": "¿Compensa pagar el precio del Vitruvi Stay frente a difusores de 40 €/$?",
+      "level": 2,
+      "paragraphs": [
+        "Técnicamente, un transductor de 2,4 MHz atomiza igual en un modelo de 45 €/$ que en uno de 180 €/$. En el Vitruvi Stay pagas por el cuerpo de aluminio mate, la ausencia de brillos plásticos y su silencio calibrado.",
+        "Si va oculto en una esquina, Cecotec o Asakuki te darán más horas y Wi-Fi por mucho menos; si preside tu mesa de centro o recepción, el Stay sí marca diferencia estética."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir correctamente según tus m² y consumo mensual",
+    "paragraphs": [
+      "Elige el Vitruvi Stay Diffuser si buscas un difusor silencioso y estético para salones o despachos abiertos de 45 a 65 m² con hasta 18 horas de autonomía sin recargas.",
+      "Quédate con el Vitruvi Stone para dormitorios menores de 35 m² si prefieres porcelana; o elige el Cecotec PureAroma 550 Connected si priorizas control por app móvil y gastar un tercio del presupuesto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántas gotas de aceite esencial lleva el Vitruvi Stay Diffuser?",
+      "answer": "Para su depósito de 350 ml en salones amplios, la dosis ideal está entre 10 y 15 gotas de aceite esencial 100 % puro en modo continuo, subiendo hasta 18 gotas si vas a usarlo en el ciclo intermitente de 18 horas."
+    },
+    {
+      "question": "¿El Vitruvi Stay hace ruido molesto al ver la tele o dormir?",
+      "answer": "No. Emite entre 26 y 30 dB a un metro de distancia, que corresponde únicamente al leve borboteo del agua sin pitidos electrónicos. Además, la luz LED inferior puede apagarse por completo para no molestar de noche."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el Vitruvi Stay y el Vitruvi Stone?",
+      "answer": "El Stone tiene carcasa de porcelana y depósito pequeño de 90 ml (4 h continuas, hasta 35 m²), mientras que el Stay emplea aluminio mate y cuadruplica la capacidad hasta 350 ml (8 h continuas / 18 h intermitentes para 45-65 m²)."
+    },
+    {
+      "question": "¿Se pueden usar fragancias hidrosolubles o aceites perfumados en el Vitruvi Stay?",
+      "answer": "La marca recomienda utilizar solo aceites esenciales 100 % puros con agua filtrada o destilada. Las esencias sintéticas con diluyentes grasos pueden dejar película pegajosa sobre el transductor ultrasónico y acortar su vida útil."
+    }
+  ],
+  "relatedSlugs": [
+    "asakuki-difusor-500ml-premium",
+    "cecotec-purearoma-550-connected",
+    "mejores-difusores-de-aromas",
+    "como-reducir-ruido-difusor-aromas-dormitorio",
+    "air-wick-essential-mist"
+  ]
+}

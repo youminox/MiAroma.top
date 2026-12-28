@@ -1,0 +1,221 @@
+{
+  "id": 264,
+  "slug": "aromatizar-pisos-pequenos-y-estudios-sin-mezclar-olores",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Cómo Aromatizar un Piso Pequeño o Estudio sin Mezclar Olores",
+  "metaDescription": "Estrategia minimalista de una sola familia olfativa + neutralización de cocina abierta para apartamentos de 25 a 45 m².",
+  "primaryKeyword": "aromatizar piso pequeno estudio",
+  "secondaryKeywords": [
+    "olor estudio pequeno",
+    "cocina abierta olor salon",
+    "difusor apartamento pequeno"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"aromatizar piso pequeno estudio\" en español.",
+  "amazonBrandsModels": [
+    "Maison Berger Cofre Essential",
+    "Stadler Form Mia"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Lámpara catalítica + microdifusión ultrasónica controlada",
+    "coverage": "25 - 45 m² en planta abierta",
+    "estimatedMonthlyCost": "6 - 14 €/$ evitando solapamiento de recambios",
+    "petSafety": "Priorizar ciclos cortos de 20 min y ventilación tras cocinar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 998,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aromatizar un estudio de 25 a 45 m² sin crear mezclas cargantes, aplica la regla de una sola familia olfativa en toda la casa y separa la neutralización de la perfumación. Tras cocinar en cocina abierta, ventila y enciende una lámpara catalítica 20 minutos para oxidar moléculas grasas; después activa un microdifusor con solo 2-4 gotas.",
+  "comparisonTable": {
+    "caption": "Estrategia olfativa recomendada por zona en pisos de 25 a 45 m²",
+    "headers": [
+      "Situación / Zona",
+      "Sistema ideal",
+      "Dosis o tiempo",
+      "Familia olfativa",
+      "Qué evitar"
+    ],
+    "rows": [
+      [
+        "Tras cocinar (cocina abierta)",
+        "Lámpara catalítica + ventilación",
+        "20 min catálisis",
+        "Neutro sin perfume",
+        "Tapar fritura con vainilla"
+      ],
+      [
+        "Zona estar / trabajo",
+        "Ultrasónico compacto 100 ml",
+        "20-30 min, 2-4 gotas",
+        "Cítricos, té blanco, cedro",
+        "Varios mikados distintos"
+      ],
+      [
+        "Baño integrado",
+        "Gel neutralizador o spray puntual",
+        "Uso tras la ducha",
+        "Neutro o misma base fresca",
+        "Enchufables continuos fuertes"
+      ],
+      [
+        "Cama y armarios",
+        "Cedro natural o bruma acuosa",
+        "1-2 pulsaciones al aire",
+        "Lavanda o algodón limpio",
+        "Incienso o aceites pesados"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Maison Berger Cofre Essential",
+      "badge": "Neutralizador de Cocina Abierta",
+      "bestFor": "Estudios con cocina americana donde el olor a comida invade el sofá",
+      "technology": "Combustión catalítica sin llama en piedra porosa",
+      "coverageArea": "25 - 45 m²",
+      "priceRange": "35 - 50 €/$",
+      "keySpecs": [
+        "Quemador catalítico Air Pur System",
+        "Incluye líquido Neutro 250 ml",
+        "Ciclos rápidos de 20 minutos",
+        "Funciona sin cables ni pilas"
+      ],
+      "pros": [
+        "Destruye oxidativamente moléculas de grasa y tabaco en lugar de taparlas",
+        "El fluido Neutro purifica el aire sin sumar perfume antes de dormir",
+        "Cubre un estudio de 40 m² en veinte minutos"
+      ],
+      "cons": [
+        "Requiere llama 2 minutos al encender la piedra",
+        "Recambios más caros que aceites estándar"
+      ],
+      "analysis": "En un estudio diáfano el problema principal es el choque entre olores culinarios y ambientadores dulces. La lámpara catalítica Maison Berger Cofre Essential oxida mediante reacción térmica en su piedra porosa las partículas de fritura y humedad. Con el líquido Neutro incluido limpias el aire en 20 minutos sin impregnar la ropa de cama con perfumes artificiales.",
+      "queryES": "maison berger lampara catalitica cofre essential",
+      "queryUS": "maison berger catalytic lamp essential kit"
+    },
+    {
+      "name": "Stadler Form Mia",
+      "badge": "Microdifusor Minimalista",
+      "bestFor": "Mesas pequeñas donde un tanque de 500 ml satura el ambiente",
+      "technology": "Ultrasónico compacto de 2,4 MHz",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "32 - 45 €/$",
+      "keySpecs": [
+        "Depósito reducido de 100 ml",
+        "Tamaño mínimo (10 x 9 cm)",
+        "Consumo de solo 7,2 W",
+        "Apagado automático sin agua"
+      ],
+      "pros": [
+        "Caudal suave (~10 ml/h) que no dispara la humedad del estudio",
+        "Aprovecha solo 2 o 3 gotas de aceite AEQT",
+        "Silencioso y sin luces molestas de noche"
+      ],
+      "cons": [
+        "Sin temporizador por minutos",
+        "Alcance limitado en lofts muy altos"
+      ],
+      "analysis": "Muchos apartamentos pequeños fracasan porque usan difusores de 500 ml pensados para casas grandes. El Stadler Form Mia reduce la escala a 100 ml y ~10 ml/h de caudal, evitando condensación sobre textiles y permitiendo aromatizar 30 m² con solo dos gotas de aceite esencial puro.",
+      "queryES": "stadler form mia difusor aromas compacto",
+      "queryUS": "stadler form mia aroma diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-mezclan-olores-en-estudios",
+      "heading": "Física olfativa en 25-45 m²: saturación, textiles y choque de notas",
+      "level": 2,
+      "paragraphs": [
+        "En un apartamento de planta única (65 a 115 m³ de aire), cualquier molécula volátil recorre todo el espacio en menos de cinco minutos. Combinar un mikado de vainilla en el salón con un gel marino en el baño genera una mezcla turbia que fatiga el olfato en minutos.",
+        "Además, cortinas, sofá y edredón absorben grasas de cocina y ceras densas, liberándolas durante días y enturbiando cualquier aroma fresco posterior."
+      ],
+      "bullets": [
+        "En 30 m² necesitas un tercio de la dosis usada en viviendas compartimentadas.",
+        "Evita inciensos y velas de parafina junto a la cama o la ropa."
+      ]
+    },
+    {
+      "id": "regla-de-una-sola-familia-olfativa",
+      "heading": "Estrategia de una sola familia olfativa coherente en todo el piso",
+      "level": 2,
+      "paragraphs": [
+        "Aplica una firma única o dos matices dentro de la misma familia. Si eliges base cítrica-herbal (bergamota, té blanco o verbena), todo debe pertenecer a esa familia o ser completamente neutro.",
+        "Varía únicamente por intensidad horaria: notas limpias por la mañana al ventilar (pomelo, eucalipto radiata) y un toque más suave de lavanda o cedro por la tarde."
+      ],
+      "callout": {
+        "label": "Regla del Único Emisor",
+        "text": "En pisos menores de 45 m² mantén un solo emisor aromático activo a la vez y utiliza productos sin perfume en el baño."
+      }
+    },
+    {
+      "id": "neutralizar-cocina-abierta-sin-enmascarar",
+      "heading": "Eliminar olores de cocina americana antes de perfumar",
+      "level": 2,
+      "paragraphs": [
+        "Encender un ambientador dulce sobre olor a ajo o fritura solo superpone moléculas formando un acorde indigesto.",
+        "Aplica tres pasos: enciende la campana cinco minutos antes de cocinar, ventila en corriente cruzada cinco minutos al terminar y utiliza 20 minutos una lámpara catalítica con líquido neutro si cocinaste alimentos intensos."
+      ],
+      "bullets": [
+        "La catálisis oxida grasas en suspensión; los sprays convencionales solo las tapan."
+      ]
+    },
+    {
+      "id": "dosificacion-y-humedad-en-espacios-compactos",
+      "heading": "Control de ml/h y humedad relativa en estudios cerrados",
+      "level": 2,
+      "paragraphs": [
+        "Evita difusores ultrasónicos de gran caudal (50 ml/h) que elevan la humedad por encima del 65 % y cargan los textiles en invierno.",
+        "Prioriza microdifusores de 10-25 ml/h con modo intermitente, limitando la carga a 2-4 gotas de aceite esencial quimiotipado (AEQT) en ciclos de 20 a 30 minutos."
+      ]
+    },
+    {
+      "id": "zonificacion-bano-y-descanso-sin-choques",
+      "heading": "Zonificación de baño y armarios sin interferencias",
+      "level": 2,
+      "paragraphs": [
+        "Sustituye los enchufables potentes del baño por gotas neutras en el inodoro o un spray acuoso puntual tras la ducha para no invadir la zona de estar.",
+        "Dentro de los armarios, coloca bloques de cedro rojo sin tratar o saquitos de carbón de bambú: absorben humedad sin competir con el difusor principal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para mantener un estudio fresco",
+    "paragraphs": [
+      "Combina diez minutos diarios de ventilación cruzada, un único microdifusor dentro de la misma familia olfativa y neutralización catalítica tras cocinar. Lava fundas textiles cada dos semanas y limpia el filtro de la campana cada mes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la mejor tecnología para un estudio de 30 m²?",
+      "answer": "La pareja más eficiente es un microdifusor ultrasónico de 100-200 ml usado 20 minutos con 3 gotas de aceite puro, apoyado por una lámpara catalítica con líquido neutro tras cocinar."
+    },
+    {
+      "question": "¿Qué aromas no agobian en un piso pequeño?",
+      "answer": "Funcionan mejor notas transparentes como té blanco, bergamota, limón, verbena, flor de naranjo o lavanda ligera. Conviene evitar vainillas densas, ámbar pesado o pachulí."
+    },
+    {
+      "question": "¿Puedo poner un mikado en el baño y un difusor en el salón?",
+      "answer": "Solo si comparten exactamente la misma familia olfativa fresca o si el baño permanece cerrado con buen extractor; de lo contrario las notas chocarán en el centro del estudio."
+    },
+    {
+      "question": "¿Cómo quito rápido el olor a comida en cocina abierta?",
+      "answer": "Activa la campana antes de empezar, crea ventilación cruzada cinco minutos al apagar el fuego y pasa 20 minutos la lámpara catalítica con fluido neutro para oxidar moléculas grasas."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromatizar-restaurantes-cafeterias-sin-interferir-comida",
+    "air-wick-essential-mist"
+  ]
+}

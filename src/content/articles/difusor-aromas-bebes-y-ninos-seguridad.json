@@ -1,0 +1,245 @@
+{
+  "id": 55,
+  "slug": "difusor-aromas-bebes-y-ninos-seguridad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "decoracion-y-mantenimiento",
+  "title": "Difusor de Aromas con Bebés y Niños: Edades y Aceites Permitidos",
+  "metaDescription": "A partir de qué mes usar aceites esenciales suaves, qué ingredientes (eucaliptol, mentol) evitar en menores de 3 años y pautas pediátricas.",
+  "primaryKeyword": "difusor de aromas para bebes seguridad",
+  "secondaryKeywords": [
+    "aceites esenciales bebes",
+    "difusor habitacion infantil",
+    "aromaterapia ninos segura"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"difusor de aromas para bebes seguridad\" en español.",
+  "amazonBrandsModels": [
+    "Plant Therapy KidSafe",
+    "Levoit Dual 200S"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Ultrasónico con agua pura (sin aceites < 3 meses)",
+    "coverage": "15 - 25 m² ventilados, nunca junto a la cuna",
+    "estimatedMonthlyCost": "3 - 8 €/$ en AEQT suaves o hidrolatos",
+    "petSafety": "Validar también seguridad si hay mascotas en el dormitorio"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1241,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Con bebés menores de 3 meses no se deben difundir aceites esenciales en el dormitorio; usa el difusor o humidificador solo con agua limpia si el ambiente está seco. Entre los 3 y 24 meses únicamente se toleran hidrolatos suaves o diluciones muy bajas (1 gota por 200-300 ml durante 15 minutos, antes de acostar al bebé) de lavanda verdadera o manzanilla romana. Evita siempre eucaliptol (1,8-cineol), mentol y alcanfor en menores de 3 a 6 años.",
+  "comparisonTable": {
+    "caption": "Guía por edades de difusión aromática segura en bebés y niños",
+    "headers": [
+      "Tramo de Edad",
+      "Difusión Permitida",
+      "Aceites / Compuestos Seguros",
+      "Compuestos Prohibidos",
+      "Tiempo y Dosis Máxima"
+    ],
+    "rows": [
+      [
+        "0 - 3 meses",
+        "Solo agua (humidificación)",
+        "Ningún aceite esencial",
+        "Todos los AE y fragancias sintéticas",
+        "0 gotas"
+      ],
+      [
+        "3 - 6 meses",
+        "Muy puntual, habitación vacía",
+        "Hidrolatos suaves o 1 gota lavanda",
+        "1,8-cineol, mentol, alcanfor, fenoles",
+        "15 min antes de entrar"
+      ],
+      [
+        "6 - 24 meses",
+        "Ultrasónico muy diluido",
+        "Lavanda angustifolia, manzanilla romana, mandarina",
+        "Eucalipto globulus, menta piperita, romero alcanfor",
+        "1 gota / 200 ml, 15-20 min"
+      ],
+      [
+        "2 - 6 años",
+        "Ultrasónico moderado",
+        "Lavanda, manzanilla, naranja dulce, ravintsara suave (desde 3 años)",
+        "Gaulteria, menta piperita (< 6 años), poleo, clavo",
+        "1-2 gotas / 200 ml, 20-30 min"
+      ],
+      [
+        "Mayores de 6 años",
+        "Estándar infantil ventilado",
+        "Gama KidSafe, cedro del Atlas, incienso, limón",
+        "Salicilato de metilo, tuya, alcanfor puro",
+        "2-3 gotas / 250 ml, 30 min"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plant Therapy KidSafe",
+      "badge": "Formulado para Niños",
+      "bestFor": "Familias que buscan mezclas sin eucaliptol ni mentol para mayores de 2 años",
+      "technology": "Aceites esenciales quimiotipados testados por cromatografía GC/MS",
+      "coverageArea": "15 - 30 m² (en difusor ultrasónico)",
+      "priceRange": "15 - 30 €/$ (set de sinergias)",
+      "keySpecs": [
+        "Formuladas por aromaterapeutas clínicos (Robert Tisserand)",
+        "Libres de 1,8-cineol agresivo y mentol",
+        "Informes GC/MS por lote disponibles",
+        "Envases ámbar con cuentagotas de seguridad"
+      ],
+      "pros": [
+        "Eliminan el riesgo de elegir moléculas restringidas por error",
+        "Transparencia total en quimiotipo y edad mínima (2+ años)",
+        "Olores agradables y suaves sin perfumes sintéticos ni ftalatos"
+      ],
+      "cons": [
+        "No aptos para difusión directa con recién nacidos (< 2 años)",
+        "Precio superior a los aceites genéricos sin certificar"
+      ],
+      "analysis": "La línea Plant Therapy KidSafe destaca por mezclas formuladas bajo criterios pediátricos de seguridad. Frente a estuches genéricos con eucalipto globulus o menta sin advertencias, estas sinergias excluyen moléculas respiratorias de riesgo en menores de 2 a 6 años y publican la cromatografía GC/MS de cada lote.",
+      "queryES": "Plant Therapy KidSafe aceites esenciales ninos",
+      "queryUS": "Plant Therapy KidSafe essential oil set"
+    },
+    {
+      "name": "Levoit Dual 200S",
+      "badge": "Control de Humedad e Higiene",
+      "bestFor": "Habitaciones infantiles que requieren humedad controlada y limpieza rápida",
+      "technology": "Ultrasónico inteligente de llenado superior con bandeja de aroma separada",
+      "coverageArea": "20 - 27 m²",
+      "priceRange": "50 - 65 €/$",
+      "keySpecs": [
+        "Depósito 3 litros de acceso completo",
+        "Sensor automático de humedad (40-60 % HR)",
+        "Ruido < 26 dB y luz apagable",
+        "Bandeja aromática independiente del tanque"
+      ],
+      "pros": [
+        "Tanque muy fácil de lavar sin rincones donde crezca moho",
+        "Mantiene la humedad infantil en rango saludable sin condensación",
+        "Permite usar solo agua en los primeros meses del bebé"
+      ],
+      "cons": [
+        "Más voluminoso que un difusor decorativo de 300 ml",
+        "La bandeja de fieltro requiere recambio si cambias de aceite"
+      ],
+      "analysis": "En dormitorios infantiles, el mayor riesgo de un difusor sucio es la biopelícula bacteriana dispersada en la niebla. El Levoit Dual 200S ofrece un depósito ancho muy fácil de secar a mano, higróstato automático (40-60 %) y bandeja de aroma separada para usar solo agua en los primeros meses.",
+      "queryES": "Levoit Dual 200S humidificador difusor",
+      "queryUS": "Levoit Dual 200S smart humidifier diffuser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisiologia-respiratoria-y-hepatica-infantil",
+      "heading": "Por qué las vías aéreas de un bebé reaccionan diferente a los aceites",
+      "level": 2,
+      "paragraphs": [
+        "Las vías aéreas de un lactante tienen bronquiolos estrechos, frecuencia de 30 a 60 respiraciones/minuto e inmadurez hepática para metabolizar terpenos y fenoles.",
+        "Mientras un adulto nota frescor con eucalipto o menta, los receptores TRPM8 en un bebé pueden desencadenar el reflejo de Kratschmer: apnea refleja o espasmo de glotis."
+      ],
+      "bullets": [
+        "Menor peso corporal: una misma concentración ambiental (ppm) supone una dosis relativa mucho mayor en un niño de 7 kg.",
+        "Cero contacto dérmico accidental: nunca dejes frascos ni difusores bajos al alcance de manos que gatean."
+      ],
+      "callout": {
+        "label": "Alerta Pediátrica",
+        "text": "El 1,8-cineol (eucaliptol) y el mentol están contraindicados en difusión o aplicación cercana al rostro en menores de 30 a 36 meses."
+      }
+    },
+    {
+      "id": "ingredientes-prohibidos-vs-opciones-suaves",
+      "heading": "Moléculas que debes descartar frente a aceites suaves y verificados",
+      "level": 2,
+      "paragraphs": [
+        "No confíes en reclamos como 'aroma bebé': muchos perfumes contienen ftalatos y almizcles irritantes. A partir de los 3-6 meses usa solo hidrolatos o aceites esenciales quimiotipados (AEQT).",
+        "Descarta cetonas neurotóxicas (alcanfor, tuyona), fenoles cáusticos (clavo, canela), salicilato de metilo y nebulizadores de aire frío de aceite puro."
+      ],
+      "bullets": [
+        "Prohibidos en menores de 3-6 años: eucalipto globulus/radiata, menta piperita, menta verde, romero quimiotipo alcanfor o cineol, árbol del té concentrado, clavo, canela y gaulteria.",
+        "Opciones suaves permitidas tras los 3-6 meses (máxima dilución): lavanda verdadera (Lavandula angustifolia), manzanilla romana (Chamaemelum nobile) y mandarina roja sin furocumarinas o en difusión aérea breve."
+      ]
+    },
+    {
+      "id": "ambientadores-enchufables-velas-y-mikados-en-casa-con-bebes",
+      "heading": "Por qué evitar enchufables bajos, velas e inciensos en la habitación infantil",
+      "level": 2,
+      "paragraphs": [
+        "Los enchufables de pared quedan a 30 cm del suelo, al alcance de bebés que gatean y emitiendo compuestos volátiles sin pausa en habitaciones pequeñas.",
+        "Evita también velas de parafina e inciensos por las partículas finas PM2.5 y hollín que liberan durante la combustión."
+      ],
+      "bullets": [
+        "Elige siempre difusión ultrasónica fría con agua o simplemente ventilación natural cruzada.",
+        "Evita sprays aerosoles con propelentes químicos cerca de textiles de cuna o peluches."
+      ]
+    },
+    {
+      "id": "higiene-del-deposito-y-prevencion-de-moho",
+      "heading": "Limpieza del difusor: cómo evitar dispersar bacterias y moho",
+      "level": 2,
+      "paragraphs": [
+        "El transductor piezoeléctrico (2.4 MHz) dispersa agua fría sin hervirla: si queda agua estancada con Pseudomonas o moho, proyecta esos bioaerosoles al aire.",
+        "Vacía y seca la cubeta tras cada sesión y desinfecta semanalmente con vinagre blanco diluido y aclarado completo."
+      ],
+      "bullets": [
+        "Usa agua destilada o filtrada de baja mineralización para evitar sarro blanco (polvo de calcio en el aire).",
+        "No dejes el difusor encendido toda la noche; mantén la humedad ambiental entre el 40 % y el 55 %."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "Si el cuarto huele a humedad antes de encender el equipo, limpia el disco cerámico y sustituye juntas o almohadillas antes de volver a usarlo."
+      }
+    },
+    {
+      "id": "protocolo-seguro-de-uso-paso-a-paso",
+      "heading": "Protocolo paso a paso para difundir en una habitación infantil",
+      "level": 2,
+      "paragraphs": [
+        "Para menores de dos años realiza una difusión previa sin el bebé presente: ubica el equipo a más de 2 metros de la cuna con 1 gota en 250-300 ml de agua.",
+        "Enciéndelo 15 minutos con puerta entreabierta, apágalo antes de acostarlo y ventila suavemente 5 minutos."
+      ],
+      "bullets": [
+        "Observa siempre si aparecen estornudos, tos seca, lagrimeo o irritabilidad tras la primera prueba y suspende de inmediato.",
+        "En niños asmáticos o con bronquiolitis reciente, suspende cualquier aroma y consulta con tu pediatra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Buenas prácticas para elegir un difusor infantil seguro",
+    "paragraphs": [
+      "Busca equipos con plásticos libres de BPA o polipropileno de grado médico, depósito de boca ancha fácil de secar a mano, temporizador corto (15-30 minutos o parada automática) y luces LED completamente desconectables para no interferir con la melatonina del descanso. Mantén todos los frascos con tapón de seguridad fuera del alcance infantil."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner eucalipto en el difusor si mi bebé de 6 meses está resfriado?",
+      "answer": "No con eucalipto globulus ni radiata: su 1,8-cineol puede causar espasmo laríngeo en menores de 3 años. Usa humidificador solo con agua limpia, lavados con suero y consulta pediátrica."
+    },
+    {
+      "question": "¿Es seguro dejar el difusor con lavanda toda la noche para que duerma mejor?",
+      "answer": "No conviene difundir aceites 8 horas seguidas en un cuarto infantil cerrado. Basta activarlo 15 minutos con 1 gota diluida antes de acostarlo y apagarlo al dormir."
+    },
+    {
+      "question": "¿Qué diferencia hay entre un humidificador y un difusor de aromas para bebés?",
+      "answer": "El humidificador eleva la humedad ambiental (2-4 L) y suele prohibir aceites en el tanque; el difusor ultrasónico (150-500 ml) admite gotas diluidas pero no corrige sequedad severa."
+    },
+    {
+      "question": "¿Cuándo puede usar aceites como árbol del té o menta en casa?",
+      "answer": "La menta piperita debe evitarse en menores de 6 años por el mentol. El árbol del té se limita a usos puntuales lejos de lactantes y está prohibido en casas con gatos."
+    }
+  ],
+  "relatedSlugs": [
+    "aceites-esenciales-embarazo-lactancia-difusor",
+    "aceites-esenciales-seguros-para-perros-en-casa",
+    "aceites-esenciales-toxicos-y-seguros-para-gatos",
+    "aromatizacion-para-personas-con-asma-alergias-migranas",
+    "air-wick-essential-mist"
+  ]
+}

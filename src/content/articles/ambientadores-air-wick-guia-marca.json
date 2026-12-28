@@ -1,0 +1,272 @@
+{
+  "id": 217,
+  "slug": "ambientadores-air-wick-guia-marca",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "ambientadores-electricos",
+  "title": "Ambientadores Air Wick: Essential Mist vs Freshmatic vs Eléctrico",
+  "metaDescription": "Comparamos todos los sistemas Air Wick disponibles en Amazon (Essential Mist, Freshmatic Max, Active Fresh y Botanica) y su gasto mensual.",
+  "primaryKeyword": "ambientadores air wick",
+  "secondaryKeywords": [
+    "air wick modelos comparativa",
+    "mejor ambientador air wick",
+    "catalogo air wick"
+  ],
+  "searchIntentSummary": "Intención comercial (brand): ayudar al comprador a evaluar y elegir ambientadores air wick en Amazon ES/US.",
+  "amazonBrandsModels": [
+    "Air Wick Essential Mist",
+    "Air Wick Freshmatic Max",
+    "Botanica by Air Wick",
+    "Air Wick Active Fresh"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Micro-nebulización fría, aerosol automático y difusión térmica",
+    "coverage": "10 - 35 m² según sistema",
+    "estimatedMonthlyCost": "3 - 6,50 €/$ en recambios originales",
+    "petSafety": "Precaución media: evitar disparos directos cerca de camas o areneros"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1470,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El catálogo de Air Wick en Amazon se divide en cuatro sistemas incompatibles entre sí: Air Wick Essential Mist es el mejor difusor sin cables gracias a su bruma fría en ciclos de 8h activas y 16h en reposo; Air Wick Freshmatic Max ofrece la mayor cobertura en salones (hasta 35 m²) por aerosol; Botanica by Air Wick destaca como enchufe continuo sin ftalatos; y Air Wick Active Fresh sustituye los gases propulsores por spray base agua.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del catálogo Air Wick en Amazon ES y US",
+    "headers": [
+      "Modelo Air Wick",
+      "Tecnología",
+      "Cobertura",
+      "Consumo / Duración",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Air Wick Essential Mist",
+        "Micro-nebulización fría (3x AA)",
+        "10 - 25 m²",
+        "20 ml; hasta 45 días (ciclo 8h/16h)",
+        "Baños y dormitorios sin enchufe"
+      ],
+      [
+        "Air Wick Freshmatic Max",
+        "Aerosol automático (2x AA)",
+        "20 - 35 m²",
+        "250 ml; 60-70 días cada 36 min",
+        "Salones amplios y recibidores"
+      ],
+      [
+        "Botanica by Air Wick",
+        "Evaporación térmica 220V",
+        "15 - 30 m²",
+        "19 ml; 45-100 días según dial",
+        "Uso continuo silencioso en pared"
+      ],
+      [
+        "Air Wick Active Fresh",
+        "Spray base agua sin gas (2x AA)",
+        "15 - 28 m²",
+        "228 ml; hasta 70 días en mínimo",
+        "Hogares que evitan propelentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Air Wick Essential Mist",
+      "badge": "Ganador Sin Enchufe y Aroma Natural",
+      "bestFor": "Dormitorios, baños y tocadores de 10 a 25 m² sin toma libre",
+      "technology": "Micro-nebulización fría sin agua por disco vibrante",
+      "coverageArea": "10 - 25 m²",
+      "priceRange": "12 - 18 €/$",
+      "keySpecs": [
+        "3 pilas AA incluidas",
+        "Ciclo 8h ON / 16h OFF",
+        "3 niveles de intensidad",
+        "Recambio 20 ml sin agua"
+      ],
+      "pros": [
+        "Bruma seca silenciosa sin ruido de disparo ni propelentes",
+        "Temporizador automático que evita malgastar aroma de madrugada",
+        "Notas frescas menos artificiales que el aerosol clásico"
+      ],
+      "cons": [
+        "Cobertura justa para salones de más de 30 m²",
+        "Recambios de 20 ml ligeramente más caros por mes"
+      ],
+      "analysis": "Air Wick Essential Mist llevó la micro-nebulización fría a un difusor compacto a pilas. Una mecha capilar eleva el aceite desde el frasco de 20 ml hasta una placa microperforada que vibra cada 10 a 17 minutos, liberando niebla vertical sin calor ni humedad adicional. Su mayor acierto práctico es la memoria diaria de 8 horas activas y 16 en reposo: al encenderlo por la tarde, perfuma toda la velada y descansa de noche para alcanzar hasta 45 días reales en nivel mínimo.",
+      "queryES": "air wick essential mist aparato recambio",
+      "queryUS": "air wick essential mist diffuser starter kit"
+    },
+    {
+      "name": "Air Wick Freshmatic Max",
+      "badge": "Mayor Potencia en Salones",
+      "bestFor": "Salones, pasillos largos y entradas de 20 a 35 m²",
+      "technology": "Aerosol automático por leva mecánica a pilas",
+      "coverageArea": "20 - 35 m²",
+      "priceRange": "11 - 17 €/$",
+      "keySpecs": [
+        "2 pilas AA incluidas",
+        "Intervalos 9, 18 o 36 min",
+        "Botón de disparo inmediato",
+        "Bote presurizado de 250 ml"
+      ],
+      "pros": [
+        "Impacto olfativo potente en estancias amplias y techos altos",
+        "Packs ahorro muy baratos en Amazon ES y US",
+        "Fácil montaje en estantería o pared"
+      ],
+      "cons": [
+        "Clic mecánico audible en cada descarga",
+        "Dispara las 24 horas salvo apagado manual"
+      ],
+      "analysis": "Freshmatic Max sigue siendo la referencia de la marca cuando buscas proyección inmediata en estancias de 20 a 35 m² al menor coste diario. Su motor presiona la válvula del aerosol de 250 ml cada 9, 18 o 36 minutos, impulsando una nube horizontal que cruza salones y pasillos donde un enchufe térmico se queda corto. A cambio usa propelentes hidrocarburos, suena al activarse y no pausa de noche, por lo que conviene fijarlo en 36 minutos para superar los dos meses por bote.",
+      "queryES": "air wick freshmatic max aparato recambio",
+      "queryUS": "air wick freshmatic ultra automatic spray"
+    },
+    {
+      "name": "Botanica by Air Wick",
+      "badge": "Mejor Enchufable Continuo",
+      "bestFor": "Salones y despachos de 15-30 m² con enchufe fijo",
+      "technology": "Evaporación térmica PTC en 5 niveles",
+      "coverageArea": "15 - 30 m²",
+      "priceRange": "8 - 14 €/$",
+      "keySpecs": [
+        "Conexión directa a 220V",
+        "Dial superior de 5 pasos",
+        "Sin ftalatos ni colorantes",
+        "Frasco vidrio 19 ml"
+      ],
+      "pros": [
+        "Cero pilas y funcionamiento totalmente silencioso",
+        "Fórmula sin ftalatos, acetona ni tintes artificiales",
+        "Compatible con difusores eléctricos Air Wick estándar"
+      ],
+      "cons": [
+        "Consume electricidad continua mientras está enchufado",
+        "El calor suaviza las notas cítricas antes que en frío"
+      ],
+      "analysis": "La línea Botanica responde a quienes buscan ambientadores accesibles sin ftalatos añadidos, acetona ni colorantes sintéticos. En su formato enchufable, una resistencia térmica calienta suavemente la mecha cerámica del frasco de 19 ml con cinco posiciones de apertura superior. En nivel 1 o 2 mantiene un fondo constante hasta 100 días en cuartos de 15 m² sin ruidos ni reemplazo de pilas, aunque requiere un enchufe vertical libre y bien ventilado.",
+      "queryES": "botanica air wick difusor electrico recambio",
+      "queryUS": "botanica by air wick scented oil plug in"
+    },
+    {
+      "name": "Air Wick Active Fresh",
+      "badge": "Spray Automático Sin Propelentes",
+      "bestFor": "Hogares con niños que evitan aerosoles con gases propulsores",
+      "technology": "Micro-bomba automática base agua sin propelentes",
+      "coverageArea": "15 - 28 m²",
+      "priceRange": "13 - 19 €/$",
+      "keySpecs": [
+        "2 pilas AA incluidas",
+        "Recambio 228 ml base agua",
+        "3 frecuencias de disparo",
+        "95 % ingredientes origen natural"
+      ],
+      "pros": [
+        "Sin butano ni propano gracias a bomba de aire",
+        "Aroma ligero que no carga tapicerías cercanas",
+        "Hasta 70 días en intensidad mínima"
+      ],
+      "cons": [
+        "Botes no intercambiables con Freshmatic clásico",
+        "Gotas acuosas algo más pesadas si se coloca bajo"
+      ],
+      "analysis": "Air Wick Active Fresh moderniza el pulverizador automático sustituyendo la lata presurizada por una micro-bomba mecánica y recambio en base acuosa de 228 ml. Al eliminar propelentes hidrocarburos, ftalatos y colorantes, la dispersión resulta mucho más limpia y sin olor metálico residual. Mantiene tres intervalos y botón trasero de refuerzo, pidiendo solo instalarse por encima de 1,80 metros para que la bruma se evapore antes de caer al suelo.",
+      "queryES": "air wick active fresh difusor automatico",
+      "queryUS": "air wick active fresh automatic spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-tecnologicas-ecosistema-air-wick",
+      "heading": "Cuatro plataformas incompatibles bajo la misma marca: cómo distinguirlas",
+      "level": 2,
+      "paragraphs": [
+        "Un fallo frecuente al comprar en Amazon es elegir por el nombre del perfume sin revisar la plataforma física del repuesto. Aunque muchas fragancias existen en varias gamas, cada aparato usa boquillas, mechas y formatos exclusivos que no encajan entre sí.",
+        "Essential Mist micro-nebuliza en frío por ultrasonido; Botanica y los enchufables clásicos evaporan por calor continuo; Freshmatic Max impulsa aerosol con gas; y Active Fresh pulveriza base acuosa mediante bomba."
+      ],
+      "bullets": [
+        "Incompatibilidad física: los frascos Essential Mist no sirven en enchufes de pared, ni los botes Active Fresh entran en Freshmatic.",
+        "Cobertura real: por encima de 30 m² abiertos rinden mejor Freshmatic Max o dos enchufes repartidos."
+      ]
+    },
+    {
+      "id": "coste-mensual-real-recambios-y-pilas",
+      "heading": "Coste mensual real entre recambios, pilas AA y consumo eléctrico",
+      "level": 2,
+      "paragraphs": [
+        "Con packs ahorro de 4 a 6 unidades en Amazon, el enchufe eléctrico Botanica ronda los 3 a 4,50 € cada dos meses en nivel 2, sumando apenas 0,40 € mensuales de luz (unos 2 W).",
+        "En modelos sin cable, Essential Mist cuesta entre 4 y 6 € al mes en frascos más 3 pilas AA cada 8-10 semanas. Freshmatic Max baja el repuesto a unos 3 € por bote en lotes grandes si lo mantienes cada 36 minutos."
+      ],
+      "callout": {
+        "label": "Ahorro en Recambios",
+        "text": "Comprar packs de 6 recambios en Amazon ahorra entre un 30 % y un 45 % frente al súper, y usar pilas NiMH recargables amortiza el gasto eléctrico en seis meses."
+      }
+    },
+    {
+      "id": "fatiga-olfativa-y-rendimiento-segun-estancia",
+      "heading": "Fatiga olfativa: por qué dejas de notar un enchufe continuo a los pocos días",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un difusor eléctrico emite de forma constante al mismo ritmo, el bulbo olfativo se adapta en 48 horas y deja de percibir la fragancia. Subir el dial al máximo solo acelera el gasto del frasco.",
+        "Los sistemas por ráfagas como Essential Mist o Freshmatic Max mantienen pausas de aire neutro entre pulsos, reduciendo la adaptación sensorial. En enchufables, basta alternar dos aromas distintos o añadir un temporizador de enchufe."
+      ]
+    },
+    {
+      "id": "seguridad-hogar-mascotas-ninos-ubicacion",
+      "heading": "Ubicación segura cerca de mascotas, niños y muebles barnizados",
+      "level": 2,
+      "paragraphs": [
+        "Instala Freshmatic Max y Active Fresh por encima de 1,80 metros hacia el centro de la sala, lejos de televisores, maderas lacadas o jaulas de aves. Con perros o gatos, evita enchufes bajos junto a sus camas o comederos.",
+        "Essential Mist al nivel mínimo o Botanica en pasillos ventilados ofrecen equilibrio seguro sin saturar el aire a ras de suelo ni aumentar la humedad en baños sin ventana."
+      ]
+    },
+    {
+      "id": "mejores-fragancias-y-equivalencias-es-latam",
+      "heading": "Qué aromas Air Wick duran más tiempo sin resultar pesados",
+      "level": 2,
+      "paragraphs": [
+        "Las notas cítricas y marinas frescas (Brisa Marina, Nenuco) destacan en baños y dormitorios, pero sus moléculas ligeras se disipan rápido en salones grandes.",
+        "Las bases amaderadas y florales —Madera de Cedro y Lavanda, Piña y Romero o Flores Blancas— fijan mejor en espacios de 25 a 35 m² sin forzar la intensidad del difusor."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo acertar con tu modelo Air Wick según estancia y presupuesto",
+    "paragraphs": [
+      "Escoge Essential Mist para dormitorios, baños o vestidores sin enchufe libre hasta 25 m²; elige Freshmatic Max si necesitas potencia inmediata en 30-35 m² con el menor coste por bote; apuesta por Botanica enchufable si prefieres silencio total sin pilas; y opta por Active Fresh si quieres disparo automático libre de gases propelentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los recambios de Air Wick Essential Mist sirven para los enchufables?",
+      "answer": "No. Aunque rondan los 19-20 ml, la boquilla y longitud de mecha de Essential Mist acoplan exclusivamente al disco vibrante sin calor, mientras que los eléctricos encajan en el cilindro calefactor del enchufe."
+    },
+    {
+      "question": "¿Por qué mi Essential Mist parpadea y no echa bruma?",
+      "answer": "Suele indicar pilas AA agotadas, un frasco sin encajar hasta el clic inferior o que el equipo está en su pausa automática de 16 horas tras completar las 8 horas activas."
+    },
+    {
+      "question": "¿Cuál es el Air Wick más económico de mantener al año?",
+      "answer": "El enchufable eléctrico en nivel 1-2 y el Freshmatic Max cada 36 minutos usando packs de 6 recambios ofrecen el menor gasto anual, entre 25 y 40 €/$ al año."
+    },
+    {
+      "question": "¿Valen recambios de Ambi Pur o Glade en aparatos Air Wick?",
+      "answer": "No son compatibles en Essential Mist ni Active Fresh. En Freshmatic conviene usar botes originales para evitar fallos en la leva mecánica o fugas."
+    }
+  ],
+  "relatedSlugs": [
+    "air-wick-essential-mist",
+    "ambi-pur-3volution",
+    "mejores-ambientadores-electricos-hogar",
+    "ambientadores-automaticos-a-pilas-sin-enchufe",
+    "asakuki-difusor-500ml-premium"
+  ]
+}

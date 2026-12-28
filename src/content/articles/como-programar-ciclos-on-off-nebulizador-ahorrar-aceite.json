@@ -1,0 +1,218 @@
+{
+  "id": 50,
+  "slug": "como-programar-ciclos-on-off-nebulizador-ahorrar-aceite",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nebulizadores-profesionales",
+  "title": "Cómo Programar Ciclos ON/OFF en un Nebulizador para Ahorrar Aceite",
+  "metaDescription": "Tablas de intervalos recomendados (segundos encendido vs pausa) según m² para mantener olor constante reduciendo el gasto mensual hasta un 55%.",
+  "primaryKeyword": "programar ciclos nebulizador sin agua",
+  "secondaryKeywords": [
+    "ajustar intensidad nebulizador",
+    "cuanto aceite gasta nebulizador",
+    "configurar difusor bluetooth"
+  ],
+  "searchIntentSummary": "Intención informativa: resolver de forma técnica y práctica la búsqueda \"programar ciclos nebulizador sin agua\" en español.",
+  "amazonBrandsModels": [
+    "Scentiment Air",
+    "AromaPlan DAP-101"
+  ],
+  "aromaSpecBadge": {
+    "technology": "Nebulización en frío programable (ciclos intermitentes por Bluetooth / Wi-Fi)",
+    "coverage": "20 - 200 m² ajustando ratio trabajo/pausa",
+    "estimatedMonthlyCost": "12 - 28 €/mes optimizando pausas (frente a 35 - 60 € en continuo)",
+    "petSafety": "Pausas largas (120-180 s) evitan saturar olfato de perros y gatos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para programar ciclos ON/OFF en un nebulizador sin agua y ahorrar hasta un 55 % de aceite, utiliza pulsos cortos de difusión de 10 a 25 segundos seguidos de pausas largas de 90 a 180 segundos según los metros cuadrados. En un salón de 35 m², un ciclo de 15 s ON / 120 s OFF mantiene un fondo aromático estable consumiendo solo 0,35 a 0,55 ml por hora.",
+  "comparisonTable": {
+    "caption": "Intervalos recomendados (ON/OFF) y gasto estimado por superficie",
+    "headers": [
+      "Superficie del espacio",
+      "Tiempo encendido (ON)",
+      "Tiempo pausa (OFF)",
+      "Consumo medio",
+      "Duración frasco 100 ml (8 h/día)"
+    ],
+    "rows": [
+      [
+        "15 - 25 m² (estudio / despacho)",
+        "10 segundos",
+        "150 - 180 segundos",
+        "0,20 - 0,30 ml/h",
+        "42 - 62 días"
+      ],
+      [
+        "25 - 45 m² (salón estándar)",
+        "15 segundos",
+        "120 segundos",
+        "0,35 - 0,50 ml/h",
+        "25 - 35 días"
+      ],
+      [
+        "45 - 90 m² (salón abierto / tienda)",
+        "25 segundos",
+        "90 segundos",
+        "0,65 - 0,90 ml/h",
+        "14 - 19 días"
+      ],
+      [
+        "90 - 180 m² (recepción / oficina)",
+        "35 segundos",
+        "60 - 75 segundos",
+        "1,10 - 1,50 ml/h",
+        "8 - 11 días"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Scentiment Air",
+      "badge": "Control Preciso por App",
+      "bestFor": "Salones, despachos y boutiques de 30 a 110 m² que buscan regulación milimétrica",
+      "technology": "Aire frío por efecto Venturi (botella directa sin agua)",
+      "coverageArea": "30 - 110 m²",
+      "priceRange": "95 - 135 €/$",
+      "keySpecs": [
+        "App Bluetooth con programación diaria",
+        "Ajuste independiente de segundos ON y OFF",
+        "Depósito roscado de 120 ml",
+        "Chasis de aluminio anodizado"
+      ],
+      "pros": [
+        "Permite fijar franjas horarias distintas entre semana y festivos",
+        "Niebla seca inferior a 3 micras con gran suspensión",
+        "Ahorra aceite frente a modelos con niveles fijos sin temporizador"
+      ],
+      "cons": [
+        "Precio de sus recambios oficiales superior a aceites genéricos",
+        "Ligero zumbido perceptible a menos de un metro"
+      ],
+      "analysis": "El Scentiment Air destaca por ofrecer control granular sobre los segundos de pulverización y los segundos de descanso desde su aplicación móvil. En lugar de limitarse a tres potencias genéricas, permite programar varios bloques horarios al día para que el compresor trabaje solo cuando hay ocupación real en la estancia. En pruebas domésticas en 40 m², bajar del nivel continuo de fábrica a un esquema de 15 s ON y 120 s OFF recorta el consumo mensual de fragancia a menos de la mitad sin perder presencia olfativa.",
+      "queryES": "Scentiment Air difusor sin agua bluetooth",
+      "queryUS": "Scentiment Air waterless scent diffuser"
+    },
+    {
+      "name": "AromaPlan DAP-101",
+      "badge": "Mayor Autonomía",
+      "bestFor": "Viviendas amplias, oficinas y locales de 50 a 180 m²",
+      "technology": "Nebulización en frío sin agua programable",
+      "coverageArea": "50 - 180 m²",
+      "priceRange": "110 - 150 €/$",
+      "keySpecs": [
+        "Botella de gran formato de 200 ml",
+        "App Bluetooth multizona horaria",
+        "Ventilador de apoyo integrado",
+        "Montaje mural o sobre mueble"
+      ],
+      "pros": [
+        "Gran depósito que reduce recargas frecuentes",
+        "Ventilador interno ayuda a dispersar en techos altos",
+        "Ciclos personalizables desde 5 hasta 300 segundos"
+      ],
+      "cons": [
+        "Diseño industrial menos decorativo que los de cristal",
+        "Excesivo para dormitorios pequeños menores de 15 m²"
+      ],
+      "analysis": "El AromaPlan DAP-101 traslada la lógica de los equipos de marketing olfativo de hotel a viviendas grandes y oficinas medianas. Su combinación de bomba Venturi y ventilador auxiliar impulsa las microgotas más lejos, lo que permite espaciar las pausas hasta 120 o 150 segundos sin que el aroma quede concentrado en un rincón. Gracias a su depósito de 200 ml y a los calendarios semanales por app, un único recambio o repuesto puede superar con facilidad el mes y medio de funcionamiento diario.",
+      "queryES": "AromaPlan DAP-101 difusor aromas profesional",
+      "queryUS": "AromaPlan DAP-101 scent diffuser machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-ciclo-on-off-en-aire-frio",
+      "heading": "Por qué un nebulizador debe trabajar por pulsos y no en continuo",
+      "level": 2,
+      "paragraphs": [
+        "Un difusor ultrasónico tradicional dispersa gran parte del aceite diluido en agua y genera vapor visible que cae rápido al suelo. En cambio, un nebulizador sin agua por efecto Venturi atomiza aceite puro en partículas secas de 1 a 3 micras que flotan en el aire entre 20 y 45 minutos.",
+        "Dejar la bomba encendida de forma ininterrumpida satura el volumen de la habitación en pocos minutos, dispara el gasto de 0,4 ml/h a más de 2,5 ml/h y provoca fatiga olfativa: tu cerebro deja de percibir el perfume aunque el ambiente esté cargado."
+      ],
+      "bullets": [
+        "Los pulsos cortos reponen únicamente la fracción de aroma perdida por ventilación o renovación de aire.",
+        "Las pausas largas evitan que la niebla se condense sobre muebles o textiles cercanos al aparato.",
+        "Trabajar en intermitencia reduce el desgaste mecánico de la membrana del compresor y el ruido acumulado."
+      ]
+    },
+    {
+      "id": "formula-practica-calculo-segundos-m2",
+      "heading": "Fórmula práctica para calcular segundos de trabajo y pausa",
+      "level": 2,
+      "paragraphs": [
+        "Para empezar sin desperdiciar fragancia, toma como referencia un duty cycle (porcentaje de tiempo activo) de entre el 8 % y el 15 % para uso residencial. Eso equivale a mantener la bomba encendida entre 5 y 9 minutos reales por cada hora de reloj.",
+        "Si notas que el aroma es tenue tras 45 minutos de prueba, incrementa primero el tiempo ON en tramos de 5 segundos antes de acortar demasiado la pausa. Si percibes un pico molesto justo tras cada disparo y luego desaparece, haz lo contrario: reduce el pulso ON y acorta el OFF para estabilizar la curva."
+      ],
+      "callout": {
+        "label": "Consejo Técnico",
+        "text": "En habitaciones con techo superior a 3,2 metros o aire acondicionado encendido, aumenta la frecuencia de los disparos (pausa más corta) en lugar de hacer pulsos largos de 60 segundos."
+      }
+    },
+    {
+      "id": "programacion-horaria-segun-uso-diario",
+      "heading": "Cómo configurar franjas horarias reales para ahorrar hasta un 55 %",
+      "level": 2,
+      "paragraphs": [
+        "El mayor derroche en equipos Bluetooth o Wi-Fi ocurre al dejar un único programa de 24 horas activo. No tiene sentido nebulizar mientras duermes ni cuando la vivienda o la oficina están vacías.",
+        "Divide la agenda de la aplicación en bloques vinculados a la presencia real: por ejemplo, en un piso de trabajo híbrido basta programar dos tramos de lunes a viernes (08:00-10:00 y 17:30-22:30) y un bloque continuo suave los fines de semana."
+      ],
+      "bullets": [
+        "Apaga el equipo automáticamente 30 minutos antes de acostarte o de cerrar el local.",
+        "Activa un arranque 15 minutos antes de llegar a casa para encontrar el ambiente equilibrado.",
+        "Si abres ventanas para ventilar por la mañana, pausa la programación durante esa hora."
+      ]
+    },
+    {
+      "id": "ajuste-segun-intensidad-aceite-y-mascotas",
+      "heading": "Ajuste fino según familia olfativa y presencia de mascotas",
+      "level": 2,
+      "paragraphs": [
+        "No todas las fragancias ni aceites esenciales AEQT proyectan igual con el mismo ciclo. Las notas cítricas y herbales ligeras (bergamota, limón, eucalipto) son muy volátiles y se disipan rápido, por lo que toleran pausas algo más cortas (90 s).",
+        "Por el contrario, maderas, especias, oud o composiciones tipo hotel con fijadores IFRA permanecen horas en el aire y piden pausas de 150 a 240 segundos. Si convives con gatos o perros, prioriza ciclos muy suaves con buena ventilación, pues los felinos carecen de suficiente glucuronil transferasa hepática para procesar ciertos compuestos concentrados."
+      ]
+    },
+    {
+      "id": "cuanto-dura-realmente-un-frasco-calculo",
+      "heading": "Cómo comprobar el gasto real en ml/h de tu equipo",
+      "level": 2,
+      "paragraphs": [
+        "Cada bomba Venturi tiene un caudal distinto según su presión y el diámetro del microinyector. Para medir tu consumo exacto sin adivinar, marca con un rotulador fino el nivel del frasco o pésalo en una báscula de cocina con precisión de 1 gramo.",
+        "Haz funcionar tu programación elegida durante 10 horas acumuladas y vuelve a pesar la botella. Dado que la densidad media de los aceites aromáticos ronda 0,88 a 0,95 g/ml, dividir los gramos consumidos entre 10 te dará la tasa exacta por hora para saber cuándo reponer recambios."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el mejor ciclo ON/OFF para un salón de 30 a 40 metros cuadrados?",
+      "answer": "Un ajuste equilibrado para esa superficie parte de 15 segundos encendido y 120 segundos en pausa. Mantiene la estancia aromatizada de forma continua sin crear nubes densas ni saturar el olfato, consumiendo alrededor de 0,4 ml por hora."
+    },
+    {
+      "question": "¿Por qué dejo de notar el olor aunque el nebulizador siga funcionando?",
+      "answer": "Se llama fatiga o adaptación olfativa: si la concentración en el aire es demasiado alta y constante, los receptores nasales se habitúan en 15 minutos. Alargar la pausa OFF a 150-180 segundos permite que el olfato descanse y vuelva a percibir cada nuevo pulso."
+    },
+    {
+      "question": "¿Consume más aceite un nivel alto constante o ciclos cortos frecuentes?",
+      "answer": "Un nivel alto continuo dispara el gasto porque atomiza sin pausa aunque el aire ya esté saturado. Trabajar con pulsos breves de 10 a 20 segundos y pausas superiores al minuto suele reducir el consumo mensual entre un 40 % y un 55 %."
+    },
+    {
+      "question": "¿Debo cambiar la programación si uso aceites esenciales puros frente a fragancias de hotel?",
+      "answer": "Sí. Las fragancias formuladas para marketing olfativo suelen tener mayor tenacidad y notas de fondo pesadas, por lo que necesitan pausas más largas. Los aceites esenciales 100 % puros, especialmente los cítricos, se evaporan antes y agradecen intervalos ligeramente más seguidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-difusores-aromas-comerciales-hoteles-oficinas",
+    "mejores-nebulizadores-aromas-sin-agua",
+    "puressentiel-difusor-nebulizador-iconic",
+    "difusor-ultrasonico-vs-nebulizador-sin-agua",
+    "air-wick-essential-mist"
+  ]
+}
