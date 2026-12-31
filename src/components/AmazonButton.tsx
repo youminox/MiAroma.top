@@ -13,6 +13,7 @@ interface AmazonButtonProps {
   queryUS?: string;
   asinES?: string;
   asinUS?: string;
+  liveUrlES?: string | null;
   label?: string;
   className?: string;
 }
@@ -22,6 +23,7 @@ export default function AmazonButton({
   queryUS,
   asinES,
   asinUS,
+  liveUrlES,
   label = "Ver precio en Amazon",
   className = "",
 }: AmazonButtonProps) {
@@ -39,14 +41,17 @@ export default function AmazonButton({
     return () => window.removeEventListener(REGION_EVENT, onRegion);
   }, []);
 
-  const href = buildAmazonUrl({ region, queryES, queryUS, asinES, asinUS });
+  const href =
+    region === "ES" && liveUrlES
+      ? liveUrlES
+      : buildAmazonUrl({ region, queryES, queryUS, asinES, asinUS });
   const storeTag = region === "ES" ? "Amazon.es" : "Amazon.com";
 
   return (
     <a
       href={href}
       target="_blank"
-      rel="nofollow sponsored"
+      rel="nofollow sponsored noopener noreferrer"
       className={
         className ||
         "inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#c8101a] px-6 py-2.5 text-sm font-black tracking-tight text-white transition-all duration-300 hover:scale-[1.03] hover:bg-[#a90c15] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#c8101a] focus-visible:ring-offset-2"

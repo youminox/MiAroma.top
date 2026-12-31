@@ -374,8 +374,7 @@ export default function AromaInteractiveSuite({
                       </h3>
                     </div>
                     <div className="text-right font-mono text-xs">
-                      <p className="font-bold text-[#100d0c]">{item.priceEstimate}</p>
-                      <p className="text-[#0a2a9c] font-bold">Uso: {item.monthlyCostEstimate}</p>
+                      <p className="font-bold text-[#0a2a9c]">Uso: {item.monthlyCostEstimate}</p>
                     </div>
                   </div>
 

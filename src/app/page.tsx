@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelAromaScrollFilm from "@/components/home/RavelAromaScrollFilm";
 import RavelAromaShowcaseSection from "@/components/home/RavelAromaShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import AromaInteractiveSuite from "@/components/AromaInteractiveSuite";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Diffuser Recommender & Monthly Fragrance Cost Calculator */}
       <AromaInteractiveSuite publishedSlugs={publishedSlugs} />
+
+      {/* 3.5 Live Amazon.es / Amazon.com Star Aromatherapy Showcase */}
+      <AmazonHomeShowcase publishedSlugs={publishedSlugs} />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
