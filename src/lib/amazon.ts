@@ -3,29 +3,18 @@ export const AMAZON_TAG_ES = "charlielingan-21";
 
 export type AmazonRegion = "ES" | "US";
 
-export const REGION_STORAGE_KEY = "miaroma_amazon_region";
+export const REGION_STORAGE_KEY = "miaroma_amazon_region_v2";
 export const REGION_EVENT = "miaroma-amazon-region-change";
 
 export function detectUserAmazonRegion(): AmazonRegion {
   if (typeof window === "undefined") return "ES";
   try {
-    const saved = localStorage.getItem(REGION_STORAGE_KEY);
+    const saved = window.localStorage.getItem(REGION_STORAGE_KEY);
     if (saved === "ES" || saved === "US") return saved;
-    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
-    const lang = (navigator.language || "").toLowerCase();
-    if (
-      tz === "Europe/Madrid" ||
-      tz === "Atlantic/Canary" ||
-      tz === "Europe/Ceuta" ||
-      tz.startsWith("Europe/") ||
-      lang === "es-es"
-    ) {
-      return "ES";
-    }
-    return "US";
   } catch {
-    return "ES";
+    // ignore storage errors
   }
+  return "ES";
 }
 
 export function setUserAmazonRegion(region: AmazonRegion) {
