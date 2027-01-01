@@ -178,7 +178,7 @@ export default function ArticleLayout({
           {showImage && article.image ? (
             <header className="overflow-hidden rounded-[2.25rem] border border-[#100d0c]/12 bg-white shadow-xl">
               <div className="grid items-center gap-0 md:grid-cols-12">
-                <div className="space-y-4 p-7 sm:p-10 md:col-span-7">
+                <div className="min-w-0 space-y-4 p-7 sm:p-10 md:col-span-7">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="inline-flex rounded-full bg-[#c8101a] px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-white">
                       {article.transactionalSubtype
@@ -212,7 +212,7 @@ export default function ArticleLayout({
                   </div>
                 </div>
 
-                <div className="h-full min-h-[260px] bg-[#e0d4ce] md:col-span-5">
+                <div className="min-w-0 h-full min-h-[260px] bg-[#e0d4ce] md:col-span-5">
                   <img
                     src={article.image}
                     alt={article.imageAlt || article.title}
